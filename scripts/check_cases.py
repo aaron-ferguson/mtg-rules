@@ -125,7 +125,23 @@ def main() -> int:
             continue
 
         current, flags, info = [], [], []
-        for rid in c["source_cites"]:
+        cited = [(rid, True) for rid in c["source_cites"]] + [(rid, False) for rid in c.get("our_cites", [])]
+        if published < min(baseline.values()):
+            # we can't see rule changes before our first tracked version; matters most when the rulings differ
+            (flags if c["verdict"] in ("conflict", "partial") else info).append(
+                f"published before the rule changes we track (from {min(baseline.values())}): changes before then are not checked")
+        for rid, from_source in cited:
+            if not from_source:
+                # our citations are current ids; a change to them after publication can make the source's ruling outdated
+                if rid not in index:
+                    errors.append(f"{cid}: our_cites {rid} is not a current rule id")
+                    continue
+                doc = rid.split(" ")[0]
+                for date, udoc, changed in updates:
+                    if udoc == doc and date > published and touches(rid, changed):
+                        hit = touches(rid, changed)
+                        flags.append(f"{doc} {date} changed {', '.join(hit[:5])} (cited in our ruling)")
+                continue
             now, steps = resolve(rid, published, history)
             if now not in index:
                 errors.append(f"{cid}: cited {rid} does not resolve to a current rule")
@@ -134,8 +150,6 @@ def main() -> int:
             if steps:
                 info.append(f"renumbered since publication: {', '.join(steps)}")
             doc = now.split(" ")[0]
-            if published < baseline.get(doc, dt.date.min):
-                flags.append(f"published before tracked {doc} history ({baseline[doc]}): verify {rid} is still current")
             for date, udoc, changed in updates:
                 if udoc == doc and date > published:
                     hit = touches(now, changed) or touches(rid, changed)
@@ -166,7 +180,7 @@ def write_review(rows: list[dict], errors: list[str]):
         c = r["case"]
         s = [f"### {c['id']} · {c['verdict']} · {r['tier']} · published {c['source_published']}",
              f"Source: <{c['source_url']}>", "", f"**Question:** {c['question']}",
-             f"**Source ruling:** {c['source_ruling']} ({', '.join(c['source_cites'])})"]
+             f"**Source ruling:** {c['source_ruling']}" + (f" ({', '.join(c['source_cites'])})" if c["source_cites"] else " _(no rules cited)_")]
         if r["current"] != c["source_cites"]:
             s.append(f"_Current numbering: {', '.join(r['current'])}_")
         if c.get("our_ruling"):
@@ -183,7 +197,8 @@ def write_review(rows: list[dict], errors: list[str]):
         return "\n".join(s) + "\n"
 
     out += ["## Needs your review (conflicts and partial agreement)", ""] + ([block(r) for r in needs] or ["None.", ""])
-    out += ["## Outdated risk (source may predate a rule change)", ""] + ([block(r) for r in risky] or ["None.", ""])
+    out += ["## Cited rules changed since the source was published",
+            "", "The rulings still agree under the current rules unless listed above. Re-check if the source is reused.", ""] + ([block(r) for r in risky] or ["None.", ""])
     out += ["## Resolved", ""] + ([block(r) for r in resolved] or ["None.", ""])
     if errors:
         out += ["## Rejected", ""] + [f"- {e}" for e in errors] + [""]

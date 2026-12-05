@@ -44,7 +44,10 @@ from Scryfall/Gatherer (`get_card`), never from the article.
 
 ## Workflow
 
-1. Collect cases from allowed sources (recent first). Restate them in our own words.
+1. Collect cases from allowed sources (recent first). Restate them in our own words. **Check each restatement
+   against the original question:** the pilot's only disagreement came from a restatement that borrowed a detail
+   ("or graveyard") from the source's answer. Note that Cranial Insertion has published nothing since 2025-07-14,
+   so all its rulings predate the rules history we track.
 2. Answer each with our tools only (MCP `judge_ruling` procedure, or `get_rule` / `search_rules` / `get_card`),
    without looking at the source's answer first. Record `our_ruling`, `our_cites` and the `verdict`.
 3. Run `make cases`. It rejects policy violations and writes [REVIEW.md](REVIEW.md):
