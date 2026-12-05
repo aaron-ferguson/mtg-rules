@@ -1,0 +1,22 @@
+{
+ "_about": "Penalty upgrades and downgrades from the IPG, used by check_ruling_scope to test that a non-base penalty at Competitive/Professional REL is one the IPG allows, and that the ruling states the condition. Hand-curated (owner request 2026-12-05). Each entry quotes its condition by the start of the IPG sentence ('anchor' in 'source'); validation fails if the IPG text changes. 'cue' is a regex a ruling must match to show the condition was considered. Penalty order: No Penalty < Warning < Game Loss < Match Loss < Disqualification.",
+ "adjustments": [
+  {"applies_to": ["IPG 2.1"], "kind": "upgrade", "to": "Warning", "source": "IPG 2.1", "anchor": "Upgrade: If the triggered ability is usually considered detrimental", "cue": "detrimental"},
+  {"applies_to": ["IPG 2.3"], "kind": "upgrade", "to": "Game Loss", "source": "IPG 2.3", "anchor": "Upgrade: If a face-down card cast using a morph or disguise ability", "cue": "morph|disguise|face-down"},
+  {"applies_to": ["IPG 2.1", "IPG 2.2", "IPG 2.3", "IPG 2.4", "IPG 2.5"], "kind": "upgrade", "to": "Game Loss", "source": "IPG 2", "anchor": "With the exception of Failure to Maintain Game State, which is never upgraded", "cue": "third|3rd|subsequent"},
+  {"applies_to": ["IPG 3.1"], "kind": "upgrade", "to": "Match Loss", "source": "IPG 3.1", "anchor": "Upgrade: A player not in their seat 10 minutes into the round", "cue": "10 minutes|ten minutes"},
+  {"applies_to": ["IPG 3.1"], "kind": "downgrade", "to": "Warning", "source": "IPG 3.1", "anchor": "Downgrade: A player who arrives at their seat before 1 minute", "cue": "1 minute|one minute|first minute"},
+  {"applies_to": ["IPG 3.2"], "kind": "downgrade", "to": "Game Loss", "source": "IPG 3.2", "anchor": "Downgrade: If the information acquired is information that the player would have access to between games", "cue": "between games"},
+  {"applies_to": ["IPG 3.5"], "kind": "upgrade", "to": "Game Loss", "source": "IPG 3.5", "anchor": "Upgrade: In games before sideboarding", "cue": "fewer cards|before sideboarding|pre-game shuffl|deck ?check"},
+  {"applies_to": ["IPG 3.5"], "kind": "upgrade", "to": "Game Loss", "source": "IPG 3.5", "anchor": "In games after sideboarding", "cue": "format minimum|after sideboarding|pre-game shuffl|deck ?check"},
+  {"applies_to": ["IPG 3.5"], "kind": "upgrade", "to": "Game Loss", "source": "IPG 3.5", "anchor": "Upgrade: If an opponent may have made strategic decisions", "cue": "strategic decision"},
+  {"applies_to": ["IPG 3.5"], "kind": "upgrade", "to": "Game Loss", "source": "IPG 3.5", "anchor": "Upgrade: If an error resulted in more copies of a main deck card", "cue": "more copies|extra cop"},
+  {"applies_to": ["IPG 3.5"], "kind": "upgrade", "to": "Game Loss", "source": "IPG 3.5", "anchor": "If making the deck match the companion condition is impossible", "cue": "companion"},
+  {"applies_to": ["IPG 3.8"], "kind": "upgrade", "to": "Game Loss", "source": "IPG 3.8", "anchor": "Upgrade: If the Head Judge believes that a deck’s owner noticing the pattern", "cue": "pattern|substantial advantage"},
+  {"applies_to": ["IPG 3.3", "IPG 3.5", "IPG 3.6", "IPG 3.7", "IPG 3.8", "IPG 3.9"], "kind": "upgrade", "to": "Game Loss", "source": "IPG 3", "anchor": "A Warning for a Tournament Error offense is upgraded to a Game Loss", "cue": "already received a Warning|previous Warning|second Warning|same category"},
+  {"applies_to": ["IPG 4.1"], "kind": "upgrade", "to": "Game Loss", "source": "IPG 4.1", "anchor": "Subsequent Unsporting Conduct — Minor infractions", "cue": "subsequent|repeat|second|again"},
+  {"applies_to": ["IPG 4.2"], "kind": "upgrade", "to": "Disqualification", "source": "IPG 4.2", "anchor": "Upgrade: If the offense was committed with malicious intent", "cue": "malicious|remorse|repeated"},
+  {"applies_to": ["*"], "kind": "downgrade", "to": "*lower", "source": "IPG 1", "anchor": "If a member of the tournament staff gives a player erroneous information", "cue": "erroneous|staff error|judge error|incorrect information|wrong information|misinformed"},
+  {"applies_to": ["*"], "kind": "deviation", "to": "*any", "source": "IPG 1.2", "anchor": "If the Head Judge chooses to deviate from the Infraction Procedure Guide", "cue": "deviat"}
+ ]
+}

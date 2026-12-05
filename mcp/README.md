@@ -29,7 +29,7 @@ The server finds the repo automatically; set `MTG_RULES_DIR` to point it at a di
 | `related(id)` | Cites / cited-by / parent / CR↔policy bridges / judge situations |
 | `toc(doc?, section?)` | Browse structure with summaries |
 | `get_infraction(situation, rel?)` | Judge call → REL-appropriate remedy text, a **Consequence at … REL** section quoted from the JAR (Regular) or the IPG penalty (Competitive/Professional), and related MTR/CR rules (default Regular REL) |
-| `check_ruling_scope(ruling, rel)` | Checks a drafted ruling's consequences fit the REL: no IPG penalties at Regular; Game Loss only for repeated behaviour and Disqualification only for Serious Problems (JAR); the IPG base penalty stated at Competitive/Professional |
+| `check_ruling_scope(ruling, rel)` | Checks a drafted ruling's consequences fit the REL: no IPG penalties at Regular; Game Loss only for repeated behaviour and Disqualification only for Serious Problems (JAR); the IPG base penalty stated at Competitive/Professional, and any other penalty must be an IPG upgrade/downgrade whose condition the ruling states |
 | `get_card(name, set?, include_rulings?)` | Oracle text, legality and official rulings via Scryfall (network) |
 
 Prompt: `judge_ruling(situation, rel?)` is a procedure for a cited ruling: establish REL → card text → game rules →

@@ -173,13 +173,22 @@ def check_curated(recs):
         unknown = sorted(i for i in found if i not in ids and not i.startswith("CR Glossary"))
         # hand-curated, ruling-critical data must be exact; agent navigation metadata may be orphaned
         # after a rules update (e.g. a long rule re-chunked) and is only a warning
-        critical = f.name in ("infractions.json", "bridges.json")
+        critical = f.name in ("infractions.json", "bridges.json", "ipg_adjustments.json")
         label = "unknown" if critical else "orphaned (warning)"
         print(f"[curated] {f.name}: {len(found)} id references, {label}: {len(unknown)}")
         for u in unknown[:20]:
             print("   unknown id:", u)
         if unknown and critical:
             err(f"{f.name} references unknown ids")
+    # IPG upgrade/downgrade table: every condition must still be quoted verbatim by the current IPG
+    by_id = {r["id"]: r for r in recs}
+    adj = json.loads((ROOT / "curated/ipg_adjustments.json").read_text())["adjustments"]
+    gone = [a for a in adj if a["anchor"] not in by_id.get(a["source"], {}).get("text", "")]
+    print(f"[curated] ipg_adjustments.json: {len(adj)} conditions, missing from IPG text: {len(gone)}")
+    for a in gone:
+        print(f"   {a['source']}: \"{a['anchor']}\" no longer in the IPG; review the table")
+    if gone:
+        err("IPG upgrade/downgrade conditions changed")
 
 
 def check_enrichment():

@@ -49,6 +49,7 @@ Latest documents: <https://magic.wizards.com/en/rules> (CR) and <https://wpn.wiz
      `git show HEAD:index/rules.jsonl > /tmp/old.jsonl && python3 scripts/migrate_ids.py /tmp/old.jsonl` (the job does
      this automatically), then fix anything left by hand.
    - `[enrichment] missing/stale` lists files whose text changed or that are new.
+   - `ipg_adjustments.json … missing from IPG text` means a new IPG reworded an upgrade/downgrade: update `curated/ipg_adjustments.json` from the new text.
 4. **Re-enrich only what changed:** write a manifest of the listed ids (`[{id, path}]`) and run an agent per batch with
    `curated/ENRICHMENT_SPEC.md`. Agents write `curated/parts/<batch>.json`. Then run `make merge build validate`.
 5. **Review the diff:** `git diff --stat`, then skim the rule files that changed. The diff of `comprehensive-rules/` *is*

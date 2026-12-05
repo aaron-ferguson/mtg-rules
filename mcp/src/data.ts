@@ -45,6 +45,15 @@ export interface Situation {
   note?: string;
 }
 
+export interface IpgAdjustment {
+  applies_to: string[]; // IPG ids, or "*" for every infraction
+  kind: "upgrade" | "downgrade" | "deviation";
+  to: string; // penalty, or "*lower" / "*any"
+  source: string; // IPG record holding the condition
+  anchor: string; // start of the verbatim IPG sentence stating the condition
+  cue: string; // regex a ruling must match to show the condition applies
+}
+
 export interface SearchHit {
   record: RuleRecord;
   score: number;
@@ -103,6 +112,8 @@ export class RulesData {
   versions: Record<string, { name: string; effective: string; source: string }> = {};
   /** Renumbering history (index/id_moves.json), oldest first: ids that moved when a document was updated. */
   idMoves: { to_versions: Record<string, string>; moves: Record<string, string> }[] = [];
+  /** IPG penalty upgrades/downgrades (index/ipg_adjustments.json). */
+  ipgAdjustments: IpgAdjustment[] = [];
 
   // BM25 state
   private docTokens: Map<string, number>[] = [];
@@ -131,6 +142,7 @@ export class RulesData {
     this.bridges = json("bridges.json", { bridges: [] }).bridges;
     this.versions = json("versions.json");
     this.idMoves = json("id_moves.json", []);
+    this.ipgAdjustments = json("ipg_adjustments.json", { adjustments: [] }).adjustments;
     this.buildIndex();
   }
 

@@ -205,3 +205,24 @@ test("REL scoping: model-written rulings reviewed on 2026-12-05 pass the scope c
   const errors = rows.flatMap((r) => T.checkScope(d, r.ruling, r.rel).filter((i) => i.severity === "error").map((i) => `${r.id}/${r.rel}: ${i.message}`));
   assert.deepEqual(errors, []);
 });
+
+test("REL scoping: IPG upgrades and downgrades must be ones the IPG lists, with their condition", () => {
+  const all = (text: string) => T.checkScope(d, text, "competitive").map((i) => `${i.severity}: ${i.message}`);
+  const errors = (text: string) => all(text).filter((m) => m.startsWith("error"));
+  const warnings = (text: string) => all(text).filter((m) => m.startsWith("warning"));
+  // allowed upgrade with its condition stated
+  assert.deepEqual(all("Tardiness (IPG 3.1), Game Loss as base; the player was not seated 10 minutes into the round, so it is upgraded to a Match Loss."), []);
+  assert.deepEqual(all("Missed Trigger (IPG 2.1): No Penalty, upgraded to a Warning because the trigger is usually considered detrimental to its controller."), []);
+  assert.deepEqual(all("Unsporting Conduct — Major (IPG 4.2), Match Loss; upgraded to Disqualification because it was done with malicious intent."), []);
+  assert.deepEqual(all("Outside Assistance (IPG 3.2): Match Loss, downgraded to a Game Loss because the advice was information available between games."), []);
+  assert.deepEqual(all("Looking at Extra Cards (IPG 2.2), Warning. This is the player's third Warning for a Game Play Error, so it becomes a Game Loss."), []);
+  // allowed upgrade, condition not stated -> warning
+  assert.ok(warnings("Tardiness (IPG 3.1): Game Loss, upgraded to a Match Loss.").length);
+  // not an IPG adjustment at all -> error
+  assert.ok(errors("Looking at Extra Cards (IPG 2.2): Warning, upgraded to a Match Loss because the opponent was upset.").length);
+  assert.ok(errors("Failure to Maintain Game State (IPG 2.6): Warning, upgraded to a Game Loss as the third offense.").length, "IPG 2.6 is never upgraded");
+  // Head Judge deviation is explicit in IPG 1.2
+  assert.deepEqual(errors("Game Rule Violation (IPG 2.5), Warning. The Head Judge chose to deviate and issued a Game Loss, explaining the standard penalty."), []);
+  // the lookup lists the conditions verbatim
+  assert.match(T.getInfraction(d, "player arrived late", "competitive"), /Upgrade to Match Loss: "A player not in their seat 10 minutes into the round[^"]*" \(IPG 3\.1\)/);
+});

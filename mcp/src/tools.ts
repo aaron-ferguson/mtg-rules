@@ -196,8 +196,9 @@ export const JAR_SCOPE: Record<string, string[]> = {
 export function sentenceFrom(text: string, prefix: string): string | null {
   const i = text.indexOf(prefix);
   if (i < 0) return null;
-  const m = text.slice(i).match(/^[^]*?[.!?:](?=\s|$)/);
-  return m ? m[0].trim() : null;
+  // the sentence ends after the anchor ("Upgrade: …" must not stop at its own label)
+  const rest = text.slice(i + prefix.length).match(/^[^]*?[.!?:](?=\s|$)/);
+  return rest ? (prefix + rest[0]).trim() : null;
 }
 
 /**
@@ -228,7 +229,14 @@ export function consequenceBlock(d: RulesData, s: Situation, rel: string): strin
     );
   } else {
     const pens = s.competitive.map((id) => d.byId.get(id)).filter((r): r is RuleRecord => !!r && !!r.penalty);
-    if (pens.length) for (const r of pens) out.push(`- **Penalty: ${r.penalty}** — ${r.id} (${r.title})`);
+    if (pens.length)
+      for (const r of pens) {
+        out.push(`- **Penalty: ${r.penalty}** — ${r.id} (${r.title})`);
+        for (const a of d.ipgAdjustments.filter((x) => x.applies_to.includes(r.id))) {
+          const q = sentenceFrom(d.byId.get(a.source)?.text ?? "", a.anchor);
+          if (q) out.push(`  - ${a.kind === "upgrade" ? "Upgrade" : "Downgrade"} to ${a.to}: "${q.replace(/^(Upgrade|Downgrade):\s*/, "")}" (${a.source})`);
+        }
+      }
     else out.push("No IPG infraction applies; follow the MTR/CR references below.");
     out.push("The IPG uses the same penalties at Competitive and Professional REL. Upgrades, downgrades and Head Judge deviations: see the infraction text and IPG 1.2.");
   }
@@ -285,15 +293,51 @@ export function checkScope(d: RulesData, ruling: string, rel: Rel): ScopeIssue[]
       if (pen && pen !== "No Penalty" && !ruling.includes(pen))
         issues.push({ severity: "error", message: `${id} carries a base penalty of ${pen}, which the ruling doesn't state.` });
     }
-    const named = PENALTIES.filter((p) => new RegExp(`\\b${p}\\b`).test(ruling));
-    const base = new Set(ipgCited.map((id) => d.byId.get(id)?.penalty).filter(Boolean) as string[]);
-    for (const p of named)
-      if (!base.has(p) && !/upgrad|downgrad|deviat|repeat|third|second/i.test(ruling))
-        issues.push({ severity: "warning", message: `${p} is not the base penalty of the IPG sections cited (${[...base].join(", ") || "none"}); explain the upgrade/deviation or cite the right section.` });
+    for (const v of adjustmentIssues(d, ruling, ipgCited.filter((id) => !ruledOut(id)), sentences, NEG)) issues.push(v);
     if (!ipgCited.length) issues.push({ severity: "warning", message: `No IPG citation: ${relName(lvl)} REL penalties come from the Infraction Procedure Guide.` });
     for (const l of lines)
       if (/JAR /.test(l) && /(remedy|fix|apply|use)/i.test(l) && !/regular|casual|reference/i.test(l))
         issues.push({ severity: "warning", message: "JAR is cited as the remedy, but JAR applies only at Regular REL." });
+  }
+  return issues;
+}
+
+const ORDER = ["No Penalty", "Warning", "Game Loss", "Match Loss", "Disqualification"];
+
+/**
+ * Competitive/Professional: every penalty a ruling proposes must be the base penalty of a cited infraction or an
+ * IPG upgrade/downgrade of it (index/ipg_adjustments.json), and the ruling must state that adjustment's condition.
+ */
+export function adjustmentIssues(d: RulesData, ruling: string, cited: string[], sentences: string[], NEG: RegExp): ScopeIssue[] {
+  const issues: ScopeIssue[] = [];
+  const base = new Map(cited.map((id) => [id, d.byId.get(id)?.penalty ?? ""]));
+  const proposed = PENALTIES.filter((p) => sentences.some((x) => new RegExp(`\\b${p}\\b`).test(x) && !NEG.test(x)));
+  for (const p of proposed) {
+    if ([...base.values()].includes(p)) continue;
+    // general exceptions (Head Judge deviation, staff-error downgrade) only count when the ruling invokes them
+    const general = d.ipgAdjustments.filter((a) => a.applies_to.includes("*") && new RegExp(a.cue, "i").test(ruling) &&
+      (a.to === "*any" || (a.to === "*lower" && [...base.values()].some((b) => ORDER.indexOf(p) >= 0 && ORDER.indexOf(p) < ORDER.indexOf(b)))));
+    if (general.length) continue;
+    // the penalty belongs to another infraction the ruling names without citing ("investigate for Cheating (Disqualification)")
+    const namedElsewhere = d.records.filter((r) => r.doc === "IPG" && r.penalty === p && !base.has(r.id)).find((r) => {
+      const name = r.title.split("—").pop()!.trim();
+      return sentences.some((x) => x.includes(name) && new RegExp(`\\b${p}\\b`).test(x));
+    });
+    if (namedElsewhere) {
+      issues.push({ severity: "warning", message: `${p} belongs to ${namedElsewhere.title}; cite ${namedElsewhere.id}.` });
+      continue;
+    }
+    const options = d.ipgAdjustments.filter((a) => a.to === p && a.applies_to.some((t) => base.has(t)));
+    if (!options.length) {
+      issues.push({ severity: "error", message: `${p} is neither the base penalty of ${[...base.keys()].join(", ") || "the cited infractions"} nor an IPG upgrade/downgrade of it (a Head Judge deviation must say so; IPG 1.2).` });
+      continue;
+    }
+    const met = options.filter((a) => new RegExp(a.cue, "i").test(ruling));
+    if (!met.length)
+      issues.push({
+        severity: "warning",
+        message: `${p} is allowed only under a condition the ruling doesn't state: ${options.map((a) => `"${a.anchor}…" (${a.source})`).join(" or ")}.`,
+      });
   }
   return issues;
 }

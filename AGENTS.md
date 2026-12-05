@@ -28,6 +28,7 @@
 - Rule text comes only from `sources/*.pdf`. Do not paraphrase, correct typos in, or "fix" rule text.
 - Agent enrichment goes in `curated/parts/<batch>.json` following [curated/ENRICHMENT_SPEC.md](curated/ENRICHMENT_SPEC.md),
   then `make merge build`.
+- `curated/ipg_adjustments.json` lists every IPG penalty upgrade/downgrade, anchored to the sentence that states it; `make validate` fails if the IPG wording changes. Review it with each new IPG.
 - `curated/infractions.json` and `curated/bridges.json` are hand-curated and affect judge rulings. Change them deliberately and
   add or adjust a scenario in `tests/scenarios.json` when you do.
 - Rule renumbering is handled by `scripts/migrate_ids.py` (run by the update job; history in `curated/id_moves.json`).
