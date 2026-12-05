@@ -25,7 +25,13 @@ including URLs, SHA-256 hashes, old/new versions, diff counts, validation, tests
 
 Renumbering is the main risk to judge rulings: when Wizards inserts a rule, later rules shift
 (e.g. 2026-11-06 moved *Taking Shortcuts* from 732 to 733). Ids stay valid but point at different text,
-so the job flags every curated reference to a changed or moved rule for review.
+so the job handles them in two steps:
+- **Migration** (`scripts/migrate_ids.py`, run automatically): rules whose text is identical but whose id changed,
+  rule headings matched by title, and re-split file chunks are rewritten in every curated file in one simultaneous
+  pass. The result is recorded in `curated/id_moves.json`. A migration is not idempotent, so the script refuses to
+  apply one twice.
+- **Review**: a curated reference is flagged only when the text it cites actually changed, ignoring renumbered
+  cross-references inside rule text.
 
 ## Manual steps (what the job automates, plus follow-up)
 

@@ -187,22 +187,43 @@ def diff_index(old: dict, new: dict, docs: list[str]) -> dict:
     return out
 
 
-def curated_references_to(diffs: dict) -> list[dict]:
-    """Ruling-critical curated data that cites a rule whose text changed, moved or vanished."""
-    touched: dict[str, str] = {}
-    for d in diffs.values():
-        for k in d["changed"]:
-            touched[k] = "text changed"
-        for k in d["removed"]:
-            touched[k] = "removed"
-        for old, new in d["renumbered"]:
-            touched[old] = f"text moved to {new}"
+def _content(index: dict, rid: str) -> str | None:
+    """Text behind an id, including children for CR rules/numbered subrules; heading numbers excluded."""
+    r = index.get(rid)
+    if r is None:
+        return None
+    if r["doc"] == "CR" and r["kind"] in ("rule", "numbered"):
+        num = rid[3:]
+        kids = [x for x in index.values() if x["doc"] == "CR" and x["kind"] in ("numbered", "lettered")
+                and (x.get("rule") == num if r["kind"] == "rule" else re.fullmatch(re.escape(num) + r"[a-z]?", x["id"][3:]))]
+        return "\n".join(x["text"] for x in kids) or r["title"]
+    return r["title"] + "\n" + r["text"]
+
+
+def curated_references_to(old: dict, new: dict, moves: dict[str, str]) -> list[dict]:
+    """After ids are migrated: ruling-critical curated data whose cited text changed or disappeared."""
+    inverse = {v: k for k, v in moves.items()}
+    # renumbered cross-references inside rule text ("see rule 733" -> "734") are not substantive
+    num_moves = {k[3:]: v[3:] for k, v in moves.items() if k.startswith("CR ") and v.startswith("CR ")}
+    num_pat = re.compile(r"(?<![\d.])(" + "|".join(re.escape(k) for k in sorted(num_moves, key=len, reverse=True)) + r")(?![\d]|\.\d)") if num_moves else None
+
+    def renumber(text: str | None) -> str | None:
+        return num_pat.sub(lambda m: num_moves[m.group(1)], text) if (text and num_pat) else text
+
     hits = []
     for rel in ("curated/infractions.json", "curated/bridges.json", "tests/scenarios.json"):
-        text = (ROOT / rel).read_text()
-        for rid, why in touched.items():
-            if re.search(rf'"{re.escape(rid)}"', text):
-                hits.append({"file": rel, "id": rid, "reason": why})
+        ids = set(re.findall(r'"((?:CR|MTR|IPG|JAR) [^"]+)"', (ROOT / rel).read_text()))
+        for rid in sorted(ids):
+            if rid not in new and not rid.startswith("CR Glossary"):
+                hits.append({"file": rel, "id": rid, "reason": "id no longer exists"})
+                continue
+            before = renumber(_content(old, inverse.get(rid, rid)))
+            after = _content(new, rid)
+            if before is None:
+                continue  # newly referenced id
+            if before != after:
+                moved = f" (was {inverse[rid]})" if rid in inverse else ""
+                hits.append({"file": rel, "id": rid, "reason": f"cited text changed{moved}"})
     return hits
 
 
@@ -367,7 +388,22 @@ def apply_updates(updates: list[str], result: dict, current: dict, args) -> dict
         report.write_text(change_report(doc, diffs[doc], old_index, new_index, meta))
         meta["report"] = str(report.relative_to(ROOT))
     update_readme_dates({d: m["new_version"] for d, m in applied.items()})
-    review_refs = curated_references_to({d: diffs[d] for d in applied})
+    # carry curated references across renumbering (identical text, new id), then rebuild
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import migrate_ids
+    moves = migrate_ids.build_map(old_index, new_index)
+    moves.update(migrate_ids.chunk_map(migrate_ids.referenced_ids(), new_index,
+                                       json.loads((ROOT / "index" / "files.json").read_text())))
+    moved_counts = migrate_ids.apply_map(moves)
+    if moves:
+        hist = ROOT / "curated" / "id_moves.json"
+        data = json.loads(hist.read_text()) if hist.exists() else []
+        versions = json.loads((ROOT / "index" / "versions.json").read_text())
+        data.append({"to_versions": {k: v["effective"] for k, v in versions.items() if not k.startswith("_")}, "moves": moves})
+        hist.write_text(json.dumps(data, indent=1))
+        run([sys.executable, "scripts/build.py"])
+        print(f"[migrate] {len(moves)} id moves applied to curated data: {moved_counts}")
+    review_refs = curated_references_to(old_index, new_index, moves)
     for r in review_refs:
         print(f"[review] {r['file']} cites {r['id']}: {r['reason']}")
 
@@ -384,7 +420,8 @@ def apply_updates(updates: list[str], result: dict, current: dict, args) -> dict
         tests = {"skipped": False, "passed": tcode == 0, "scenario_hit_rate": rate.group(1) if rate else None,
                  "tail": "\n".join(tout.strip().splitlines()[-12:]) if tcode else ""}
     ok = validation["passed"] and (tests.get("skipped") or tests.get("passed")) and not review_refs
-    return {"status": "updated" if ok else "needs_review", "applied": applied, "review_refs": review_refs, "build": {k: stats.get(k) for k in ("cr_rules", "cr_subrules", "records", "broken_refs")},
+    return {"status": "updated" if ok else "needs_review", "applied": applied, "review_refs": review_refs,
+            "id_moves": {"count": len(moves), "rewritten": moved_counts}, "build": {k: stats.get(k) for k in ("cr_rules", "cr_subrules", "records", "broken_refs")},
             "validation": validation, "enrichment": enrichment, "tests": tests}
 
 
@@ -400,6 +437,8 @@ def write_audit(result: dict):
         rn = f", {dc['renumbered']} renumbered" if dc.get("renumbered") else ""
         lines.append(f"- Applied **{doc}** {a['old_version']} → {a['new_version']} ({dc.get('added', '?')} added, {dc.get('removed', '?')} removed, "
                      f"{dc.get('changed', '?')} changed{rn}) · [report]({Path(a['report']).relative_to('audit') if a.get('report') else ''}) · sha256 `{a['sha256'][:12]}`")
+    if result.get("id_moves", {}).get("count"):
+        lines.append(f"- Renumbering: {result['id_moves']['count']} ids moved; curated references rewritten {result['id_moves']['rewritten']} (history: curated/id_moves.json)")
     for r in result.get("review_refs", []):
         lines.append(f"- 🔎 Review: `{r['file']}` cites `{r['id']}` ({r['reason']})")
     if "validation" in result:

@@ -153,6 +153,8 @@ def check_curated(recs):
         ids.add(f"CR section {i}")
     pat = re.compile(r"^(CR|MTR|IPG|JAR)\b")
     for f in sorted((ROOT / "curated").glob("*.json")):
+        if f.name == "id_moves.json":  # history of old ids; intentionally references retired numbers
+            continue
         data = json.loads(f.read_text())
         found = set()
 
@@ -189,7 +191,7 @@ def check_enrichment():
     files = json.loads((ROOT / "index/files.json").read_text())
     want = [f["id"] for f in files if not f["id"].startswith("CR Glossary")]
     missing = [i for i in want if i not in summ]
-    stale = [i for i in summ if hashes.get(i) and hashes[i] != content_hash(i)]
+    stale = [i for i in summ if hashes.get(i) and hashes[i].split("@")[0] != content_hash(i)]
     print(f"[enrichment] summaries {len(summ)}/{len(want)} files, missing {len(missing)}, stale {len(stale)}")
     for i in (missing + stale)[:15]:
         print("   needs enrichment:", i)

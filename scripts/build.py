@@ -624,7 +624,7 @@ def main():
         for d in dsts:
             cited_by[d].append(src)
     (idx / "xrefs.json").write_text(json.dumps({"cites": cr["xrefs"], "cited_by": cited_by}, ensure_ascii=False))
-    for name in ("aliases.json", "infractions.json", "bridges.json"):
+    for name in ("aliases.json", "infractions.json", "bridges.json", "id_moves.json"):
         data = load_curated(name, None)
         if data is not None:
             (idx / name).write_text(json.dumps(data, ensure_ascii=False, indent=1))

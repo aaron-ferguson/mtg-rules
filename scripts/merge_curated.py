@@ -40,17 +40,22 @@ def content_hash(fid: str) -> str:
     path = files.get(fid) or (by_id[fid]["path"] if fid in by_id else None)
     if path is None:
         return ""
+    # headings ("733. Taking Shortcuts") carry the rule number; exclude them so a pure
+    # renumbering does not look like a text change
+    body = lambda r: r["kind"] not in ("rule", "section")
     if path.endswith("README.md"):
         prefix = path.rsplit("/", 1)[0] + "/"
-        text = "".join(r["text"] for r in recs if r["path"].startswith(prefix))
+        text = "".join(r["text"] for r in recs if r["path"].startswith(prefix) and body(r))
     else:
-        text = "".join(r["text"] for r in recs if r["path"] == path)
+        text = "".join(r["text"] for r in recs if r["path"] == path and body(r))
     return hashlib.sha1(text.encode()).hexdigest()[:12]
 
 
 def main():
     ids = known_ids()
     summaries: dict[str, str] = {}
+    source: dict[str, str] = {}   # id -> part file that supplied the winning summary
+    first_source: dict[str, str] = {}
     tags: dict[str, list[str]] = {}
     aliases: dict[str, list[str]] = {}
     problems = 0
@@ -63,6 +68,8 @@ def main():
             if len(v.split()) > 25:
                 print(f"{p.name}: long summary {k} ({len(v.split())} words)"); problems += 1
             summaries[k] = v
+            source[k] = p.stem
+            first_source.setdefault(k, p.stem)
         for k, v in d.get("tags", {}).items():
             if k not in ids:
                 continue
@@ -96,7 +103,14 @@ def main():
     # they were written stays visible; only new/rewritten summaries get the current hash
     old_s = json.loads((CUR / "summaries.json").read_text()) if (CUR / "summaries.json").exists() else {}
     old_h = json.loads((CUR / "enrichment_hashes.json").read_text()) if (CUR / "enrichment_hashes.json").exists() else {}
-    hashes = {k: (old_h[k] if old_s.get(k) == v and k in old_h else content_hash(k)) for k, v in summaries.items()}
+    # stored as "hash@part": re-enrichment by a new batch refreshes the hash even if the wording is identical
+    def keep(k, v):
+        prev = old_h.get(k, "")
+        # legacy hashes (no "@part"): assume they came from the first batch that wrote this id
+        prev_part = prev.split("@", 1)[1] if "@" in prev else first_source[k]
+        return prev and old_s.get(k) == v and (prev_part is None or prev_part == source[k])
+    hashes = {k: (old_h[k].split("@")[0] + "@" + source[k]) if keep(k, v) else content_hash(k) + "@" + source[k]
+              for k, v in summaries.items()}
     (CUR / "enrichment_hashes.json").write_text(json.dumps(dict(sorted(hashes.items())), indent=1))
     (CUR / "summaries.json").write_text(json.dumps(dict(sorted(summaries.items())), ensure_ascii=False, indent=1))
     (CUR / "tags.json").write_text(json.dumps(dict(sorted(tags.items())), ensure_ascii=False, indent=1))
