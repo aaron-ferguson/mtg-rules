@@ -22,7 +22,7 @@ against an independent extraction (see [Quality](#quality)).
 - **By topic or phrase**: every folder has a README table with a one-line summary per file; `index/aliases.json` maps player phrasing ("summoning sickness", "drew an extra card") to rule ids.
 - **Judge calls**: `index/infractions.json` maps situations to the JAR remedy (Regular REL), the IPG infraction (Competitive) and the related CR/MTR rules.
 - **Citations from older sources**: rule numbers shift when Wizards inserts rules (2026-11-06 moved *Taking Shortcuts* from 732 to 733). `index/id_moves.json` records every renumbering; the MCP `get_rule(id, as_of)` translates an old citation to the current rule.
-- **Via MCP**: `get_rule`, `search_rules`, `define`, `get_keyword`, `related`, `toc`, `get_infraction`, `get_card` and the `judge_ruling` prompt. See [mcp/README.md](mcp/README.md).
+- **Via MCP**: `get_rule`, `search_rules`, `define`, `get_keyword`, `related`, `toc`, `get_infraction`, `check_ruling_scope`, `get_card` and the `judge_ruling` prompt. See [mcp/README.md](mcp/README.md).
 
 ## Layout
 
@@ -57,6 +57,7 @@ Wizards renumbers, so don't store them long-term. Ids are carried across renumbe
 - **Enrichment drift**: each summary stores a hash of the text it describes; `validate.py` lists summaries that are missing or stale after a rules update.
 - **Search regression**: `tests/scenarios.json` must keep ≥85% of expected citations in the top results (currently 26/27).
 - **Renumbering**: when a rules update shifts ids, curated data is migrated automatically (identical text, matching titles, or ≥85% similar text in the expected place) and every move is recorded; near misses go to review.
+- **REL scoping**: the rules are the same at every REL; only the consequences differ. Tests check every curated judge situation at Regular, Competitive and Professional: Regular gets the JAR fix (a Game Loss only for repeated behaviour, Disqualification only for Serious Problems, quoted from the JAR), and Competitive and Professional get the IPG penalty. `check_ruling_scope` applies the same check to any drafted ruling. It is regression-tested on 30 model-written rulings (`tests/rel_rulings.jsonl`) that were reviewed by hand.
 - **Judge-ruling validation**: `validation/` compares our answers with rulings from approved credentialed sources. Reddit and other unvalidated sources are rejected by the checker. Disagreements are listed in `validation/REVIEW.md` for human review, never auto-applied.
 
 Updates are automated: a monthly job (also runnable manually) checks Wizards for new versions of all four

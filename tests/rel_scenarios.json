@@ -1,0 +1,96 @@
+{
+ "_about": "Judge calls run at every REL. 'expect' is the curated situation get_infraction should match; 'ipg' is the infraction and base penalty at Competitive and Professional (identical by IPG); 'regular' is the kind of Regular REL consequence the JAR allows. Owner decision 2026-12-05: the rules are the same at every REL; only consequences differ, and they must be scoped to the REL.",
+ "scenarios": [
+  {
+   "id": "r01",
+   "situation": "A player drew two cards for their turn instead of one and the extra card is now mixed into their hand.",
+   "expect": "drew-extra-cards",
+   "ipg": {
+    "IPG 2.3": "Warning"
+   },
+   "regular": "fix-only"
+  },
+  {
+   "id": "r02",
+   "situation": "A player forgot their own upkeep trigger and noticed it during their draw step.",
+   "expect": "missed-trigger",
+   "ipg": {
+    "IPG 2.1": "No Penalty"
+   },
+   "regular": "fix-only"
+  },
+  {
+   "id": "r03",
+   "situation": "While shuffling, a player accidentally flipped over and saw the top card of their own library.",
+   "expect": "looking-at-extra-cards",
+   "ipg": {
+    "IPG 2.2": "Warning"
+   },
+   "regular": "fix-only"
+  },
+  {
+   "id": "r04",
+   "situation": "Between games a player forgot to move a sideboard card back, so their deck no longer matches their registered list.",
+   "expect": "deck-problem",
+   "ipg": {
+    "IPG 3.5": "Warning"
+   },
+   "regular": "fix-only"
+  },
+  {
+   "id": "r05",
+   "situation": "A player arrived twelve minutes after the round started.",
+   "expect": "tardiness",
+   "ipg": {
+    "IPG 3.1": "Game Loss"
+   },
+   "regular": "behaviour"
+  },
+  {
+   "id": "r06",
+   "situation": "A spectator who is the player's friend told them which attacker to block during the game.",
+   "expect": "outside-assistance",
+   "ipg": {
+    "IPG 3.2": "Match Loss"
+   },
+   "regular": "behaviour"
+  },
+  {
+   "id": "r07",
+   "situation": "Two players agree to roll a die to decide who wins the match instead of playing it.",
+   "expect": "improper-winner",
+   "ipg": {
+    "IPG 4.3": "Match Loss"
+   },
+   "regular": "behaviour"
+  },
+  {
+   "id": "r08",
+   "situation": "A player repeatedly insulted their opponent's religion after losing a game.",
+   "expect": "unsporting-conduct-major",
+   "ipg": {
+    "IPG 4.2": "Match Loss"
+   },
+   "regular": "serious"
+  },
+  {
+   "id": "r09",
+   "situation": "A player realized they had drawn an extra card and hid it in their hand hoping the opponent wouldn't notice, then admitted it when the judge asked.",
+   "expect": "cheating",
+   "ipg": {
+    "IPG 4.8": "Disqualification"
+   },
+   "regular": "serious"
+  },
+  {
+   "id": "r10",
+   "situation": "A player noticed their opponent's trigger would benefit the opponent and stayed quiet about it, hoping it would be missed.",
+   "expect": "missed-trigger",
+   "ipg": {
+    "IPG 2.1": "No Penalty"
+   },
+   "regular": "fix-only",
+   "note": "Not cheating: opponents are not required to point out triggers they don't control (IPG 2.1, MTR 4.5). Found by the 2026-12-05 REL eval."
+  }
+ ]
+}

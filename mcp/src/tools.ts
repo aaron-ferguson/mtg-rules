@@ -1,5 +1,5 @@
 /** Tool implementations as pure functions returning markdown (testable without a server). */
-import { RulesData, RuleRecord, Rel } from "./data.js";
+import { RulesData, RuleRecord, Rel, Situation } from "./data.js";
 
 const MAX_CHARS = 12000;
 
@@ -153,6 +153,7 @@ export function getInfraction(d: RulesData, situation: string, rel: Rel = "regul
   const best = matches[0].situation;
   const policyIds = relLabel === "regular" ? best.regular : best.competitive;
   out.push(`## Best match: ${best.key}\n${best.situation}${best.note ? `\n\nNote: ${best.note}` : ""}`);
+  out.push(consequenceBlock(d, best, relLabel));
   if (includeText) {
     for (const id of policyIds) {
       const r = d.byId.get(id);
@@ -164,7 +165,7 @@ export function getInfraction(d: RulesData, situation: string, rel: Rel = "regul
     ids.length ? `**${label}:** ${ids.map((i) => `${i} (${d.byId.get(i)?.title ?? "?"})`).join(", ")}` : "";
   out.push(
     [
-      list(relLabel === "regular" ? "Regular REL remedy (JAR)" : "Competitive REL infraction (IPG)", policyIds),
+      list(relLabel === "regular" ? "Regular REL remedy (JAR)" : `${relName(relLabel)} REL infraction (IPG)`, policyIds),
       list(relLabel === "regular" ? "Competitive-REL equivalent (IPG, for reference only — not applied at Regular REL)" : "Regular-REL equivalent (JAR)", relLabel === "regular" ? best.competitive : best.regular),
       list("Tournament rules (MTR, all RELs)", best.mtr),
       list("Game rules (CR)", best.cr),
@@ -174,6 +175,134 @@ export function getInfraction(d: RulesData, situation: string, rel: Rel = "regul
   );
   if (matches.length > 1) out.push(`Other possible matches: ${matches.slice(1).map((m) => `${m.situation.key} — ${m.situation.situation}`).join("; ")}`);
   return clip(out.join("\n\n"));
+}
+
+const relName = (rel: string) => rel.charAt(0).toUpperCase() + rel.slice(1);
+const PENALTIES = ["Warning", "Game Loss", "Match Loss", "Disqualification"];
+
+/**
+ * Regular REL escalation, quoted verbatim from the JAR. Each entry is the start of a sentence in that record;
+ * the full sentence is quoted. A test fails if a JAR update removes one (re-check this table then).
+ */
+export const JAR_SCOPE: Record<string, string[]> = {
+  always: ["The fixes found in the Infraction Procedure Guide are designed"],
+  "JAR Common Issues": ["If a player continues to repeat a mistake despite multiple reminders"],
+  "JAR Overview": ["If they make no attempt to correct their behaviour", "If this does not stop the behaviour"],
+  "JAR General Unwanted Behaviors": ["It can be useful to reinforce this education with a Game Loss", "Intentionally taking any of these actions"],
+  "JAR Serious Problems": ["Every effort should be made to educate players", "Removing players in this way is called a Disqualification"],
+};
+
+/** The full sentence (to . ! ? or :) in text that starts with prefix, or null. */
+export function sentenceFrom(text: string, prefix: string): string | null {
+  const i = text.indexOf(prefix);
+  if (i < 0) return null;
+  const m = text.slice(i).match(/^[^]*?[.!?:](?=\s|$)/);
+  return m ? m[0].trim() : null;
+}
+
+/**
+ * The consequence that may be proposed at this REL, quoted from the documents.
+ * Regular: the JAR fix, plus the JAR's own escalation sentences for the kind of problem.
+ * Competitive/Professional: the IPG base penalty (the IPG uses the same penalties at both levels).
+ */
+export function consequenceBlock(d: RulesData, s: Situation, rel: string): string {
+  const out = [`## Consequence at ${relName(rel)} REL`];
+  if (rel === "regular") {
+    const quote = (id: string, prefix: string) => {
+      const q = sentenceFrom(d.byId.get(id)?.text ?? "", prefix);
+      return q ? `- "${q}" (${id})` : null;
+    };
+    const lines = [quote("JAR Overview", JAR_SCOPE.always[0])];
+    const kinds = new Set(s.regular.map((id) => (id.startsWith("JAR Common Issues") ? "JAR Common Issues" : id)));
+    const escalates = kinds.has("JAR Overview") || kinds.has("JAR General Unwanted Behaviors") || kinds.has("JAR Serious Problems");
+    for (const k of kinds) for (const pre of JAR_SCOPE[k] ?? []) lines.push(quote(k === "JAR Common Issues" ? "JAR Overview" : k, pre));
+    out.push(...(lines.filter(Boolean) as string[]));
+    out.push(
+      s.regular.length === 0
+        ? "No JAR section covers this; the MTR applies at every REL (see below)."
+        : kinds.has("JAR Serious Problems") && !kinds.has("JAR General Unwanted Behaviors")
+          ? "Serious Problem: act as quoted above."
+          : escalates
+            ? "First occurrence: educate the player; escalate only as quoted above."
+            : "No penalty for a first occurrence: apply the JAR fix and remind the player to play carefully.",
+    );
+  } else {
+    const pens = s.competitive.map((id) => d.byId.get(id)).filter((r): r is RuleRecord => !!r && !!r.penalty);
+    if (pens.length) for (const r of pens) out.push(`- **Penalty: ${r.penalty}** — ${r.id} (${r.title})`);
+    else out.push("No IPG infraction applies; follow the MTR/CR references below.");
+    out.push("The IPG uses the same penalties at Competitive and Professional REL. Upgrades, downgrades and Head Judge deviations: see the infraction text and IPG 1.2.");
+  }
+  return out.join("\n");
+}
+
+export interface ScopeIssue {
+  severity: "error" | "warning";
+  message: string;
+}
+
+/**
+ * Check that the consequences proposed in a drafted ruling are scoped to the REL.
+ * Heuristic and deliberately strict: it flags, it doesn't rewrite. Use before showing a ruling.
+ */
+export function checkScope(d: RulesData, ruling: string, rel: Rel): ScopeIssue[] {
+  const lvl = rel === "any" ? "regular" : rel;
+  const issues: ScopeIssue[] = [];
+  const lines = ruling.split(/\n+/);
+  const NEG = /\b(not|no|isn[’']t|never|instead of|rather than|for reference)\b/i;
+  const sentences = ruling.match(/[^.!?\n]+[.!?]?/g) ?? [];
+  const ipgCited = [...new Set(ruling.match(/IPG \d+\.\d+/g) ?? [])];
+  const qualifier = /competitive|professional|reference|not appl|doesn[’']t apply|does not apply|would be|at higher/i;
+  if (lvl === "regular") {
+    // a penalty named in a negated or reference-only sentence ("not an IPG Match Loss") isn't proposed
+    const asserted = (re: RegExp) => sentences.some((x) => re.test(x) && !NEG.test(x));
+    if (asserted(/\bMatch Loss\b/)) issues.push({ severity: "error", message: "Match Loss is not a Regular REL consequence (JAR)." });
+    if (/(issue|give|receive|assess|apply|penalty[: ]+)(s|ed|ing)?\s+(him|her|them|the player\s+)?(a\s+)?Warning\b/i.test(ruling) || /Penalty:\s*\**\s*Warning/i.test(ruling))
+      issues.push({ severity: "error", message: "A Warning penalty is an IPG consequence; at Regular REL, educate the player instead (JAR)." });
+    if (asserted(/\bGame Loss\b/)) {
+      const ok = /JAR (Overview|General Unwanted Behaviors)/.test(ruling) && /(repeat|again|continu|reminder|persist)/i.test(ruling);
+      if (!ok) issues.push({ severity: "error", message: "At Regular REL a Game Loss is only for unwanted behaviour that continues after reminders; cite JAR Overview or JAR General Unwanted Behaviors and say it was repeated." });
+    }
+    if (asserted(/Disqualif/i) && !/JAR Serious Problems/.test(ruling)) {
+      const named = /Serious Problem/.test(ruling) && /JAR /.test(ruling);
+      issues.push({ severity: named ? "warning" : "error", message: "Disqualification at Regular REL is only for Serious Problems; cite JAR Serious Problems." });
+    }
+    for (const id of ipgCited) {
+      const where = lines.filter((l) => l.includes(id));
+      if (where.some((l) => !qualifier.test(l)))
+        issues.push({ severity: "warning", message: `${id} is cited without saying it applies only at Competitive/Professional REL.` });
+    }
+    if (!/JAR /.test(ruling)) issues.push({ severity: "warning", message: "No JAR citation: Regular REL fixes come from Judging at Regular REL." });
+  } else {
+    // an infraction cited only to rule it out ("This is not Cheating (IPG 4.8)") carries no penalty
+    const ruledOut = (id: string) => {
+      const name = (d.byId.get(id)?.title ?? "").split("—").pop()?.trim();
+      const affirmed = sentences.some((x) => x.includes(id) && !NEG.test(x));
+      return !affirmed && !!name && new RegExp(`\\bnot\\s+(an?\\s+)?${name}`, "i").test(ruling);
+    };
+    for (const id of ipgCited) {
+      if (ruledOut(id)) continue;
+      const pen = d.byId.get(id)?.penalty;
+      if (pen && pen !== "No Penalty" && !ruling.includes(pen))
+        issues.push({ severity: "error", message: `${id} carries a base penalty of ${pen}, which the ruling doesn't state.` });
+    }
+    const named = PENALTIES.filter((p) => new RegExp(`\\b${p}\\b`).test(ruling));
+    const base = new Set(ipgCited.map((id) => d.byId.get(id)?.penalty).filter(Boolean) as string[]);
+    for (const p of named)
+      if (!base.has(p) && !/upgrad|downgrad|deviat|repeat|third|second/i.test(ruling))
+        issues.push({ severity: "warning", message: `${p} is not the base penalty of the IPG sections cited (${[...base].join(", ") || "none"}); explain the upgrade/deviation or cite the right section.` });
+    if (!ipgCited.length) issues.push({ severity: "warning", message: `No IPG citation: ${relName(lvl)} REL penalties come from the Infraction Procedure Guide.` });
+    for (const l of lines)
+      if (/JAR /.test(l) && /(remedy|fix|apply|use)/i.test(l) && !/regular|casual|reference/i.test(l))
+        issues.push({ severity: "warning", message: "JAR is cited as the remedy, but JAR applies only at Regular REL." });
+  }
+  return issues;
+}
+
+export function checkRulingScope(d: RulesData, ruling: string, rel: Rel): string {
+  const issues = checkScope(d, ruling, rel);
+  const lvl = rel === "any" ? "regular" : rel;
+  if (!issues.length) return `Scope check (${relName(lvl)} REL): OK — consequences are scoped to this REL.`;
+  return [`Scope check (${relName(lvl)} REL): ${issues.length} issue(s)`, ...issues.map((i) => `- [${i.severity}] ${i.message}`)].join("\n");
 }
 
 export const JUDGE_PROMPT = (situation: string, rel: string) => `You are assisting a Magic: The Gathering judge at an event running at **${rel || "Regular (assume Regular if casual)"} Rules Enforcement Level**.
@@ -189,10 +318,14 @@ Produce a ruling using ONLY the official documents available through the mtg-rul
 3. Determine what the game rules say should have happened: search_rules / get_rule / get_keyword on the Comprehensive Rules (CR).
 4. Identify the infraction or error type: get_infraction(situation, rel).
 5. Read the full text of every rule you will rely on (get_rule). Do not rely on summaries or memory.
-6. If facts that change the ruling are missing (e.g. how many actions happened since, whether a card was known), ask the judge for them before ruling or give the ruling for each case.
+6. Scope the consequence to the REL, using the "Consequence at … REL" section of get_infraction:
+   - Regular: the JAR fix plus education. No Warnings and no Match Loss. A Game Loss only for unwanted behaviour that continues after reminders (JAR Overview / JAR General Unwanted Behaviors), and Disqualification only for Serious Problems (JAR Serious Problems). Mention IPG only as "for reference, not applied at Regular REL".
+   - Competitive and Professional: the IPG base penalty for the infraction (the same at both levels), with any upgrade or downgrade explained from the IPG text.
+   Before answering, call check_ruling_scope(your ruling, rel) and fix every issue it reports.
+7. If facts that change the ruling are missing (e.g. how many actions happened since, whether a card was known), ask the judge for them before ruling or give the ruling for each case.
 
 Answer format:
-- **Ruling:** what to do now, step by step (the fix), and any penalty (Regular REL: usually none beyond education; say so).
+- **Ruling:** what to do now, step by step (the fix), and the consequence scoped to the REL (step 6).
 - **Why:** 2–4 sentences.
 - **Citations:** each as \`DOC id\` with a short verbatim quote, e.g. \`JAR Common Issues: missed-trigger\` — "…", \`CR 603.2\` — "…". Include document effective dates (rule numbers can change between versions; a citation is only unambiguous with its date).
 - **Confidence / caveats:** note anything uncertain. Never invent a rule number or quote; if the documents don't cover it, say so and recommend the Head Judge's discretion.`;

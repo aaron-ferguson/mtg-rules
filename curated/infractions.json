@@ -12,7 +12,11 @@
     "forgot to exalt",
     "forgot lore counter",
     "didn't put trigger on the stack",
-    "forgot my opponent's trigger"
+    "forgot my opponent's trigger",
+    "opponent's trigger",
+    "didn't point out",
+    "stayed quiet about",
+    "didn't remind"
    ],
    "regular": [
     "JAR Common Issues: missed-trigger"
@@ -210,7 +214,14 @@
     "player is late",
     "late to match",
     "no show",
-    "player missing"
+    "player missing",
+    "arrived late",
+    "late to the round",
+    "late for the match",
+    "minutes late",
+    "minutes after the round started",
+    "didn't show up on time",
+    "no-show"
    ],
    "regular": [
     "JAR General Unwanted Behaviors"
@@ -441,7 +452,14 @@
     "violent",
     "abusive",
     "misgendering",
-    "touched cards angrily"
+    "touched cards angrily",
+    "insulted",
+    "insults",
+    "harassing",
+    "harassed",
+    "racist",
+    "sexist",
+    "yelled at"
    ],
    "regular": [
     "JAR Serious Problems"
@@ -514,7 +532,14 @@
     "on purpose",
     "intentionally",
     "knowingly broke a rule",
-    "stacked deck on purpose"
+    "stacked deck on purpose",
+    "deliberately",
+    "knowingly",
+    "lied about",
+    "admitted it was intentional",
+    "hid the card",
+    "hid it",
+    "hiding cards"
    ],
    "regular": [
     "JAR Serious Problems"

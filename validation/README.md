@@ -21,6 +21,12 @@ Prefer sources published after the current rules' effective dates.
 
 **Copyright.** Store the question and the source's ruling **in our own words**, with a link back. Do not copy articles.
 
+## REL scope (owner decision, 2026-12-05)
+
+Game rules are identical at every REL; only the consequences of breaking them differ. Casual events therefore need no
+separate rulings corpus. What is tested is that a proposed consequence fits the REL: `tests/rel_scenarios.json`,
+the REL tests in `mcp/src/test/tools.test.ts`, and the MCP `check_ruling_scope` tool.
+
 ## Case format (`cases.jsonl`, one JSON object per line)
 
 ```json

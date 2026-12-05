@@ -9,7 +9,9 @@
 2. **Locate cheaply.** Do not read whole documents. In order of preference:
    - an exact id: `grep '"id": "CR 702.19c"' index/rules.jsonl` (one JSON line with text and path);
    - a keyword: `index/keywords.json`; a term: `index/glossary.json`; a phrase: `index/aliases.json`;
-   - a judge situation: `index/infractions.json`;
+   - a judge situation: `index/infractions.json`. Consequences depend on the REL, the rules don't: Regular → JAR fix and
+     education (a Game Loss only for repeated behaviour, Disqualification only for Serious Problems); Competitive and
+     Professional → the IPG penalty. MCP: `get_infraction` then `check_ruling_scope`;
    - browse: the folder `README.md` tables (one summary per file), then open one leaf file.
 3. **Read the verbatim text** of every rule you rely on. Summaries, tags and aliases are navigation hints, not rules.
 4. **Cite** as `CR 702.19c`, `MTR 3.4`, `IPG 2.1`, `JAR Common Issues: missed-trigger`, with the effective date

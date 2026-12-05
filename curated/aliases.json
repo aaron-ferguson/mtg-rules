@@ -95,6 +95,11 @@
  "additional turns": [
   "MTR 2.4"
  ],
+ "admitted it was intentional": [
+  "JAR Serious Problems",
+  "IPG 4.8",
+  "MTR 5.1"
+ ],
  "adventure": [
   "CR 716"
  ],
@@ -189,6 +194,11 @@
   "JAR General Unwanted Behaviors",
   "IPG 4.1",
   "MTR 5.4"
+ ],
+ "arrived late": [
+  "JAR General Unwanted Behaviors",
+  "IPG 3.1",
+  "MTR 2.10"
  ],
  "artifact creature": [
   "CR 300",
@@ -1053,6 +1063,11 @@
   "CR 603.6-7",
   "CR 603"
  ],
+ "deliberately": [
+  "JAR Serious Problems",
+  "IPG 4.8",
+  "MTR 5.1"
+ ],
  "delve": [
   "CR 702.66"
  ],
@@ -1109,6 +1124,14 @@
   "MTR 10.1",
   "MTR 10.2"
  ],
+ "didn't point out": [
+  "JAR Common Issues: missed-trigger",
+  "IPG 2.1",
+  "MTR 4.5",
+  "CR 603",
+  "CR 603.2",
+  "CR 603.3"
+ ],
  "didn't put trigger on the stack": [
   "JAR Common Issues: missed-trigger",
   "IPG 2.1",
@@ -1116,6 +1139,19 @@
   "CR 603",
   "CR 603.2",
   "CR 603.3"
+ ],
+ "didn't remind": [
+  "JAR Common Issues: missed-trigger",
+  "IPG 2.1",
+  "MTR 4.5",
+  "CR 603",
+  "CR 603.2",
+  "CR 603.3"
+ ],
+ "didn't show up on time": [
+  "JAR General Unwanted Behaviors",
+  "IPG 3.1",
+  "MTR 2.10"
  ],
  "didn't shuffle": [
   "JAR General Unwanted Behaviors",
@@ -1852,6 +1888,18 @@
   "CR 402",
   "CR 514"
  ],
+ "harassed": [
+  "JAR Serious Problems",
+  "IPG 4.2",
+  "IPG 4.5",
+  "MTR 5.4"
+ ],
+ "harassing": [
+  "JAR Serious Problems",
+  "IPG 4.2",
+  "IPG 4.5",
+  "MTR 5.4"
+ ],
  "harassing opponent": [
   "IPG 4.2",
   "JAR Serious Problems"
@@ -1893,6 +1941,16 @@
  "hexproof": [
   "CR 702.11"
  ],
+ "hid it": [
+  "JAR Serious Problems",
+  "IPG 4.8",
+  "MTR 5.1"
+ ],
+ "hid the card": [
+  "JAR Serious Problems",
+  "IPG 4.8",
+  "MTR 5.1"
+ ],
  "hidden agenda": [
   "CR 315",
   "CR 702.106"
@@ -1908,6 +1966,11 @@
  ],
  "hideaway": [
   "CR 702.75"
+ ],
+ "hiding cards": [
+  "JAR Serious Problems",
+  "IPG 4.8",
+  "MTR 5.1"
  ],
  "historic": [
   "CR 700"
@@ -2109,6 +2172,18 @@
  "insult a judge": [
   "MTR 5.4"
  ],
+ "insulted": [
+  "JAR Serious Problems",
+  "IPG 4.2",
+  "IPG 4.5",
+  "MTR 5.4"
+ ],
+ "insults": [
+  "JAR Serious Problems",
+  "IPG 4.2",
+  "IPG 4.5",
+  "MTR 5.4"
+ ],
  "intentional draw": [
   "CR 104",
   "MTR 2.5",
@@ -2214,6 +2289,11 @@
  "kindred": [
   "CR 308"
  ],
+ "knowingly": [
+  "JAR Serious Problems",
+  "IPG 4.8",
+  "MTR 5.1"
+ ],
  "knowingly broke a rule": [
   "JAR Serious Problems",
   "IPG 4.8",
@@ -2235,6 +2315,11 @@
  "laptop": [
   "MTR 2.12"
  ],
+ "late for the match": [
+  "JAR General Unwanted Behaviors",
+  "IPG 3.1",
+  "MTR 2.10"
+ ],
  "late to match": [
   "JAR General Unwanted Behaviors",
   "IPG 3.1",
@@ -2242,6 +2327,11 @@
  ],
  "late to round": [
   "IPG 3.1"
+ ],
+ "late to the round": [
+  "JAR General Unwanted Behaviors",
+  "IPG 3.1",
+  "MTR 2.10"
  ],
  "layer 7": [
   "CR 613.1-6"
@@ -2289,6 +2379,11 @@
  ],
  "library": [
   "CR 401"
+ ],
+ "lied about": [
+  "JAR Serious Problems",
+  "IPG 4.8",
+  "MTR 5.1"
  ],
  "lied to judge": [
   "IPG 4.8",
@@ -2543,6 +2638,16 @@
  "minimum players": [
   "MTR 10.1"
  ],
+ "minutes after the round started": [
+  "JAR General Unwanted Behaviors",
+  "IPG 3.1",
+  "MTR 2.10"
+ ],
+ "minutes late": [
+  "JAR General Unwanted Behaviors",
+  "IPG 3.1",
+  "MTR 2.10"
+ ],
  "miracle": [
   "CR 702.94"
  ],
@@ -2724,6 +2829,11 @@
   "JAR General Unwanted Behaviors",
   "IPG 3.1"
  ],
+ "no-show": [
+  "JAR General Unwanted Behaviors",
+  "IPG 3.1",
+  "MTR 2.10"
+ ],
  "non-english card": [
   "MTR 3.3"
  ],
@@ -2823,6 +2933,14 @@
   "MTR 3.3",
   "CR 100.2a",
   "CR 100.4a"
+ ],
+ "opponent's trigger": [
+  "JAR Common Issues: missed-trigger",
+  "IPG 2.1",
+  "MTR 4.5",
+  "CR 603",
+  "CR 603.2",
+  "CR 603.3"
  ],
  "orphaned aura": [
   "CR 704"
@@ -3212,6 +3330,12 @@
  ],
  "public zone": [
   "CR 400"
+ ],
+ "racist": [
+  "JAR Serious Problems",
+  "IPG 4.2",
+  "IPG 4.5",
+  "MTR 5.4"
  ],
  "rad counter": [
   "CR 122",
@@ -3607,6 +3731,12 @@
  "set of cards": [
   "IPG 1.5"
  ],
+ "sexist": [
+  "JAR Serious Problems",
+  "IPG 4.2",
+  "IPG 4.5",
+  "MTR 5.4"
+ ],
  "shadow": [
   "CR 702.28"
  ],
@@ -3875,6 +4005,14 @@
  ],
  "status information": [
   "MTR 4.1"
+ ],
+ "stayed quiet about": [
+  "JAR Common Issues: missed-trigger",
+  "IPG 2.1",
+  "MTR 4.5",
+  "CR 603",
+  "CR 603.2",
+  "CR 603.3"
  ],
  "sticker": [
   "CR 123"
@@ -4538,6 +4676,12 @@
  ],
  "x spell": [
   "CR 107.1-3"
+ ],
+ "yelled at": [
+  "JAR Serious Problems",
+  "IPG 4.2",
+  "IPG 4.5",
+  "MTR 5.4"
  ],
  "your team": [
   "CR 102"

@@ -107,3 +107,101 @@ test("scryfall client formats card + rulings (mocked)", async () => {
   assert.match(out, /Legal in: modern/);
   assert.ok(calls[0].includes("fuzzy=test+card+mock"));
 });
+
+test("REL scoping: every curated situation states a consequence scoped to the REL", () => {
+  for (const sit of d.situations) {
+    const reg = T.consequenceBlock(d, sit, "regular");
+    assert.match(reg, /designed for a stricter environment and don[’']t apply at Regular REL/, sit.key);
+    assert.doesNotMatch(reg, /Penalty:|Match Loss|\bWarning\b/, `${sit.key}: IPG penalty leaked into Regular REL`);
+    // a Game Loss / Disqualification may only appear as a verbatim quote from the situation's own JAR sections
+    for (const line of reg.split("\n").filter((l) => /Game Loss|Disqualification/.test(l)))
+      assert.match(line, /\((JAR [^)]+)\)$/, `${sit.key}: unquoted escalation at Regular REL`);
+    if (/Disqualification/.test(reg)) assert.ok(sit.regular.includes("JAR Serious Problems"), `${sit.key}: DQ without Serious Problems`);
+
+    const comp = T.consequenceBlock(d, sit, "competitive");
+    const pro = T.consequenceBlock(d, sit, "professional");
+    for (const id of sit.competitive) {
+      const pen = d.byId.get(id)?.penalty;
+      if (pen) {
+        assert.ok(comp.includes(`Penalty: ${pen}** — ${id}`), `${sit.key}: ${id} penalty missing at Competitive`);
+        assert.ok(pro.includes(`Penalty: ${pen}** — ${id}`), `${sit.key}: ${id} penalty missing at Professional`);
+      }
+    }
+    // same IPG penalties at both levels
+    assert.equal(comp.replace("Competitive REL", "X"), pro.replace("Professional REL", "X"), sit.key);
+    assert.doesNotMatch(comp, /JAR/, `${sit.key}: JAR offered as the Competitive consequence`);
+  }
+});
+
+test("REL scoping: get_infraction leads with the right document per REL", () => {
+  const q = "my opponent drew an extra card";
+  const reg = T.getInfraction(d, q, "regular");
+  assert.match(reg, /Consequence at Regular REL[\s\S]*No penalty for a first occurrence/);
+  assert.match(reg, /repeat a mistake despite multiple reminders[^\n]*Game Loss[^\n]*\(JAR Overview\)/);
+  assert.doesNotMatch(reg, /\*\*Penalty:/);
+  for (const rel of ["competitive", "professional"] as Rel[]) {
+    const out = T.getInfraction(d, q, rel);
+    assert.match(out, /\*\*Penalty: Warning\*\* — IPG 2\.3/);
+    assert.match(out, new RegExp(`${rel[0].toUpperCase() + rel.slice(1)} REL infraction \\(IPG\\)`));
+  }
+  // "any" is treated as Regular (the safe default for casual events)
+  assert.match(T.getInfraction(d, q, "any"), /Consequence at Regular REL/);
+  // serious problems at Regular REL: Disqualification, quoted from the JAR
+  assert.match(T.getInfraction(d, "player was caught cheating", "regular"), /Disqualification[^\n]*\(JAR Serious Problems\)/);
+});
+
+test("REL scoping: check_ruling_scope flags out-of-scope consequences", () => {
+  const issues = (text: string, rel: Rel) => T.checkScope(d, text, rel).filter((i) => i.severity === "error").map((i) => i.message);
+  // Regular REL
+  assert.deepEqual(issues("Put the extra card back on top (JAR Common Issues: drawing-extra-cards). No penalty; remind the player to count draws.", "regular"), []);
+  assert.ok(issues("Issue a Warning for Hidden Card Error (IPG 2.3).", "regular").length);
+  assert.ok(issues("The player receives a Match Loss.", "regular").length);
+  assert.ok(issues("Give the player a Game Loss for drawing an extra card.", "regular").length);
+  assert.deepEqual(issues("They kept stalling after two reminders, so a Game Loss is appropriate (JAR General Unwanted Behaviors).", "regular"), []);
+  assert.ok(issues("Disqualify the player.", "regular").length);
+  assert.deepEqual(issues("This is cheating: remove the player from the event, a Disqualification (JAR Serious Problems).", "regular"), []);
+  // negated or reference-only mentions are not proposals (found by the 2026-12-05 REL eval)
+  assert.deepEqual(issues("More than 10 minutes late means the match is forfeited (JAR General Unwanted Behaviors). This is a JAR forfeit, not an IPG Match Loss.", "regular"), []);
+  // Competitive / Professional
+  for (const rel of ["competitive", "professional"] as Rel[]) {
+    assert.deepEqual(issues("Hidden Card Error (IPG 2.3). Penalty: Warning. The opponent reveals the hand and chooses the excess card.", rel), []);
+    assert.ok(issues("Hidden Card Error (IPG 2.3). Rewind and shuffle.", rel).length, "base penalty not stated");
+  }
+  // citing an infraction to rule it out doesn't require its penalty (found by the 2026-12-05 REL eval)
+  assert.deepEqual(issues("Staying quiet is not Cheating (IPG 4.8): opponents need not point out triggers they don't control. Missed Trigger (IPG 2.1), No Penalty.", "competitive"), []);
+  const warn = T.checkScope(d, "Put the card back (JAR Common Issues: drawing-extra-cards). No penalty.", "competitive");
+  assert.ok(warn.some((i) => /No IPG citation/.test(i.message)));
+});
+
+test("REL scoping: the JAR sentences quoted for escalation still exist verbatim", () => {
+  for (const [k, prefixes] of Object.entries(T.JAR_SCOPE)) {
+    const id = k === "always" || k === "JAR Common Issues" ? "JAR Overview" : k;
+    for (const p of prefixes) assert.ok(T.sentenceFrom(d.byId.get(id)!.text, p), `JAR changed: "${p}" not found in ${id}; review JAR_SCOPE`);
+  }
+});
+
+test("REL scoping: judge calls get the curated situation and a consequence for each REL", () => {
+  const { scenarios } = JSON.parse(readFileSync(join(d.root, "tests", "rel_scenarios.json"), "utf8"));
+  const wrong: string[] = [];
+  for (const sc of scenarios) {
+    const best = d.matchSituations(sc.situation, 1)[0]?.situation;
+    if (best?.key !== sc.expect) { wrong.push(`${sc.id}: matched ${best?.key} not ${sc.expect}`); continue; }
+    const reg = T.consequenceBlock(d, best, "regular");
+    const want = { "fix-only": /No penalty for a first occurrence/, behaviour: /First occurrence: educate/, serious: /Serious Problem: act as quoted above|Disqualification/ }[sc.regular as "fix-only"];
+    if (!want.test(reg)) wrong.push(`${sc.id}: Regular consequence is not ${sc.regular}`);
+    for (const rel of ["competitive", "professional"]) {
+      const c = T.consequenceBlock(d, best, rel);
+      for (const [id, pen] of Object.entries(sc.ipg)) if (!c.includes(`Penalty: ${pen}** — ${id}`)) wrong.push(`${sc.id}: ${rel} missing ${pen} (${id})`);
+    }
+  }
+  assert.deepEqual(wrong, []);
+});
+
+test("REL scoping: model-written rulings reviewed on 2026-12-05 pass the scope check", () => {
+  // tests/rel_rulings.jsonl: 30 rulings (tests/rel_scenarios.json x 3 RELs), each reviewed by hand as correctly scoped.
+  // Guards check_ruling_scope against false positives on real model output.
+  const rows = readFileSync(join(d.root, "tests", "rel_rulings.jsonl"), "utf8").split("\n").filter(Boolean).map((l) => JSON.parse(l));
+  assert.equal(rows.length, 30);
+  const errors = rows.flatMap((r) => T.checkScope(d, r.ruling, r.rel).filter((i) => i.severity === "error").map((i) => `${r.id}/${r.rel}: ${i.message}`));
+  assert.deepEqual(errors, []);
+});

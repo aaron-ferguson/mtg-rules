@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * mtg-rules MCP server (stdio).
- * Tools: get_rule, search_rules, define, get_keyword, related, toc, get_infraction, get_card.
+ * Tools: get_rule, search_rules, define, get_keyword, related, toc, get_infraction, check_ruling_scope, get_card.
  * Prompt: judge_ruling.
  */
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
@@ -105,6 +105,18 @@ server.registerTool(
     annotations: RO,
   },
   async ({ situation, rel, include_text }) => text(T.getInfraction(data, situation, rel ?? "regular", include_text ?? true)),
+);
+
+server.registerTool(
+  "check_ruling_scope",
+  {
+    title: "Judge: check a ruling's consequences fit the REL",
+    description:
+      "Checks a drafted ruling before it is shown: are the proposed consequences allowed at this REL? Regular REL: no IPG penalties (no Warnings, no Match Loss); a Game Loss only for repeated unwanted behaviour (JAR); Disqualification only for Serious Problems (JAR). Competitive/Professional: the IPG base penalty for each cited infraction must be stated, and other penalties explained. Returns OK or a list of issues.",
+    inputSchema: { ruling: z.string(), rel: relSchema },
+    annotations: RO,
+  },
+  async ({ ruling, rel }) => text(T.checkRulingScope(data, ruling, rel)),
 );
 
 server.registerTool(
