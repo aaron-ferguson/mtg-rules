@@ -1,0 +1,14 @@
+---
+id: "CR 204"
+title: "Color Indicator"
+doc: "Comprehensive Rules"
+source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+section: "2. Parts of a Card"
+summary: "Color indicators, the colored circle showing an object's color when it lacks a mana cost."
+tags: ["characteristics", "colors"]
+---
+# CR 204. Color Indicator
+
+**204.1.** The color indicator is printed to the left of the type line directly below the illustration. It consists of a circular symbol filled in with one or more colors. A color indicator is usually found on nonland cards without a mana cost.
+
+**204.2.** An object with a color indicator is each color denoted by that color indicator.

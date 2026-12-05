@@ -1,0 +1,3169 @@
+{
+ "CR 100": [
+  "deck-construction",
+  "formats",
+  "sideboard",
+  "tournament-procedure"
+ ],
+ "CR 101": [
+  "continuous-effects",
+  "multiplayer",
+  "timing"
+ ],
+ "CR 102": [
+  "control",
+  "multiplayer"
+ ],
+ "CR 103": [
+  "game-start",
+  "mulligan",
+  "multiplayer",
+  "shuffling"
+ ],
+ "CR 104": [
+  "game-end",
+  "multiplayer",
+  "state-based-actions"
+ ],
+ "CR 105": [
+  "characteristics",
+  "colors",
+  "mana"
+ ],
+ "CR 106": [
+  "costs",
+  "mana",
+  "phases-steps"
+ ],
+ "CR 107": [
+  "counters",
+  "mana",
+  "numbers",
+  "planeswalkers"
+ ],
+ "CR 107.1-3": [
+  "continuous-effects",
+  "numbers",
+  "x-costs"
+ ],
+ "CR 107.17-18": [
+  "costs",
+  "counters"
+ ],
+ "CR 107.4-16": [
+  "costs",
+  "counters",
+  "mana",
+  "planeswalkers"
+ ],
+ "CR 108": [
+  "casual-variant",
+  "deck-construction",
+  "ownership"
+ ],
+ "CR 109": [
+  "characteristics",
+  "control",
+  "ownership"
+ ],
+ "CR 110": [
+  "battlefield",
+  "card-types",
+  "control",
+  "ownership"
+ ],
+ "CR 111": [
+  "battlefield",
+  "copy",
+  "state-based-actions",
+  "tokens"
+ ],
+ "CR 112": [
+  "copy",
+  "ownership",
+  "spells",
+  "stack"
+ ],
+ "CR 113": [
+  "activated-abilities",
+  "static-abilities",
+  "triggered-abilities",
+  "zones"
+ ],
+ "CR 114": [
+  "command-zone",
+  "ownership",
+  "static-abilities"
+ ],
+ "CR 115": [
+  "stack",
+  "targeting",
+  "timing"
+ ],
+ "CR 116": [
+  "priority",
+  "special-actions",
+  "timing"
+ ],
+ "CR 117": [
+  "priority",
+  "stack",
+  "timing",
+  "triggered-abilities"
+ ],
+ "CR 118": [
+  "alternative-costs",
+  "costs",
+  "life",
+  "mana"
+ ],
+ "CR 119": [
+  "game-end",
+  "life",
+  "state-based-actions"
+ ],
+ "CR 120": [
+  "damage",
+  "keyword-ability",
+  "replacement-effects",
+  "state-based-actions"
+ ],
+ "CR 121": [
+  "game-end",
+  "hand",
+  "library",
+  "replacement-effects"
+ ],
+ "CR 122": [
+  "continuous-effects",
+  "counters",
+  "layers",
+  "state-based-actions"
+ ],
+ "CR 123": [
+  "continuous-effects",
+  "ownership",
+  "stickers",
+  "zones"
+ ],
+ "CR 200": [
+  "card-types",
+  "characteristics",
+  "tokens"
+ ],
+ "CR 201": [
+  "characteristics",
+  "double-faced",
+  "names",
+  "split-cards"
+ ],
+ "CR 202": [
+  "characteristics",
+  "colors",
+  "mana"
+ ],
+ "CR 203": [
+  "characteristics",
+  "illustration"
+ ],
+ "CR 204": [
+  "characteristics",
+  "colors"
+ ],
+ "CR 205": [
+  "card-types",
+  "characteristics",
+  "subtypes",
+  "supertypes"
+ ],
+ "CR 205.1-2": [
+  "card-types",
+  "characteristics",
+  "continuous-effects"
+ ],
+ "CR 205.3": [
+  "card-types",
+  "creatures",
+  "subtypes"
+ ],
+ "CR 205.4": [
+  "lands",
+  "state-based-actions",
+  "supertypes"
+ ],
+ "CR 206": [
+  "characteristics",
+  "formats"
+ ],
+ "CR 207": [
+  "abilities",
+  "characteristics",
+  "keyword-ability"
+ ],
+ "CR 208": [
+  "characteristics",
+  "continuous-effects",
+  "creatures"
+ ],
+ "CR 209": [
+  "activated-abilities",
+  "counters",
+  "planeswalkers"
+ ],
+ "CR 210": [
+  "battles",
+  "counters"
+ ],
+ "CR 211": [
+  "characteristics",
+  "game-start",
+  "vanguard"
+ ],
+ "CR 212": [
+  "characteristics",
+  "game-start",
+  "vanguard"
+ ],
+ "CR 213": [
+  "characteristics",
+  "formats"
+ ],
+ "CR 300": [
+  "card-types",
+  "characteristics"
+ ],
+ "CR 301": [
+  "artifacts",
+  "card-types",
+  "equipment"
+ ],
+ "CR 302": [
+  "card-types",
+  "combat",
+  "creatures"
+ ],
+ "CR 303": [
+  "auras",
+  "card-types",
+  "enchantments"
+ ],
+ "CR 304": [
+  "card-types",
+  "instants",
+  "stack"
+ ],
+ "CR 305": [
+  "card-types",
+  "lands",
+  "mana"
+ ],
+ "CR 306": [
+  "counters",
+  "loyalty",
+  "planeswalkers"
+ ],
+ "CR 307": [
+  "card-types",
+  "stack",
+  "timing"
+ ],
+ "CR 308": [
+  "card-types",
+  "creatures",
+  "kindred"
+ ],
+ "CR 309": [
+  "card-types",
+  "command-zone",
+  "dungeons"
+ ],
+ "CR 310": [
+  "battles",
+  "card-types",
+  "combat"
+ ],
+ "CR 311": [
+  "casual-variant",
+  "command-zone",
+  "planes"
+ ],
+ "CR 312": [
+  "casual-variant",
+  "command-zone",
+  "phenomena"
+ ],
+ "CR 313": [
+  "casual-variant",
+  "command-zone",
+  "vanguard"
+ ],
+ "CR 314": [
+  "casual-variant",
+  "command-zone",
+  "schemes"
+ ],
+ "CR 315": [
+  "casual-variant",
+  "command-zone",
+  "conspiracies"
+ ],
+ "CR 400": [
+  "hidden-information",
+  "new-object",
+  "zones"
+ ],
+ "CR 401": [
+  "hidden-information",
+  "library",
+  "zones"
+ ],
+ "CR 402": [
+  "hand",
+  "hidden-information",
+  "zones"
+ ],
+ "CR 403": [
+  "battlefield",
+  "permanents",
+  "zones"
+ ],
+ "CR 404": [
+  "graveyard",
+  "zones"
+ ],
+ "CR 405": [
+  "priority",
+  "special-actions",
+  "stack"
+ ],
+ "CR 406": [
+  "exile",
+  "linked-abilities",
+  "zones"
+ ],
+ "CR 407": [
+  "ante",
+  "formats",
+  "zones"
+ ],
+ "CR 408": [
+  "casual-variant",
+  "command-zone",
+  "zones"
+ ],
+ "CR 500": [
+  "extra-turns",
+  "mana",
+  "phases-steps",
+  "priority",
+  "timing",
+  "turn-structure"
+ ],
+ "CR 501": [
+  "phases-steps",
+  "turn-structure"
+ ],
+ "CR 502": [
+  "phases-steps",
+  "priority",
+  "triggered-abilities",
+  "turn-structure"
+ ],
+ "CR 503": [
+  "phases-steps",
+  "priority",
+  "triggered-abilities",
+  "turn-structure"
+ ],
+ "CR 504": [
+  "hand",
+  "phases-steps",
+  "priority",
+  "turn-structure"
+ ],
+ "CR 505": [
+  "casting",
+  "lands",
+  "phases-steps",
+  "priority",
+  "turn-structure"
+ ],
+ "CR 506": [
+  "casting",
+  "combat",
+  "phases-steps",
+  "timing"
+ ],
+ "CR 507": [
+  "combat",
+  "multiplayer",
+  "phases-steps",
+  "priority"
+ ],
+ "CR 508": [
+  "combat",
+  "costs",
+  "phases-steps",
+  "triggered-abilities"
+ ],
+ "CR 509": [
+  "combat",
+  "costs",
+  "phases-steps",
+  "triggered-abilities"
+ ],
+ "CR 510": [
+  "combat",
+  "damage",
+  "keyword-ability",
+  "phases-steps"
+ ],
+ "CR 511": [
+  "combat",
+  "phases-steps",
+  "triggered-abilities"
+ ],
+ "CR 512": [
+  "phases-steps",
+  "turn-structure"
+ ],
+ "CR 513": [
+  "phases-steps",
+  "timing",
+  "triggered-abilities",
+  "turn-structure"
+ ],
+ "CR 514": [
+  "continuous-effects",
+  "damage",
+  "hand",
+  "phases-steps",
+  "turn-structure"
+ ],
+ "CR 600": [
+  "casting",
+  "keyword-ability"
+ ],
+ "CR 601": [
+  "casting",
+  "costs",
+  "targeting"
+ ],
+ "CR 601.1-2": [
+  "casting",
+  "costs",
+  "mana",
+  "targeting",
+  "timing"
+ ],
+ "CR 601.3-8": [
+  "casting",
+  "costs",
+  "keyword-ability",
+  "timing"
+ ],
+ "CR 602": [
+  "activated-abilities",
+  "casting",
+  "costs",
+  "timing"
+ ],
+ "CR 603": [
+  "stack",
+  "timing",
+  "triggered-abilities"
+ ],
+ "CR 603.1-5": [
+  "stack",
+  "timing",
+  "triggered-abilities"
+ ],
+ "CR 603.6-7": [
+  "battlefield",
+  "timing",
+  "triggered-abilities",
+  "zones"
+ ],
+ "CR 603.8-12": [
+  "stack",
+  "state-based-actions",
+  "timing",
+  "triggered-abilities"
+ ],
+ "CR 604": [
+  "characteristics",
+  "continuous-effects",
+  "static-abilities"
+ ],
+ "CR 605": [
+  "activated-abilities",
+  "mana",
+  "stack",
+  "triggered-abilities"
+ ],
+ "CR 606": [
+  "activated-abilities",
+  "costs",
+  "counters",
+  "planeswalkers"
+ ],
+ "CR 607": [
+  "activated-abilities",
+  "counters",
+  "static-abilities",
+  "triggered-abilities"
+ ],
+ "CR 608": [
+  "stack",
+  "targeting",
+  "timing"
+ ],
+ "CR 608.1": [
+  "priority",
+  "stack",
+  "timing"
+ ],
+ "CR 608.2": [
+  "stack",
+  "targeting",
+  "timing"
+ ],
+ "CR 608.3": [
+  "battlefield",
+  "casting",
+  "stack",
+  "targeting"
+ ],
+ "CR 609": [
+  "continuous-effects",
+  "damage",
+  "effects"
+ ],
+ "CR 610": [
+  "effects",
+  "phases-steps",
+  "triggered-abilities",
+  "zones"
+ ],
+ "CR 611": [
+  "continuous-effects",
+  "static-abilities",
+  "timing"
+ ],
+ "CR 612": [
+  "card-types",
+  "continuous-effects",
+  "copy"
+ ],
+ "CR 613": [
+  "continuous-effects",
+  "layers",
+  "static-abilities"
+ ],
+ "CR 613.1-6": [
+  "card-types",
+  "continuous-effects",
+  "copy",
+  "layers"
+ ],
+ "CR 613.7-11": [
+  "continuous-effects",
+  "control",
+  "layers",
+  "timing"
+ ],
+ "CR 614": [
+  "continuous-effects",
+  "replacement-effects",
+  "zones"
+ ],
+ "CR 614.1-12": [
+  "battlefield",
+  "damage",
+  "phases-steps",
+  "replacement-effects"
+ ],
+ "CR 614.13-17": [
+  "counters",
+  "replacement-effects",
+  "tokens",
+  "zones"
+ ],
+ "CR 615": [
+  "damage",
+  "prevention",
+  "replacement-effects"
+ ],
+ "CR 616": [
+  "ordering",
+  "prevention",
+  "replacement-effects"
+ ],
+ "CR 700": [
+  "devotion",
+  "game-start",
+  "keyword-ability",
+  "modal-spells",
+  "multiplayer",
+  "piles"
+ ],
+ "CR 701": [
+  "game-terms",
+  "keyword-action"
+ ],
+ "CR 701.1": [
+  "game-terms",
+  "keyword-action"
+ ],
+ "CR 701.10": [
+  "continuous-effects",
+  "damage",
+  "keyword-action"
+ ],
+ "CR 701.11": [
+  "continuous-effects",
+  "creatures",
+  "keyword-action"
+ ],
+ "CR 701.12": [
+  "control",
+  "keyword-action",
+  "life",
+  "zones"
+ ],
+ "CR 701.13": [
+  "exile",
+  "keyword-action",
+  "zones"
+ ],
+ "CR 701.14": [
+  "combat",
+  "damage",
+  "keyword-action"
+ ],
+ "CR 701.15": [
+  "combat",
+  "creatures",
+  "keyword-action"
+ ],
+ "CR 701.16": [
+  "keyword-action",
+  "tokens"
+ ],
+ "CR 701.17": [
+  "graveyard",
+  "keyword-action",
+  "library"
+ ],
+ "CR 701.18": [
+  "casting",
+  "keyword-action",
+  "lands"
+ ],
+ "CR 701.19": [
+  "damage",
+  "keyword-action",
+  "replacement-effects"
+ ],
+ "CR 701.2": [
+  "activated-abilities",
+  "keyword-action",
+  "stack"
+ ],
+ "CR 701.20": [
+  "hidden-information",
+  "keyword-action",
+  "zones"
+ ],
+ "CR 701.21": [
+  "battlefield",
+  "keyword-action"
+ ],
+ "CR 701.22": [
+  "keyword-action",
+  "library"
+ ],
+ "CR 701.23": [
+  "hidden-information",
+  "keyword-action",
+  "library"
+ ],
+ "CR 701.24": [
+  "keyword-action",
+  "library",
+  "shuffling"
+ ],
+ "CR 701.25": [
+  "graveyard",
+  "keyword-action",
+  "library"
+ ],
+ "CR 701.26": [
+  "battlefield",
+  "keyword-action"
+ ],
+ "CR 701.27": [
+  "double-faced",
+  "keyword-action"
+ ],
+ "CR 701.28": [
+  "double-faced",
+  "keyword-action"
+ ],
+ "CR 701.29": [
+  "keyword-action",
+  "library"
+ ],
+ "CR 701.3": [
+  "auras",
+  "equipment",
+  "keyword-action"
+ ],
+ "CR 701.30": [
+  "keyword-action",
+  "mana"
+ ],
+ "CR 701.31": [
+  "casual-variant",
+  "keyword-action"
+ ],
+ "CR 701.32": [
+  "casual-variant",
+  "keyword-action"
+ ],
+ "CR 701.33": [
+  "casual-variant",
+  "keyword-action"
+ ],
+ "CR 701.34": [
+  "counters",
+  "keyword-action",
+  "multiplayer"
+ ],
+ "CR 701.35": [
+  "keyword-action",
+  "static-abilities"
+ ],
+ "CR 701.36": [
+  "copy",
+  "keyword-action",
+  "tokens"
+ ],
+ "CR 701.37": [
+  "counters",
+  "keyword-action"
+ ],
+ "CR 701.38": [
+  "control",
+  "keyword-action"
+ ],
+ "CR 701.39": [
+  "counters",
+  "keyword-action"
+ ],
+ "CR 701.4": [
+  "hidden-information",
+  "keyword-action",
+  "targeting"
+ ],
+ "CR 701.40": [
+  "card-types",
+  "double-faced",
+  "keyword-action"
+ ],
+ "CR 701.41": [
+  "counters",
+  "keyword-action"
+ ],
+ "CR 701.42": [
+  "double-faced",
+  "keyword-action"
+ ],
+ "CR 701.43": [
+  "battlefield",
+  "keyword-action"
+ ],
+ "CR 701.44": [
+  "counters",
+  "keyword-action",
+  "library"
+ ],
+ "CR 701.45": [
+  "card-types",
+  "keyword-action"
+ ],
+ "CR 701.46": [
+  "counters",
+  "keyword-action"
+ ],
+ "CR 701.47": [
+  "counters",
+  "keyword-action",
+  "tokens"
+ ],
+ "CR 701.48": [
+  "hand",
+  "keyword-action",
+  "library"
+ ],
+ "CR 701.49": [
+  "casual-variant",
+  "command-zone",
+  "keyword-action"
+ ],
+ "CR 701.5": [
+  "casting",
+  "keyword-action",
+  "stack"
+ ],
+ "CR 701.50": [
+  "counters",
+  "keyword-action",
+  "library"
+ ],
+ "CR 701.51": [
+  "casual-variant",
+  "keyword-action"
+ ],
+ "CR 701.52": [
+  "casual-variant",
+  "keyword-action"
+ ],
+ "CR 701.53": [
+  "double-faced",
+  "keyword-action",
+  "tokens"
+ ],
+ "CR 701.54": [
+  "combat",
+  "emblems",
+  "keyword-action"
+ ],
+ "CR 701.55": [
+  "control",
+  "keyword-action"
+ ],
+ "CR 701.56": [
+  "counters",
+  "keyword-action"
+ ],
+ "CR 701.57": [
+  "casting",
+  "exile",
+  "keyword-action"
+ ],
+ "CR 701.58": [
+  "double-faced",
+  "keyword-action"
+ ],
+ "CR 701.59": [
+  "graveyard",
+  "keyword-action"
+ ],
+ "CR 701.6": [
+  "control",
+  "keyword-action",
+  "stack"
+ ],
+ "CR 701.60": [
+  "combat",
+  "keyword-action"
+ ],
+ "CR 701.61": [
+  "graveyard",
+  "keyword-action"
+ ],
+ "CR 701.62": [
+  "graveyard",
+  "keyword-action",
+  "library"
+ ],
+ "CR 701.63": [
+  "counters",
+  "keyword-action",
+  "tokens"
+ ],
+ "CR 701.64": [
+  "designation",
+  "harnessed",
+  "keyword-action"
+ ],
+ "CR 701.65": [
+  "exile",
+  "keyword-action"
+ ],
+ "CR 701.66": [
+  "counters",
+  "keyword-action",
+  "lands"
+ ],
+ "CR 701.67": [
+  "keyword-action",
+  "mana"
+ ],
+ "CR 701.68": [
+  "counters",
+  "keyword-action"
+ ],
+ "CR 701.69": [
+  "damage",
+  "keyword-action"
+ ],
+ "CR 701.7": [
+  "keyword-action",
+  "replacement-effects",
+  "tokens"
+ ],
+ "CR 701.70": [
+  "hand",
+  "keyword-action",
+  "tokens"
+ ],
+ "CR 701.8": [
+  "battlefield",
+  "keyword-action",
+  "state-based-actions"
+ ],
+ "CR 701.9": [
+  "graveyard",
+  "hand",
+  "keyword-action"
+ ],
+ "CR 702": [
+  "keyword-ability",
+  "rel-regular"
+ ],
+ "CR 702.1": [
+  "continuous-effects",
+  "keyword-ability",
+  "static-abilities"
+ ],
+ "CR 702.10": [
+  "combat",
+  "control",
+  "creatures",
+  "keyword-ability"
+ ],
+ "CR 702.100": [
+  "counters",
+  "creatures",
+  "keyword-ability",
+  "triggered-abilities"
+ ],
+ "CR 702.101": [
+  "casting",
+  "keyword-ability",
+  "life",
+  "triggered-abilities"
+ ],
+ "CR 702.102": [
+  "casting",
+  "hand",
+  "keyword-ability",
+  "split-cards"
+ ],
+ "CR 702.103": [
+  "auras",
+  "casting",
+  "costs",
+  "keyword-ability"
+ ],
+ "CR 702.104": [
+  "counters",
+  "keyword-ability",
+  "multiplayer",
+  "static-abilities"
+ ],
+ "CR 702.105": [
+  "combat",
+  "counters",
+  "keyword-ability",
+  "triggered-abilities"
+ ],
+ "CR 702.106": [
+  "command-zone",
+  "commander",
+  "conspiracy",
+  "keyword-ability"
+ ],
+ "CR 702.107": [
+  "activated-abilities",
+  "counters",
+  "keyword-ability"
+ ],
+ "CR 702.108": [
+  "casting",
+  "keyword-ability",
+  "triggered-abilities"
+ ],
+ "CR 702.109": [
+  "casting",
+  "costs",
+  "haste",
+  "keyword-ability"
+ ],
+ "CR 702.11": [
+  "control",
+  "keyword-ability",
+  "targeting"
+ ],
+ "CR 702.110": [
+  "keyword-ability",
+  "sacrifice",
+  "triggered-abilities"
+ ],
+ "CR 702.111": [
+  "blocking",
+  "combat",
+  "evasion",
+  "keyword-ability"
+ ],
+ "CR 702.112": [
+  "combat",
+  "counters",
+  "keyword-ability",
+  "triggered-abilities"
+ ],
+ "CR 702.113": [
+  "casting",
+  "costs",
+  "keyword-ability",
+  "lands"
+ ],
+ "CR 702.114": [
+  "characteristic-defining",
+  "colors",
+  "keyword-ability"
+ ],
+ "CR 702.115": [
+  "combat",
+  "keyword-ability",
+  "library",
+  "triggered-abilities"
+ ],
+ "CR 702.116": [
+  "combat",
+  "keyword-ability",
+  "tokens",
+  "triggered-abilities"
+ ],
+ "CR 702.117": [
+  "casting",
+  "costs",
+  "keyword-ability",
+  "turn-structure"
+ ],
+ "CR 702.118": [
+  "blocking",
+  "combat",
+  "evasion",
+  "keyword-ability"
+ ],
+ "CR 702.119": [
+  "casting",
+  "costs",
+  "keyword-ability",
+  "sacrifice"
+ ],
+ "CR 702.12": [
+  "damage",
+  "keyword-ability",
+  "state-based-actions"
+ ],
+ "CR 702.120": [
+  "casting",
+  "costs",
+  "keyword-ability",
+  "modal-spells"
+ ],
+ "CR 702.121": [
+  "combat",
+  "keyword-ability",
+  "triggered-abilities"
+ ],
+ "CR 702.122": [
+  "activated-abilities",
+  "costs",
+  "keyword-ability",
+  "vehicles"
+ ],
+ "CR 702.123": [
+  "counters",
+  "keyword-ability",
+  "tokens",
+  "triggered-abilities"
+ ],
+ "CR 702.124": [
+  "casual-variant",
+  "commander",
+  "deck-construction",
+  "keyword-ability"
+ ],
+ "CR 702.125": [
+  "casting",
+  "costs",
+  "keyword-ability",
+  "multiplayer"
+ ],
+ "CR 702.126": [
+  "artifacts",
+  "casting",
+  "costs",
+  "keyword-ability"
+ ],
+ "CR 702.127": [
+  "casting",
+  "graveyard",
+  "keyword-ability",
+  "split-cards"
+ ],
+ "CR 702.128": [
+  "activated-abilities",
+  "graveyard",
+  "keyword-ability",
+  "tokens"
+ ],
+ "CR 702.129": [
+  "activated-abilities",
+  "graveyard",
+  "keyword-ability",
+  "tokens"
+ ],
+ "CR 702.13": [
+  "combat",
+  "evasion",
+  "keyword-ability"
+ ],
+ "CR 702.130": [
+  "combat",
+  "keyword-ability",
+  "life",
+  "triggered-abilities"
+ ],
+ "CR 702.131": [
+  "keyword-ability",
+  "permanents",
+  "spells",
+  "static-abilities"
+ ],
+ "CR 702.132": [
+  "casting",
+  "costs",
+  "keyword-ability",
+  "mana"
+ ],
+ "CR 702.133": [
+  "casting",
+  "costs",
+  "graveyard",
+  "keyword-ability"
+ ],
+ "CR 702.134": [
+  "combat",
+  "counters",
+  "keyword-ability",
+  "triggered-abilities"
+ ],
+ "CR 702.135": [
+  "graveyard",
+  "keyword-ability",
+  "tokens",
+  "triggered-abilities"
+ ],
+ "CR 702.136": [
+  "counters",
+  "keyword-ability",
+  "static-abilities"
+ ],
+ "CR 702.137": [
+  "casting",
+  "costs",
+  "keyword-ability"
+ ],
+ "CR 702.138": [
+  "casting",
+  "costs",
+  "graveyard",
+  "keyword-ability"
+ ],
+ "CR 702.139": [
+  "commander",
+  "deck-construction",
+  "game-start",
+  "keyword-ability"
+ ],
+ "CR 702.14": [
+  "combat",
+  "evasion",
+  "keyword-ability",
+  "lands"
+ ],
+ "CR 702.140": [
+  "battlefield",
+  "casting",
+  "costs",
+  "keyword-ability"
+ ],
+ "CR 702.141": [
+  "activated-abilities",
+  "graveyard",
+  "keyword-ability",
+  "tokens"
+ ],
+ "CR 702.142": [
+  "activated-abilities",
+  "combat",
+  "keyword-ability"
+ ],
+ "CR 702.143": [
+  "casting",
+  "costs",
+  "exile",
+  "keyword-ability"
+ ],
+ "CR 702.144": [
+  "copy",
+  "keyword-ability",
+  "multiplayer",
+  "triggered-abilities"
+ ],
+ "CR 702.145": [
+  "day-and-night",
+  "double-faced",
+  "keyword-ability",
+  "static-abilities"
+ ],
+ "CR 702.146": [
+  "casting",
+  "double-faced",
+  "graveyard",
+  "keyword-ability"
+ ],
+ "CR 702.147": [
+  "combat",
+  "keyword-ability",
+  "static-abilities",
+  "triggered-abilities"
+ ],
+ "CR 702.148": [
+  "casting",
+  "costs",
+  "keyword-ability",
+  "text-changing-effects"
+ ],
+ "CR 702.149": [
+  "combat",
+  "counters",
+  "keyword-ability",
+  "triggered-abilities"
+ ],
+ "CR 702.15": [
+  "damage",
+  "keyword-ability",
+  "life"
+ ],
+ "CR 702.150": [
+  "costs",
+  "counters",
+  "keyword-ability",
+  "planeswalkers"
+ ],
+ "CR 702.151": [
+  "activated-abilities",
+  "creatures",
+  "equipment",
+  "keyword-ability"
+ ],
+ "CR 702.152": [
+  "casting",
+  "costs",
+  "keyword-ability",
+  "triggered-abilities"
+ ],
+ "CR 702.153": [
+  "casting",
+  "copy",
+  "costs",
+  "keyword-ability"
+ ],
+ "CR 702.154": [
+  "combat",
+  "costs",
+  "keyword-ability",
+  "triggered-abilities"
+ ],
+ "CR 702.155": [
+  "battlefield",
+  "enchantments",
+  "keyword-ability"
+ ],
+ "CR 702.156": [
+  "counters",
+  "keyword-ability",
+  "replacement-effects",
+  "triggered-abilities"
+ ],
+ "CR 702.157": [
+  "casting",
+  "costs",
+  "keyword-ability",
+  "tokens"
+ ],
+ "CR 702.158": [
+  "creatures",
+  "keyword-ability",
+  "state-based-actions"
+ ],
+ "CR 702.159": [
+  "attractions",
+  "keyword-ability",
+  "triggered-abilities"
+ ],
+ "CR 702.16": [
+  "keyword-ability",
+  "prevention",
+  "protection",
+  "targeting"
+ ],
+ "CR 702.160": [
+  "card-types",
+  "casting",
+  "costs",
+  "keyword-ability"
+ ],
+ "CR 702.161": [
+  "artifacts",
+  "card-types",
+  "creatures",
+  "keyword-ability"
+ ],
+ "CR 702.162": [
+  "casting",
+  "costs",
+  "keyword-ability"
+ ],
+ "CR 702.163": [
+  "equipment",
+  "keyword-ability",
+  "tokens",
+  "triggered-abilities"
+ ],
+ "CR 702.164": [
+  "combat",
+  "counters",
+  "keyword-ability",
+  "static-abilities"
+ ],
+ "CR 702.165": [
+  "counters",
+  "creatures",
+  "keyword-ability",
+  "triggered-abilities"
+ ],
+ "CR 702.166": [
+  "casting",
+  "costs",
+  "keyword-ability",
+  "tokens"
+ ],
+ "CR 702.167": [
+  "activated-abilities",
+  "costs",
+  "double-faced",
+  "keyword-ability"
+ ],
+ "CR 702.168": [
+  "casting",
+  "costs",
+  "keyword-ability",
+  "static-abilities"
+ ],
+ "CR 702.169": [
+  "activated-abilities",
+  "keyword-ability",
+  "static-abilities",
+  "triggered-abilities"
+ ],
+ "CR 702.17": [
+  "blocking",
+  "combat",
+  "keyword-ability"
+ ],
+ "CR 702.170": [
+  "casting",
+  "costs",
+  "exile",
+  "keyword-ability"
+ ],
+ "CR 702.171": [
+  "activated-abilities",
+  "costs",
+  "creatures",
+  "keyword-ability"
+ ],
+ "CR 702.172": [
+  "casting",
+  "costs",
+  "keyword-ability"
+ ],
+ "CR 702.173": [
+  "casting",
+  "combat",
+  "costs",
+  "keyword-ability"
+ ],
+ "CR 702.174": [
+  "casting",
+  "costs",
+  "keyword-ability",
+  "multiplayer"
+ ],
+ "CR 702.175": [
+  "casting",
+  "costs",
+  "keyword-ability",
+  "tokens"
+ ],
+ "CR 702.176": [
+  "casting",
+  "costs",
+  "counters",
+  "keyword-ability"
+ ],
+ "CR 702.177": [
+  "activated-abilities",
+  "costs",
+  "keyword-ability"
+ ],
+ "CR 702.178": [
+  "keyword-ability",
+  "static-abilities"
+ ],
+ "CR 702.179": [
+  "keyword-ability",
+  "state-based-actions",
+  "static-abilities",
+  "triggered-abilities"
+ ],
+ "CR 702.18": [
+  "keyword-ability",
+  "targeting"
+ ],
+ "CR 702.180": [
+  "casting",
+  "costs",
+  "graveyard",
+  "keyword-ability"
+ ],
+ "CR 702.181": [
+  "combat",
+  "keyword-ability",
+  "tokens",
+  "triggered-abilities"
+ ],
+ "CR 702.182": [
+  "equipment",
+  "keyword-ability",
+  "tokens",
+  "triggered-abilities"
+ ],
+ "CR 702.183": [
+  "casting",
+  "costs",
+  "keyword-ability"
+ ],
+ "CR 702.184": [
+  "activated-abilities",
+  "costs",
+  "counters",
+  "keyword-ability"
+ ],
+ "CR 702.185": [
+  "casting",
+  "costs",
+  "exile",
+  "keyword-ability"
+ ],
+ "CR 702.186": [
+  "keyword-ability",
+  "static-abilities"
+ ],
+ "CR 702.187": [
+  "casting",
+  "costs",
+  "graveyard",
+  "keyword-ability"
+ ],
+ "CR 702.188": [
+  "casting",
+  "costs",
+  "keyword-ability"
+ ],
+ "CR 702.189": [
+  "combat",
+  "keyword-ability",
+  "mana",
+  "triggered-abilities"
+ ],
+ "CR 702.19": [
+  "combat",
+  "damage",
+  "keyword-ability"
+ ],
+ "CR 702.190": [
+  "casting",
+  "combat",
+  "costs",
+  "keyword-ability"
+ ],
+ "CR 702.191": [
+  "counters",
+  "keyword-ability",
+  "mana",
+  "triggered-abilities"
+ ],
+ "CR 702.192": [
+  "copy",
+  "exile",
+  "keyword-ability",
+  "triggered-abilities"
+ ],
+ "CR 702.193": [
+  "activated-abilities",
+  "costs",
+  "keyword-ability",
+  "mana"
+ ],
+ "CR 702.194": [
+  "casting",
+  "costs",
+  "keyword-ability"
+ ],
+ "CR 702.195": [
+  "artifacts",
+  "enchantments",
+  "keyword-ability",
+  "static-abilities"
+ ],
+ "CR 702.2": [
+  "combat",
+  "damage",
+  "keyword-ability",
+  "state-based-actions"
+ ],
+ "CR 702.20": [
+  "combat",
+  "creatures",
+  "keyword-ability"
+ ],
+ "CR 702.21": [
+  "keyword-ability",
+  "targeting",
+  "triggered-abilities"
+ ],
+ "CR 702.22": [
+  "blocking",
+  "combat",
+  "keyword-ability"
+ ],
+ "CR 702.23": [
+  "combat",
+  "keyword-ability",
+  "triggered-abilities"
+ ],
+ "CR 702.24": [
+  "counters",
+  "keyword-ability",
+  "triggered-abilities"
+ ],
+ "CR 702.25": [
+  "combat",
+  "keyword-ability",
+  "triggered-abilities"
+ ],
+ "CR 702.26": [
+  "battlefield",
+  "keyword-ability",
+  "turn-structure",
+  "zones"
+ ],
+ "CR 702.27": [
+  "casting",
+  "costs",
+  "graveyard",
+  "keyword-ability"
+ ],
+ "CR 702.28": [
+  "combat",
+  "evasion",
+  "keyword-ability"
+ ],
+ "CR 702.29": [
+  "activated-abilities",
+  "costs",
+  "hand",
+  "keyword-ability"
+ ],
+ "CR 702.3": [
+  "combat",
+  "creatures",
+  "keyword-ability"
+ ],
+ "CR 702.30": [
+  "costs",
+  "keyword-ability",
+  "triggered-abilities"
+ ],
+ "CR 702.31": [
+  "combat",
+  "evasion",
+  "keyword-ability"
+ ],
+ "CR 702.32": [
+  "counters",
+  "keyword-ability",
+  "triggered-abilities"
+ ],
+ "CR 702.33": [
+  "casting",
+  "costs",
+  "keyword-ability"
+ ],
+ "CR 702.34": [
+  "casting",
+  "costs",
+  "graveyard",
+  "keyword-ability"
+ ],
+ "CR 702.35": [
+  "casting",
+  "exile",
+  "hand",
+  "keyword-ability"
+ ],
+ "CR 702.36": [
+  "combat",
+  "evasion",
+  "keyword-ability"
+ ],
+ "CR 702.37": [
+  "casting",
+  "face-down",
+  "keyword-ability",
+  "special-actions"
+ ],
+ "CR 702.38": [
+  "counters",
+  "hand",
+  "keyword-ability"
+ ],
+ "CR 702.39": [
+  "combat",
+  "keyword-ability",
+  "triggered-abilities"
+ ],
+ "CR 702.4": [
+  "combat",
+  "damage",
+  "keyword-ability",
+  "phases-steps"
+ ],
+ "CR 702.40": [
+  "copy",
+  "keyword-ability",
+  "triggered-abilities"
+ ],
+ "CR 702.41": [
+  "costs",
+  "keyword-ability",
+  "mana"
+ ],
+ "CR 702.42": [
+  "casting",
+  "costs",
+  "keyword-ability"
+ ],
+ "CR 702.43": [
+  "counters",
+  "keyword-ability",
+  "triggered-abilities"
+ ],
+ "CR 702.44": [
+  "counters",
+  "keyword-ability",
+  "mana"
+ ],
+ "CR 702.45": [
+  "combat",
+  "keyword-ability",
+  "triggered-abilities"
+ ],
+ "CR 702.46": [
+  "graveyard",
+  "keyword-ability",
+  "triggered-abilities"
+ ],
+ "CR 702.47": [
+  "casting",
+  "hand",
+  "keyword-ability",
+  "text-changing"
+ ],
+ "CR 702.48": [
+  "casting",
+  "costs",
+  "keyword-ability",
+  "timing"
+ ],
+ "CR 702.49": [
+  "activated-abilities",
+  "combat",
+  "command-zone",
+  "keyword-ability"
+ ],
+ "CR 702.5": [
+  "auras",
+  "keyword-ability",
+  "targeting"
+ ],
+ "CR 702.50": [
+  "casting",
+  "copy",
+  "keyword-ability"
+ ],
+ "CR 702.51": [
+  "costs",
+  "keyword-ability",
+  "tapping"
+ ],
+ "CR 702.52": [
+  "graveyard",
+  "keyword-ability",
+  "library"
+ ],
+ "CR 702.53": [
+  "activated-abilities",
+  "hand",
+  "keyword-ability",
+  "library"
+ ],
+ "CR 702.54": [
+  "damage",
+  "keyword-ability",
+  "static-abilities"
+ ],
+ "CR 702.55": [
+  "exile",
+  "keyword-ability",
+  "triggered-abilities"
+ ],
+ "CR 702.56": [
+  "casting",
+  "copy",
+  "costs",
+  "keyword-ability"
+ ],
+ "CR 702.57": [
+  "activated-abilities",
+  "hand",
+  "keyword-ability",
+  "turn-structure"
+ ],
+ "CR 702.58": [
+  "counters",
+  "keyword-ability",
+  "triggered-abilities"
+ ],
+ "CR 702.59": [
+  "graveyard",
+  "keyword-ability",
+  "triggered-abilities"
+ ],
+ "CR 702.6": [
+  "activated-abilities",
+  "equipment",
+  "keyword-ability"
+ ],
+ "CR 702.60": [
+  "casting",
+  "keyword-ability",
+  "library",
+  "triggered-abilities"
+ ],
+ "CR 702.61": [
+  "casting",
+  "keyword-ability",
+  "split-second",
+  "stack",
+  "timing"
+ ],
+ "CR 702.62": [
+  "casting",
+  "costs",
+  "counters",
+  "exile",
+  "keyword-ability"
+ ],
+ "CR 702.63": [
+  "battlefield",
+  "counters",
+  "keyword-ability",
+  "sacrifice",
+  "triggered-abilities"
+ ],
+ "CR 702.64": [
+  "damage",
+  "keyword-ability",
+  "prevention",
+  "static-abilities"
+ ],
+ "CR 702.65": [
+  "activated-abilities",
+  "auras",
+  "keyword-ability",
+  "zones"
+ ],
+ "CR 702.66": [
+  "costs",
+  "exile",
+  "graveyard",
+  "keyword-ability"
+ ],
+ "CR 702.67": [
+  "activated-abilities",
+  "equipment",
+  "keyword-ability",
+  "lands"
+ ],
+ "CR 702.68": [
+  "combat",
+  "keyword-ability",
+  "triggered-abilities"
+ ],
+ "CR 702.69": [
+  "copy",
+  "graveyard",
+  "keyword-ability",
+  "triggered-abilities"
+ ],
+ "CR 702.7": [
+  "combat",
+  "damage",
+  "keyword-ability",
+  "phases-steps"
+ ],
+ "CR 702.70": [
+  "combat",
+  "counters",
+  "damage",
+  "keyword-ability"
+ ],
+ "CR 702.71": [
+  "activated-abilities",
+  "battlefield",
+  "keyword-ability",
+  "library"
+ ],
+ "CR 702.72": [
+  "exile",
+  "keyword-ability",
+  "linked-abilities",
+  "triggered-abilities"
+ ],
+ "CR 702.73": [
+  "card-types",
+  "characteristic-defining",
+  "creatures",
+  "keyword-ability"
+ ],
+ "CR 702.74": [
+  "casting",
+  "costs",
+  "keyword-ability",
+  "sacrifice"
+ ],
+ "CR 702.75": [
+  "exile",
+  "keyword-ability",
+  "library",
+  "triggered-abilities"
+ ],
+ "CR 702.76": [
+  "casting",
+  "combat",
+  "costs",
+  "keyword-ability"
+ ],
+ "CR 702.77": [
+  "activated-abilities",
+  "counters",
+  "hand",
+  "keyword-ability"
+ ],
+ "CR 702.78": [
+  "casting",
+  "copy",
+  "costs",
+  "keyword-ability"
+ ],
+ "CR 702.79": [
+  "counters",
+  "graveyard",
+  "keyword-ability",
+  "triggered-abilities"
+ ],
+ "CR 702.8": [
+  "casting",
+  "keyword-ability",
+  "timing"
+ ],
+ "CR 702.80": [
+  "counters",
+  "damage",
+  "keyword-ability",
+  "static-abilities"
+ ],
+ "CR 702.81": [
+  "casting",
+  "costs",
+  "graveyard",
+  "keyword-ability"
+ ],
+ "CR 702.82": [
+  "counters",
+  "keyword-ability",
+  "sacrifice",
+  "static-abilities"
+ ],
+ "CR 702.83": [
+  "combat",
+  "keyword-ability",
+  "triggered-abilities"
+ ],
+ "CR 702.84": [
+  "activated-abilities",
+  "exile",
+  "graveyard",
+  "keyword-ability"
+ ],
+ "CR 702.85": [
+  "casting",
+  "keyword-ability",
+  "library",
+  "triggered-abilities"
+ ],
+ "CR 702.86": [
+  "combat",
+  "keyword-ability",
+  "sacrifice",
+  "triggered-abilities"
+ ],
+ "CR 702.87": [
+  "activated-abilities",
+  "counters",
+  "keyword-ability",
+  "leveler-cards"
+ ],
+ "CR 702.88": [
+  "casting",
+  "exile",
+  "keyword-ability",
+  "triggered-abilities"
+ ],
+ "CR 702.89": [
+  "auras",
+  "destruction",
+  "keyword-ability",
+  "static-abilities"
+ ],
+ "CR 702.9": [
+  "combat",
+  "evasion",
+  "keyword-ability"
+ ],
+ "CR 702.90": [
+  "counters",
+  "damage",
+  "keyword-ability",
+  "static-abilities"
+ ],
+ "CR 702.91": [
+  "combat",
+  "keyword-ability",
+  "triggered-abilities"
+ ],
+ "CR 702.92": [
+  "equipment",
+  "keyword-ability",
+  "tokens",
+  "triggered-abilities"
+ ],
+ "CR 702.93": [
+  "counters",
+  "graveyard",
+  "keyword-ability",
+  "triggered-abilities"
+ ],
+ "CR 702.94": [
+  "casting",
+  "costs",
+  "hand",
+  "keyword-ability"
+ ],
+ "CR 702.95": [
+  "creatures",
+  "keyword-ability",
+  "triggered-abilities"
+ ],
+ "CR 702.96": [
+  "casting",
+  "copy",
+  "costs",
+  "keyword-ability"
+ ],
+ "CR 702.97": [
+  "activated-abilities",
+  "counters",
+  "graveyard",
+  "keyword-ability"
+ ],
+ "CR 702.98": [
+  "blocking",
+  "counters",
+  "keyword-ability",
+  "static-abilities"
+ ],
+ "CR 702.99": [
+  "casting",
+  "copy",
+  "exile",
+  "keyword-ability"
+ ],
+ "CR 703": [
+  "combat",
+  "damage",
+  "draw",
+  "phases-steps",
+  "turn-based-actions",
+  "turn-structure"
+ ],
+ "CR 704": [
+  "auras",
+  "counters",
+  "damage",
+  "legend-rule",
+  "life",
+  "state-based-actions"
+ ],
+ "CR 705": [
+  "coin-flip",
+  "game-play-error",
+  "randomization"
+ ],
+ "CR 706": [
+  "dice",
+  "modifiers",
+  "randomization",
+  "results-table"
+ ],
+ "CR 707": [
+  "copy",
+  "index"
+ ],
+ "CR 707.1-7": [
+  "clones",
+  "copiable-values",
+  "copy",
+  "copy-effects"
+ ],
+ "CR 707.10-14": [
+  "casting",
+  "copy",
+  "spells-and-abilities",
+  "targeting"
+ ],
+ "CR 707.8-9": [
+  "copy",
+  "copy-effects",
+  "double-faced",
+  "tokens"
+ ],
+ "CR 708": [
+  "characteristics",
+  "face-down",
+  "hidden-information",
+  "morph"
+ ],
+ "CR 709": [
+  "casting",
+  "characteristics",
+  "shared-type-line",
+  "split-cards"
+ ],
+ "CR 710": [
+  "battlefield",
+  "characteristics",
+  "flip-cards"
+ ],
+ "CR 711": [
+  "characteristics",
+  "keyword-ability",
+  "level-counters",
+  "leveler"
+ ],
+ "CR 712": [
+  "double-faced",
+  "index"
+ ],
+ "CR 712.1-8": [
+  "card-types",
+  "characteristics",
+  "double-faced",
+  "meld"
+ ],
+ "CR 712.21": [
+  "double-faced",
+  "meld",
+  "replacement-effects",
+  "zones"
+ ],
+ "CR 712.9-20": [
+  "casting",
+  "double-faced",
+  "face-down",
+  "transform"
+ ],
+ "CR 713": [
+  "deck-construction",
+  "double-faced",
+  "hidden-information",
+  "substitute-cards"
+ ],
+ "CR 714": [
+  "chapter-abilities",
+  "lore-counters",
+  "saga",
+  "triggered-abilities"
+ ],
+ "CR 715": [
+  "adventurer",
+  "alternative-characteristics",
+  "casting",
+  "exile"
+ ],
+ "CR 716": [
+  "class",
+  "keyword-ability",
+  "level",
+  "static-abilities"
+ ],
+ "CR 717": [
+  "attractions",
+  "casual-variant",
+  "command-zone",
+  "keyword-action"
+ ],
+ "CR 718": [
+  "casting",
+  "characteristics",
+  "mana-cost",
+  "prototype"
+ ],
+ "CR 719": [
+  "case",
+  "designation",
+  "solved",
+  "triggered-abilities"
+ ],
+ "CR 720": [
+  "alternative-characteristics",
+  "casting",
+  "library",
+  "omen"
+ ],
+ "CR 721": [
+  "card-types",
+  "charge-counters",
+  "static-abilities",
+  "station"
+ ],
+ "CR 722": [
+  "copy",
+  "exile",
+  "preparation",
+  "prepared"
+ ],
+ "CR 723": [
+  "control",
+  "controlling-another-player",
+  "hidden-information",
+  "multiplayer"
+ ],
+ "CR 724": [
+  "combat",
+  "phases-steps",
+  "stack",
+  "turn-structure"
+ ],
+ "CR 725": [
+  "designation",
+  "monarch",
+  "multiplayer",
+  "triggered-abilities"
+ ],
+ "CR 726": [
+  "designation",
+  "dungeons",
+  "initiative",
+  "triggered-abilities"
+ ],
+ "CR 727": [
+  "commander",
+  "game-end",
+  "game-start",
+  "restart"
+ ],
+ "CR 728": [
+  "counters",
+  "life",
+  "rad-counters",
+  "triggered-abilities"
+ ],
+ "CR 729": [
+  "casual-variant",
+  "game-start",
+  "subgame",
+  "zones"
+ ],
+ "CR 730": [
+  "battlefield",
+  "merge",
+  "merged-permanent",
+  "mutate"
+ ],
+ "CR 731": [
+  "day-and-night",
+  "designation",
+  "turn-structure",
+  "untap-step"
+ ],
+ "CR 732": [
+  "game-play-error",
+  "loops",
+  "shortcuts",
+  "tournament-procedure"
+ ],
+ "CR 733": [
+  "game-play-error",
+  "illegal-actions",
+  "priority",
+  "rules-procedure"
+ ],
+ "CR 800": [
+  "control",
+  "game-start",
+  "multiplayer",
+  "turn-structure",
+  "zones"
+ ],
+ "CR 801": [
+  "casual-variant",
+  "multiplayer",
+  "range-of-influence",
+  "targeting"
+ ],
+ "CR 802": [
+  "attacking",
+  "casual-variant",
+  "combat",
+  "multiplayer"
+ ],
+ "CR 803": [
+  "attacking",
+  "casual-variant",
+  "combat",
+  "multiplayer"
+ ],
+ "CR 804": [
+  "casual-variant",
+  "control",
+  "multiplayer",
+  "teams"
+ ],
+ "CR 805": [
+  "casual-variant",
+  "multiplayer",
+  "priority",
+  "teams",
+  "turn-structure"
+ ],
+ "CR 806": [
+  "casual-variant",
+  "formats",
+  "free-for-all",
+  "multiplayer"
+ ],
+ "CR 807": [
+  "casual-variant",
+  "multiplayer",
+  "stack",
+  "turn-structure"
+ ],
+ "CR 808": [
+  "casual-variant",
+  "formats",
+  "multiplayer",
+  "teams"
+ ],
+ "CR 809": [
+  "casual-variant",
+  "formats",
+  "multiplayer",
+  "teams"
+ ],
+ "CR 810": [
+  "casual-variant",
+  "formats",
+  "life-total",
+  "multiplayer",
+  "teams"
+ ],
+ "CR 811": [
+  "casual-variant",
+  "formats",
+  "multiplayer",
+  "teams"
+ ],
+ "CR 900": [
+  "casual-variant",
+  "formats"
+ ],
+ "CR 901": [
+  "casual-variant",
+  "command-zone",
+  "formats",
+  "planechase"
+ ],
+ "CR 902": [
+  "casual-variant",
+  "command-zone",
+  "formats",
+  "game-start"
+ ],
+ "CR 903": [
+  "casual-variant",
+  "command-zone",
+  "commander",
+  "deck-construction",
+  "formats"
+ ],
+ "CR 904": [
+  "casual-variant",
+  "command-zone",
+  "formats",
+  "multiplayer",
+  "teams"
+ ],
+ "CR 905": [
+  "casual-variant",
+  "deck-construction",
+  "formats",
+  "multiplayer"
+ ],
+ "CR section 1": [
+  "costs",
+  "damage",
+  "mana",
+  "priority"
+ ],
+ "CR section 2": [
+  "card-types",
+  "characteristics",
+  "creatures"
+ ],
+ "CR section 3": [
+  "card-types",
+  "creatures",
+  "lands"
+ ],
+ "CR section 4": [
+  "graveyard",
+  "library",
+  "zones"
+ ],
+ "CR section 5": [
+  "extra-turns",
+  "phases-steps",
+  "timing",
+  "turn-structure"
+ ],
+ "CR section 6": [
+  "activated-abilities",
+  "casting",
+  "continuous-effects",
+  "replacement-effects",
+  "triggered-abilities"
+ ],
+ "CR section 7": [
+  "additional-rules",
+  "index"
+ ],
+ "CR section 8": [
+  "casual-variant",
+  "formats",
+  "multiplayer"
+ ],
+ "CR section 9": [
+  "casual-variant",
+  "command-zone",
+  "commander",
+  "formats"
+ ],
+ "IPG 1": [
+  "infraction",
+  "judge-procedure",
+  "penalties",
+  "rel-competitive"
+ ],
+ "IPG 1.1": [
+  "disqualification",
+  "game-loss",
+  "match-loss",
+  "penalties",
+  "rel-competitive"
+ ],
+ "IPG 1.2": [
+  "judge-procedure",
+  "penalties",
+  "rel-competitive"
+ ],
+ "IPG 1.3": [
+  "library",
+  "rel-competitive",
+  "shuffling"
+ ],
+ "IPG 1.4": [
+  "backup",
+  "judge-procedure",
+  "rel-competitive"
+ ],
+ "IPG 1.5": [
+  "hidden-information",
+  "rel-competitive",
+  "zones"
+ ],
+ "IPG 2": [
+  "game-play-error",
+  "infraction",
+  "rel-competitive"
+ ],
+ "IPG 2.1": [
+  "game-play-error",
+  "missed-trigger",
+  "rel-competitive",
+  "triggered-abilities"
+ ],
+ "IPG 2.2": [
+  "game-play-error",
+  "hidden-information",
+  "library",
+  "rel-competitive"
+ ],
+ "IPG 2.3": [
+  "game-play-error",
+  "hidden-information",
+  "rel-competitive"
+ ],
+ "IPG 2.4": [
+  "game-play-error",
+  "mulligan",
+  "rel-competitive"
+ ],
+ "IPG 2.5": [
+  "game-play-error",
+  "game-rule-violation",
+  "rel-competitive"
+ ],
+ "IPG 2.6": [
+  "communication",
+  "game-play-error",
+  "rel-competitive"
+ ],
+ "IPG 3": [
+  "infraction",
+  "rel-competitive",
+  "tournament-error"
+ ],
+ "IPG 3.1": [
+  "rel-competitive",
+  "tardiness",
+  "tournament-error"
+ ],
+ "IPG 3.2": [
+  "communication",
+  "rel-competitive",
+  "tournament-error"
+ ],
+ "IPG 3.3": [
+  "rel-competitive",
+  "slow-play",
+  "tournament-error"
+ ],
+ "IPG 3.4": [
+  "deck-construction",
+  "deck-problems",
+  "rel-competitive",
+  "tournament-error"
+ ],
+ "IPG 3.5": [
+  "deck-problems",
+  "rel-competitive",
+  "sideboard",
+  "tournament-error"
+ ],
+ "IPG 3.6": [
+  "draft",
+  "rel-competitive",
+  "tournament-error"
+ ],
+ "IPG 3.7": [
+  "communication",
+  "rel-competitive",
+  "tournament-error"
+ ],
+ "IPG 3.8": [
+  "marked-cards",
+  "rel-competitive",
+  "tournament-error"
+ ],
+ "IPG 3.9": [
+  "rel-competitive",
+  "shuffling",
+  "tournament-error"
+ ],
+ "IPG 4": [
+  "infraction",
+  "rel-competitive",
+  "unsporting-conduct"
+ ],
+ "IPG 4.1": [
+  "rel-competitive",
+  "unsporting-conduct"
+ ],
+ "IPG 4.2": [
+  "harassment",
+  "rel-competitive",
+  "unsporting-conduct"
+ ],
+ "IPG 4.3": [
+  "rel-competitive",
+  "unsporting-conduct"
+ ],
+ "IPG 4.4": [
+  "bribery",
+  "rel-competitive",
+  "unsporting-conduct"
+ ],
+ "IPG 4.5": [
+  "aggressive-behavior",
+  "rel-competitive",
+  "unsporting-conduct"
+ ],
+ "IPG 4.6": [
+  "rel-competitive",
+  "theft",
+  "unsporting-conduct"
+ ],
+ "IPG 4.7": [
+  "rel-competitive",
+  "stalling",
+  "unsporting-conduct"
+ ],
+ "IPG 4.8": [
+  "cheating",
+  "rel-competitive",
+  "unsporting-conduct"
+ ],
+ "IPG A": [
+  "infraction",
+  "penalties",
+  "rel-competitive"
+ ],
+ "IPG B": [
+  "infraction",
+  "penalties",
+  "rel-competitive"
+ ],
+ "IPG Introduction": [
+  "infraction",
+  "judge-procedure",
+  "rel-competitive"
+ ],
+ "JAR Common Issues: deck-problems": [
+  "deck-construction",
+  "deck-problems",
+  "rel-regular"
+ ],
+ "JAR Common Issues: drawing-extra-cards": [
+  "game-play-error",
+  "hand",
+  "rel-regular"
+ ],
+ "JAR Common Issues: looking-at-library": [
+  "game-play-error",
+  "hidden-information",
+  "library",
+  "rel-regular"
+ ],
+ "JAR Common Issues: missed-trigger": [
+  "game-play-error",
+  "missed-trigger",
+  "rel-regular",
+  "triggered-abilities"
+ ],
+ "JAR Common Issues: other-game-errors": [
+  "backup",
+  "game-play-error",
+  "rel-regular"
+ ],
+ "JAR General Unwanted Behaviors": [
+  "rel-regular",
+  "slow-play",
+  "unsporting-conduct"
+ ],
+ "JAR Overview": [
+  "casual-variant",
+  "judge-procedure",
+  "rel-regular"
+ ],
+ "JAR Resources": [
+  "communication",
+  "judge-procedure",
+  "rel-regular"
+ ],
+ "JAR Serious Problems": [
+  "disqualification",
+  "rel-regular",
+  "unsporting-conduct"
+ ],
+ "MTR 1": [
+  "judge-procedure",
+  "rel-regular",
+  "tournament-procedure"
+ ],
+ "MTR 1.1": [
+  "formats",
+  "rel-regular",
+  "tournament-procedure"
+ ],
+ "MTR 1.10": [
+  "communication",
+  "game-state",
+  "tournament-procedure"
+ ],
+ "MTR 1.11": [
+  "judge-procedure",
+  "spectators",
+  "tournament-procedure"
+ ],
+ "MTR 1.12": [
+  "rel-competitive",
+  "rel-regular",
+  "tournament-procedure"
+ ],
+ "MTR 1.2": [
+  "communication",
+  "hidden-information",
+  "tournament-procedure"
+ ],
+ "MTR 1.3": [
+  "eligibility",
+  "judge-procedure",
+  "tournament-procedure"
+ ],
+ "MTR 1.4": [
+  "eligibility",
+  "judge-procedure",
+  "tournament-procedure"
+ ],
+ "MTR 1.5": [
+  "eligibility",
+  "registration",
+  "tournament-procedure"
+ ],
+ "MTR 1.6": [
+  "product",
+  "tournament-organizer",
+  "tournament-procedure"
+ ],
+ "MTR 1.7": [
+  "appeals",
+  "judge-procedure",
+  "tournament-procedure"
+ ],
+ "MTR 1.8": [
+  "game-play-error",
+  "judge-procedure",
+  "tournament-procedure"
+ ],
+ "MTR 1.9": [
+  "pairings",
+  "tournament-error",
+  "tournament-procedure"
+ ],
+ "MTR 10": [
+  "pairings",
+  "sanctioning",
+  "tournament-procedure"
+ ],
+ "MTR 10.1": [
+  "participation",
+  "sanctioning",
+  "tournament-procedure"
+ ],
+ "MTR 10.2": [
+  "rounds",
+  "sanctioning",
+  "tournament-procedure"
+ ],
+ "MTR 10.3": [
+  "eligibility",
+  "sanctioning",
+  "tournament-procedure"
+ ],
+ "MTR 10.4": [
+  "drafting",
+  "pairings",
+  "sanctioning"
+ ],
+ "MTR 2": [
+  "deck-registration",
+  "match-structure",
+  "tournament-procedure"
+ ],
+ "MTR 2.1": [
+  "formats",
+  "match-structure",
+  "tournament-procedure"
+ ],
+ "MTR 2.10": [
+  "bribery",
+  "dropping",
+  "tournament-procedure"
+ ],
+ "MTR 2.11": [
+  "hidden-information",
+  "notes",
+  "tournament-procedure"
+ ],
+ "MTR 2.12": [
+  "communication",
+  "electronic-devices",
+  "tournament-procedure"
+ ],
+ "MTR 2.13": [
+  "judge-procedure",
+  "spectators",
+  "video-coverage"
+ ],
+ "MTR 2.2": [
+  "game-start",
+  "play-draw-rule",
+  "tournament-procedure"
+ ],
+ "MTR 2.3": [
+  "game-start",
+  "mulligan",
+  "shuffling"
+ ],
+ "MTR 2.4": [
+  "game-end",
+  "tournament-procedure",
+  "turn-structure"
+ ],
+ "MTR 2.5": [
+  "bribery",
+  "concession",
+  "tournament-procedure"
+ ],
+ "MTR 2.6": [
+  "slow-play",
+  "time-extensions",
+  "tournament-procedure"
+ ],
+ "MTR 2.7": [
+  "deck-construction",
+  "deck-registration",
+  "tournament-procedure"
+ ],
+ "MTR 2.8": [
+  "deck-problems",
+  "judge-procedure",
+  "tournament-procedure"
+ ],
+ "MTR 2.9": [
+  "appeals",
+  "judge-procedure",
+  "tournament-procedure"
+ ],
+ "MTR 3": [
+  "deck-construction",
+  "formats",
+  "tournament-procedure"
+ ],
+ "MTR 3.1": [
+  "scoring",
+  "tiebreakers",
+  "tournament-procedure"
+ ],
+ "MTR 3.10": [
+  "library",
+  "shuffling",
+  "tournament-procedure"
+ ],
+ "MTR 3.11": [
+  "deck-construction",
+  "judge-procedure",
+  "sleeves"
+ ],
+ "MTR 3.12": [
+  "hidden-information",
+  "judge-procedure",
+  "marked-cards"
+ ],
+ "MTR 3.13": [
+  "communication",
+  "hidden-information",
+  "tournament-procedure"
+ ],
+ "MTR 3.14": [
+  "battlefield",
+  "game-layout",
+  "tapped"
+ ],
+ "MTR 3.15": [
+  "formats",
+  "graveyard",
+  "zones"
+ ],
+ "MTR 3.16": [
+  "deck-construction",
+  "outside-the-game",
+  "sideboard"
+ ],
+ "MTR 3.2": [
+  "formats",
+  "team-format",
+  "tournament-procedure"
+ ],
+ "MTR 3.3": [
+  "artistic-modifications",
+  "card-legality",
+  "deck-construction"
+ ],
+ "MTR 3.4": [
+  "deck-construction",
+  "judge-procedure",
+  "proxy"
+ ],
+ "MTR 3.5": [
+  "deck-construction",
+  "double-faced",
+  "substitute-cards"
+ ],
+ "MTR 3.6": [
+  "card-identification",
+  "communication",
+  "oracle-text"
+ ],
+ "MTR 3.7": [
+  "deck-construction",
+  "formats",
+  "new-releases"
+ ],
+ "MTR 3.8": [
+  "game-markers",
+  "library",
+  "zones"
+ ],
+ "MTR 3.9": [
+  "die-rolling",
+  "randomization",
+  "tournament-procedure"
+ ],
+ "MTR 4": [
+  "communication",
+  "shortcuts",
+  "tournament-procedure"
+ ],
+ "MTR 4.1": [
+  "communication",
+  "hidden-information",
+  "status-information"
+ ],
+ "MTR 4.2": [
+  "communication",
+  "priority",
+  "shortcuts"
+ ],
+ "MTR 4.3": [
+  "communication",
+  "priority",
+  "timing"
+ ],
+ "MTR 4.4": [
+  "communication",
+  "loops",
+  "shortcuts"
+ ],
+ "MTR 4.5": [
+  "communication",
+  "missed-trigger",
+  "triggered-abilities"
+ ],
+ "MTR 4.6": [
+  "communication",
+  "multiplayer",
+  "team-format"
+ ],
+ "MTR 4.7": [
+  "battlefield",
+  "game-layout",
+  "lands"
+ ],
+ "MTR 4.8": [
+  "communication",
+  "judge-procedure",
+  "takeback"
+ ],
+ "MTR 4.9": [
+  "communication",
+  "day-night",
+  "judge-procedure"
+ ],
+ "MTR 5": [
+  "infraction",
+  "penalties",
+  "tournament-violations"
+ ],
+ "MTR 5.1": [
+  "cheating",
+  "infraction",
+  "penalties"
+ ],
+ "MTR 5.2": [
+  "bribery",
+  "penalties",
+  "tournament-violations"
+ ],
+ "MTR 5.3": [
+  "penalties",
+  "tournament-violations",
+  "wagering"
+ ],
+ "MTR 5.4": [
+  "penalties",
+  "tournament-violations",
+  "unsporting-conduct"
+ ],
+ "MTR 5.5": [
+  "penalties",
+  "slow-play",
+  "tournament-violations"
+ ],
+ "MTR 5.6": [
+  "drafting",
+  "outside-assistance",
+  "tournament-violations"
+ ],
+ "MTR 6": [
+  "banned-restricted",
+  "deck-construction",
+  "formats"
+ ],
+ "MTR 6.1": [
+  "deck-construction",
+  "formats",
+  "sideboard"
+ ],
+ "MTR 6.2": [
+  "banned-restricted",
+  "card-legality",
+  "formats"
+ ],
+ "MTR 6.3": [
+  "banned-restricted",
+  "deck-construction",
+  "formats"
+ ],
+ "MTR 6.4": [
+  "banned-restricted",
+  "deck-construction",
+  "formats"
+ ],
+ "MTR 6.5": [
+  "banned-restricted",
+  "deck-construction",
+  "formats"
+ ],
+ "MTR 6.6": [
+  "banned-restricted",
+  "deck-construction",
+  "formats"
+ ],
+ "MTR 6.7": [
+  "banned-restricted",
+  "deck-construction",
+  "formats"
+ ],
+ "MTR 7": [
+  "deck-construction",
+  "drafting",
+  "formats"
+ ],
+ "MTR 7.1": [
+  "deck-construction",
+  "drafting",
+  "sideboard"
+ ],
+ "MTR 7.2": [
+  "card-use",
+  "deck-construction",
+  "formats"
+ ],
+ "MTR 7.3": [
+  "deck-construction",
+  "formats",
+  "sideboard"
+ ],
+ "MTR 7.4": [
+  "drafting",
+  "judge-procedure",
+  "product"
+ ],
+ "MTR 7.5": [
+  "deck-construction",
+  "deck-registration",
+  "sealed"
+ ],
+ "MTR 7.6": [
+  "drafting",
+  "pods",
+  "tournament-procedure"
+ ],
+ "MTR 7.7": [
+  "drafting",
+  "hidden-information",
+  "tournament-procedure"
+ ],
+ "MTR 8": [
+  "deck-construction",
+  "drafting",
+  "team-format"
+ ],
+ "MTR 8.1": [
+  "judge-procedure",
+  "team-format",
+  "tournament-procedure"
+ ],
+ "MTR 8.2": [
+  "eligibility",
+  "team-format",
+  "tournament-procedure"
+ ],
+ "MTR 8.3": [
+  "communication",
+  "multiplayer",
+  "team-format"
+ ],
+ "MTR 8.4": [
+  "banned-restricted",
+  "deck-construction",
+  "team-format"
+ ],
+ "MTR 8.5": [
+  "drafting",
+  "team-format",
+  "tournament-procedure"
+ ],
+ "MTR 8.6": [
+  "deck-construction",
+  "sealed",
+  "team-format"
+ ],
+ "MTR 9": [
+  "formats",
+  "team-format",
+  "two-headed-giant"
+ ],
+ "MTR 9.1": [
+  "match-structure",
+  "team-format",
+  "two-headed-giant"
+ ],
+ "MTR 9.2": [
+  "communication",
+  "team-format",
+  "two-headed-giant"
+ ],
+ "MTR 9.3": [
+  "game-start",
+  "play-draw-rule",
+  "two-headed-giant"
+ ],
+ "MTR 9.4": [
+  "game-start",
+  "mulligan",
+  "two-headed-giant"
+ ],
+ "MTR 9.5": [
+  "banned-restricted",
+  "deck-construction",
+  "two-headed-giant"
+ ],
+ "MTR 9.6": [
+  "deck-construction",
+  "sideboard",
+  "two-headed-giant"
+ ],
+ "MTR 9.7": [
+  "drafting",
+  "team-format",
+  "two-headed-giant"
+ ],
+ "MTR A": [
+  "changelog",
+  "formats",
+  "tournament-procedure"
+ ],
+ "MTR B": [
+  "drafting",
+  "slow-play",
+  "time-limits"
+ ],
+ "MTR C": [
+  "scoring",
+  "tiebreakers",
+  "tournament-procedure"
+ ],
+ "MTR D": [
+  "drafting",
+  "formats",
+  "product"
+ ],
+ "MTR E": [
+  "pairings",
+  "rounds",
+  "sanctioning"
+ ],
+ "MTR F": [
+  "rel-competitive",
+  "rel-professional",
+  "rel-regular"
+ ],
+ "MTR Introduction": [
+  "rel-competitive",
+  "rel-regular",
+  "tournament-procedure"
+ ]
+}

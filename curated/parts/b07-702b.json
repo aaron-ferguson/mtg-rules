@@ -1,0 +1,739 @@
+{
+  "summaries": {
+    "CR 702.61": "Split second, which stops players casting spells or activating non-mana abilities while the spell with it is on the stack.",
+    "CR 702.62": "Suspend, the hand-to-exile keyword for casting a card later with time counters, and its counter and casting rules.",
+    "CR 702.63": "Vanishing, where a permanent enters with time counters and is sacrificed when the last counter is removed.",
+    "CR 702.64": "Absorb, a static ability that prevents a set amount of damage from each source dealt to the creature.",
+    "CR 702.65": "Aura swap, an activated ability exchanging an Aura permanent for an Aura card in hand, with its limits.",
+    "CR 702.66": "Delve, letting a spell's generic mana be paid by exiling cards from your graveyard.",
+    "CR 702.67": "Fortify, the activated ability of Fortification cards that attaches them to lands you control.",
+    "CR 702.68": "Frenzy, a triggered ability giving an attacking creature bonus power when it is not blocked.",
+    "CR 702.69": "Gravestorm, a triggered ability copying a spell once for each permanent put into a graveyard this turn.",
+    "CR 702.70": "Poisonous, a triggered ability giving poison counters to a player dealt combat damage by the creature.",
+    "CR 702.71": "Transfigure, an activated ability sacrificing the permanent to search for a creature with the same mana value.",
+    "CR 702.72": "Champion, the linked triggered abilities that exile another creature and return it when the champion leaves.",
+    "CR 702.73": "Changeling, a characteristic-defining ability making an object every creature type, even outside the game.",
+    "CR 702.74": "Evoke, casting a card for its alternative evoke cost and sacrificing the permanent when it enters.",
+    "CR 702.75": "Hideaway, a triggered ability exiling one of the top cards of your library face down for later play.",
+    "CR 702.76": "Prowl, a static ability allowing an alternative cost after combat damage of a matching creature type.",
+    "CR 702.77": "Reinforce, an activated ability of cards in hand that discards the card to add +1/+1 counters.",
+    "CR 702.78": "Conspire, an additional cost of tapping matching-color creatures to copy a spell.",
+    "CR 702.79": "Persist, a triggered ability returning a creature without -1/-1 counters from the graveyard with one.",
+    "CR 702.80": "Wither, a static ability applying damage to creatures as -1/-1 counters instead of marked damage.",
+    "CR 702.81": "Retrace, casting a card from the graveyard by discarding a land card as an additional cost.",
+    "CR 702.82": "Devour, sacrificing creatures as a permanent enters to add +1/+1 counters, including the quality variant.",
+    "CR 702.83": "Exalted, a triggered ability giving a creature that attacks alone +1/+1 until end of turn.",
+    "CR 702.84": "Unearth, an activated ability returning a graveyard card to the battlefield with haste until end step.",
+    "CR 702.85": "Cascade, a triggered ability exiling cards from the library until a cheaper nonland card is found.",
+    "CR 702.86": "Annihilator, a triggered ability making the defending player sacrifice permanents when the creature attacks.",
+    "CR 702.87": "Level up, the activated ability adding level counters, and how it differs from Class levels.",
+    "CR 702.88": "Rebound, a spell exiled on resolution and cast again from exile at the next upkeep.",
+    "CR 702.89": "Umbra armor, a static Aura ability destroying the Aura instead of the enchanted permanent, including totem armor.",
+    "CR 702.90": "Infect, a static ability giving poison counters to players and -1/-1 counters to creatures.",
+    "CR 702.91": "Battle cry, a triggered ability giving each other attacking creature +1/+0 when this creature attacks.",
+    "CR 702.92": "Living weapon, a triggered ability creating a 0/0 Germ token and attaching the Equipment to it.",
+    "CR 702.93": "Undying, a triggered ability returning a creature without +1/+1 counters from the graveyard with one.",
+    "CR 702.94": "Miracle, revealing a card as the first drawn this turn to cast it for its miracle cost.",
+    "CR 702.95": "Soulbond, triggered abilities that pair creatures and the rules for when pairs form or end.",
+    "CR 702.96": "Overload, an alternative cost that changes a spell's text to affect each object instead of targeting.",
+    "CR 702.97": "Scavenge, an activated ability exiling a graveyard card to put +1/+1 counters on a creature.",
+    "CR 702.98": "Unleash, letting a creature enter with a +1/+1 counter that stops it from blocking while the counter remains.",
+    "CR 702.99": "Cipher, encoding a spell card on a creature that copies it on combat damage to a player.",
+    "CR 702.100": "Evolve, a triggered ability adding +1/+1 counters when a larger creature enters under your control.",
+    "CR 702.101": "Extort, a triggered ability draining opponents when you cast a spell and pay the extort cost.",
+    "CR 702.102": "Fuse, casting both halves of a split card from hand together and how the fused spell resolves.",
+    "CR 702.103": "Bestow, casting a creature as an Aura for its bestow cost, and what happens when the Aura stops being bestowed.",
+    "CR 702.104": "Tribute, an opponent choosing whether to add +1/+1 counters as the creature enters, and the tribute-not-paid check.",
+    "CR 702.105": "Dethrone, a triggered ability adding a +1/+1 counter when attacking the player with the most life.",
+    "CR 702.106": "Hidden agenda and double agenda, conspiracy cards that secretly name cards when put into the command zone.",
+    "CR 702.107": "Outlast, an activated sorcery-speed ability adding a +1/+1 counter to the creature and tapping it.",
+    "CR 702.108": "Prowess, a triggered ability giving +1/+1 until end of turn when you cast a noncreature spell.",
+    "CR 702.109": "Dash, an alternative cost giving haste and returning the permanent to hand at the next end step.",
+    "CR 702.110": "Exploit, a triggered ability offering a sacrifice on entry, and what counts as exploiting a creature.",
+    "CR 702.111": "Menace, an evasion ability requiring two or more creatures to block the creature.",
+    "CR 702.112": "Renown, a triggered ability adding +1/+1 counters the first time the creature deals combat damage to a player.",
+    "CR 702.113": "Awaken, an alternative cost and spell ability making a land a 0/0 creature with +1/+1 counters.",
+    "CR 702.114": "Devoid, a characteristic-defining ability making an object colorless, even outside the game.",
+    "CR 702.115": "Ingest, a triggered ability exiling the top card of a player's library after combat damage.",
+    "CR 702.116": "Myriad, a triggered ability creating tapped attacking token copies for each other opponent, exiled at end of combat.",
+    "CR 702.117": "Surge, an alternative cost usable if you or a teammate cast another spell this turn.",
+    "CR 702.118": "Skulk, an evasion ability preventing blocks by creatures with greater power.",
+    "CR 702.119": "Emerge, an alternative cost of sacrificing a creature to reduce the spell's total cost by its mana value.",
+    "CR 702.120": "Escalate, an additional cost paid for each extra mode chosen on a modal spell.",
+    "CR 702.121": "Melee, a triggered ability giving +1/+1 for each opponent attacked with a creature this combat.",
+    "CR 702.122": "Crew, the activated ability tapping creatures to make a Vehicle an artifact creature, and crewing terms.",
+    "CR 702.123": "Fabricate, a triggered ability choosing +1/+1 counters or Servo tokens when the permanent enters.",
+    "CR 702.124": "Partner abilities that let two legendary cards serve as co-commanders in Commander decks.",
+    "CR 702.125": "Undaunted, a spell cost reduction of one generic mana for each opponent.",
+    "CR 702.126": "Improvise, letting artifacts be tapped to pay generic mana in a spell's cost.",
+    "CR 702.127": "Aftermath, letting one half of a split card be cast only from the graveyard.",
+    "CR 702.128": "Embalm, an activated ability creating a white token copy of a graveyard card from the graveyard.",
+    "CR 702.129": "Eternalize, an activated ability creating a 4/4 black token copy of a graveyard card.",
+    "CR 702.130": "Afflict, a triggered ability making the defending player lose life when the creature becomes blocked."
+  },
+  "tags": {
+    "CR 702.61": [
+      "keyword-ability",
+      "casting",
+      "stack",
+      "timing",
+      "split-second"
+    ],
+    "CR 702.62": [
+      "keyword-ability",
+      "casting",
+      "exile",
+      "counters",
+      "costs"
+    ],
+    "CR 702.63": [
+      "keyword-ability",
+      "counters",
+      "battlefield",
+      "sacrifice",
+      "triggered-abilities"
+    ],
+    "CR 702.64": [
+      "keyword-ability",
+      "damage",
+      "prevention",
+      "static-abilities"
+    ],
+    "CR 702.65": [
+      "keyword-ability",
+      "auras",
+      "activated-abilities",
+      "zones"
+    ],
+    "CR 702.66": [
+      "keyword-ability",
+      "costs",
+      "graveyard",
+      "exile"
+    ],
+    "CR 702.67": [
+      "keyword-ability",
+      "activated-abilities",
+      "equipment",
+      "lands"
+    ],
+    "CR 702.68": [
+      "keyword-ability",
+      "combat",
+      "triggered-abilities"
+    ],
+    "CR 702.69": [
+      "keyword-ability",
+      "copy",
+      "triggered-abilities",
+      "graveyard"
+    ],
+    "CR 702.70": [
+      "keyword-ability",
+      "combat",
+      "damage",
+      "counters"
+    ],
+    "CR 702.71": [
+      "keyword-ability",
+      "activated-abilities",
+      "library",
+      "battlefield"
+    ],
+    "CR 702.72": [
+      "keyword-ability",
+      "triggered-abilities",
+      "exile",
+      "linked-abilities"
+    ],
+    "CR 702.73": [
+      "keyword-ability",
+      "characteristic-defining",
+      "card-types",
+      "creatures"
+    ],
+    "CR 702.74": [
+      "keyword-ability",
+      "casting",
+      "costs",
+      "sacrifice"
+    ],
+    "CR 702.75": [
+      "keyword-ability",
+      "library",
+      "exile",
+      "triggered-abilities"
+    ],
+    "CR 702.76": [
+      "keyword-ability",
+      "casting",
+      "costs",
+      "combat"
+    ],
+    "CR 702.77": [
+      "keyword-ability",
+      "activated-abilities",
+      "hand",
+      "counters"
+    ],
+    "CR 702.78": [
+      "keyword-ability",
+      "casting",
+      "costs",
+      "copy"
+    ],
+    "CR 702.79": [
+      "keyword-ability",
+      "triggered-abilities",
+      "counters",
+      "graveyard"
+    ],
+    "CR 702.80": [
+      "keyword-ability",
+      "damage",
+      "counters",
+      "static-abilities"
+    ],
+    "CR 702.81": [
+      "keyword-ability",
+      "casting",
+      "graveyard",
+      "costs"
+    ],
+    "CR 702.82": [
+      "keyword-ability",
+      "counters",
+      "sacrifice",
+      "static-abilities"
+    ],
+    "CR 702.83": [
+      "keyword-ability",
+      "combat",
+      "triggered-abilities"
+    ],
+    "CR 702.84": [
+      "keyword-ability",
+      "activated-abilities",
+      "graveyard",
+      "exile"
+    ],
+    "CR 702.85": [
+      "keyword-ability",
+      "triggered-abilities",
+      "library",
+      "casting"
+    ],
+    "CR 702.86": [
+      "keyword-ability",
+      "combat",
+      "triggered-abilities",
+      "sacrifice"
+    ],
+    "CR 702.87": [
+      "keyword-ability",
+      "activated-abilities",
+      "counters",
+      "leveler-cards"
+    ],
+    "CR 702.88": [
+      "keyword-ability",
+      "casting",
+      "exile",
+      "triggered-abilities"
+    ],
+    "CR 702.89": [
+      "keyword-ability",
+      "auras",
+      "static-abilities",
+      "destruction"
+    ],
+    "CR 702.90": [
+      "keyword-ability",
+      "damage",
+      "counters",
+      "static-abilities"
+    ],
+    "CR 702.91": [
+      "keyword-ability",
+      "combat",
+      "triggered-abilities"
+    ],
+    "CR 702.92": [
+      "keyword-ability",
+      "triggered-abilities",
+      "tokens",
+      "equipment"
+    ],
+    "CR 702.93": [
+      "keyword-ability",
+      "triggered-abilities",
+      "counters",
+      "graveyard"
+    ],
+    "CR 702.94": [
+      "keyword-ability",
+      "hand",
+      "casting",
+      "costs"
+    ],
+    "CR 702.95": [
+      "keyword-ability",
+      "creatures",
+      "triggered-abilities"
+    ],
+    "CR 702.96": [
+      "keyword-ability",
+      "casting",
+      "costs",
+      "copy"
+    ],
+    "CR 702.97": [
+      "keyword-ability",
+      "activated-abilities",
+      "graveyard",
+      "counters"
+    ],
+    "CR 702.98": [
+      "keyword-ability",
+      "counters",
+      "static-abilities",
+      "blocking"
+    ],
+    "CR 702.99": [
+      "keyword-ability",
+      "casting",
+      "exile",
+      "copy"
+    ],
+    "CR 702.100": [
+      "keyword-ability",
+      "triggered-abilities",
+      "counters",
+      "creatures"
+    ],
+    "CR 702.101": [
+      "keyword-ability",
+      "triggered-abilities",
+      "casting",
+      "life"
+    ],
+    "CR 702.102": [
+      "keyword-ability",
+      "split-cards",
+      "casting",
+      "hand"
+    ],
+    "CR 702.103": [
+      "keyword-ability",
+      "casting",
+      "auras",
+      "costs"
+    ],
+    "CR 702.104": [
+      "keyword-ability",
+      "counters",
+      "static-abilities",
+      "multiplayer"
+    ],
+    "CR 702.105": [
+      "keyword-ability",
+      "combat",
+      "triggered-abilities",
+      "counters"
+    ],
+    "CR 702.106": [
+      "keyword-ability",
+      "commander",
+      "command-zone",
+      "conspiracy"
+    ],
+    "CR 702.107": [
+      "keyword-ability",
+      "activated-abilities",
+      "counters"
+    ],
+    "CR 702.108": [
+      "keyword-ability",
+      "triggered-abilities",
+      "casting"
+    ],
+    "CR 702.109": [
+      "keyword-ability",
+      "casting",
+      "costs",
+      "haste"
+    ],
+    "CR 702.110": [
+      "keyword-ability",
+      "triggered-abilities",
+      "sacrifice"
+    ],
+    "CR 702.111": [
+      "keyword-ability",
+      "combat",
+      "blocking",
+      "evasion"
+    ],
+    "CR 702.112": [
+      "keyword-ability",
+      "combat",
+      "triggered-abilities",
+      "counters"
+    ],
+    "CR 702.113": [
+      "keyword-ability",
+      "casting",
+      "costs",
+      "lands"
+    ],
+    "CR 702.114": [
+      "keyword-ability",
+      "characteristic-defining",
+      "colors"
+    ],
+    "CR 702.115": [
+      "keyword-ability",
+      "triggered-abilities",
+      "library",
+      "combat"
+    ],
+    "CR 702.116": [
+      "keyword-ability",
+      "triggered-abilities",
+      "tokens",
+      "combat"
+    ],
+    "CR 702.117": [
+      "keyword-ability",
+      "casting",
+      "costs",
+      "turn-structure"
+    ],
+    "CR 702.118": [
+      "keyword-ability",
+      "combat",
+      "blocking",
+      "evasion"
+    ],
+    "CR 702.119": [
+      "keyword-ability",
+      "casting",
+      "costs",
+      "sacrifice"
+    ],
+    "CR 702.120": [
+      "keyword-ability",
+      "casting",
+      "costs",
+      "modal-spells"
+    ],
+    "CR 702.121": [
+      "keyword-ability",
+      "combat",
+      "triggered-abilities"
+    ],
+    "CR 702.122": [
+      "keyword-ability",
+      "activated-abilities",
+      "vehicles",
+      "costs"
+    ],
+    "CR 702.123": [
+      "keyword-ability",
+      "triggered-abilities",
+      "tokens",
+      "counters"
+    ],
+    "CR 702.124": [
+      "keyword-ability",
+      "commander",
+      "deck-construction",
+      "casual-variant"
+    ],
+    "CR 702.125": [
+      "keyword-ability",
+      "casting",
+      "costs",
+      "multiplayer"
+    ],
+    "CR 702.126": [
+      "keyword-ability",
+      "casting",
+      "costs",
+      "artifacts"
+    ],
+    "CR 702.127": [
+      "keyword-ability",
+      "split-cards",
+      "casting",
+      "graveyard"
+    ],
+    "CR 702.128": [
+      "keyword-ability",
+      "activated-abilities",
+      "graveyard",
+      "tokens"
+    ],
+    "CR 702.129": [
+      "keyword-ability",
+      "activated-abilities",
+      "graveyard",
+      "tokens"
+    ],
+    "CR 702.130": [
+      "keyword-ability",
+      "combat",
+      "triggered-abilities",
+      "life"
+    ]
+  },
+  "aliases": {
+    "split second": [
+      "CR 702.61"
+    ],
+    "suspend": [
+      "CR 702.62"
+    ],
+    "vanishing": [
+      "CR 702.63"
+    ],
+    "absorb": [
+      "CR 702.64"
+    ],
+    "aura swap": [
+      "CR 702.65"
+    ],
+    "delve": [
+      "CR 702.66"
+    ],
+    "fortify": [
+      "CR 702.67"
+    ],
+    "frenzy": [
+      "CR 702.68"
+    ],
+    "gravestorm": [
+      "CR 702.69"
+    ],
+    "poisonous": [
+      "CR 702.70"
+    ],
+    "transfigure": [
+      "CR 702.71"
+    ],
+    "champion": [
+      "CR 702.72"
+    ],
+    "changeling": [
+      "CR 702.73"
+    ],
+    "evoke": [
+      "CR 702.74"
+    ],
+    "hideaway": [
+      "CR 702.75"
+    ],
+    "prowl": [
+      "CR 702.76"
+    ],
+    "reinforce": [
+      "CR 702.77"
+    ],
+    "conspire": [
+      "CR 702.78"
+    ],
+    "persist": [
+      "CR 702.79"
+    ],
+    "wither": [
+      "CR 702.80"
+    ],
+    "retrace": [
+      "CR 702.81"
+    ],
+    "devour": [
+      "CR 702.82"
+    ],
+    "exalted": [
+      "CR 702.83"
+    ],
+    "unearth": [
+      "CR 702.84"
+    ],
+    "cascade": [
+      "CR 702.85"
+    ],
+    "annihilator": [
+      "CR 702.86"
+    ],
+    "level up": [
+      "CR 702.87"
+    ],
+    "rebound": [
+      "CR 702.88"
+    ],
+    "umbra armor": [
+      "CR 702.89"
+    ],
+    "totem armor": [
+      "CR 702.89"
+    ],
+    "infect": [
+      "CR 702.90"
+    ],
+    "battle cry": [
+      "CR 702.91"
+    ],
+    "living weapon": [
+      "CR 702.92"
+    ],
+    "undying": [
+      "CR 702.93"
+    ],
+    "miracle": [
+      "CR 702.94"
+    ],
+    "soulbond": [
+      "CR 702.95"
+    ],
+    "overload": [
+      "CR 702.96"
+    ],
+    "scavenge": [
+      "CR 702.97"
+    ],
+    "unleash": [
+      "CR 702.98"
+    ],
+    "cipher": [
+      "CR 702.99"
+    ],
+    "evolve": [
+      "CR 702.100"
+    ],
+    "extort": [
+      "CR 702.101"
+    ],
+    "fuse": [
+      "CR 702.102"
+    ],
+    "bestow": [
+      "CR 702.103"
+    ],
+    "tribute": [
+      "CR 702.104"
+    ],
+    "dethrone": [
+      "CR 702.105"
+    ],
+    "hidden agenda": [
+      "CR 702.106"
+    ],
+    "double agenda": [
+      "CR 702.106"
+    ],
+    "outlast": [
+      "CR 702.107"
+    ],
+    "prowess": [
+      "CR 702.108"
+    ],
+    "dash": [
+      "CR 702.109"
+    ],
+    "exploit": [
+      "CR 702.110"
+    ],
+    "menace": [
+      "CR 702.111"
+    ],
+    "renown": [
+      "CR 702.112"
+    ],
+    "awaken": [
+      "CR 702.113"
+    ],
+    "devoid": [
+      "CR 702.114"
+    ],
+    "ingest": [
+      "CR 702.115"
+    ],
+    "myriad": [
+      "CR 702.116"
+    ],
+    "surge": [
+      "CR 702.117"
+    ],
+    "skulk": [
+      "CR 702.118"
+    ],
+    "emerge": [
+      "CR 702.119"
+    ],
+    "escalate": [
+      "CR 702.120"
+    ],
+    "melee": [
+      "CR 702.121"
+    ],
+    "crew": [
+      "CR 702.122"
+    ],
+    "fabricate": [
+      "CR 702.123"
+    ],
+    "partner": [
+      "CR 702.124"
+    ],
+    "choose a background": [
+      "CR 702.124"
+    ],
+    "doctor's companion": [
+      "CR 702.124"
+    ],
+    "undaunted": [
+      "CR 702.125"
+    ],
+    "improvise": [
+      "CR 702.126"
+    ],
+    "aftermath": [
+      "CR 702.127"
+    ],
+    "embalm": [
+      "CR 702.128"
+    ],
+    "eternalize": [
+      "CR 702.129"
+    ],
+    "afflict": [
+      "CR 702.130"
+    ],
+    "lose life when blocked": [
+      "CR 702.130"
+    ],
+    "attacks alone": [
+      "CR 702.83"
+    ],
+    "poison counters": [
+      "CR 702.70",
+      "CR 702.90"
+    ],
+    "draw first card": [
+      "CR 702.94"
+    ],
+    "sacrifice creature to cast": [
+      "CR 702.119"
+    ],
+    "pair creatures": [
+      "CR 702.95"
+    ],
+    "commander partner": [
+      "CR 702.124"
+    ],
+    "aura destroyed instead": [
+      "CR 702.89"
+    ]
+  }
+}

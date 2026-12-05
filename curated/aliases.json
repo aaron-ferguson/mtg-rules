@@ -1,0 +1,4378 @@
+{
+ "+1/+1 counter": [
+  "CR 122"
+ ],
+ "0-0-3": [
+  "MTR 2.5"
+ ],
+ "2hg": [
+  "MTR 9.1",
+  "CR 810"
+ ],
+ "2hg booster draft": [
+  "MTR 9.7"
+ ],
+ "2hg constructed": [
+  "MTR 9.5"
+ ],
+ "2hg limited": [
+  "MTR 9.6"
+ ],
+ "2hg match": [
+  "MTR 9.1"
+ ],
+ "2hg mulligan": [
+  "MTR 9.4"
+ ],
+ "2hg play first": [
+  "MTR 9.3"
+ ],
+ "2hg shared sideboard": [
+  "MTR 9.6"
+ ],
+ "abandon": [
+  "CR 701.33"
+ ],
+ "abilities": [
+  "CR 113"
+ ],
+ "ability": [
+  "CR 113"
+ ],
+ "ability sticker": [
+  "CR 123"
+ ],
+ "ability word": [
+  "CR 207"
+ ],
+ "abnormal product": [
+  "MTR 7.4"
+ ],
+ "absorb": [
+  "CR 702.64"
+ ],
+ "abusive": [
+  "JAR Serious Problems",
+  "IPG 4.2",
+  "IPG 4.5",
+  "MTR 5.4"
+ ],
+ "activate": [
+  "CR 701.2"
+ ],
+ "activate an ability": [
+  "CR 701.2"
+ ],
+ "activate only as a sorcery": [
+  "CR 602"
+ ],
+ "activated ability": [
+  "CR 113",
+  "CR 602"
+ ],
+ "active player": [
+  "CR 102"
+ ],
+ "adapt": [
+  "CR 701.46"
+ ],
+ "additional combat phase": [
+  "CR 500"
+ ],
+ "additional cost": [
+  "CR 118"
+ ],
+ "additional rules": [
+  "CR section 7"
+ ],
+ "additional turns": [
+  "MTR 2.4"
+ ],
+ "adventure": [
+  "CR 715"
+ ],
+ "adventurer": [
+  "CR 715"
+ ],
+ "advice from spectator": [
+  "MTR 5.6",
+  "IPG 3.2"
+ ],
+ "affinity": [
+  "CR 702.41"
+ ],
+ "afflict": [
+  "CR 702.130"
+ ],
+ "afterlife": [
+  "CR 702.135"
+ ],
+ "aftermath": [
+  "CR 702.127"
+ ],
+ "age restriction": [
+  "MTR 1.4"
+ ],
+ "aggressive": [
+  "JAR Serious Problems",
+  "IPG 4.2",
+  "IPG 4.5",
+  "MTR 5.4"
+ ],
+ "agree to draw": [
+  "MTR 2.5"
+ ],
+ "airbend": [
+  "CR 701.65"
+ ],
+ "all players pass": [
+  "CR 117"
+ ],
+ "altered art": [
+  "MTR 3.3"
+ ],
+ "alternate name": [
+  "CR 201"
+ ],
+ "alternating teams": [
+  "CR 811"
+ ],
+ "alternative cost": [
+  "CR 118"
+ ],
+ "amass": [
+  "CR 701.47"
+ ],
+ "amplify": [
+  "CR 702.38"
+ ],
+ "annihilator": [
+  "CR 702.86"
+ ],
+ "announce life total": [
+  "MTR 4.1"
+ ],
+ "ante": [
+  "CR 407",
+  "MTR 5.3"
+ ],
+ "any target": [
+  "CR 115"
+ ],
+ "apnap": [
+  "CR 101",
+  "CR 405"
+ ],
+ "appeal": [
+  "MTR 2.9"
+ ],
+ "appeal a ruling": [
+  "MTR 2.9"
+ ],
+ "appeals": [
+  "MTR 2.9"
+ ],
+ "archenemy": [
+  "CR 314",
+  "CR 904"
+ ],
+ "argued with judge": [
+  "JAR Overview",
+  "JAR General Unwanted Behaviors",
+  "IPG 4.1",
+  "MTR 5.4"
+ ],
+ "artifact creature": [
+  "CR 300",
+  "CR 301"
+ ],
+ "artistic modification": [
+  "MTR 3.3"
+ ],
+ "ascend": [
+  "CR 702.131"
+ ],
+ "ask a judge": [
+  "MTR 1.8"
+ ],
+ "asked friend what to do": [
+  "JAR General Unwanted Behaviors",
+  "IPG 3.2",
+  "MTR 5.6",
+  "MTR 2.11",
+  "MTR 1.11"
+ ],
+ "assemble": [
+  "CR 701.45"
+ ],
+ "assist": [
+  "CR 702.132"
+ ],
+ "attach": [
+  "CR 701.3"
+ ],
+ "attack left": [
+  "CR 803"
+ ],
+ "attack multiple players": [
+  "CR 802"
+ ],
+ "attack right": [
+  "CR 803"
+ ],
+ "attack trigger": [
+  "CR 508"
+ ],
+ "attacks alone": [
+  "CR 506",
+  "CR 702.83"
+ ],
+ "attraction": [
+  "CR 717"
+ ],
+ "aura": [
+  "CR 303"
+ ],
+ "aura destroyed instead": [
+  "CR 702.89"
+ ],
+ "aura swap": [
+  "CR 702.65"
+ ],
+ "aura target gone": [
+  "CR 608.3"
+ ],
+ "awaken": [
+  "CR 702.113"
+ ],
+ "back up the game": [
+  "IPG 1.4",
+  "JAR Common Issues: other-game-errors",
+  "IPG 2.5",
+  "MTR 4.8",
+  "CR 733",
+  "CR 704"
+ ],
+ "backup": [
+  "CR 702.165",
+  "IPG 1.4"
+ ],
+ "bad pack": [
+  "MTR 7.4"
+ ],
+ "bad shuffle": [
+  "JAR General Unwanted Behaviors",
+  "IPG 3.9",
+  "MTR 3.10",
+  "CR 701.24"
+ ],
+ "banding": [
+  "CR 702.22"
+ ],
+ "bands with other": [
+  "CR 702.22"
+ ],
+ "banned card": [
+  "MTR 6.2",
+  "JAR Common Issues: deck-problems",
+  "IPG 3.5",
+  "MTR 3.16",
+  "MTR 6.1",
+  "MTR 7.1",
+  "MTR 3.3",
+  "CR 100.2a",
+  "CR 100.4a"
+ ],
+ "banned list": [
+  "MTR 3.3",
+  "MTR 3.4",
+  "MTR 3.5",
+  "MTR 6.2"
+ ],
+ "bargain": [
+  "CR 702.166"
+ ],
+ "bargained": [
+  "CR 702.166b"
+ ],
+ "basic land": [
+  "CR 205.4",
+  "CR 305"
+ ],
+ "battle": [
+  "CR 310"
+ ],
+ "battle cry": [
+  "CR 702.91"
+ ],
+ "battlefield": [
+  "CR 403"
+ ],
+ "battlefield layout": [
+  "MTR 4.7"
+ ],
+ "beginning of combat": [
+  "CR 507"
+ ],
+ "beginning of combat step": [
+  "CR 507"
+ ],
+ "beginning of end step": [
+  "CR 513"
+ ],
+ "beginning phase": [
+  "CR 501"
+ ],
+ "behold": [
+  "CR 701.4"
+ ],
+ "being a jerk": [
+  "JAR Overview",
+  "JAR General Unwanted Behaviors",
+  "IPG 4.1",
+  "MTR 5.4"
+ ],
+ "bent card": [
+  "MTR 3.12",
+  "JAR Common Issues: other-game-errors",
+  "IPG 3.8",
+  "MTR 3.11"
+ ],
+ "bent corners": [
+  "IPG 3.8"
+ ],
+ "best of one": [
+  "MTR 2.1"
+ ],
+ "best of three": [
+  "MTR 2.1"
+ ],
+ "bestow": [
+  "CR 702.103"
+ ],
+ "bet": [
+  "MTR 5.3"
+ ],
+ "bet on match": [
+  "IPG 4.4"
+ ],
+ "betting on the match": [
+  "JAR General Unwanted Behaviors",
+  "IPG 4.3",
+  "IPG 4.4",
+  "MTR 5.2",
+  "MTR 5.3",
+  "MTR 2.5",
+  "CR 104.3a"
+ ],
+ "black lotus": [
+  "MTR 6.5",
+  "MTR 6.6"
+ ],
+ "blight": [
+  "CR 701.68"
+ ],
+ "blitz": [
+  "CR 702.152"
+ ],
+ "block trigger": [
+  "CR 509"
+ ],
+ "blocked creature damage": [
+  "CR 510"
+ ],
+ "blood token": [
+  "CR 111"
+ ],
+ "bloodthirst": [
+  "CR 702.54"
+ ],
+ "bo3": [
+  "MTR 2.1"
+ ],
+ "boast": [
+  "CR 702.142"
+ ],
+ "bolster": [
+  "CR 701.39"
+ ],
+ "booster draft": [
+  "MTR 7.7"
+ ],
+ "booster mix": [
+  "MTR D"
+ ],
+ "both players missed it": [
+  "JAR Common Issues: other-game-errors",
+  "IPG 2.6",
+  "MTR 1.10"
+ ],
+ "bottom of library": [
+  "CR 401"
+ ],
+ "brawl": [
+  "CR 903"
+ ],
+ "bribe": [
+  "MTR 5.2",
+  "JAR General Unwanted Behaviors",
+  "IPG 4.3",
+  "IPG 4.4",
+  "MTR 5.3",
+  "MTR 2.5",
+  "CR 104.3a"
+ ],
+ "bribe for concession": [
+  "IPG 4.4"
+ ],
+ "bribery": [
+  "MTR 5.2"
+ ],
+ "bring my own basics": [
+  "MTR 7.2"
+ ],
+ "bring my own boosters": [
+  "MTR 7.2"
+ ],
+ "bring my own dice": [
+  "MTR 1.10"
+ ],
+ "bring my own product": [
+  "MTR 7.2"
+ ],
+ "bushido": [
+  "CR 702.45"
+ ],
+ "buyback": [
+  "CR 702.27"
+ ],
+ "camera": [
+  "MTR 2.13"
+ ],
+ "can a 12 year old play": [
+  "MTR 1.4"
+ ],
+ "can a judge play": [
+  "MTR 1.4"
+ ],
+ "can i bluff": [
+  "MTR 4.1"
+ ],
+ "can i take notes": [
+  "MTR 2.11"
+ ],
+ "can i use a proxy": [
+  "MTR 3.3",
+  "MTR 3.4",
+  "MTR 3.5",
+  "MTR 6.2"
+ ],
+ "can i use my own basics": [
+  "MTR 7.2"
+ ],
+ "can i use my phone": [
+  "MTR 2.12"
+ ],
+ "can spectators watch": [
+  "MTR 1.11"
+ ],
+ "can they publish my decklist": [
+  "MTR 1.2"
+ ],
+ "can't be prevented": [
+  "CR 615"
+ ],
+ "can't beats can": [
+  "CR 101"
+ ],
+ "can't lose life": [
+  "CR 119"
+ ],
+ "card fell off deck": [
+  "JAR Common Issues: looking-at-library",
+  "IPG 2.2",
+  "MTR 3.13",
+  "CR 401",
+  "CR 701.24"
+ ],
+ "card legality": [
+  "MTR 6.2"
+ ],
+ "card named": [
+  "MTR 3.6"
+ ],
+ "card owner": [
+  "CR 108"
+ ],
+ "card parts": [
+  "CR section 2"
+ ],
+ "card placement": [
+  "MTR 4.7"
+ ],
+ "card sleeves": [
+  "MTR 3.11"
+ ],
+ "card text overrides rules": [
+  "CR 101"
+ ],
+ "card type": [
+  "CR 205.1-2",
+  "CR 300"
+ ],
+ "card types": [
+  "CR section 3",
+  "CR 300"
+ ],
+ "cascade": [
+  "CR 702.85"
+ ],
+ "case": [
+  "CR 719"
+ ],
+ "cast a spell": [
+  "CR 701.5"
+ ],
+ "cast as though it had flash": [
+  "CR 601.3-8"
+ ],
+ "casting a spell": [
+  "CR 601"
+ ],
+ "casual event rules": [
+  "JAR Overview"
+ ],
+ "casual variants": [
+  "CR section 9"
+ ],
+ "casual vs rated": [
+  "MTR 1.1"
+ ],
+ "casualty": [
+  "CR 702.153"
+ ],
+ "champion": [
+  "CR 702.72"
+ ],
+ "change deck between rounds": [
+  "MTR 7.3"
+ ],
+ "change my decklist": [
+  "MTR 2.7"
+ ],
+ "change the target": [
+  "CR 115"
+ ],
+ "changeling": [
+  "CR 702.73"
+ ],
+ "changelog": [
+  "MTR A"
+ ],
+ "chaos symbol": [
+  "CR 207",
+  "CR 311"
+ ],
+ "chapter ability": [
+  "CR 714"
+ ],
+ "characteristics": [
+  "CR 109"
+ ],
+ "charge counter": [
+  "CR 721"
+ ],
+ "cheat": [
+  "MTR 5.1"
+ ],
+ "cheating": [
+  "MTR 5.1",
+  "IPG 4.8",
+  "JAR Serious Problems"
+ ],
+ "checklist card": [
+  "MTR 3.5"
+ ],
+ "choose a background": [
+  "CR 702.124"
+ ],
+ "choose a card name": [
+  "CR 201"
+ ],
+ "choose one": [
+  "CR 700"
+ ],
+ "choose to play first": [
+  "MTR 2.2"
+ ],
+ "choose who goes first": [
+  "CR 103"
+ ],
+ "cipher": [
+  "CR 702.99"
+ ],
+ "city's blessing": [
+  "CR 702.131c"
+ ],
+ "claim the prize": [
+  "CR 702.159b"
+ ],
+ "clash": [
+  "CR 701.30"
+ ],
+ "class enchantment": [
+  "CR 303"
+ ],
+ "class level": [
+  "CR 716"
+ ],
+ "cleanup": [
+  "CR 514"
+ ],
+ "cleanup step": [
+  "CR 514"
+ ],
+ "cleave": [
+  "CR 702.148"
+ ],
+ "cloak": [
+  "CR 701.58"
+ ],
+ "clone": [
+  "CR 707.1-7"
+ ],
+ "clue": [
+  "CR 701.16"
+ ],
+ "clue token": [
+  "CR 111"
+ ],
+ "coaching": [
+  "MTR 5.6"
+ ],
+ "coaching during match": [
+  "JAR General Unwanted Behaviors",
+  "IPG 3.2",
+  "MTR 5.6",
+  "MTR 2.11",
+  "MTR 1.11"
+ ],
+ "coin flip": [
+  "CR 103",
+  "CR 705"
+ ],
+ "coin flip to decide": [
+  "IPG 4.3"
+ ],
+ "coin flip to go first": [
+  "MTR 2.2"
+ ],
+ "collect evidence": [
+  "CR 701.59"
+ ],
+ "collector number": [
+  "CR 213"
+ ],
+ "color identity": [
+  "CR 903"
+ ],
+ "color indicator": [
+  "CR 204"
+ ],
+ "color pair": [
+  "CR 105"
+ ],
+ "colorless": [
+  "CR 105"
+ ],
+ "combat damage": [
+  "CR 120",
+  "CR 510"
+ ],
+ "combat damage step": [
+  "CR 510"
+ ],
+ "combat phase": [
+  "CR 506"
+ ],
+ "command zone": [
+  "CR 408"
+ ],
+ "commander": [
+  "CR 903"
+ ],
+ "commander damage": [
+  "CR 903"
+ ],
+ "commander draft": [
+  "CR 903"
+ ],
+ "commander ninjutsu": [
+  "CR 702.49"
+ ],
+ "commander partner": [
+  "CR 702.124"
+ ],
+ "commander tax": [
+  "CR 903"
+ ],
+ "committing a crime": [
+  "CR 700"
+ ],
+ "communication policy violation": [
+  "IPG 3.7"
+ ],
+ "companion": [
+  "CR 116",
+  "CR 702.139"
+ ],
+ "companion notice": [
+  "MTR 2.3"
+ ],
+ "compleated": [
+  "CR 702.150"
+ ],
+ "concede": [
+  "CR 104",
+  "MTR 2.5",
+  "MTR 2.4",
+  "CR 104.3a"
+ ],
+ "concede for a pack": [
+  "JAR General Unwanted Behaviors",
+  "IPG 4.3",
+  "IPG 4.4",
+  "MTR 5.2",
+  "MTR 5.3",
+  "MTR 2.5",
+  "CR 104.3a"
+ ],
+ "conceding": [
+  "CR 104",
+  "MTR 2.5"
+ ],
+ "connive": [
+  "CR 701.50"
+ ],
+ "conspiracy": [
+  "CR 315"
+ ],
+ "conspiracy draft": [
+  "CR 905"
+ ],
+ "conspiracy packs": [
+  "MTR 7.2"
+ ],
+ "conspire": [
+  "CR 702.78"
+ ],
+ "constructed rules": [
+  "MTR 6"
+ ],
+ "continuous construction": [
+  "MTR 7.3"
+ ],
+ "continuous effect": [
+  "CR 611"
+ ],
+ "control another player": [
+  "CR 723"
+ ],
+ "controller": [
+  "CR 109",
+  "CR 110"
+ ],
+ "convert": [
+  "CR 701.28"
+ ],
+ "converted mana cost": [
+  "CR 202"
+ ],
+ "convoke": [
+  "CR 702.51"
+ ],
+ "copiable values": [
+  "CR 707.1-7"
+ ],
+ "copy a double-faced card": [
+  "CR 707.8-9"
+ ],
+ "copy a spell": [
+  "CR 707.10-14"
+ ],
+ "copy a token": [
+  "CR 707.1-7"
+ ],
+ "copy of a spell": [
+  "CR 112"
+ ],
+ "copy token": [
+  "CR 111"
+ ],
+ "cost": [
+  "CR 118"
+ ],
+ "cost locked in": [
+  "CR 601.1-2"
+ ],
+ "cost reduction": [
+  "CR 118"
+ ],
+ "costs": [
+  "CR 118"
+ ],
+ "counter": [
+  "CR 122"
+ ],
+ "counter a spell": [
+  "CR 701.6"
+ ],
+ "counters": [
+  "CR 122"
+ ],
+ "craft": [
+  "CR 702.167"
+ ],
+ "create a token": [
+  "CR 701.7"
+ ],
+ "creature": [
+  "CR 302"
+ ],
+ "creature should have died": [
+  "JAR Common Issues: other-game-errors",
+  "IPG 2.5",
+  "IPG 1.4",
+  "MTR 4.8",
+  "CR 733",
+  "CR 704"
+ ],
+ "creature type": [
+  "CR 205.3",
+  "CR 302"
+ ],
+ "crew": [
+  "CR 702.122"
+ ],
+ "cumulative upkeep": [
+  "CR 702.24"
+ ],
+ "cycling": [
+  "CR 702.29"
+ ],
+ "d20 as d6": [
+  "MTR 3.9"
+ ],
+ "damage": [
+  "CR 120"
+ ],
+ "damage shield": [
+  "CR 615"
+ ],
+ "damage wears off": [
+  "CR 514"
+ ],
+ "damaged card": [
+  "MTR 3.4"
+ ],
+ "dash": [
+  "CR 702.109"
+ ],
+ "day and night": [
+  "CR 731"
+ ],
+ "day and night untap": [
+  "CR 502"
+ ],
+ "day night": [
+  "MTR 4.9"
+ ],
+ "day/night": [
+  "MTR 4.9"
+ ],
+ "daybound": [
+  "CR 702.145"
+ ],
+ "deathtouch": [
+  "CR 702.2"
+ ],
+ "decayed": [
+  "CR 702.147"
+ ],
+ "decide the winner": [
+  "JAR General Unwanted Behaviors",
+  "IPG 4.3",
+  "IPG 4.4",
+  "MTR 5.2",
+  "MTR 5.3",
+  "MTR 2.5",
+  "CR 104.3a"
+ ],
+ "deck check": [
+  "MTR 2.8"
+ ],
+ "deck checks": [
+  "MTR 2.8"
+ ],
+ "deck has 39 cards": [
+  "MTR 7.1"
+ ],
+ "deck has 59 cards": [
+  "MTR 6.1",
+  "IPG 3.5",
+  "JAR Common Issues: deck-problems",
+  "MTR 3.16",
+  "MTR 7.1",
+  "MTR 3.3",
+  "CR 100.2a",
+  "CR 100.4a"
+ ],
+ "deck has wrong card": [
+  "JAR Common Issues: deck-problems",
+  "IPG 3.5"
+ ],
+ "deck presentation": [
+  "MTR 2.3"
+ ],
+ "deck problem": [
+  "IPG 3.5"
+ ],
+ "deck registration": [
+  "MTR 2.7"
+ ],
+ "deck too small": [
+  "CR 100"
+ ],
+ "decked": [
+  "CR 104"
+ ],
+ "decklist": [
+  "MTR 2.7"
+ ],
+ "decklist doesn't match": [
+  "JAR Overview",
+  "IPG 3.4",
+  "MTR 2.7"
+ ],
+ "decklist problem": [
+  "IPG 3.4"
+ ],
+ "decklist wrong": [
+  "JAR Overview",
+  "IPG 3.4",
+  "MTR 2.7"
+ ],
+ "declare attackers": [
+  "CR 508"
+ ],
+ "declare attackers step": [
+  "CR 508"
+ ],
+ "declare blockers": [
+  "CR 509"
+ ],
+ "declare blockers step": [
+  "CR 509"
+ ],
+ "defender": [
+  "CR 702.3"
+ ],
+ "defense counter": [
+  "CR 122",
+  "CR 210",
+  "CR 310"
+ ],
+ "delayed trigger": [
+  "CR 603.6-7"
+ ],
+ "delve": [
+  "CR 702.66"
+ ],
+ "demonstrate": [
+  "CR 702.144"
+ ],
+ "dependency": [
+  "CR 613.7-11"
+ ],
+ "deploy creatures": [
+  "CR 804"
+ ],
+ "derived information": [
+  "MTR 4.1",
+  "JAR Common Issues: other-game-errors",
+  "IPG 3.7",
+  "MTR 4.2",
+  "MTR 4.3",
+  "MTR 4.8",
+  "CR 732",
+  "CR 117"
+ ],
+ "destroy": [
+  "CR 701.8"
+ ],
+ "detain": [
+  "CR 701.35"
+ ],
+ "dethrone": [
+  "CR 702.105"
+ ],
+ "devoid": [
+  "CR 702.114"
+ ],
+ "devotion": [
+  "CR 700"
+ ],
+ "devour": [
+  "CR 702.82"
+ ],
+ "dfc": [
+  "MTR 3.5"
+ ],
+ "dice": [
+  "MTR 3.9"
+ ],
+ "dice roll to go first": [
+  "MTR 2.2"
+ ],
+ "dice rolling": [
+  "MTR 3.9"
+ ],
+ "did not occur": [
+  "MTR 10.1",
+  "MTR 10.2"
+ ],
+ "didn't put trigger on the stack": [
+  "JAR Common Issues: missed-trigger",
+  "IPG 2.1",
+  "MTR 4.5",
+  "CR 603",
+  "CR 603.2",
+  "CR 603.3"
+ ],
+ "didn't shuffle": [
+  "JAR General Unwanted Behaviors",
+  "IPG 3.9",
+  "MTR 3.10",
+  "CR 701.24"
+ ],
+ "die roll": [
+  "MTR 3.9"
+ ],
+ "dies": [
+  "CR 700"
+ ],
+ "digital decklist": [
+  "MTR 2.12"
+ ],
+ "discard": [
+  "CR 701.9"
+ ],
+ "discard before untap": [
+  "MTR 4.3"
+ ],
+ "discard down to seven": [
+  "CR 514"
+ ],
+ "discard pile": [
+  "CR 404"
+ ],
+ "discard to hand size": [
+  "CR 514"
+ ],
+ "discover": [
+  "CR 701.57"
+ ],
+ "disguise": [
+  "CR 702.168"
+ ],
+ "disqualification": [
+  "IPG 1.1"
+ ],
+ "disturb": [
+  "CR 702.146"
+ ],
+ "dno": [
+  "MTR 10.1",
+  "MTR 10.2"
+ ],
+ "doctor's companion": [
+  "CR 702.124"
+ ],
+ "double": [
+  "CR 701.10"
+ ],
+ "double agenda": [
+  "CR 702.106"
+ ],
+ "double life total": [
+  "CR 701.10"
+ ],
+ "double masters draft": [
+  "MTR 7.7"
+ ],
+ "double strike": [
+  "CR 702.4"
+ ],
+ "double strike second damage step": [
+  "CR 510"
+ ],
+ "double-faced card": [
+  "CR 712.1-8"
+ ],
+ "double-faced card sleeves": [
+  "MTR 3.5"
+ ],
+ "double-strike": [
+  "CR 702.4"
+ ],
+ "draft mistake": [
+  "JAR General Unwanted Behaviors",
+  "IPG 3.6",
+  "MTR 7.7",
+  "MTR 7.5"
+ ],
+ "draft passed wrong way": [
+  "IPG 3.6"
+ ],
+ "draft pick": [
+  "MTR 7.7"
+ ],
+ "draft pod": [
+  "MTR 7.6"
+ ],
+ "draft procedure": [
+  "MTR 7.7"
+ ],
+ "draft suspended": [
+  "MTR 7.7"
+ ],
+ "draft timing": [
+  "MTR B"
+ ],
+ "drafting": [
+  "MTR 7.7"
+ ],
+ "draw": [
+  "CR 121"
+ ],
+ "draw a card": [
+  "CR 121"
+ ],
+ "draw first card": [
+  "CR 504",
+  "CR 702.94"
+ ],
+ "draw from empty library": [
+  "CR 121"
+ ],
+ "draw game": [
+  "CR 104"
+ ],
+ "draw replacement": [
+  "CR 121"
+ ],
+ "draw step": [
+  "CR 504"
+ ],
+ "drawing": [
+  "CR 121"
+ ],
+ "dredge": [
+  "CR 702.52"
+ ],
+ "drew 8 cards opening hand": [
+  "JAR Common Issues: drawing-extra-cards",
+  "JAR Common Issues: other-game-errors",
+  "IPG 2.4",
+  "MTR 2.3",
+  "CR 103.5"
+ ],
+ "drew an extra card": [
+  "IPG 2.3",
+  "JAR Common Issues: drawing-extra-cards",
+  "MTR 3.13",
+  "CR 121"
+ ],
+ "drew too many": [
+  "JAR Common Issues: drawing-extra-cards",
+  "IPG 2.3",
+  "MTR 3.13",
+  "CR 121"
+ ],
+ "drew two instead of one": [
+  "JAR Common Issues: drawing-extra-cards",
+  "IPG 2.3",
+  "MTR 3.13",
+  "CR 121"
+ ],
+ "drop": [
+  "MTR 2.10"
+ ],
+ "drop and reenter": [
+  "MTR 2.10"
+ ],
+ "drop from event": [
+  "MTR 2.10"
+ ],
+ "dropping": [
+  "MTR 2.10"
+ ],
+ "dungeon": [
+  "CR 309",
+  "CR 701.49"
+ ],
+ "earthbend": [
+  "CR 701.66"
+ ],
+ "echo": [
+  "CR 702.30"
+ ],
+ "effect lasts until end of turn": [
+  "CR 611"
+ ],
+ "eight card opening hand": [
+  "IPG 2.4"
+ ],
+ "electronic devices": [
+  "MTR 2.12"
+ ],
+ "embalm": [
+  "CR 702.128"
+ ],
+ "emblem": [
+  "CR 114",
+  "CR 408"
+ ],
+ "emblems": [
+  "CR 114"
+ ],
+ "emerge": [
+  "CR 702.119"
+ ],
+ "emperor": [
+  "CR 809"
+ ],
+ "enchant": [
+  "CR 303",
+  "CR 702.5"
+ ],
+ "encore": [
+  "CR 702.141"
+ ],
+ "encounter": [
+  "CR 312"
+ ],
+ "end of combat step": [
+  "CR 511"
+ ],
+ "end of match": [
+  "MTR 2.4"
+ ],
+ "end of turn effects end": [
+  "CR 514"
+ ],
+ "end of turn triggers": [
+  "CR 513"
+ ],
+ "end step": [
+  "CR 513"
+ ],
+ "end the combat phase": [
+  "CR 724"
+ ],
+ "end the turn": [
+  "CR 724"
+ ],
+ "ending phase": [
+  "CR 512"
+ ],
+ "endure": [
+  "CR 701.63"
+ ],
+ "enduring story": [
+  "CR 702.195b"
+ ],
+ "energy symbol": [
+  "CR 107.4-16"
+ ],
+ "enlist": [
+  "CR 702.154"
+ ],
+ "enters as a copy": [
+  "CR 707.1-7"
+ ],
+ "enters tapped": [
+  "CR 614.1-12"
+ ],
+ "enters the battlefield trigger": [
+  "CR 603.6-7"
+ ],
+ "entwine": [
+  "CR 702.42"
+ ],
+ "epic": [
+  "CR 702.50"
+ ],
+ "equip": [
+  "CR 301",
+  "CR 702.6"
+ ],
+ "equipment": [
+  "CR 301"
+ ],
+ "erayo": [
+  "MTR 9.5"
+ ],
+ "escalate": [
+  "CR 702.120"
+ ],
+ "escape": [
+  "CR 702.138"
+ ],
+ "escaped": [
+  "CR 702.138b"
+ ],
+ "etb": [
+  "CR 603.6-7"
+ ],
+ "eternalize": [
+  "CR 702.129"
+ ],
+ "eventlink account": [
+  "MTR 1.5"
+ ],
+ "evoke": [
+  "CR 702.74"
+ ],
+ "evolve": [
+  "CR 702.100"
+ ],
+ "exalted": [
+  "CR 702.83"
+ ],
+ "excess damage": [
+  "CR 120"
+ ],
+ "exchange": [
+  "CR 701.12"
+ ],
+ "exchange control": [
+  "CR 701.12"
+ ],
+ "exchange life totals": [
+  "CR 701.12"
+ ],
+ "exert": [
+  "CR 701.43"
+ ],
+ "exhaust": [
+  "CR 702.177"
+ ],
+ "exile": [
+  "CR 406",
+  "CR 701.13"
+ ],
+ "expansion symbol": [
+  "CR 206"
+ ],
+ "expend": [
+  "CR 700"
+ ],
+ "exploit": [
+  "CR 702.110"
+ ],
+ "explore": [
+  "CR 701.44"
+ ],
+ "extort": [
+  "CR 702.101"
+ ],
+ "extra card in hand": [
+  "JAR Common Issues: drawing-extra-cards"
+ ],
+ "extra card in opening hand": [
+  "JAR Common Issues: drawing-extra-cards",
+  "IPG 2.3",
+  "MTR 3.13",
+  "CR 121"
+ ],
+ "extra cards are sideboard": [
+  "MTR 7.1"
+ ],
+ "extra phase": [
+  "CR 500"
+ ],
+ "extra time": [
+  "MTR 2.6"
+ ],
+ "extra turn": [
+  "CR 500"
+ ],
+ "extra turns at end of time": [
+  "MTR 2.4"
+ ],
+ "fabricate": [
+  "CR 702.123"
+ ],
+ "face down": [
+  "CR 708"
+ ],
+ "face-down exile": [
+  "CR 406"
+ ],
+ "fading": [
+  "CR 702.32"
+ ],
+ "failure to maintain game state": [
+  "IPG 2.6"
+ ],
+ "fake card": [
+  "MTR 3.3",
+  "MTR 3.4",
+  "MTR 3.5",
+  "MTR 6.2"
+ ],
+ "fateseal": [
+  "CR 701.29"
+ ],
+ "fear": [
+  "CR 702.36"
+ ],
+ "fight": [
+  "CR 701.14"
+ ],
+ "fight yourself": [
+  "CR 701.14"
+ ],
+ "finality counter": [
+  "CR 122"
+ ],
+ "firebending": [
+  "CR 702.189"
+ ],
+ "first main phase": [
+  "CR 505"
+ ],
+ "first strike": [
+  "CR 702.7"
+ ],
+ "first strike damage step": [
+  "CR 510"
+ ],
+ "five colors": [
+  "CR 105"
+ ],
+ "fizzle": [
+  "CR 608.2"
+ ],
+ "flanking": [
+  "CR 702.25"
+ ],
+ "flash": [
+  "CR 601.3-8",
+  "CR 702.8"
+ ],
+ "flashback": [
+  "CR 702.34"
+ ],
+ "flavor text": [
+  "CR 207"
+ ],
+ "flip a coin": [
+  "CR 705"
+ ],
+ "flip a coin for the match": [
+  "JAR General Unwanted Behaviors",
+  "IPG 4.3",
+  "IPG 4.4",
+  "MTR 5.2",
+  "MTR 5.3",
+  "MTR 2.5",
+  "CR 104.3a"
+ ],
+ "flip card": [
+  "CR 710"
+ ],
+ "flipped a card while shuffling": [
+  "JAR Common Issues: looking-at-library",
+  "IPG 2.2",
+  "MTR 3.13",
+  "CR 401",
+  "CR 701.24"
+ ],
+ "flipped card": [
+  "MTR 3.14"
+ ],
+ "floor judge": [
+  "MTR 1.8"
+ ],
+ "flying": [
+  "CR 702.9"
+ ],
+ "fnm rel": [
+  "MTR F"
+ ],
+ "foils curled": [
+  "JAR Common Issues: other-game-errors",
+  "IPG 3.8",
+  "MTR 3.11",
+  "MTR 3.12"
+ ],
+ "food token": [
+  "CR 111"
+ ],
+ "for as long as": [
+  "CR 611"
+ ],
+ "for mirrodin": [
+  "CR 702.163"
+ ],
+ "forage": [
+  "CR 701.61"
+ ],
+ "forecast": [
+  "CR 702.57"
+ ],
+ "foretell": [
+  "CR 116",
+  "CR 702.143"
+ ],
+ "foretold": [
+  "CR 702.143c"
+ ],
+ "forgot lore counter": [
+  "JAR Common Issues: missed-trigger",
+  "IPG 2.1",
+  "MTR 4.5",
+  "CR 603",
+  "CR 603.2",
+  "CR 603.3"
+ ],
+ "forgot my opponent's trigger": [
+  "JAR Common Issues: missed-trigger",
+  "IPG 2.1",
+  "MTR 4.5",
+  "CR 603",
+  "CR 603.2",
+  "CR 603.3"
+ ],
+ "forgot to bottom cards": [
+  "JAR Common Issues: drawing-extra-cards",
+  "JAR Common Issues: other-game-errors",
+  "IPG 2.4",
+  "MTR 2.3",
+  "CR 103.5"
+ ],
+ "forgot to de-sideboard": [
+  "JAR Common Issues: deck-problems",
+  "IPG 3.5",
+  "MTR 3.16",
+  "MTR 6.1",
+  "MTR 7.1",
+  "MTR 3.3",
+  "CR 100.2a",
+  "CR 100.4a"
+ ],
+ "forgot to discard": [
+  "JAR Common Issues: other-game-errors",
+  "IPG 2.5",
+  "IPG 1.4",
+  "MTR 4.8",
+  "CR 733",
+  "CR 704"
+ ],
+ "forgot to draw": [
+  "IPG 2.5",
+  "JAR Common Issues: other-game-errors",
+  "IPG 1.4",
+  "MTR 4.8",
+  "CR 733",
+  "CR 704"
+ ],
+ "forgot to exalt": [
+  "JAR Common Issues: missed-trigger",
+  "IPG 2.1",
+  "MTR 4.5",
+  "CR 603",
+  "CR 603.2",
+  "CR 603.3"
+ ],
+ "forgot to point out opponent error": [
+  "IPG 2.6"
+ ],
+ "forgot to shuffle": [
+  "IPG 3.9"
+ ],
+ "forgot to trigger": [
+  "MTR 4.5",
+  "JAR Common Issues: missed-trigger"
+ ],
+ "forgot to untap": [
+  "IPG 2.5"
+ ],
+ "forgot trigger": [
+  "MTR 4.5",
+  "IPG 2.1",
+  "JAR Common Issues: missed-trigger",
+  "CR 603",
+  "CR 603.2",
+  "CR 603.3"
+ ],
+ "forgot upkeep trigger": [
+  "JAR Common Issues: missed-trigger",
+  "IPG 2.1",
+  "MTR 4.5",
+  "CR 603",
+  "CR 603.2",
+  "CR 603.3"
+ ],
+ "format categories": [
+  "MTR 3.2"
+ ],
+ "fortification": [
+  "CR 301"
+ ],
+ "fortify": [
+  "CR 702.67"
+ ],
+ "forty cards": [
+  "MTR 7.1"
+ ],
+ "four copies": [
+  "MTR 6.1"
+ ],
+ "four-of rule": [
+  "CR 100"
+ ],
+ "free for all": [
+  "CR 806"
+ ],
+ "free information": [
+  "MTR 4.1",
+  "JAR Common Issues: other-game-errors",
+  "IPG 3.7",
+  "MTR 4.2",
+  "MTR 4.3",
+  "MTR 4.8",
+  "CR 732",
+  "CR 117"
+ ],
+ "free-for-all": [
+  "CR 806"
+ ],
+ "freerunning": [
+  "CR 702.173"
+ ],
+ "frenzy": [
+  "CR 702.68"
+ ],
+ "friday night magic rel": [
+  "MTR F"
+ ],
+ "friend gave advice": [
+  "JAR General Unwanted Behaviors",
+  "IPG 3.2",
+  "MTR 5.6",
+  "MTR 2.11",
+  "MTR 1.11"
+ ],
+ "fuse": [
+  "CR 702.102"
+ ],
+ "fused split spell": [
+  "CR 709"
+ ],
+ "gain life": [
+  "CR 119"
+ ],
+ "gains ability": [
+  "CR 113"
+ ],
+ "gambling": [
+  "MTR 5.3"
+ ],
+ "game concepts": [
+  "CR section 1"
+ ],
+ "game ends": [
+  "CR 104"
+ ],
+ "game layout": [
+  "MTR 4.7"
+ ],
+ "game loss": [
+  "IPG 1.1"
+ ],
+ "game marker": [
+  "MTR 3.8"
+ ],
+ "game points": [
+  "MTR C"
+ ],
+ "gift": [
+  "CR 702.174"
+ ],
+ "gift a card": [
+  "CR 702.174e"
+ ],
+ "gift a food": [
+  "CR 702.174d"
+ ],
+ "gift a treasure": [
+  "CR 702.174h"
+ ],
+ "glass beads": [
+  "MTR 3.8"
+ ],
+ "goad": [
+  "CR 701.15"
+ ],
+ "gold border": [
+  "MTR 3.3"
+ ],
+ "gold token": [
+  "CR 111"
+ ],
+ "golden rules": [
+  "CR 101"
+ ],
+ "graft": [
+  "CR 702.58"
+ ],
+ "grand melee": [
+  "CR 807"
+ ],
+ "gravestorm": [
+  "CR 702.69"
+ ],
+ "graveyard": [
+  "CR 404"
+ ],
+ "graveyard order": [
+  "MTR 3.15"
+ ],
+ "had to attack": [
+  "CR 506"
+ ],
+ "hand": [
+  "CR 402"
+ ],
+ "hand modifier": [
+  "CR 211"
+ ],
+ "hand size": [
+  "CR 211",
+  "CR 402",
+  "CR 514"
+ ],
+ "harassing opponent": [
+  "IPG 4.2",
+  "JAR Serious Problems"
+ ],
+ "harassment": [
+  "JAR Serious Problems",
+  "IPG 4.2",
+  "IPG 4.5",
+  "MTR 5.4"
+ ],
+ "harmonize": [
+  "CR 702.180"
+ ],
+ "harness": [
+  "CR 701.64"
+ ],
+ "haste": [
+  "CR 702.10"
+ ],
+ "haunt": [
+  "CR 702.55"
+ ],
+ "he said go": [
+  "JAR Common Issues: other-game-errors",
+  "IPG 3.7",
+  "MTR 4.1",
+  "MTR 4.2",
+  "MTR 4.3",
+  "MTR 4.8",
+  "CR 732",
+  "CR 117"
+ ],
+ "head judge": [
+  "MTR 1.7"
+ ],
+ "heal": [
+  "CR 701.69"
+ ],
+ "hexproof": [
+  "CR 702.11"
+ ],
+ "hidden agenda": [
+  "CR 315",
+  "CR 702.106"
+ ],
+ "hidden card error": [
+  "IPG 2.3"
+ ],
+ "hidden information": [
+  "MTR 3.13"
+ ],
+ "hidden zone": [
+  "CR 400"
+ ],
+ "hideaway": [
+  "CR 702.75"
+ ],
+ "historic": [
+  "CR 700"
+ ],
+ "hj": [
+  "MTR 1.7"
+ ],
+ "holo sleeves": [
+  "MTR 3.11"
+ ],
+ "hone counter": [
+  "CR 122"
+ ],
+ "horsemanship": [
+  "CR 702.31"
+ ],
+ "how are players paired": [
+  "MTR 10.4"
+ ],
+ "how long is a round": [
+  "MTR B"
+ ],
+ "how many boosters": [
+  "MTR 7.2",
+  "MTR D"
+ ],
+ "how many cards in hand": [
+  "JAR Common Issues: other-game-errors",
+  "IPG 3.7",
+  "MTR 4.1",
+  "MTR 4.2",
+  "MTR 4.3",
+  "MTR 4.8",
+  "CR 732",
+  "CR 117"
+ ],
+ "how many cards in their hand": [
+  "JAR Common Issues: other-game-errors",
+  "IPG 3.7",
+  "MTR 4.1",
+  "MTR 4.2",
+  "MTR 4.3",
+  "MTR 4.8",
+  "CR 732",
+  "CR 117"
+ ],
+ "how many games to win": [
+  "MTR 2.1"
+ ],
+ "how many players to sanction": [
+  "MTR 10.1"
+ ],
+ "how many rounds": [
+  "MTR 10.2",
+  "MTR E"
+ ],
+ "how many times": [
+  "JAR Common Issues: other-game-errors",
+  "IPG 4.7",
+  "MTR 4.4",
+  "CR 732",
+  "CR 104.4b"
+ ],
+ "hybrid mana": [
+  "CR 107.4-16",
+  "CR 202"
+ ],
+ "hybrid mana payment": [
+  "CR 601.1-2"
+ ],
+ "i meant to play": [
+  "MTR 4.8"
+ ],
+ "id": [
+  "MTR 2.5",
+  "MTR 2.4",
+  "CR 104.3a"
+ ],
+ "if you do": [
+  "CR 118"
+ ],
+ "ignore a roll": [
+  "CR 706"
+ ],
+ "illegal action": [
+  "CR 733"
+ ],
+ "illegal attack": [
+  "IPG 2.5",
+  "JAR Common Issues: other-game-errors",
+  "IPG 1.4",
+  "MTR 4.8",
+  "CR 733",
+  "CR 704"
+ ],
+ "illegal block": [
+  "JAR Common Issues: other-game-errors",
+  "IPG 2.5",
+  "IPG 1.4",
+  "MTR 4.8",
+  "CR 733",
+  "CR 704"
+ ],
+ "illegal card in deck": [
+  "JAR Common Issues: deck-problems",
+  "IPG 3.5",
+  "MTR 3.16",
+  "MTR 6.1",
+  "MTR 7.1",
+  "MTR 3.3",
+  "CR 100.2a",
+  "CR 100.4a"
+ ],
+ "illegal card on decklist": [
+  "IPG 3.4"
+ ],
+ "illegal play": [
+  "JAR Common Issues: other-game-errors",
+  "IPG 2.5",
+  "IPG 1.4",
+  "MTR 4.8",
+  "CR 733",
+  "CR 704"
+ ],
+ "illegal target": [
+  "CR 115",
+  "JAR Common Issues: other-game-errors",
+  "IPG 2.5",
+  "IPG 1.4",
+  "MTR 4.8",
+  "CR 733",
+  "CR 704"
+ ],
+ "illustration": [
+  "CR 203"
+ ],
+ "impending": [
+  "CR 702.176"
+ ],
+ "improvise": [
+  "CR 702.126"
+ ],
+ "in play": [
+  "CR 403"
+ ],
+ "in response": [
+  "CR 117"
+ ],
+ "increment": [
+  "CR 702.191"
+ ],
+ "incubate": [
+  "CR 701.53"
+ ],
+ "incubator token": [
+  "CR 111"
+ ],
+ "indestructible": [
+  "CR 702.12"
+ ],
+ "infect": [
+  "CR 120",
+  "CR 702.90"
+ ],
+ "infinite combo": [
+  "MTR 4.4",
+  "JAR Common Issues: other-game-errors",
+  "IPG 4.7",
+  "CR 732",
+  "CR 104.4b"
+ ],
+ "infinite loop": [
+  "CR 732",
+  "MTR 4.4",
+  "JAR Common Issues: other-game-errors",
+  "IPG 4.7",
+  "CR 104.4b"
+ ],
+ "infinity": [
+  "CR 702.186"
+ ],
+ "ingest": [
+  "CR 702.115"
+ ],
+ "initiative": [
+  "CR 726"
+ ],
+ "instant": [
+  "CR 304"
+ ],
+ "instead": [
+  "CR 614.1-12"
+ ],
+ "insufficient shuffling": [
+  "IPG 3.9"
+ ],
+ "insult a judge": [
+  "MTR 5.4"
+ ],
+ "intentional draw": [
+  "CR 104",
+  "MTR 2.5",
+  "MTR 2.4",
+  "CR 104.3a"
+ ],
+ "intentionally": [
+  "JAR Serious Problems",
+  "IPG 4.8",
+  "MTR 5.1"
+ ],
+ "intentionally slow": [
+  "JAR General Unwanted Behaviors",
+  "JAR Serious Problems",
+  "IPG 4.7",
+  "MTR 5.5"
+ ],
+ "interchangeable names": [
+  "CR 201"
+ ],
+ "intervening if": [
+  "CR 603.1-5"
+ ],
+ "intimidate": [
+  "CR 702.13"
+ ],
+ "investigate": [
+  "CR 701.16"
+ ],
+ "invitation only": [
+  "MTR 10.3"
+ ],
+ "invitational": [
+  "MTR 10.3"
+ ],
+ "invite only": [
+  "MTR 10.3"
+ ],
+ "is a token a card": [
+  "CR 111"
+ ],
+ "is my card legal": [
+  "MTR 6.2"
+ ],
+ "is this card legal": [
+  "MTR 3.3",
+  "MTR 3.4",
+  "MTR 3.5",
+  "MTR 6.2"
+ ],
+ "islandwalk": [
+  "CR 702.14"
+ ],
+ "it becomes day": [
+  "CR 731"
+ ],
+ "job select": [
+  "CR 702.182"
+ ],
+ "judge shuffle": [
+  "MTR 3.10"
+ ],
+ "judges playing in event": [
+  "MTR 1.4"
+ ],
+ "jump-start": [
+  "CR 702.133"
+ ],
+ "jumpstart": [
+  "CR 702.133"
+ ],
+ "junk token": [
+  "CR 111"
+ ],
+ "karn liberated": [
+  "CR 727"
+ ],
+ "keep cards above table": [
+  "MTR 3.13"
+ ],
+ "keep hand": [
+  "CR 103"
+ ],
+ "keyword action": [
+  "CR 701.1"
+ ],
+ "keyword counter": [
+  "CR 122"
+ ],
+ "kicker": [
+  "CR 601.1-2",
+  "CR 702.33"
+ ],
+ "kindred": [
+  "CR 308"
+ ],
+ "knowingly broke a rule": [
+  "JAR Serious Problems",
+  "IPG 4.8",
+  "MTR 5.1"
+ ],
+ "land drop": [
+  "CR 305"
+ ],
+ "land type": [
+  "CR 205.3",
+  "CR 305"
+ ],
+ "lander token": [
+  "CR 111"
+ ],
+ "landwalk": [
+  "CR 702.14"
+ ],
+ "laptop": [
+  "MTR 2.12"
+ ],
+ "late to match": [
+  "JAR General Unwanted Behaviors",
+  "IPG 3.1",
+  "MTR 2.10"
+ ],
+ "late to round": [
+  "IPG 3.1"
+ ],
+ "layer 7": [
+  "CR 613.1-6"
+ ],
+ "layers": [
+  "CR 613.1-6"
+ ],
+ "learn": [
+  "CR 701.48"
+ ],
+ "leaves the battlefield trigger": [
+  "CR 603.8-12"
+ ],
+ "legacy": [
+  "MTR 6.6"
+ ],
+ "legacy banned list": [
+  "MTR 6.6"
+ ],
+ "legend rule": [
+  "CR 205.4",
+  "CR 704"
+ ],
+ "legendary": [
+  "CR 205.4"
+ ],
+ "lethal damage": [
+  "CR 120",
+  "CR 704"
+ ],
+ "level counters": [
+  "CR 711"
+ ],
+ "level up": [
+  "CR 711",
+  "CR 702.87"
+ ],
+ "leveler": [
+  "CR 711"
+ ],
+ "library": [
+  "CR 401"
+ ],
+ "lied to judge": [
+  "IPG 4.8",
+  "JAR Serious Problems",
+  "MTR 5.1"
+ ],
+ "life": [
+  "CR 119"
+ ],
+ "life modifier": [
+  "CR 212"
+ ],
+ "life total": [
+  "CR 119"
+ ],
+ "lifelink": [
+  "CR 120",
+  "CR 702.15"
+ ],
+ "limited deck size": [
+  "MTR 7.1"
+ ],
+ "limited procedure violation": [
+  "IPG 3.6"
+ ],
+ "limited range of influence": [
+  "CR 801"
+ ],
+ "limited rules": [
+  "MTR 7"
+ ],
+ "linked ability": [
+  "CR 607"
+ ],
+ "living metal": [
+  "CR 702.161"
+ ],
+ "living weapon": [
+  "CR 702.92"
+ ],
+ "london mulligan mistake": [
+  "JAR Common Issues: drawing-extra-cards",
+  "JAR Common Issues: other-game-errors",
+  "IPG 2.4",
+  "MTR 2.3",
+  "CR 103.5"
+ ],
+ "look at a face-down card": [
+  "CR 708"
+ ],
+ "look at drafted cards": [
+  "MTR 7.7"
+ ],
+ "looked at extra cards": [
+  "JAR Common Issues: looking-at-library",
+  "IPG 2.2",
+  "MTR 3.13",
+  "CR 401",
+  "CR 701.24"
+ ],
+ "looked at library card": [
+  "IPG 2.2",
+  "JAR Common Issues: looking-at-library"
+ ],
+ "looked at notes": [
+  "JAR General Unwanted Behaviors",
+  "IPG 3.2",
+  "MTR 5.6",
+  "MTR 2.11",
+  "MTR 1.11"
+ ],
+ "looked at too many cards": [
+  "JAR Common Issues: looking-at-library",
+  "IPG 2.2",
+  "MTR 3.13",
+  "CR 401",
+  "CR 701.24"
+ ],
+ "loop": [
+  "MTR 4.4",
+  "JAR Common Issues: other-game-errors",
+  "IPG 4.7",
+  "CR 732",
+  "CR 104.4b"
+ ],
+ "loops": [
+  "MTR 4.4"
+ ],
+ "lore counter": [
+  "CR 714"
+ ],
+ "lose life": [
+  "CR 119"
+ ],
+ "lose life when blocked": [
+  "CR 702.130"
+ ],
+ "lose unspent mana": [
+  "CR 106"
+ ],
+ "loses all abilities": [
+  "CR 113"
+ ],
+ "lost card replacement": [
+  "MTR 3.3"
+ ],
+ "loyalty": [
+  "CR 209",
+  "CR 306"
+ ],
+ "loyalty ability": [
+  "CR 209",
+  "CR 606"
+ ],
+ "loyalty counter": [
+  "CR 122"
+ ],
+ "loyalty symbol": [
+  "CR 107.4-16"
+ ],
+ "madness": [
+  "CR 702.35"
+ ],
+ "magic tournament rules": [
+  "MTR Introduction"
+ ],
+ "main phase": [
+  "CR 505"
+ ],
+ "mana ability": [
+  "CR 405",
+  "CR 605"
+ ],
+ "mana cost": [
+  "CR 202"
+ ],
+ "mana empties": [
+  "CR 106"
+ ],
+ "mana pool": [
+  "CR 106"
+ ],
+ "mana value": [
+  "CR 202"
+ ],
+ "mandate of peace": [
+  "CR 724"
+ ],
+ "mandatory loop": [
+  "CR 732"
+ ],
+ "manifest": [
+  "CR 701.40"
+ ],
+ "manifest dread": [
+  "CR 701.62"
+ ],
+ "map token": [
+  "CR 111"
+ ],
+ "marked card": [
+  "MTR 3.12"
+ ],
+ "marked cards": [
+  "IPG 3.8",
+  "JAR Common Issues: other-game-errors",
+  "MTR 3.11",
+  "MTR 3.12"
+ ],
+ "marked sleeves": [
+  "IPG 3.8",
+  "JAR Common Issues: other-game-errors",
+  "MTR 3.11",
+  "MTR 3.12"
+ ],
+ "marker on library": [
+  "MTR 3.8"
+ ],
+ "match is a draw": [
+  "MTR 2.1"
+ ],
+ "match loss": [
+  "IPG 1.1"
+ ],
+ "match points": [
+  "MTR C"
+ ],
+ "match time limit": [
+  "MTR B"
+ ],
+ "max speed": [
+  "CR 702.178"
+ ],
+ "maximum hand size": [
+  "CR 402"
+ ],
+ "may trigger": [
+  "CR 603.1-5"
+ ],
+ "mayhem": [
+  "CR 702.187"
+ ],
+ "megamorph": [
+  "CR 702.37"
+ ],
+ "meld": [
+  "CR 701.42",
+  "CR 712.1-8"
+ ],
+ "meld pair": [
+  "CR 712.1-8"
+ ],
+ "melded permanent dies": [
+  "CR 712.21"
+ ],
+ "melee": [
+  "CR 702.121"
+ ],
+ "menace": [
+  "CR 702.111"
+ ],
+ "mentor": [
+  "CR 702.134"
+ ],
+ "merge": [
+  "CR 730"
+ ],
+ "merged permanent": [
+  "CR 730"
+ ],
+ "mill": [
+  "CR 701.17"
+ ],
+ "mill more than library": [
+  "CR 701.17"
+ ],
+ "minimum deck size": [
+  "CR 100",
+  "MTR 6.1"
+ ],
+ "minimum players": [
+  "MTR 10.1"
+ ],
+ "miracle": [
+  "CR 702.94"
+ ],
+ "misgendering": [
+  "JAR Serious Problems",
+  "IPG 4.2",
+  "IPG 4.5",
+  "MTR 5.4"
+ ],
+ "misplay": [
+  "MTR 4.8"
+ ],
+ "misprinted card": [
+  "MTR 3.3"
+ ],
+ "missed trigger": [
+  "MTR 4.5",
+  "IPG 2.1",
+  "JAR Common Issues: missed-trigger",
+  "CR 603",
+  "CR 603.2",
+  "CR 603.3"
+ ],
+ "missed trigger communication": [
+  "MTR 4.5"
+ ],
+ "misstated hand size": [
+  "IPG 3.7"
+ ],
+ "misunderstood": [
+  "JAR Common Issues: other-game-errors",
+  "IPG 3.7",
+  "MTR 4.1",
+  "MTR 4.2",
+  "MTR 4.3",
+  "MTR 4.8",
+  "CR 732",
+  "CR 117"
+ ],
+ "mobilize": [
+  "CR 702.181"
+ ],
+ "modal spell": [
+  "CR 700"
+ ],
+ "modern": [
+  "MTR 6.4"
+ ],
+ "modern banned list": [
+  "MTR 6.4"
+ ],
+ "modified creature": [
+  "CR 700"
+ ],
+ "modular": [
+  "CR 702.43"
+ ],
+ "monarch": [
+  "CR 725"
+ ],
+ "monstrosity": [
+  "CR 701.37"
+ ],
+ "more than meets the eye": [
+  "CR 702.162"
+ ],
+ "morph": [
+  "CR 702.37"
+ ],
+ "move a counter": [
+  "CR 122"
+ ],
+ "mtr": [
+  "MTR Introduction"
+ ],
+ "mulligan": [
+  "CR 103"
+ ],
+ "mulligan error": [
+  "IPG 2.4"
+ ],
+ "mulligan procedure": [
+  "JAR Common Issues: drawing-extra-cards",
+  "JAR Common Issues: other-game-errors",
+  "IPG 2.4",
+  "MTR 2.3",
+  "CR 103.5"
+ ],
+ "mulligan wrong": [
+  "JAR Common Issues: drawing-extra-cards",
+  "JAR Common Issues: other-game-errors",
+  "IPG 2.4",
+  "MTR 2.3",
+  "CR 103.5"
+ ],
+ "multicolored": [
+  "CR 105"
+ ],
+ "multikicker": [
+  "CR 702.33"
+ ],
+ "multiplayer": [
+  "CR section 8"
+ ],
+ "multiple replacement effects": [
+  "CR 616"
+ ],
+ "must answer truthfully": [
+  "JAR Common Issues: other-game-errors",
+  "IPG 3.7",
+  "MTR 4.1",
+  "MTR 4.2",
+  "MTR 4.3",
+  "MTR 4.8",
+  "CR 732",
+  "CR 117"
+ ],
+ "must bring tokens": [
+  "MTR 1.10"
+ ],
+ "mutagen token": [
+  "CR 111"
+ ],
+ "mutate": [
+  "CR 730",
+  "CR 702.140"
+ ],
+ "myriad": [
+  "CR 702.116"
+ ],
+ "name sticker": [
+  "CR 123"
+ ],
+ "name the card": [
+  "MTR 3.6"
+ ],
+ "nameless": [
+  "CR 201"
+ ],
+ "negative power": [
+  "CR 107.1-3"
+ ],
+ "neither player caught it": [
+  "JAR Common Issues: other-game-errors",
+  "IPG 2.6",
+  "MTR 1.10"
+ ],
+ "new object": [
+  "CR 400",
+  "CR 403"
+ ],
+ "new set legal": [
+  "MTR 3.7"
+ ],
+ "nightbound": [
+  "CR 702.145"
+ ],
+ "ninjutsu": [
+  "CR 702.49"
+ ],
+ "no attackers skip blockers": [
+  "CR 508"
+ ],
+ "no rares in pack": [
+  "MTR 7.4"
+ ],
+ "no show": [
+  "MTR 2.10",
+  "JAR General Unwanted Behaviors",
+  "IPG 3.1"
+ ],
+ "non-english card": [
+  "MTR 3.3"
+ ],
+ "nonactive player": [
+  "CR 102"
+ ],
+ "nonbasic land": [
+  "CR 205.4"
+ ],
+ "nondeterministic loop": [
+  "MTR 4.4"
+ ],
+ "nontraditional card": [
+  "CR 108"
+ ],
+ "note sheet": [
+  "MTR 2.11"
+ ],
+ "notes": [
+  "MTR 2.11"
+ ],
+ "notes during match": [
+  "MTR 2.11",
+  "IPG 3.2"
+ ],
+ "number of rounds": [
+  "MTR 10.2",
+  "MTR E"
+ ],
+ "numbers and symbols": [
+  "CR 107"
+ ],
+ "offensive team name": [
+  "MTR 8.1"
+ ],
+ "offer a draw": [
+  "MTR 2.5",
+  "MTR 2.4",
+  "CR 104.3a"
+ ],
+ "offering": [
+  "CR 702.48"
+ ],
+ "offspring": [
+  "CR 702.175"
+ ],
+ "omen": [
+  "CR 720"
+ ],
+ "omw": [
+  "MTR C"
+ ],
+ "on purpose": [
+  "JAR Serious Problems",
+  "IPG 4.8",
+  "MTR 5.1"
+ ],
+ "one-shot effect": [
+  "CR 610"
+ ],
+ "open an attraction": [
+  "CR 701.51"
+ ],
+ "opening hand": [
+  "CR 103"
+ ],
+ "opponent didn't notice": [
+  "JAR Common Issues: other-game-errors",
+  "IPG 2.6",
+  "MTR 1.10"
+ ],
+ "opponent is being rude": [
+  "IPG 4.1"
+ ],
+ "opponent lied": [
+  "JAR Common Issues: other-game-errors",
+  "IPG 3.7",
+  "MTR 4.1",
+  "MTR 4.2",
+  "MTR 4.3",
+  "MTR 4.8",
+  "CR 732",
+  "CR 117"
+ ],
+ "opponent match win percentage": [
+  "MTR C"
+ ],
+ "opponent's card in my deck": [
+  "JAR Common Issues: deck-problems",
+  "IPG 3.5",
+  "MTR 3.16",
+  "MTR 6.1",
+  "MTR 7.1",
+  "MTR 3.3",
+  "CR 100.2a",
+  "CR 100.4a"
+ ],
+ "out of order": [
+  "MTR 4.3"
+ ],
+ "out of order sequencing": [
+  "MTR 4.3"
+ ],
+ "out-of-order": [
+  "MTR 4.3"
+ ],
+ "outlast": [
+  "CR 702.107"
+ ],
+ "outlaw": [
+  "CR 700"
+ ],
+ "outside assistance": [
+  "MTR 5.6",
+  "IPG 3.2"
+ ],
+ "outside help": [
+  "MTR 5.6"
+ ],
+ "outside the game": [
+  "CR 400",
+  "MTR 3.16"
+ ],
+ "overload": [
+  "CR 702.96"
+ ],
+ "oversized card": [
+  "CR 108"
+ ],
+ "paid wrong mana": [
+  "JAR Common Issues: other-game-errors",
+  "IPG 2.5",
+  "IPG 1.4",
+  "MTR 4.8",
+  "CR 733",
+  "CR 704"
+ ],
+ "pair creatures": [
+  "CR 702.95"
+ ],
+ "pairing algorithm": [
+  "MTR 10.4"
+ ],
+ "pairings": [
+  "MTR 10.4"
+ ],
+ "paradigm": [
+  "CR 702.192"
+ ],
+ "partner": [
+  "CR 702.124"
+ ],
+ "parts of a card": [
+  "CR section 2",
+  "CR 200"
+ ],
+ "party": [
+  "CR 700"
+ ],
+ "pass left": [
+  "MTR 7.7"
+ ],
+ "pass priority": [
+  "CR 117",
+  "MTR 4.2"
+ ],
+ "passed wrong way": [
+  "JAR General Unwanted Behaviors",
+  "IPG 3.6",
+  "MTR 7.7",
+  "MTR 7.5"
+ ],
+ "pawprint": [
+  "CR 107.17-18"
+ ],
+ "pay life": [
+  "CR 118",
+  "CR 119"
+ ],
+ "pay to drop": [
+  "MTR 5.2"
+ ],
+ "peeked at draft picks": [
+  "IPG 4.8"
+ ],
+ "penalty quick reference": [
+  "IPG A"
+ ],
+ "permanent": [
+  "CR 110",
+  "CR 403"
+ ],
+ "permanent spell fizzles": [
+  "CR 608.3"
+ ],
+ "permanent types": [
+  "CR 110"
+ ],
+ "persist": [
+  "CR 702.79"
+ ],
+ "phase out": [
+  "CR 610"
+ ],
+ "phased out": [
+  "CR 702.26"
+ ],
+ "phases of a turn": [
+  "CR 500"
+ ],
+ "phasing": [
+  "CR 702.26"
+ ],
+ "phasing during untap": [
+  "CR 502"
+ ],
+ "phenomenon": [
+  "CR 312"
+ ],
+ "phone": [
+  "MTR 2.12"
+ ],
+ "phone at table": [
+  "MTR 2.12"
+ ],
+ "phyrexian mana": [
+  "CR 107.4-16"
+ ],
+ "phyrexian mana payment": [
+  "CR 601.1-2"
+ ],
+ "pick timer": [
+  "MTR B"
+ ],
+ "pile": [
+  "CR 700"
+ ],
+ "pile shuffle only": [
+  "JAR General Unwanted Behaviors",
+  "IPG 3.9",
+  "MTR 3.10",
+  "CR 701.24"
+ ],
+ "pioneer": [
+  "MTR 6.7"
+ ],
+ "pioneer banned list": [
+  "MTR 6.7"
+ ],
+ "planar controller": [
+  "CR 311",
+  "CR 312"
+ ],
+ "planar die": [
+  "CR 901"
+ ],
+ "plane": [
+  "CR 311"
+ ],
+ "planechase": [
+  "CR 311",
+  "CR 312",
+  "CR 901"
+ ],
+ "planeswalk": [
+  "CR 312",
+  "CR 701.31",
+  "CR 901"
+ ],
+ "planeswalker": [
+  "CR 306"
+ ],
+ "planeswalker ability": [
+  "CR 606"
+ ],
+ "play": [
+  "CR 701.18"
+ ],
+ "play a card": [
+  "CR 701.18"
+ ],
+ "play a land": [
+  "CR 116",
+  "CR 505",
+  "CR 701.18"
+ ],
+ "play an extra land": [
+  "CR 305"
+ ],
+ "play or draw": [
+  "CR 103",
+  "MTR 2.2"
+ ],
+ "player a b c": [
+  "MTR 8.2"
+ ],
+ "player is late": [
+  "JAR General Unwanted Behaviors",
+  "IPG 3.1",
+  "MTR 2.10"
+ ],
+ "player leaves the game": [
+  "CR 800"
+ ],
+ "player left the game": [
+  "CR 800"
+ ],
+ "player missing": [
+  "JAR General Unwanted Behaviors",
+  "IPG 3.1",
+  "MTR 2.10"
+ ],
+ "player responsibilities": [
+  "MTR 1.10"
+ ],
+ "playing slowly": [
+  "JAR General Unwanted Behaviors",
+  "IPG 3.3",
+  "MTR 5.5"
+ ],
+ "playoff seeding": [
+  "MTR 10.4"
+ ],
+ "playset limit": [
+  "MTR 6.1"
+ ],
+ "playtest card": [
+  "MTR 3.3",
+  "MTR 3.4",
+  "MTR 3.5",
+  "MTR 6.2"
+ ],
+ "plot": [
+  "CR 116",
+  "CR 702.170"
+ ],
+ "plotted": [
+  "CR 702.170d"
+ ],
+ "pod assembly": [
+  "MTR 7.6"
+ ],
+ "poison counter": [
+  "CR 122"
+ ],
+ "poison counters": [
+  "CR 702.70",
+  "CR 702.90",
+  "CR 702.164c"
+ ],
+ "poison counters on a team": [
+  "CR 810"
+ ],
+ "poisonous": [
+  "CR 702.70"
+ ],
+ "populate": [
+  "CR 701.36"
+ ],
+ "postcombat main phase": [
+  "CR 505"
+ ],
+ "power and toughness": [
+  "CR 208"
+ ],
+ "power-up": [
+  "CR 702.193"
+ ],
+ "powerstone token": [
+  "CR 111"
+ ],
+ "powerup": [
+  "CR 702.193"
+ ],
+ "pre game steps": [
+  "MTR 2.3"
+ ],
+ "precombat main phase": [
+  "CR 505"
+ ],
+ "pregame": [
+  "MTR 2.3"
+ ],
+ "premier event": [
+  "MTR 1.1"
+ ],
+ "preparation": [
+  "CR 722"
+ ],
+ "prepared": [
+  "CR 722"
+ ],
+ "prerelease legality": [
+  "MTR 3.7"
+ ],
+ "prevent damage": [
+  "CR 615"
+ ],
+ "primary player": [
+  "MTR 9.4"
+ ],
+ "printed card": [
+  "MTR 3.3",
+  "MTR 3.4",
+  "MTR 3.5",
+  "MTR 6.2"
+ ],
+ "priority": [
+  "CR 117"
+ ],
+ "priority passed in succession": [
+  "CR 608.1"
+ ],
+ "private information": [
+  "MTR 4.1"
+ ],
+ "prize split": [
+  "MTR 5.2"
+ ],
+ "pro tour rel": [
+  "MTR F"
+ ],
+ "profanity": [
+  "MTR 5.4"
+ ],
+ "program rel": [
+  "MTR F"
+ ],
+ "proliferate": [
+  "CR 701.34"
+ ],
+ "protection": [
+  "CR 702.16"
+ ],
+ "protection from a player": [
+  "CR 702.16"
+ ],
+ "protection from everything": [
+  "CR 702.16"
+ ],
+ "protector": [
+  "CR 310"
+ ],
+ "prototype": [
+  "CR 718",
+  "CR 702.160"
+ ],
+ "provoke": [
+  "CR 702.39"
+ ],
+ "prowess": [
+  "CR 702.108"
+ ],
+ "prowl": [
+  "CR 702.76"
+ ],
+ "proxy": [
+  "MTR 3.4",
+  "MTR 3.3",
+  "MTR 3.5",
+  "MTR 6.2"
+ ],
+ "proxy a foil": [
+  "MTR 3.4"
+ ],
+ "proxy card": [
+  "MTR 3.4"
+ ],
+ "public zone": [
+  "CR 400"
+ ],
+ "rad counter": [
+  "CR 122",
+  "CR 728"
+ ],
+ "radiation": [
+  "CR 728"
+ ],
+ "rampage": [
+  "CR 702.23"
+ ],
+ "random discard": [
+  "CR 701.9"
+ ],
+ "randomize deck": [
+  "MTR 3.10"
+ ],
+ "randomize library": [
+  "IPG 1.3"
+ ],
+ "randomly decide the match": [
+  "JAR General Unwanted Behaviors",
+  "IPG 4.3",
+  "IPG 4.4",
+  "MTR 5.2",
+  "MTR 5.3",
+  "MTR 2.5",
+  "CR 104.3a"
+ ],
+ "range of influence": [
+  "CR 801"
+ ],
+ "rarity": [
+  "CR 206",
+  "CR 213"
+ ],
+ "rated tournament": [
+  "MTR 1.1"
+ ],
+ "ravenous": [
+  "CR 702.156"
+ ],
+ "reach": [
+  "CR 702.17"
+ ],
+ "read ahead": [
+  "CR 714",
+  "CR 702.155"
+ ],
+ "read oracle text": [
+  "MTR 3.6"
+ ],
+ "rebound": [
+  "CR 702.88"
+ ],
+ "reconfigure": [
+  "CR 702.151"
+ ],
+ "recover": [
+  "CR 702.59"
+ ],
+ "recruit": [
+  "CR 701.70"
+ ],
+ "redirect": [
+  "CR 115"
+ ],
+ "reflective sleeves": [
+  "MTR 3.11"
+ ],
+ "reflexive trigger": [
+  "CR 603.8-12"
+ ],
+ "regenerate": [
+  "CR 614.1-12",
+  "CR 701.19"
+ ],
+ "regeneration shield": [
+  "CR 701.19"
+ ],
+ "register for event": [
+  "MTR 1.5"
+ ],
+ "register sealed pool": [
+  "MTR 7.5"
+ ],
+ "registered wrong deck": [
+  "JAR Overview",
+  "IPG 3.4",
+  "MTR 2.7"
+ ],
+ "reinforce": [
+  "CR 702.77"
+ ],
+ "rel": [
+  "MTR 1.12"
+ ],
+ "reminder text": [
+  "CR 207"
+ ],
+ "removed from combat": [
+  "CR 506",
+  "CR 511"
+ ],
+ "removed from the game": [
+  "CR 406"
+ ],
+ "renown": [
+  "CR 702.112"
+ ],
+ "reorder graveyard": [
+  "MTR 3.15"
+ ],
+ "replacement card": [
+  "MTR 3.3"
+ ],
+ "replacement effect": [
+  "CR 614.1-12"
+ ],
+ "replacement effect ordering": [
+  "CR 616"
+ ],
+ "replicate": [
+  "CR 702.56"
+ ],
+ "required to tell me": [
+  "JAR Common Issues: other-game-errors",
+  "IPG 3.7",
+  "MTR 4.1",
+  "MTR 4.2",
+  "MTR 4.3",
+  "MTR 4.8",
+  "CR 732",
+  "CR 117"
+ ],
+ "reroll": [
+  "CR 706"
+ ],
+ "respond to a spell": [
+  "CR 117"
+ ],
+ "restart the game": [
+  "CR 727"
+ ],
+ "restricted card": [
+  "MTR 6.2"
+ ],
+ "restricted mana": [
+  "CR 106"
+ ],
+ "retrace": [
+  "CR 702.81"
+ ],
+ "reveal": [
+  "CR 701.20"
+ ],
+ "revealed card in library": [
+  "IPG 2.2"
+ ],
+ "reverse a decision": [
+  "MTR 4.8"
+ ],
+ "review picks": [
+  "MTR 7.7"
+ ],
+ "rewind": [
+  "JAR Common Issues: other-game-errors",
+  "IPG 2.5",
+  "IPG 1.4",
+  "MTR 4.8",
+  "CR 733",
+  "CR 704"
+ ],
+ "ring-bearer": [
+  "CR 701.54"
+ ],
+ "riot": [
+  "CR 702.136"
+ ],
+ "ripple": [
+  "CR 702.60"
+ ],
+ "rochester draft": [
+  "MTR 8.5"
+ ],
+ "rock paper scissors for match": [
+  "IPG 4.3"
+ ],
+ "role": [
+  "CR 303"
+ ],
+ "role token": [
+  "CR 111"
+ ],
+ "roll a die": [
+  "CR 706"
+ ],
+ "roll doubles": [
+  "CR 706"
+ ],
+ "roll for the win": [
+  "JAR General Unwanted Behaviors",
+  "IPG 4.3",
+  "IPG 4.4",
+  "MTR 5.2",
+  "MTR 5.3",
+  "MTR 2.5",
+  "CR 104.3a"
+ ],
+ "roll to decide who wins": [
+  "JAR General Unwanted Behaviors",
+  "IPG 4.3",
+  "IPG 4.4",
+  "MTR 5.2",
+  "MTR 5.3",
+  "MTR 2.5",
+  "CR 104.3a"
+ ],
+ "roll to visit": [
+  "CR 717"
+ ],
+ "roll to visit your attractions": [
+  "CR 701.52"
+ ],
+ "round down": [
+  "CR 107.1-3"
+ ],
+ "round time": [
+  "MTR B"
+ ],
+ "rude": [
+  "MTR 5.4"
+ ],
+ "rude player": [
+  "JAR Overview",
+  "JAR General Unwanted Behaviors",
+  "IPG 4.1",
+  "MTR 5.4"
+ ],
+ "rules changes": [
+  "MTR A"
+ ],
+ "rules enforcement level": [
+  "MTR 1.12"
+ ],
+ "rules help": [
+  "JAR Resources"
+ ],
+ "rules mistake": [
+  "JAR Common Issues: other-game-errors",
+  "IPG 2.5",
+  "IPG 1.4",
+  "MTR 4.8",
+  "CR 733",
+  "CR 704"
+ ],
+ "running out the clock": [
+  "JAR General Unwanted Behaviors",
+  "JAR Serious Problems",
+  "IPG 4.7",
+  "MTR 5.5"
+ ],
+ "sacrifice": [
+  "CR 701.21"
+ ],
+ "sacrifice creature to cast": [
+  "CR 702.119"
+ ],
+ "saddle": [
+  "CR 702.171"
+ ],
+ "saddled": [
+  "CR 702.171b"
+ ],
+ "saga": [
+  "CR 303",
+  "CR 714"
+ ],
+ "said no blocks": [
+  "JAR Common Issues: other-game-errors",
+  "IPG 3.7",
+  "MTR 4.1",
+  "MTR 4.2",
+  "MTR 4.3",
+  "MTR 4.8",
+  "CR 732",
+  "CR 117"
+ ],
+ "same card on team": [
+  "MTR 8.4"
+ ],
+ "same name": [
+  "CR 201"
+ ],
+ "sanctioning rules": [
+  "MTR 10"
+ ],
+ "saw top card": [
+  "JAR Common Issues: looking-at-library",
+  "IPG 2.2",
+  "MTR 3.13",
+  "CR 401",
+  "CR 701.24"
+ ],
+ "saw top card of library": [
+  "IPG 2.2",
+  "JAR Common Issues: looking-at-library"
+ ],
+ "saying go": [
+  "MTR 4.2"
+ ],
+ "sba": [
+  "CR 704"
+ ],
+ "scavenge": [
+  "CR 702.97"
+ ],
+ "scheme": [
+  "CR 314"
+ ],
+ "scheme deck": [
+  "CR 904"
+ ],
+ "scoop": [
+  "MTR 2.5",
+  "MTR 2.4",
+  "CR 104.3a"
+ ],
+ "scorekeeper": [
+  "MTR 1.9"
+ ],
+ "scratched card": [
+  "MTR 3.12"
+ ],
+ "scry": [
+  "CR 701.22"
+ ],
+ "scry 0": [
+  "CR 701.22"
+ ],
+ "scry too many": [
+  "JAR Common Issues: looking-at-library",
+  "IPG 2.2",
+  "MTR 3.13",
+  "CR 401",
+  "CR 701.24"
+ ],
+ "sealed pool error": [
+  "JAR General Unwanted Behaviors",
+  "IPG 3.6",
+  "MTR 7.7",
+  "MTR 7.5"
+ ],
+ "sealed pool registration": [
+  "MTR 7.5"
+ ],
+ "sealed registration": [
+  "MTR 7.5"
+ ],
+ "search": [
+  "CR 701.23"
+ ],
+ "search library": [
+  "CR 701.23"
+ ],
+ "second main phase": [
+  "CR 505"
+ ],
+ "secondary player": [
+  "MTR 9.4"
+ ],
+ "section 1": [
+  "CR section 1"
+ ],
+ "sector designation": [
+  "CR 702.158b"
+ ],
+ "self-replacement": [
+  "CR 614.13-17"
+ ],
+ "set aside": [
+  "CR 406"
+ ],
+ "set in motion": [
+  "CR 701.32"
+ ],
+ "set of cards": [
+  "IPG 1.5"
+ ],
+ "shadow": [
+  "CR 702.28"
+ ],
+ "shahrazad": [
+  "CR 729"
+ ],
+ "shard token": [
+  "CR 111"
+ ],
+ "shared life total": [
+  "CR 810"
+ ],
+ "shared team turns": [
+  "CR 805"
+ ],
+ "shield counter": [
+  "CR 122"
+ ],
+ "shortcut": [
+  "CR 732",
+  "MTR 4.2"
+ ],
+ "shortcut dispute": [
+  "JAR Common Issues: other-game-errors",
+  "IPG 3.7",
+  "MTR 4.1",
+  "MTR 4.2",
+  "MTR 4.3",
+  "MTR 4.8",
+  "CR 732",
+  "CR 117"
+ ],
+ "showed my picks": [
+  "JAR General Unwanted Behaviors",
+  "IPG 3.6",
+  "MTR 7.7",
+  "MTR 7.5"
+ ],
+ "shroud": [
+  "CR 702.18"
+ ],
+ "shuffle": [
+  "CR 701.24",
+  "MTR 3.10"
+ ],
+ "shuffle opponent deck": [
+  "MTR 3.10"
+ ],
+ "shuffling": [
+  "MTR 3.10"
+ ],
+ "side bets": [
+  "MTR 5.3"
+ ],
+ "sideboard": [
+  "CR 100",
+  "MTR 3.16"
+ ],
+ "sideboard card in deck": [
+  "IPG 3.5",
+  "JAR Common Issues: deck-problems",
+  "MTR 3.16",
+  "MTR 6.1",
+  "MTR 7.1",
+  "MTR 3.3",
+  "CR 100.2a",
+  "CR 100.4a"
+ ],
+ "sideboard of 15": [
+  "MTR 6.1"
+ ],
+ "sideboarding": [
+  "MTR 3.16"
+ ],
+ "siege": [
+  "CR 310"
+ ],
+ "silver border": [
+  "MTR 3.3"
+ ],
+ "sixty cards": [
+  "MTR 6.1"
+ ],
+ "skip a phase": [
+  "CR 500"
+ ],
+ "skip a step": [
+  "CR 500"
+ ],
+ "skip a turn": [
+  "CR 614.1-12"
+ ],
+ "skulk": [
+  "CR 702.118"
+ ],
+ "sleeved cards": [
+  "MTR 3.11"
+ ],
+ "sleeves": [
+  "MTR 3.11"
+ ],
+ "slow play": [
+  "MTR 5.5",
+  "IPG 3.3",
+  "JAR General Unwanted Behaviors"
+ ],
+ "slur": [
+  "JAR Serious Problems",
+  "IPG 4.2",
+  "IPG 4.5",
+  "MTR 5.4"
+ ],
+ "sneak": [
+  "CR 702.190"
+ ],
+ "snow": [
+  "CR 205.4"
+ ],
+ "snow mana": [
+  "CR 107.4-16"
+ ],
+ "solved": [
+  "CR 719",
+  "CR 702.169"
+ ],
+ "sorcery": [
+  "CR 307"
+ ],
+ "sorcery speed": [
+  "CR 307"
+ ],
+ "soulbond": [
+  "CR 702.95"
+ ],
+ "soulshift": [
+  "CR 702.46"
+ ],
+ "source of an ability": [
+  "CR 113"
+ ],
+ "space sculptor": [
+  "CR 702.158"
+ ],
+ "special action": [
+  "CR 116"
+ ],
+ "spectacle": [
+  "CR 702.137"
+ ],
+ "spectator": [
+  "MTR 1.11"
+ ],
+ "spectator asks to pause": [
+  "MTR 1.11"
+ ],
+ "spectator helped": [
+  "JAR General Unwanted Behaviors",
+  "IPG 3.2",
+  "MTR 5.6",
+  "MTR 2.11",
+  "MTR 1.11"
+ ],
+ "spell": [
+  "CR 112"
+ ],
+ "spell ability": [
+  "CR 113"
+ ],
+ "spindown": [
+  "MTR 3.9"
+ ],
+ "splice": [
+  "CR 702.47"
+ ],
+ "split card": [
+  "CR 709"
+ ],
+ "split prizes": [
+  "JAR General Unwanted Behaviors",
+  "IPG 4.3",
+  "IPG 4.4",
+  "MTR 5.2",
+  "MTR 5.3",
+  "MTR 2.5",
+  "CR 104.3a"
+ ],
+ "split second": [
+  "CR 702.61"
+ ],
+ "split the prizes": [
+  "MTR 5.2"
+ ],
+ "spree": [
+  "CR 702.172"
+ ],
+ "squad": [
+  "CR 702.157"
+ ],
+ "stack": [
+  "CR 405"
+ ],
+ "stacked deck": [
+  "JAR General Unwanted Behaviors",
+  "IPG 3.9",
+  "MTR 3.10",
+  "CR 701.24"
+ ],
+ "stacked deck on purpose": [
+  "JAR Serious Problems",
+  "IPG 4.8",
+  "MTR 5.1"
+ ],
+ "stalling": [
+  "MTR 4.4",
+  "MTR 5.5",
+  "IPG 4.7",
+  "JAR General Unwanted Behaviors",
+  "JAR Serious Problems"
+ ],
+ "standard": [
+  "MTR 6.3"
+ ],
+ "standard legal sets": [
+  "MTR 6.3"
+ ],
+ "star power": [
+  "CR 208"
+ ],
+ "start your engines": [
+  "CR 702.179"
+ ],
+ "starting life": [
+  "CR 212"
+ ],
+ "starting life total": [
+  "CR 103",
+  "CR 119"
+ ],
+ "starting the game": [
+  "CR 103"
+ ],
+ "state trigger": [
+  "CR 603.8-12"
+ ],
+ "state-based actions": [
+  "CR 704"
+ ],
+ "static ability": [
+  "CR 113"
+ ],
+ "station": [
+  "CR 721",
+  "CR 702.184"
+ ],
+ "status information": [
+  "MTR 4.1"
+ ],
+ "sticker": [
+  "CR 123"
+ ],
+ "sticker kicker": [
+  "CR 702.33"
+ ],
+ "sticker sheet": [
+  "CR 123"
+ ],
+ "stickers": [
+  "CR 123"
+ ],
+ "stole card": [
+  "IPG 4.6"
+ ],
+ "stole cards": [
+  "JAR Serious Problems",
+  "IPG 4.6"
+ ],
+ "storied": [
+  "CR 702.195"
+ ],
+ "storm": [
+  "CR 702.40"
+ ],
+ "streaming": [
+  "MTR 2.13"
+ ],
+ "stun counter": [
+  "CR 122"
+ ],
+ "subgame": [
+  "CR 729"
+ ],
+ "submit decklist": [
+  "MTR 2.7"
+ ],
+ "substitute card": [
+  "CR 713",
+  "MTR 3.5"
+ ],
+ "subtype": [
+  "CR 205.3"
+ ],
+ "summoning sick": [
+  "CR 302"
+ ],
+ "summoning sickness": [
+  "CR 302"
+ ],
+ "sunburst": [
+  "CR 702.44"
+ ],
+ "supertype": [
+  "CR 205.4"
+ ],
+ "supervillain rumble": [
+  "CR 904"
+ ],
+ "support": [
+  "CR 701.41"
+ ],
+ "surge": [
+  "CR 702.117"
+ ],
+ "surveil": [
+  "CR 701.25"
+ ],
+ "suspect": [
+  "CR 701.60"
+ ],
+ "suspend": [
+  "CR 116",
+  "CR 702.62"
+ ],
+ "swampwalk": [
+  "CR 702.14"
+ ],
+ "swap cards between matches": [
+  "MTR 7.3"
+ ],
+ "swapped draft cards": [
+  "JAR Serious Problems",
+  "IPG 4.6"
+ ],
+ "swearing": [
+  "JAR Overview",
+  "JAR General Unwanted Behaviors",
+  "IPG 4.1",
+  "MTR 5.4"
+ ],
+ "swiss pairing": [
+  "MTR 10.4"
+ ],
+ "swiss rounds": [
+  "MTR 10.2",
+  "MTR E"
+ ],
+ "take back": [
+  "MTR 4.8"
+ ],
+ "take back an illegal action": [
+  "CR 733"
+ ],
+ "take the initiative": [
+  "CR 726"
+ ],
+ "takeback": [
+  "MTR 4.8"
+ ],
+ "taking too long": [
+  "MTR 5.5",
+  "JAR General Unwanted Behaviors",
+  "IPG 3.3"
+ ],
+ "talk to teammate": [
+  "MTR 4.6",
+  "MTR 9.2"
+ ],
+ "tanking": [
+  "JAR General Unwanted Behaviors",
+  "IPG 3.3",
+  "MTR 5.5"
+ ],
+ "tap": [
+  "CR 701.26"
+ ],
+ "tap ability on new creature": [
+  "CR 602"
+ ],
+ "tap for mana": [
+  "CR 605"
+ ],
+ "tap symbol": [
+  "CR 107.4-16"
+ ],
+ "tapped and untapped": [
+  "CR 110"
+ ],
+ "tapped card": [
+  "MTR 3.14"
+ ],
+ "tardy": [
+  "IPG 3.1",
+  "JAR General Unwanted Behaviors"
+ ],
+ "target": [
+  "CR 115"
+ ],
+ "target illegal on resolution": [
+  "CR 608.2"
+ ],
+ "targeted": [
+  "CR 115"
+ ],
+ "targeting": [
+  "CR 115"
+ ],
+ "team communication": [
+  "MTR 4.6",
+  "MTR 8.3"
+ ],
+ "team members": [
+  "MTR 8.2"
+ ],
+ "team name": [
+  "MTR 8.1"
+ ],
+ "team play first": [
+  "MTR 9.3"
+ ],
+ "team positions": [
+  "MTR 8.2"
+ ],
+ "team rochester": [
+  "MTR 8.5"
+ ],
+ "team rules": [
+  "MTR 8"
+ ],
+ "team sealed": [
+  "MTR 8.6"
+ ],
+ "team sealed deck": [
+  "MTR 8.6"
+ ],
+ "team vs team": [
+  "CR 808"
+ ],
+ "team vs. team": [
+  "CR 808"
+ ],
+ "teammates": [
+  "CR 102"
+ ],
+ "teamwork": [
+  "CR 702.194"
+ ],
+ "ten poison counters": [
+  "CR 104"
+ ],
+ "text changing": [
+  "CR 612"
+ ],
+ "the ring tempts you": [
+  "CR 701.54"
+ ],
+ "the word you": [
+  "CR 109"
+ ],
+ "theft": [
+  "JAR Serious Problems",
+  "IPG 4.6"
+ ],
+ "threatened": [
+  "JAR Serious Problems",
+  "IPG 4.2",
+  "IPG 4.5",
+  "MTR 5.4"
+ ],
+ "threatened opponent": [
+  "IPG 4.5"
+ ],
+ "ticket": [
+  "CR 107.17-18"
+ ],
+ "tickets": [
+  "CR 107.17-18"
+ ],
+ "tie breaker": [
+  "MTR 3.1"
+ ],
+ "tiebreaker": [
+  "MTR 3.1"
+ ],
+ "tiebreaker explanation": [
+  "MTR C"
+ ],
+ "tiebreakers": [
+  "MTR 3.1"
+ ],
+ "tiered": [
+  "CR 702.183"
+ ],
+ "time extension": [
+  "MTR 2.6"
+ ],
+ "time is called": [
+  "MTR 2.4"
+ ],
+ "time limit": [
+  "MTR B"
+ ],
+ "time runs out": [
+  "MTR 2.4"
+ ],
+ "time travel": [
+  "CR 701.56"
+ ],
+ "timestamp": [
+  "CR 613.7-11"
+ ],
+ "token": [
+  "CR 111"
+ ],
+ "token leaves battlefield": [
+  "CR 111"
+ ],
+ "token replacement": [
+  "CR 614.13-17"
+ ],
+ "tokens": [
+  "CR 111"
+ ],
+ "tombstone icon": [
+  "CR 107.4-16"
+ ],
+ "too many cards in hand": [
+  "JAR Common Issues: drawing-extra-cards",
+  "IPG 2.3",
+  "MTR 3.13",
+  "CR 121"
+ ],
+ "took a card from the pack": [
+  "JAR Serious Problems",
+  "IPG 4.6"
+ ],
+ "took too long": [
+  "IPG 3.3",
+  "JAR General Unwanted Behaviors"
+ ],
+ "top 8 pairing": [
+  "MTR 10.4"
+ ],
+ "top of library revealed": [
+  "CR 401"
+ ],
+ "totem armor": [
+  "CR 702.89"
+ ],
+ "touched cards angrily": [
+  "JAR Serious Problems",
+  "IPG 4.2",
+  "IPG 4.5",
+  "MTR 5.4"
+ ],
+ "tournament fundamentals": [
+  "MTR 1"
+ ],
+ "tournament mechanics": [
+  "MTR 2"
+ ],
+ "tournament organizer": [
+  "MTR 1.6"
+ ],
+ "tournament shortcut": [
+  "MTR 4.2"
+ ],
+ "tournament type": [
+  "MTR 1.1"
+ ],
+ "toxic": [
+  "CR 120",
+  "CR 702.164"
+ ],
+ "training": [
+  "CR 702.149"
+ ],
+ "trample": [
+  "CR 702.19"
+ ],
+ "trample over planeswalkers": [
+  "CR 702.19"
+ ],
+ "transfigure": [
+  "CR 702.71"
+ ],
+ "transform": [
+  "CR 701.27",
+  "CR 712.9-20"
+ ],
+ "transformed": [
+  "CR 712.9-20"
+ ],
+ "transmute": [
+  "CR 702.53"
+ ],
+ "trash talk": [
+  "JAR Overview",
+  "JAR General Unwanted Behaviors",
+  "IPG 4.1",
+  "MTR 5.4"
+ ],
+ "treasure token": [
+  "CR 111"
+ ],
+ "tribal": [
+  "CR 308"
+ ],
+ "tribute": [
+  "CR 702.104"
+ ],
+ "triggered ability": [
+  "CR 113",
+  "CR 603.1-5",
+  "MTR 4.5"
+ ],
+ "triple": [
+  "CR 701.11"
+ ],
+ "turn card sideways": [
+  "MTR 3.14"
+ ],
+ "turn face up": [
+  "CR 116",
+  "CR 708"
+ ],
+ "turn marker": [
+  "CR 807"
+ ],
+ "turn structure": [
+  "CR section 5",
+  "CR 500"
+ ],
+ "two headed giant": [
+  "MTR 9.1"
+ ],
+ "two rares in pack": [
+  "MTR 7.4"
+ ],
+ "two-headed giant": [
+  "MTR 9.1",
+  "CR 810"
+ ],
+ "two-headed giant rules": [
+  "MTR 9"
+ ],
+ "two-player game": [
+  "CR 100"
+ ],
+ "type line": [
+  "CR 205",
+  "CR 205.1-2"
+ ],
+ "typecycling": [
+  "CR 702.29"
+ ],
+ "umbra armor": [
+  "CR 702.89"
+ ],
+ "unattach": [
+  "CR 701.3"
+ ],
+ "unblocked creature damage": [
+  "CR 510"
+ ],
+ "undaunted": [
+  "CR 702.125"
+ ],
+ "undo": [
+  "MTR 4.8"
+ ],
+ "undying": [
+  "CR 702.93"
+ ],
+ "unearth": [
+  "CR 702.84"
+ ],
+ "unfinity": [
+  "CR 123"
+ ],
+ "unified deck construction": [
+  "MTR 8.4"
+ ],
+ "universes beyond name": [
+  "MTR 3.6"
+ ],
+ "unleash": [
+  "CR 702.98"
+ ],
+ "unless a player does": [
+  "CR 118"
+ ],
+ "unlock cost": [
+  "CR 116"
+ ],
+ "unopened packs": [
+  "MTR 7.2"
+ ],
+ "unpayable cost": [
+  "CR 118"
+ ],
+ "unspent mana empties": [
+  "CR 500"
+ ],
+ "unsporting conduct": [
+  "MTR 5.4"
+ ],
+ "untap": [
+  "CR 701.26"
+ ],
+ "untap step": [
+  "CR 502"
+ ],
+ "untap step doesn't untap": [
+  "CR 502"
+ ],
+ "until end of combat": [
+  "CR 511",
+  "CR 500"
+ ],
+ "upkeep step": [
+  "CR 503"
+ ],
+ "upkeep triggers": [
+  "CR 503"
+ ],
+ "vanguard": [
+  "CR 313",
+  "CR 902"
+ ],
+ "vanishing": [
+  "CR 702.63"
+ ],
+ "vehicle": [
+  "CR 301"
+ ],
+ "venture": [
+  "CR 309"
+ ],
+ "venture into the dungeon": [
+  "CR 701.49"
+ ],
+ "venture marker": [
+  "CR 309"
+ ],
+ "vibranium token": [
+  "CR 111"
+ ],
+ "video coverage": [
+  "MTR 2.13"
+ ],
+ "video replay ruling": [
+  "MTR 2.13"
+ ],
+ "vigilance": [
+  "CR 702.20"
+ ],
+ "villainous choice": [
+  "CR 701.55"
+ ],
+ "vintage": [
+  "MTR 6.5"
+ ],
+ "vintage restricted list": [
+  "MTR 6.5"
+ ],
+ "violent": [
+  "JAR Serious Problems",
+  "IPG 4.2",
+  "IPG 4.5",
+  "MTR 5.4"
+ ],
+ "visit": [
+  "CR 717",
+  "CR 702.159"
+ ],
+ "vote": [
+  "CR 701.38"
+ ],
+ "wagering": [
+  "MTR 5.3"
+ ],
+ "walker token": [
+  "CR 111"
+ ],
+ "ward": [
+  "CR 702.21"
+ ],
+ "ward tax": [
+  "CR 702.21"
+ ],
+ "warp": [
+  "CR 702.185"
+ ],
+ "warped": [
+  "CR 702.185b"
+ ],
+ "waterbend": [
+  "CR 701.67"
+ ],
+ "web-slinging": [
+  "CR 702.188"
+ ],
+ "webslinging": [
+  "CR 702.188"
+ ],
+ "what cards can i play": [
+  "MTR 7.2"
+ ],
+ "what changed": [
+  "MTR A"
+ ],
+ "what is x": [
+  "CR 107.1-3"
+ ],
+ "when is new set legal": [
+  "MTR 3.7"
+ ],
+ "when you do": [
+  "CR 603.8-12"
+ ],
+ "which formats are sanctioned": [
+  "MTR 3.2"
+ ],
+ "which pod": [
+  "MTR 7.6"
+ ],
+ "which rules apply at a sanctioned event": [
+  "MTR Introduction"
+ ],
+ "who goes first": [
+  "MTR 2.2"
+ ],
+ "wither": [
+  "CR 120",
+  "CR 702.80"
+ ],
+ "wizards account": [
+  "MTR 1.5"
+ ],
+ "word of command": [
+  "CR 723"
+ ],
+ "world rule": [
+  "CR 205.4",
+  "CR 704"
+ ],
+ "worn sleeves": [
+  "JAR Common Issues: other-game-errors",
+  "IPG 3.8",
+  "MTR 3.11",
+  "MTR 3.12"
+ ],
+ "wrong card in deck": [
+  "JAR Common Issues: deck-problems",
+  "IPG 3.5",
+  "MTR 3.16",
+  "MTR 6.1",
+  "MTR 7.1",
+  "MTR 3.3",
+  "CR 100.2a",
+  "CR 100.4a"
+ ],
+ "wrong cost": [
+  "JAR Common Issues: other-game-errors",
+  "IPG 2.5",
+  "IPG 1.4",
+  "MTR 4.8",
+  "CR 733",
+  "CR 704"
+ ],
+ "wrong decklist": [
+  "IPG 3.4"
+ ],
+ "wrong mana cost": [
+  "IPG 2.5"
+ ],
+ "wrong rarity": [
+  "MTR 7.4"
+ ],
+ "x in mana cost": [
+  "CR 107.1-3"
+ ],
+ "x spell": [
+  "CR 107.1-3"
+ ],
+ "your team": [
+  "CR 102"
+ ],
+ "your turn": [
+  "MTR 4.2"
+ ],
+ "zero cost": [
+  "CR 118"
+ ],
+ "zero loyalty": [
+  "CR 704"
+ ],
+ "zero toughness": [
+  "CR 704"
+ ],
+ "zone change": [
+  "CR 400"
+ ],
+ "zones": [
+  "CR section 4",
+  "CR 400"
+ ]
+}

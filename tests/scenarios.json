@@ -1,0 +1,32 @@
+{
+ "_about": "Judge/rules scenarios with expected citations. Used by mcp tests to check that search surfaces the right sources (expect_any: at least one of these ids appears in the top results) and later as an evaluation set for the judge-ruling tool. 'rel' is the event's Rules Enforcement Level.",
+ "scenarios": [
+  {"id": "s01", "rel": "regular", "query": "Player forgot their upkeep trigger and is now in their draw step", "expect_any": ["JAR Common Issues: missed-trigger"], "also": ["CR 603"]},
+  {"id": "s02", "rel": "competitive", "query": "Player forgot their upkeep trigger and is now in their draw step", "expect_any": ["IPG 2.1"], "also": ["MTR 4.5"]},
+  {"id": "s03", "rel": "regular", "query": "Player drew an extra card and it went into their hand", "expect_any": ["JAR Common Issues: drawing-extra-cards"], "also": ["IPG 2.3"]},
+  {"id": "s04", "rel": "regular", "query": "A card flipped over while the player was shuffling their library", "expect_any": ["JAR Common Issues: looking-at-library"], "also": ["IPG 2.2"]},
+  {"id": "s05", "rel": "regular", "query": "Opponent's deck only has 59 cards, discovered mid game", "expect_any": ["JAR Common Issues: deck-problems"], "also": ["CR 100.2a", "IPG 3.5"]},
+  {"id": "s06", "rel": "regular", "query": "Player attacked with a creature that has defender", "expect_any": ["JAR Common Issues: other-game-errors", "CR 702.3"], "also": ["CR 508.1"]},
+  {"id": "s07", "rel": "regular", "query": "An aura is attached to a creature it can no longer enchant", "expect_any": ["CR 704.5m", "CR 303.4c", "JAR Common Issues: other-game-errors"], "also": ["CR 303.4"]},
+  {"id": "s08", "rel": "regular", "query": "player threatening and yelling slurs at opponent", "expect_any": ["JAR Serious Problems"], "also": ["IPG 4.2"]},
+  {"id": "s09", "rel": "regular", "query": "players want to roll a die to decide who wins the match", "expect_any": ["JAR General Unwanted Behaviors", "IPG 4.3"], "also": ["MTR 5.2"]},
+  {"id": "s10", "rel": "regular", "query": "friend standing behind player gives advice during the match", "expect_any": ["JAR General Unwanted Behaviors", "MTR 5.6"], "also": ["IPG 3.2"]},
+  {"id": "s11", "rel": "any", "query": "how does trample work when the blocker is removed from combat", "expect_any": ["CR 702.19d", "CR 702.19"]},
+  {"id": "s12", "rel": "any", "query": "deathtouch and trample damage assignment", "expect_any": ["CR 702.2", "CR 702.19", "CR 702.2c"]},
+  {"id": "s13", "rel": "any", "query": "what happens if all targets of a spell become illegal", "expect_any": ["CR 608.2b"]},
+  {"id": "s14", "rel": "any", "query": "summoning sickness can a creature tap the turn it comes under my control", "expect_any": ["CR 302.6"]},
+  {"id": "s15", "rel": "any", "query": "two legendary permanents with the same name", "expect_any": ["CR 704.5j"]},
+  {"id": "s16", "rel": "any", "query": "player loses with zero life state-based action", "expect_any": ["CR 704.5a", "CR 704"]},
+  {"id": "s17", "rel": "any", "query": "layer system order of continuous effects power toughness", "expect_any": ["CR 613"], "also": ["CR 613.4"]},
+  {"id": "s18", "rel": "any", "query": "commander damage 21 loses the game", "expect_any": ["CR 903.10a", "CR 704.6c"]},
+  {"id": "s19", "rel": "any", "query": "commander goes to graveyard can I put it in the command zone", "expect_any": ["CR 903.9a"]},
+  {"id": "s20", "rel": "any", "query": "mulligan bottom cards opening hand", "expect_any": ["CR 103.5"], "also": ["MTR 2.3"]},
+  {"id": "s21", "rel": "any", "query": "can I use a proxy at a store event", "expect_any": ["MTR 3.4"]},
+  {"id": "s22", "rel": "any", "query": "is the opponent required to tell me how many cards are in their hand", "expect_any": ["MTR 4.1"]},
+  {"id": "s23", "rel": "any", "query": "infinite loop of mandatory actions game is a draw", "expect_any": ["CR 104.4b", "CR 732.4"], "also": ["MTR 4.4"]},
+  {"id": "s24", "rel": "any", "query": "player said go meaning pass turn shortcut", "expect_any": ["MTR 4.2"]},
+  {"id": "s25", "rel": "any", "query": "ward triggered ability counter unless pays", "expect_any": ["CR 702.21"]},
+  {"id": "s26", "rel": "any", "query": "what is the minimum match time limit", "expect_any": ["MTR B"]},
+  {"id": "s27", "rel": "regular", "query": "player is ten minutes late for their match", "expect_any": ["JAR General Unwanted Behaviors"], "also": ["IPG 3.1"]}
+ ]
+}

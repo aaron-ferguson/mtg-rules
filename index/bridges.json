@@ -1,0 +1,205 @@
+{
+ "_about": "Links between game rules (CR) and tournament policy (MTR/IPG/JAR) for the same concept. Navigation only; read the cited text.",
+ "bridges": [
+  {
+   "concept": "triggered abilities",
+   "cr": [
+    "CR 603"
+   ],
+   "policy": [
+    "MTR 4.5",
+    "IPG 2.1",
+    "JAR Common Issues: missed-trigger"
+   ]
+  },
+  {
+   "concept": "starting the game, play/draw and mulligans",
+   "cr": [
+    "CR 103"
+   ],
+   "policy": [
+    "MTR 2.2",
+    "MTR 2.3",
+    "IPG 2.4"
+   ]
+  },
+  {
+   "concept": "shuffling",
+   "cr": [
+    "CR 701.24"
+   ],
+   "policy": [
+    "MTR 3.10",
+    "IPG 3.9"
+   ]
+  },
+  {
+   "concept": "hidden zones and hidden information",
+   "cr": [
+    "CR 400.2",
+    "CR 401"
+   ],
+   "policy": [
+    "MTR 3.13",
+    "IPG 2.2",
+    "IPG 2.3"
+   ]
+  },
+  {
+   "concept": "drawing cards",
+   "cr": [
+    "CR 121"
+   ],
+   "policy": [
+    "IPG 2.3",
+    "JAR Common Issues: drawing-extra-cards"
+   ]
+  },
+  {
+   "concept": "illegal actions and rewinding",
+   "cr": [
+    "CR 733"
+   ],
+   "policy": [
+    "IPG 2.5",
+    "IPG 1.4",
+    "MTR 4.8",
+    "JAR Common Issues: other-game-errors"
+   ]
+  },
+  {
+   "concept": "state-based actions",
+   "cr": [
+    "CR 704"
+   ],
+   "policy": [
+    "IPG 2.5",
+    "IPG 2.6"
+   ]
+  },
+  {
+   "concept": "priority and shortcuts",
+   "cr": [
+    "CR 117",
+    "CR 732"
+   ],
+   "policy": [
+    "MTR 4.2",
+    "MTR 4.3"
+   ]
+  },
+  {
+   "concept": "loops",
+   "cr": [
+    "CR 732"
+   ],
+   "policy": [
+    "MTR 4.4",
+    "IPG 4.7"
+   ]
+  },
+  {
+   "concept": "conceding and draws",
+   "cr": [
+    "CR 104.3a",
+    "CR 104.4"
+   ],
+   "policy": [
+    "MTR 2.5",
+    "IPG 4.3"
+   ]
+  },
+  {
+   "concept": "deck construction and sideboards",
+   "cr": [
+    "CR 100.2a",
+    "CR 100.4a"
+   ],
+   "policy": [
+    "MTR 3.16",
+    "MTR 6.1",
+    "MTR 7.1",
+    "IPG 3.5",
+    "JAR Common Issues: deck-problems"
+   ]
+  },
+  {
+   "concept": "face-down cards (morph, disguise, manifest)",
+   "cr": [
+    "CR 708",
+    "CR 702.37"
+   ],
+   "policy": [
+    "MTR 3.13",
+    "IPG 2.3"
+   ]
+  },
+  {
+   "concept": "day and night",
+   "cr": [
+    "CR 731"
+   ],
+   "policy": [
+    "MTR 4.9"
+   ]
+  },
+  {
+   "concept": "dice and random selection",
+   "cr": [
+    "CR 706"
+   ],
+   "policy": [
+    "MTR 3.9"
+   ]
+  },
+  {
+   "concept": "markers, counters and tokens",
+   "cr": [
+    "CR 111",
+    "CR 122"
+   ],
+   "policy": [
+    "MTR 3.8"
+   ]
+  },
+  {
+   "concept": "Commander",
+   "cr": [
+    "CR 903"
+   ],
+   "policy": [
+    "MTR 1.12"
+   ]
+  },
+  {
+   "concept": "Two-Headed Giant",
+   "cr": [
+    "CR 810"
+   ],
+   "policy": [
+    "MTR 9.1",
+    "MTR 9.2",
+    "MTR 4.6"
+   ]
+  },
+  {
+   "concept": "graveyard order",
+   "cr": [
+    "CR 404"
+   ],
+   "policy": [
+    "MTR 3.15"
+   ]
+  },
+  {
+   "concept": "tapped and flipped cards",
+   "cr": [
+    "CR 110.5",
+    "CR 710"
+   ],
+   "policy": [
+    "MTR 3.14"
+   ]
+  }
+ ]
+}

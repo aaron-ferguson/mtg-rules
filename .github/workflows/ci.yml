@@ -1,0 +1,27 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: mcp/package-lock.json
+      - run: pip install -r requirements.txt
+      # Validation compares the committed output against an independent pypdf extraction
+      # of sources/*.pdf, and checks links, ids, file sizes, curated ids and enrichment drift.
+      # We deliberately do not regenerate from PDFs in CI: Linux and macOS poppler builds can
+      # differ in whitespace/hyphenation. Regeneration happens locally (`make check`), and the
+      # pdftotext version used is recorded in index/versions.json.
+      - run: python scripts/validate.py
+      - run: cd mcp && npm ci && npm test

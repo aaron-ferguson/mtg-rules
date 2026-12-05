@@ -1,0 +1,571 @@
+{
+ "_about": "Situation map for judge rulings. For each situation: where the remedy lives at Regular REL (JAR) and at Competitive/Professional REL (IPG), plus the game rules (CR) and tournament rules (MTR) usually involved. 'regular' and 'competitive' list citation ids; always read and quote the cited text — 'note' fields are navigation hints, not rulings. Curated by hand; ids are validated by scripts/validate.py.",
+ "rel_rule": "Casual events (FNM, prereleases, store events, Commander nights) run at Regular REL: use JAR remedies; IPG penalties do not apply. The MTR applies at every REL. Competitive/Professional REL: use the IPG. If the REL is unknown, assume Regular for a casual/store event and say so.",
+ "situations": [
+  {
+   "key": "missed-trigger",
+   "situation": "A player forgot or missed a triggered ability (\"when\", \"whenever\", \"at the beginning of\").",
+   "aliases": [
+    "forgot trigger",
+    "missed trigger",
+    "forgot upkeep trigger",
+    "forgot to exalt",
+    "forgot lore counter",
+    "didn't put trigger on the stack",
+    "forgot my opponent's trigger"
+   ],
+   "regular": [
+    "JAR Common Issues: missed-trigger"
+   ],
+   "competitive": [
+    "IPG 2.1"
+   ],
+   "cr": [
+    "CR 603",
+    "CR 603.2",
+    "CR 603.3"
+   ],
+   "mtr": [
+    "MTR 4.5"
+   ],
+   "note": "Opponent is not required to point out a player's own missed triggers (MTR 4.5). 'May' triggers that were missed are assumed declined at Regular REL."
+  },
+  {
+   "key": "looking-at-extra-cards",
+   "situation": "A player saw cards in a library they should not have seen (flipped a card while shuffling, looked at too many cards, card fell out).",
+   "aliases": [
+    "saw top card",
+    "looked at extra cards",
+    "flipped a card while shuffling",
+    "card fell off deck",
+    "scry too many",
+    "looked at too many cards"
+   ],
+   "regular": [
+    "JAR Common Issues: looking-at-library"
+   ],
+   "competitive": [
+    "IPG 2.2"
+   ],
+   "cr": [
+    "CR 401",
+    "CR 701.24"
+   ],
+   "mtr": [
+    "MTR 3.13"
+   ]
+  },
+  {
+   "key": "drew-extra-cards",
+   "situation": "A player drew too many cards or has more cards in hand than they should (hidden card error).",
+   "aliases": [
+    "drew an extra card",
+    "drew too many",
+    "too many cards in hand",
+    "drew two instead of one",
+    "extra card in opening hand"
+   ],
+   "regular": [
+    "JAR Common Issues: drawing-extra-cards"
+   ],
+   "competitive": [
+    "IPG 2.3"
+   ],
+   "cr": [
+    "CR 121"
+   ],
+   "mtr": [
+    "MTR 3.13"
+   ]
+  },
+  {
+   "key": "mulligan-error",
+   "situation": "Error during opening hand / mulligan procedure (wrong number drawn, bottomed wrong count, mulliganed incorrectly).",
+   "aliases": [
+    "mulligan wrong",
+    "drew 8 cards opening hand",
+    "forgot to bottom cards",
+    "london mulligan mistake",
+    "mulligan procedure"
+   ],
+   "regular": [
+    "JAR Common Issues: drawing-extra-cards",
+    "JAR Common Issues: other-game-errors"
+   ],
+   "competitive": [
+    "IPG 2.4"
+   ],
+   "cr": [
+    "CR 103.5"
+   ],
+   "mtr": [
+    "MTR 2.3"
+   ]
+  },
+  {
+   "key": "game-rule-violation",
+   "situation": "An illegal game action: wrong cost paid, illegal target, illegal attack or block, aura on an illegal permanent, forgot to draw or discard, ignored a state-based action.",
+   "aliases": [
+    "illegal play",
+    "illegal attack",
+    "illegal block",
+    "paid wrong mana",
+    "wrong cost",
+    "illegal target",
+    "forgot to draw",
+    "forgot to discard",
+    "creature should have died",
+    "rules mistake",
+    "back up the game",
+    "rewind"
+   ],
+   "regular": [
+    "JAR Common Issues: other-game-errors"
+   ],
+   "competitive": [
+    "IPG 2.5",
+    "IPG 1.4"
+   ],
+   "cr": [
+    "CR 733",
+    "CR 704"
+   ],
+   "mtr": [
+    "MTR 4.8"
+   ],
+   "note": "The CR describes what the correct game action is; JAR/IPG describe how to fix the error. Backups are limited and cautious."
+  },
+  {
+   "key": "failure-to-maintain-game-state",
+   "situation": "The opponent allowed another player's game rule error to happen without noticing (shared responsibility for the game state).",
+   "aliases": [
+    "opponent didn't notice",
+    "both players missed it",
+    "neither player caught it"
+   ],
+   "regular": [
+    "JAR Common Issues: other-game-errors"
+   ],
+   "competitive": [
+    "IPG 2.6"
+   ],
+   "cr": [],
+   "mtr": [
+    "MTR 1.10"
+   ]
+  },
+  {
+   "key": "deck-problem",
+   "situation": "A deck contains illegal cards, too few cards, sideboard cards that shouldn't be there, or another player's cards.",
+   "aliases": [
+    "deck has 59 cards",
+    "wrong card in deck",
+    "sideboard card in deck",
+    "opponent's card in my deck",
+    "illegal card in deck",
+    "banned card",
+    "forgot to de-sideboard"
+   ],
+   "regular": [
+    "JAR Common Issues: deck-problems"
+   ],
+   "competitive": [
+    "IPG 3.5"
+   ],
+   "cr": [
+    "CR 100.2a",
+    "CR 100.4a"
+   ],
+   "mtr": [
+    "MTR 3.16",
+    "MTR 6.1",
+    "MTR 7.1",
+    "MTR 3.3"
+   ]
+  },
+  {
+   "key": "decklist-problem",
+   "situation": "The registered decklist is illegal or does not match the deck being played.",
+   "aliases": [
+    "decklist wrong",
+    "decklist doesn't match",
+    "registered wrong deck"
+   ],
+   "regular": [
+    "JAR Overview"
+   ],
+   "competitive": [
+    "IPG 3.4"
+   ],
+   "cr": [],
+   "mtr": [
+    "MTR 2.7"
+   ],
+   "note": "Regular REL events rarely use decklists; JAR suggests running events with decklists at Competitive REL."
+  },
+  {
+   "key": "tardiness",
+   "situation": "A player is late for a match.",
+   "aliases": [
+    "player is late",
+    "late to match",
+    "no show",
+    "player missing"
+   ],
+   "regular": [
+    "JAR General Unwanted Behaviors"
+   ],
+   "competitive": [
+    "IPG 3.1"
+   ],
+   "cr": [],
+   "mtr": [
+    "MTR 2.10"
+   ]
+  },
+  {
+   "key": "outside-assistance",
+   "situation": "A player received or gave strategic advice during a match or draft, or used notes improperly.",
+   "aliases": [
+    "friend gave advice",
+    "spectator helped",
+    "looked at notes",
+    "coaching during match",
+    "asked friend what to do"
+   ],
+   "regular": [
+    "JAR General Unwanted Behaviors"
+   ],
+   "competitive": [
+    "IPG 3.2"
+   ],
+   "cr": [],
+   "mtr": [
+    "MTR 5.6",
+    "MTR 2.11",
+    "MTR 1.11"
+   ]
+  },
+  {
+   "key": "slow-play",
+   "situation": "A player is taking too long to play.",
+   "aliases": [
+    "taking too long",
+    "playing slowly",
+    "slow play",
+    "tanking"
+   ],
+   "regular": [
+    "JAR General Unwanted Behaviors"
+   ],
+   "competitive": [
+    "IPG 3.3"
+   ],
+   "cr": [],
+   "mtr": [
+    "MTR 5.5"
+   ]
+  },
+  {
+   "key": "stalling",
+   "situation": "A player intentionally plays slowly to run out the clock.",
+   "aliases": [
+    "stalling",
+    "running out the clock",
+    "intentionally slow"
+   ],
+   "regular": [
+    "JAR General Unwanted Behaviors",
+    "JAR Serious Problems"
+   ],
+   "competitive": [
+    "IPG 4.7"
+   ],
+   "cr": [],
+   "mtr": [
+    "MTR 5.5"
+   ]
+  },
+  {
+   "key": "insufficient-shuffling",
+   "situation": "A player did not shuffle adequately or shuffled in a way that could manipulate the deck.",
+   "aliases": [
+    "didn't shuffle",
+    "pile shuffle only",
+    "bad shuffle",
+    "stacked deck"
+   ],
+   "regular": [
+    "JAR General Unwanted Behaviors"
+   ],
+   "competitive": [
+    "IPG 3.9"
+   ],
+   "cr": [
+    "CR 701.24"
+   ],
+   "mtr": [
+    "MTR 3.10"
+   ]
+  },
+  {
+   "key": "marked-cards",
+   "situation": "Cards or sleeves are marked, worn or distinguishable.",
+   "aliases": [
+    "marked sleeves",
+    "marked cards",
+    "worn sleeves",
+    "bent card",
+    "foils curled"
+   ],
+   "regular": [
+    "JAR Common Issues: other-game-errors"
+   ],
+   "competitive": [
+    "IPG 3.8"
+   ],
+   "cr": [],
+   "mtr": [
+    "MTR 3.11",
+    "MTR 3.12"
+   ],
+   "note": "There is no specific Regular REL (JAR) remedy for marked cards; the MTR sleeve/marked-card rules apply at every REL."
+  },
+  {
+   "key": "communication",
+   "situation": "Dispute over what a player said or communicated: shortcuts, lying about free information, out-of-order sequencing, misunderstood announcements.",
+   "aliases": [
+    "opponent lied",
+    "he said go",
+    "shortcut dispute",
+    "said no blocks",
+    "misunderstood",
+    "free information",
+    "derived information",
+    "how many cards in hand",
+    "how many cards in their hand",
+    "required to tell me",
+    "must answer truthfully"
+   ],
+   "regular": [
+    "JAR Common Issues: other-game-errors"
+   ],
+   "competitive": [
+    "IPG 3.7"
+   ],
+   "cr": [
+    "CR 732",
+    "CR 117"
+   ],
+   "mtr": [
+    "MTR 4.1",
+    "MTR 4.2",
+    "MTR 4.3",
+    "MTR 4.8"
+   ]
+  },
+  {
+   "key": "loops",
+   "situation": "A loop or repeated sequence of actions; deciding how many iterations or whether the game is a draw.",
+   "aliases": [
+    "infinite combo",
+    "loop",
+    "infinite loop",
+    "how many times"
+   ],
+   "regular": [
+    "JAR Common Issues: other-game-errors"
+   ],
+   "competitive": [
+    "IPG 4.7"
+   ],
+   "cr": [
+    "CR 732",
+    "CR 104.4b"
+   ],
+   "mtr": [
+    "MTR 4.4"
+   ]
+  },
+  {
+   "key": "limited-procedure",
+   "situation": "Error during a draft or sealed deck procedure (wrong passing direction, revealing picks, pool registration).",
+   "aliases": [
+    "draft mistake",
+    "passed wrong way",
+    "showed my picks",
+    "sealed pool error"
+   ],
+   "regular": [
+    "JAR General Unwanted Behaviors"
+   ],
+   "competitive": [
+    "IPG 3.6"
+   ],
+   "cr": [],
+   "mtr": [
+    "MTR 7.7",
+    "MTR 7.5"
+   ]
+  },
+  {
+   "key": "unsporting-conduct-minor",
+   "situation": "Mildly disruptive or unsporting behavior: profanity, arguing with officials, messy play area, failing to follow an official's instruction.",
+   "aliases": [
+    "rude player",
+    "swearing",
+    "being a jerk",
+    "argued with judge",
+    "trash talk"
+   ],
+   "regular": [
+    "JAR Overview",
+    "JAR General Unwanted Behaviors"
+   ],
+   "competitive": [
+    "IPG 4.1"
+   ],
+   "cr": [],
+   "mtr": [
+    "MTR 5.4"
+   ]
+  },
+  {
+   "key": "unsporting-conduct-major",
+   "situation": "Harassment, threatening, aggressive or abusive behavior, slurs or intentional misgendering.",
+   "aliases": [
+    "harassment",
+    "threatened",
+    "slur",
+    "aggressive",
+    "violent",
+    "abusive",
+    "misgendering",
+    "touched cards angrily"
+   ],
+   "regular": [
+    "JAR Serious Problems"
+   ],
+   "competitive": [
+    "IPG 4.2",
+    "IPG 4.5"
+   ],
+   "cr": [],
+   "mtr": [
+    "MTR 5.4"
+   ]
+  },
+  {
+   "key": "improper-winner",
+   "situation": "Players decided a game or match outcome by a method other than playing (rolling dice, coin flip, splitting prizes in exchange for a concession, bribery, wagering).",
+   "aliases": [
+    "roll for the win",
+    "flip a coin for the match",
+    "bribe",
+    "split prizes",
+    "concede for a pack",
+    "betting on the match",
+    "roll to decide who wins",
+    "decide the winner",
+    "randomly decide the match"
+   ],
+   "regular": [
+    "JAR General Unwanted Behaviors"
+   ],
+   "competitive": [
+    "IPG 4.3",
+    "IPG 4.4"
+   ],
+   "cr": [
+    "CR 104.3a"
+   ],
+   "mtr": [
+    "MTR 5.2",
+    "MTR 5.3",
+    "MTR 2.5"
+   ]
+  },
+  {
+   "key": "concession-draw",
+   "situation": "A player wants to concede or players want to agree to an intentional draw.",
+   "aliases": [
+    "concede",
+    "scoop",
+    "intentional draw",
+    "ID",
+    "offer a draw"
+   ],
+   "regular": [],
+   "competitive": [],
+   "cr": [
+    "CR 104.3a"
+   ],
+   "mtr": [
+    "MTR 2.5",
+    "MTR 2.4"
+   ]
+  },
+  {
+   "key": "cheating",
+   "situation": "A player knowingly breaks a rule, lies to an official, or lets an opponent's error stand to gain an advantage.",
+   "aliases": [
+    "cheating",
+    "lied to judge",
+    "on purpose",
+    "intentionally",
+    "knowingly broke a rule",
+    "stacked deck on purpose"
+   ],
+   "regular": [
+    "JAR Serious Problems"
+   ],
+   "competitive": [
+    "IPG 4.8"
+   ],
+   "cr": [],
+   "mtr": [
+    "MTR 5.1"
+   ]
+  },
+  {
+   "key": "theft",
+   "situation": "A player took cards or tournament materials that weren't theirs (including swapping draft picks).",
+   "aliases": [
+    "stole cards",
+    "theft",
+    "swapped draft cards",
+    "took a card from the pack"
+   ],
+   "regular": [
+    "JAR Serious Problems"
+   ],
+   "competitive": [
+    "IPG 4.6"
+   ],
+   "cr": [],
+   "mtr": []
+  },
+  {
+   "key": "proxies-and-card-legality",
+   "situation": "Questions about proxies, substitute cards, misprints, or whether a card is legal for the event.",
+   "aliases": [
+    "proxy",
+    "can I use a proxy",
+    "printed card",
+    "playtest card",
+    "fake card",
+    "is this card legal",
+    "banned list"
+   ],
+   "regular": [],
+   "competitive": [],
+   "cr": [],
+   "mtr": [
+    "MTR 3.3",
+    "MTR 3.4",
+    "MTR 3.5",
+    "MTR 6.2"
+   ]
+  }
+ ]
+}

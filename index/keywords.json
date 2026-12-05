@@ -1,0 +1,1317 @@
+{
+ "Abandon": {
+  "id": "CR 701.33",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.33-abandon.md"
+ },
+ "Absorb": {
+  "id": "CR 702.64",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.64-absorb.md"
+ },
+ "Activate": {
+  "id": "CR 701.2",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.2-activate.md"
+ },
+ "Adapt": {
+  "id": "CR 701.46",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.46-adapt.md"
+ },
+ "Affinity": {
+  "id": "CR 702.41",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.41-affinity.md"
+ },
+ "Afflict": {
+  "id": "CR 702.130",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.130-afflict.md"
+ },
+ "Afterlife": {
+  "id": "CR 702.135",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.135-afterlife.md"
+ },
+ "Aftermath": {
+  "id": "CR 702.127",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.127-aftermath.md"
+ },
+ "Airbend": {
+  "id": "CR 701.65",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.65-airbend.md"
+ },
+ "Amass": {
+  "id": "CR 701.47",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.47-amass.md"
+ },
+ "Amplify": {
+  "id": "CR 702.38",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.38-amplify.md"
+ },
+ "Annihilator": {
+  "id": "CR 702.86",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.86-annihilator.md"
+ },
+ "Ascend": {
+  "id": "CR 702.131",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.131-ascend.md"
+ },
+ "Assemble": {
+  "id": "CR 701.45",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.45-assemble.md"
+ },
+ "Assist": {
+  "id": "CR 702.132",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.132-assist.md"
+ },
+ "Attach": {
+  "id": "CR 701.3",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.3-attach.md"
+ },
+ "Aura Swap": {
+  "id": "CR 702.65",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.65-aura-swap.md"
+ },
+ "Awaken": {
+  "id": "CR 702.113",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.113-awaken.md"
+ },
+ "Backup": {
+  "id": "CR 702.165",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.165-backup.md"
+ },
+ "Banding": {
+  "id": "CR 702.22",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.22-banding.md"
+ },
+ "Bargain": {
+  "id": "CR 702.166",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.166-bargain.md"
+ },
+ "Battle Cry": {
+  "id": "CR 702.91",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.91-battle-cry.md"
+ },
+ "Behold": {
+  "id": "CR 701.4",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.4-behold.md"
+ },
+ "Bestow": {
+  "id": "CR 702.103",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.103-bestow.md"
+ },
+ "Blight": {
+  "id": "CR 701.68",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.68-blight.md"
+ },
+ "Blitz": {
+  "id": "CR 702.152",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.152-blitz.md"
+ },
+ "Bloodthirst": {
+  "id": "CR 702.54",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.54-bloodthirst.md"
+ },
+ "Boast": {
+  "id": "CR 702.142",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.142-boast.md"
+ },
+ "Bolster": {
+  "id": "CR 701.39",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.39-bolster.md"
+ },
+ "Bushido": {
+  "id": "CR 702.45",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.45-bushido.md"
+ },
+ "Buyback": {
+  "id": "CR 702.27",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.27-buyback.md"
+ },
+ "Cascade": {
+  "id": "CR 702.85",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.85-cascade.md"
+ },
+ "Cast": {
+  "id": "CR 701.5",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.5-cast.md"
+ },
+ "Casualty": {
+  "id": "CR 702.153",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.153-casualty.md"
+ },
+ "Champion": {
+  "id": "CR 702.72",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.72-champion.md"
+ },
+ "Changeling": {
+  "id": "CR 702.73",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.73-changeling.md"
+ },
+ "Cipher": {
+  "id": "CR 702.99",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.99-cipher.md"
+ },
+ "Clash": {
+  "id": "CR 701.30",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.30-clash.md"
+ },
+ "Cleave": {
+  "id": "CR 702.148",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.148-cleave.md"
+ },
+ "Cloak": {
+  "id": "CR 701.58",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.58-cloak.md"
+ },
+ "Collect Evidence": {
+  "id": "CR 701.59",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.59-collect-evidence.md"
+ },
+ "Companion": {
+  "id": "CR 702.139",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.139-companion.md"
+ },
+ "Compleated": {
+  "id": "CR 702.150",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.150-compleated.md"
+ },
+ "Connive": {
+  "id": "CR 701.50",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.50-connive.md"
+ },
+ "Conspire": {
+  "id": "CR 702.78",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.78-conspire.md"
+ },
+ "Convert": {
+  "id": "CR 701.28",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.28-convert.md"
+ },
+ "Convoke": {
+  "id": "CR 702.51",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.51-convoke.md"
+ },
+ "Counter": {
+  "id": "CR 701.6",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.6-counter.md"
+ },
+ "Craft": {
+  "id": "CR 702.167",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.167-craft.md"
+ },
+ "Create": {
+  "id": "CR 701.7",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.7-create.md"
+ },
+ "Crew": {
+  "id": "CR 702.122",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.122-crew.md"
+ },
+ "Cumulative Upkeep": {
+  "id": "CR 702.24",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.24-cumulative-upkeep.md"
+ },
+ "Cycling": {
+  "id": "CR 702.29",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.29-cycling.md"
+ },
+ "Dash": {
+  "id": "CR 702.109",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.109-dash.md"
+ },
+ "Daybound and Nightbound": {
+  "id": "CR 702.145",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.145-daybound-and-nightbound.md"
+ },
+ "Deathtouch": {
+  "id": "CR 702.2",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.2-deathtouch.md"
+ },
+ "Decayed": {
+  "id": "CR 702.147",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.147-decayed.md"
+ },
+ "Defender": {
+  "id": "CR 702.3",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.3-defender.md"
+ },
+ "Delve": {
+  "id": "CR 702.66",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.66-delve.md"
+ },
+ "Demonstrate": {
+  "id": "CR 702.144",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.144-demonstrate.md"
+ },
+ "Destroy": {
+  "id": "CR 701.8",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.8-destroy.md"
+ },
+ "Detain": {
+  "id": "CR 701.35",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.35-detain.md"
+ },
+ "Dethrone": {
+  "id": "CR 702.105",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.105-dethrone.md"
+ },
+ "Devoid": {
+  "id": "CR 702.114",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.114-devoid.md"
+ },
+ "Devour": {
+  "id": "CR 702.82",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.82-devour.md"
+ },
+ "Discard": {
+  "id": "CR 701.9",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.9-discard.md"
+ },
+ "Discover": {
+  "id": "CR 701.57",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.57-discover.md"
+ },
+ "Disguise": {
+  "id": "CR 702.168",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.168-disguise.md"
+ },
+ "Disturb": {
+  "id": "CR 702.146",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.146-disturb.md"
+ },
+ "Double": {
+  "id": "CR 701.10",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.10-double.md"
+ },
+ "Double Strike": {
+  "id": "CR 702.4",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.4-double-strike.md"
+ },
+ "Dredge": {
+  "id": "CR 702.52",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.52-dredge.md"
+ },
+ "Earthbend": {
+  "id": "CR 701.66",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.66-earthbend.md"
+ },
+ "Echo": {
+  "id": "CR 702.30",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.30-echo.md"
+ },
+ "Embalm": {
+  "id": "CR 702.128",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.128-embalm.md"
+ },
+ "Emerge": {
+  "id": "CR 702.119",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.119-emerge.md"
+ },
+ "Enchant": {
+  "id": "CR 702.5",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.5-enchant.md"
+ },
+ "Encore": {
+  "id": "CR 702.141",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.141-encore.md"
+ },
+ "Endure": {
+  "id": "CR 701.63",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.63-endure.md"
+ },
+ "Enlist": {
+  "id": "CR 702.154",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.154-enlist.md"
+ },
+ "Entwine": {
+  "id": "CR 702.42",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.42-entwine.md"
+ },
+ "Epic": {
+  "id": "CR 702.50",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.50-epic.md"
+ },
+ "Equip": {
+  "id": "CR 702.6",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.6-equip.md"
+ },
+ "Escalate": {
+  "id": "CR 702.120",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.120-escalate.md"
+ },
+ "Escape": {
+  "id": "CR 702.138",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.138-escape.md"
+ },
+ "Eternalize": {
+  "id": "CR 702.129",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.129-eternalize.md"
+ },
+ "Evoke": {
+  "id": "CR 702.74",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.74-evoke.md"
+ },
+ "Evolve": {
+  "id": "CR 702.100",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.100-evolve.md"
+ },
+ "Exalted": {
+  "id": "CR 702.83",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.83-exalted.md"
+ },
+ "Exchange": {
+  "id": "CR 701.12",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.12-exchange.md"
+ },
+ "Exert": {
+  "id": "CR 701.43",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.43-exert.md"
+ },
+ "Exhaust": {
+  "id": "CR 702.177",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.177-exhaust.md"
+ },
+ "Exile": {
+  "id": "CR 701.13",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.13-exile.md"
+ },
+ "Exploit": {
+  "id": "CR 702.110",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.110-exploit.md"
+ },
+ "Explore": {
+  "id": "CR 701.44",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.44-explore.md"
+ },
+ "Extort": {
+  "id": "CR 702.101",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.101-extort.md"
+ },
+ "Fabricate": {
+  "id": "CR 702.123",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.123-fabricate.md"
+ },
+ "Face a Villainous Choice": {
+  "id": "CR 701.55",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.55-face-a-villainous-choice.md"
+ },
+ "Fading": {
+  "id": "CR 702.32",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.32-fading.md"
+ },
+ "Fateseal": {
+  "id": "CR 701.29",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.29-fateseal.md"
+ },
+ "Fear": {
+  "id": "CR 702.36",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.36-fear.md"
+ },
+ "Fight": {
+  "id": "CR 701.14",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.14-fight.md"
+ },
+ "Firebending": {
+  "id": "CR 702.189",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.189-firebending.md"
+ },
+ "First Strike": {
+  "id": "CR 702.7",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.7-first-strike.md"
+ },
+ "Flanking": {
+  "id": "CR 702.25",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.25-flanking.md"
+ },
+ "Flash": {
+  "id": "CR 702.8",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.8-flash.md"
+ },
+ "Flashback": {
+  "id": "CR 702.34",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.34-flashback.md"
+ },
+ "Flying": {
+  "id": "CR 702.9",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.9-flying.md"
+ },
+ "For Mirrodin!": {
+  "id": "CR 702.163",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.163-for-mirrodin.md"
+ },
+ "Forage": {
+  "id": "CR 701.61",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.61-forage.md"
+ },
+ "Forecast": {
+  "id": "CR 702.57",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.57-forecast.md"
+ },
+ "Foretell": {
+  "id": "CR 702.143",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.143-foretell.md"
+ },
+ "Fortify": {
+  "id": "CR 702.67",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.67-fortify.md"
+ },
+ "Freerunning": {
+  "id": "CR 702.173",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.173-freerunning.md"
+ },
+ "Frenzy": {
+  "id": "CR 702.68",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.68-frenzy.md"
+ },
+ "Fuse": {
+  "id": "CR 702.102",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.102-fuse.md"
+ },
+ "Gift": {
+  "id": "CR 702.174",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.174-gift.md"
+ },
+ "Goad": {
+  "id": "CR 701.15",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.15-goad.md"
+ },
+ "Graft": {
+  "id": "CR 702.58",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.58-graft.md"
+ },
+ "Gravestorm": {
+  "id": "CR 702.69",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.69-gravestorm.md"
+ },
+ "Harmonize": {
+  "id": "CR 702.180",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.180-harmonize.md"
+ },
+ "Harness": {
+  "id": "CR 701.64",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.64-harness.md"
+ },
+ "Haste": {
+  "id": "CR 702.10",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.10-haste.md"
+ },
+ "Haunt": {
+  "id": "CR 702.55",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.55-haunt.md"
+ },
+ "Heal": {
+  "id": "CR 701.69",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.69-heal.md"
+ },
+ "Hexproof": {
+  "id": "CR 702.11",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.11-hexproof.md"
+ },
+ "Hidden Agenda": {
+  "id": "CR 702.106",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.106-hidden-agenda.md"
+ },
+ "Hideaway": {
+  "id": "CR 702.75",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.75-hideaway.md"
+ },
+ "Horsemanship": {
+  "id": "CR 702.31",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.31-horsemanship.md"
+ },
+ "Impending": {
+  "id": "CR 702.176",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.176-impending.md"
+ },
+ "Improvise": {
+  "id": "CR 702.126",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.126-improvise.md"
+ },
+ "Increment": {
+  "id": "CR 702.191",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.191-increment.md"
+ },
+ "Incubate": {
+  "id": "CR 701.53",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.53-incubate.md"
+ },
+ "Indestructible": {
+  "id": "CR 702.12",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.12-indestructible.md"
+ },
+ "Infect": {
+  "id": "CR 702.90",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.90-infect.md"
+ },
+ "Ingest": {
+  "id": "CR 702.115",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.115-ingest.md"
+ },
+ "Intimidate": {
+  "id": "CR 702.13",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.13-intimidate.md"
+ },
+ "Investigate": {
+  "id": "CR 701.16",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.16-investigate.md"
+ },
+ "Job Select": {
+  "id": "CR 702.182",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.182-job-select.md"
+ },
+ "Jump-Start": {
+  "id": "CR 702.133",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.133-jump-start.md"
+ },
+ "Kicker": {
+  "id": "CR 702.33",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.33-kicker.md"
+ },
+ "Landwalk": {
+  "id": "CR 702.14",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.14-landwalk.md"
+ },
+ "Learn": {
+  "id": "CR 701.48",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.48-learn.md"
+ },
+ "Level Up": {
+  "id": "CR 702.87",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.87-level-up.md"
+ },
+ "Lifelink": {
+  "id": "CR 702.15",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.15-lifelink.md"
+ },
+ "Living Metal": {
+  "id": "CR 702.161",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.161-living-metal.md"
+ },
+ "Living Weapon": {
+  "id": "CR 702.92",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.92-living-weapon.md"
+ },
+ "Madness": {
+  "id": "CR 702.35",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.35-madness.md"
+ },
+ "Manifest": {
+  "id": "CR 701.40",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.40-manifest.md"
+ },
+ "Manifest Dread": {
+  "id": "CR 701.62",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.62-manifest-dread.md"
+ },
+ "Max Speed": {
+  "id": "CR 702.178",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.178-max-speed.md"
+ },
+ "Mayhem": {
+  "id": "CR 702.187",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.187-mayhem.md"
+ },
+ "Meld": {
+  "id": "CR 701.42",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.42-meld.md"
+ },
+ "Melee": {
+  "id": "CR 702.121",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.121-melee.md"
+ },
+ "Menace": {
+  "id": "CR 702.111",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.111-menace.md"
+ },
+ "Mentor": {
+  "id": "CR 702.134",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.134-mentor.md"
+ },
+ "Mill": {
+  "id": "CR 701.17",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.17-mill.md"
+ },
+ "Miracle": {
+  "id": "CR 702.94",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.94-miracle.md"
+ },
+ "Mobilize": {
+  "id": "CR 702.181",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.181-mobilize.md"
+ },
+ "Modular": {
+  "id": "CR 702.43",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.43-modular.md"
+ },
+ "Monstrosity": {
+  "id": "CR 701.37",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.37-monstrosity.md"
+ },
+ "More Than Meets the Eye": {
+  "id": "CR 702.162",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.162-more-than-meets-the-eye.md"
+ },
+ "Morph": {
+  "id": "CR 702.37",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.37-morph.md"
+ },
+ "Mutate": {
+  "id": "CR 702.140",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.140-mutate.md"
+ },
+ "Myriad": {
+  "id": "CR 702.116",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.116-myriad.md"
+ },
+ "Ninjutsu": {
+  "id": "CR 702.49",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.49-ninjutsu.md"
+ },
+ "Offering": {
+  "id": "CR 702.48",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.48-offering.md"
+ },
+ "Offspring": {
+  "id": "CR 702.175",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.175-offspring.md"
+ },
+ "Open an Attraction": {
+  "id": "CR 701.51",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.51-open-an-attraction.md"
+ },
+ "Outlast": {
+  "id": "CR 702.107",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.107-outlast.md"
+ },
+ "Overload": {
+  "id": "CR 702.96",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.96-overload.md"
+ },
+ "Paradigm": {
+  "id": "CR 702.192",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.192-paradigm.md"
+ },
+ "Partner": {
+  "id": "CR 702.124",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.124-partner.md"
+ },
+ "Persist": {
+  "id": "CR 702.79",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.79-persist.md"
+ },
+ "Phasing": {
+  "id": "CR 702.26",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.26-phasing.md"
+ },
+ "Planeswalk": {
+  "id": "CR 701.31",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.31-planeswalk.md"
+ },
+ "Play": {
+  "id": "CR 701.18",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.18-play.md"
+ },
+ "Plot": {
+  "id": "CR 702.170",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.170-plot.md"
+ },
+ "Poisonous": {
+  "id": "CR 702.70",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.70-poisonous.md"
+ },
+ "Populate": {
+  "id": "CR 701.36",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.36-populate.md"
+ },
+ "Power-up": {
+  "id": "CR 702.193",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.193-power-up.md"
+ },
+ "Proliferate": {
+  "id": "CR 701.34",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.34-proliferate.md"
+ },
+ "Protection": {
+  "id": "CR 702.16",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.16-protection.md"
+ },
+ "Prototype": {
+  "id": "CR 702.160",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.160-prototype.md"
+ },
+ "Provoke": {
+  "id": "CR 702.39",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.39-provoke.md"
+ },
+ "Prowess": {
+  "id": "CR 702.108",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.108-prowess.md"
+ },
+ "Prowl": {
+  "id": "CR 702.76",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.76-prowl.md"
+ },
+ "Rampage": {
+  "id": "CR 702.23",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.23-rampage.md"
+ },
+ "Ravenous": {
+  "id": "CR 702.156",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.156-ravenous.md"
+ },
+ "Reach": {
+  "id": "CR 702.17",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.17-reach.md"
+ },
+ "Read Ahead": {
+  "id": "CR 702.155",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.155-read-ahead.md"
+ },
+ "Rebound": {
+  "id": "CR 702.88",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.88-rebound.md"
+ },
+ "Reconfigure": {
+  "id": "CR 702.151",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.151-reconfigure.md"
+ },
+ "Recover": {
+  "id": "CR 702.59",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.59-recover.md"
+ },
+ "Recruit": {
+  "id": "CR 701.70",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.70-recruit.md"
+ },
+ "Regenerate": {
+  "id": "CR 701.19",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.19-regenerate.md"
+ },
+ "Reinforce": {
+  "id": "CR 702.77",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.77-reinforce.md"
+ },
+ "Renown": {
+  "id": "CR 702.112",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.112-renown.md"
+ },
+ "Replicate": {
+  "id": "CR 702.56",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.56-replicate.md"
+ },
+ "Retrace": {
+  "id": "CR 702.81",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.81-retrace.md"
+ },
+ "Reveal": {
+  "id": "CR 701.20",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.20-reveal.md"
+ },
+ "Riot": {
+  "id": "CR 702.136",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.136-riot.md"
+ },
+ "Ripple": {
+  "id": "CR 702.60",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.60-ripple.md"
+ },
+ "Roll to Visit Your Attractions": {
+  "id": "CR 701.52",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.52-roll-to-visit-your-attractions.md"
+ },
+ "Sacrifice": {
+  "id": "CR 701.21",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.21-sacrifice.md"
+ },
+ "Saddle": {
+  "id": "CR 702.171",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.171-saddle.md"
+ },
+ "Scavenge": {
+  "id": "CR 702.97",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.97-scavenge.md"
+ },
+ "Scry": {
+  "id": "CR 701.22",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.22-scry.md"
+ },
+ "Search": {
+  "id": "CR 701.23",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.23-search.md"
+ },
+ "Set in Motion": {
+  "id": "CR 701.32",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.32-set-in-motion.md"
+ },
+ "Shadow": {
+  "id": "CR 702.28",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.28-shadow.md"
+ },
+ "Shroud": {
+  "id": "CR 702.18",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.18-shroud.md"
+ },
+ "Shuffle": {
+  "id": "CR 701.24",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.24-shuffle.md"
+ },
+ "Skulk": {
+  "id": "CR 702.118",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.118-skulk.md"
+ },
+ "Sneak": {
+  "id": "CR 702.190",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.190-sneak.md"
+ },
+ "Solved": {
+  "id": "CR 702.169",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.169-solved.md"
+ },
+ "Soulbond": {
+  "id": "CR 702.95",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.95-soulbond.md"
+ },
+ "Soulshift": {
+  "id": "CR 702.46",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.46-soulshift.md"
+ },
+ "Space Sculptor": {
+  "id": "CR 702.158",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.158-space-sculptor.md"
+ },
+ "Spectacle": {
+  "id": "CR 702.137",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.137-spectacle.md"
+ },
+ "Splice": {
+  "id": "CR 702.47",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.47-splice.md"
+ },
+ "Split Second": {
+  "id": "CR 702.61",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.61-split-second.md"
+ },
+ "Spree": {
+  "id": "CR 702.172",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.172-spree.md"
+ },
+ "Squad": {
+  "id": "CR 702.157",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.157-squad.md"
+ },
+ "Start Your Engines!": {
+  "id": "CR 702.179",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.179-start-your-engines.md"
+ },
+ "Station": {
+  "id": "CR 702.184",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.184-station.md"
+ },
+ "Storied": {
+  "id": "CR 702.195",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.195-storied.md"
+ },
+ "Storm": {
+  "id": "CR 702.40",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.40-storm.md"
+ },
+ "Sunburst": {
+  "id": "CR 702.44",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.44-sunburst.md"
+ },
+ "Support": {
+  "id": "CR 701.41",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.41-support.md"
+ },
+ "Surge": {
+  "id": "CR 702.117",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.117-surge.md"
+ },
+ "Surveil": {
+  "id": "CR 701.25",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.25-surveil.md"
+ },
+ "Suspect": {
+  "id": "CR 701.60",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.60-suspect.md"
+ },
+ "Suspend": {
+  "id": "CR 702.62",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.62-suspend.md"
+ },
+ "Tap and Untap": {
+  "id": "CR 701.26",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.26-tap-and-untap.md"
+ },
+ "Teamwork": {
+  "id": "CR 702.194",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.194-teamwork.md"
+ },
+ "The Ring Tempts You": {
+  "id": "CR 701.54",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.54-the-ring-tempts-you.md"
+ },
+ "Tiered": {
+  "id": "CR 702.183",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.183-tiered.md"
+ },
+ "Time Travel": {
+  "id": "CR 701.56",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.56-time-travel.md"
+ },
+ "Toxic": {
+  "id": "CR 702.164",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.164-toxic.md"
+ },
+ "Training": {
+  "id": "CR 702.149",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.149-training.md"
+ },
+ "Trample": {
+  "id": "CR 702.19",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.19-trample.md"
+ },
+ "Transfigure": {
+  "id": "CR 702.71",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.71-transfigure.md"
+ },
+ "Transform": {
+  "id": "CR 701.27",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.27-transform.md"
+ },
+ "Transmute": {
+  "id": "CR 702.53",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.53-transmute.md"
+ },
+ "Tribute": {
+  "id": "CR 702.104",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.104-tribute.md"
+ },
+ "Triple": {
+  "id": "CR 701.11",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.11-triple.md"
+ },
+ "Umbra Armor": {
+  "id": "CR 702.89",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.89-umbra-armor.md"
+ },
+ "Undaunted": {
+  "id": "CR 702.125",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.125-undaunted.md"
+ },
+ "Undying": {
+  "id": "CR 702.93",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.93-undying.md"
+ },
+ "Unearth": {
+  "id": "CR 702.84",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.84-unearth.md"
+ },
+ "Unleash": {
+  "id": "CR 702.98",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.98-unleash.md"
+ },
+ "Vanishing": {
+  "id": "CR 702.63",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.63-vanishing.md"
+ },
+ "Venture into the Dungeon": {
+  "id": "CR 701.49",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.49-venture-into-the-dungeon.md"
+ },
+ "Vigilance": {
+  "id": "CR 702.20",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.20-vigilance.md"
+ },
+ "Visit": {
+  "id": "CR 702.159",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.159-visit.md"
+ },
+ "Vote": {
+  "id": "CR 701.38",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.38-vote.md"
+ },
+ "Ward": {
+  "id": "CR 702.21",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.21-ward.md"
+ },
+ "Warp": {
+  "id": "CR 702.185",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.185-warp.md"
+ },
+ "Waterbend": {
+  "id": "CR 701.67",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.67-waterbend.md"
+ },
+ "Web-slinging": {
+  "id": "CR 702.188",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.188-web-slinging.md"
+ },
+ "Wither": {
+  "id": "CR 702.80",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.80-wither.md"
+ },
+ "∞ (Infinity)": {
+  "id": "CR 702.186",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.186-infinity.md"
+ }
+}

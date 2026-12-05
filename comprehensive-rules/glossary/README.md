@@ -1,0 +1,35 @@
+# CR Glossary
+
+[↑ Comprehensive Rules](../README.md)
+
+703 terms, one file per first letter (large letters split in two). Each term ends with links to its rules.
+Machine lookup: `index/glossary.json` (term → text, refs, path).
+
+- [A](A.md): Abandon – Awaken (53 terms)
+- [B](B.md): Background – Buyback (29 terms)
+- [C](C.md): Card – Convert (50 terms)
+- [C-2](C-2.md): Convoke – Cycling (13 terms)
+- [D](D.md): Damage – Dungeon (44 terms)
+- [E](E.md): Earthbend – Extra Turn (48 terms)
+- [F](F.md): Fabricate – Fused Split Spell (37 terms)
+- [G](G.md): General – Graveyard (10 terms)
+- [H](H.md): Hand – Hybrid Phyrexian Mana Symbols (18 terms)
+- [I](I.md): If – Islandwalk (26 terms)
+- [J](J.md): Job Select – Jump-Start (3 terms)
+- [K](K.md): Keyword Ability – Kindred (5 terms)
+- [L](L.md): Land – Loyalty Ability (32 terms)
+- [M](M.md): Madness – Myriad (49 terms)
+- [N](N.md): Name – Nontraditional Magic Card (7 terms)
+- [O](O.md): Object – Owner (14 terms)
+- [P](P.md): Paired – Prize (50 terms)
+- [P-2](P-2.md): Proliferate – Public Zone (9 terms)
+- [R](R.md): Rad Counter – Rules Text (35 terms)
+- [S](S.md): Sacrifice – Station Cards (59 terms)
+- [S-2](S-2.md): Status – Swampwalk (22 terms)
+- [T](T.md): The Ring – Typecycling (46 terms)
+- [U](U.md): Umbra Armor – Upkeep Step (17 terms)
+- [V](V.md): Vanguard – Vote (10 terms)
+- [W](W.md): Walker Token – Worthy (12 terms)
+- [X](X.md): X – X (1 terms)
+- [Y](Y.md): Y – You, Your (2 terms)
+- [Z](Z.md): Zone – Zone-Change Triggers (2 terms)

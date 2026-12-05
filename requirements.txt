@@ -1,0 +1,3 @@
+# Build/validate dependencies (Python 3.10+). Also requires poppler's `pdftotext`
+# (macOS: brew install poppler; Debian/Ubuntu: apt install poppler-utils).
+pypdf==6.14.2

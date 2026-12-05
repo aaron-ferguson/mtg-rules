@@ -1,0 +1,1623 @@
+{
+  "summaries": {
+    "MTR Introduction": "Overview of the Magic Tournament Rules: their scope, precedence over other documents, and how they are updated.",
+    "MTR 1.1": "Rated versus casual tournaments, Premier versus non-Premier events, and Limited versus Constructed formats.",
+    "MTR 1.2": "When Wizards and organizers may publish tournament information such as decklists, transcripts, and penalties.",
+    "MTR 1.3": "The tournament roles defined for sanctioned events, from organizer and judges to scorekeeper, player and spectator.",
+    "MTR 1.4": "Who may play or serve as a tournament official, including age limits, suspensions, and officials playing their own events.",
+    "MTR 1.5": "Identifying information players need to register, including Wizards Accounts for EventLink tournaments.",
+    "MTR 1.6": "The Tournament Organizer's responsibilities for sanctioning, venue, advertising, staffing, and supplying product.",
+    "MTR 1.7": "The Head Judge's role as final judicial authority, covering appeals, rulings, and delegating duties to floor judges.",
+    "MTR 1.8": "Floor judges' duties answering questions, handling illegal plays, and intervening when a rule is broken.",
+    "MTR 1.9": "The Scorekeeper's duties for generating pairings, entering results, posting standings, and keeping records.",
+    "MTR 1.10": "Player responsibilities for conduct, clear game state, time limits, reporting results, and bringing required materials.",
+    "MTR 1.11": "Spectator conduct: staying silent, alerting judges to violations, and requests to keep spectators away from matches.",
+    "MTR 1.12": "The Regular, Competitive, and Professional Rules Enforcement Levels and what each expects of players.",
+    "MTR 2.1": "How a match is built from games, how it is won or drawn, and when the games-to-win count may change.",
+    "MTR 2.2": "Who chooses to play or draw in the first game and in later games, including after a drawn game.",
+    "MTR 2.3": "Steps before each game: sideboarding, shuffling, deck presentation, drawing seven, and taking mulligans.",
+    "MTR 2.4": "What happens when match time runs out, including extra turns, drawn games, and life-total decisions in single elimination.",
+    "MTR 2.5": "Conceding games or matches and agreeing to intentional draws, including reporting and the ban on paid concessions.",
+    "MTR 2.6": "When judges must extend match time for pauses, deck checks, and online feature match coverage.",
+    "MTR 2.7": "Decklist and sideboard registration requirements by Rules Enforcement Level, submission deadlines, and when lists are fixed.",
+    "MTR 2.8": "Required deck check percentages at Competitive and Professional events and when a full check is inappropriate.",
+    "MTR 2.9": "How a player appeals a floor judge's ruling to the Head Judge or designated Appeals Judges.",
+    "MTR 2.10": "Dropping from a tournament: timing, telling the Scorekeeper, no-shows, rejoining, and limits on paid drops.",
+    "MTR 2.11": "Rules for written notes during matches, drafting, and between games, and how Oracle text may be consulted.",
+    "MTR 2.12": "Permitted electronic devices, digital decklist access, and limits on phones and laptops during play, drafts, and building.",
+    "MTR 2.13": "Video coverage and streaming: camera participation, commentators, unobtrusive recording, and replay use in rulings.",
+    "MTR 3.1": "The ordered tiebreakers used to rank players: match points and the opponent and game win percentages.",
+    "MTR 3.2": "Which Constructed and Limited formats Wizards sanctions as individual, three-person team, or Two-Headed Giant events.",
+    "MTR 3.3": "Which cards are authorized for sanctioned play, covering borders, playtest cards, altered art, and replacement cards.",
+    "MTR 3.4": "When judges may issue proxy cards for damaged or foil cards, and how proxies must be marked during play.",
+    "MTR 3.5": "Official substitute cards for double-faced cards, including checklist cards and sleeving requirements.",
+    "MTR 3.6": "How a card is identified by description in game, how players access Oracle text, and naming for Universes Beyond cards.",
+    "MTR 3.7": "Release dates when newly released sets become legal in sanctioned events, and Prerelease exceptions.",
+    "MTR 3.8": "Small game markers such as glass beads on a library or graveyard, and the limits on hiding card counts.",
+    "MTR 3.9": "Acceptable die-rolling methods that give equal odds, dice handling rules, and when rolls are ignored or redone.",
+    "MTR 3.10": "Requirements for randomizing decks before games, presenting them to opponents, and judge-supervised shuffling.",
+    "MTR 3.11": "Card sleeve requirements: identical sleeves, holographic patterns, reflective backs, and opaque sleeves for double-faced cards.",
+    "MTR 3.12": "What counts as a marked card or sleeve through scratches, bends, or wear, and judge authority to require replacement.",
+    "MTR 3.13": "What hidden information is, how players keep cards above the table, and the ban on gaining hidden information.",
+    "MTR 3.14": "Required rotation of cards to show they are tapped or flipped, and how those cards are represented.",
+    "MTR 3.15": "Players may reorder their own graveyard in Urza's Saga-and-later formats, but not an opponent's.",
+    "MTR 3.16": "Sideboard rules: presenting it face down, swapping between games, restoring decks, and 'outside the game' cards.",
+    "MTR 4.1": "Information categories (status, free, derived, private) and what players must announce or answer honestly.",
+    "MTR 4.2": "Tournament shortcuts: skipping priority passes, default assumptions at combat and end step, and deviating from them.",
+    "MTR 4.3": "When out-of-order actions that reach a legal, understood game state are acceptable, and limits on using them.",
+    "MTR 4.4": "Loop shortcuts: choosing iteration counts, deterministic versus non-deterministic loops, and loops used to stall.",
+    "MTR 4.5": "A player's responsibility to remember their own triggered abilities, and when a trigger counts as forgotten.",
+    "MTR 4.6": "Communication between teammates in team and Two-Headed Giant events, and limits after one gains hidden information.",
+    "MTR 4.7": "Required battlefield, land, nonland, library, graveyard, and exile layout at Competitive and Professional events.",
+    "MTR 4.8": "When a player may change a decision already communicated to an opponent, and how judges check for gained information.",
+    "MTR 4.9": "Shared responsibility for tracking Day/Night status and how an incorrectly represented state is handled.",
+    "MTR 5.1": "Cheating is prohibited; the Head Judge reviews allegations and issues penalties under the infraction guides.",
+    "MTR 5.2": "Bribery rules covering outside-the-game rewards for drops, concessions, draws, and results, and permitted prize splits.",
+    "MTR 5.3": "The ban on wagering, anteing, or betting on any tournament, match, or game by players, officials, or spectators.",
+    "MTR 5.4": "Unsporting conduct, including profanity, harassment, insulting officials, privacy violations, and ignoring instructions.",
+    "MTR 5.5": "Turn-taking pace and time-limit requirements, including the ban on stalling and judge monitoring for slow play.",
+    "MTR 5.6": "Limits on seeking or giving play advice from spectators, deck-building commentary, and advice during drafts.",
+    "MTR 6.1": "Constructed decks need at least sixty cards, sideboards are capped at fifteen, and most cards are limited to four copies.",
+    "MTR 6.2": "Which cards are legal in a format based on set or name, and how banned and restricted cards apply.",
+    "MTR 6.3": "Sets permitted in Standard and how cards from those sets, snow-covered lands, and bans are handled.",
+    "MTR 6.4": "Sets permitted in Modern tournaments and the list of cards banned in Modern.",
+    "MTR 6.5": "Vintage card availability, plus the banned and restricted lists that include power cards and Moxen.",
+    "MTR 6.6": "Legacy card availability and the list of cards banned in Legacy tournaments.",
+    "MTR 6.7": "Sets permitted in Pioneer tournaments and the list of cards banned in Pioneer.",
+    "MTR 7.1": "Limited decks need at least forty cards with no copy cap, and unused drafted or opened cards serve as sideboard.",
+    "MTR 7.2": "Product must be unopened and issued by officials, and which cards from it may be used in a deck.",
+    "MTR 7.3": "Continuous construction option for Limited events without decklists, allowing card swaps between matches.",
+    "MTR 7.4": "Handling of unusual rarity distributions in booster or tournament packs and the need to call a judge.",
+    "MTR 7.5": "Procedure for registering sealed pools, where each pair of players opens, verifies, and registers the other's cards.",
+    "MTR 7.6": "How draft pods are assembled at roughly equal size and how players may face opponents within their pod.",
+    "MTR 7.7": "Booster draft procedures for picking, passing, hidden information, review periods, and players who stop drafting.",
+    "MTR 8.1": "Wizards and tournament officials may disallow team names that are offensive or obscene.",
+    "MTR 8.2": "Team size, Wizards Account registration, the effect of a drop or disqualification, and fixed player A, B, C positions.",
+    "MTR 8.3": "Team communication in team tournaments follows the Two-Headed Giant communication rules in section 4.6.",
+    "MTR 8.4": "Unified Deck Construction: no two decks on a team may share a card title, and banned cards still apply.",
+    "MTR 8.5": "Team Rochester Draft seating, which team picks first, the horseshoe pick order, and selection timing.",
+    "MTR 8.6": "Team Sealed Deck product mix, boosters per team, and the rule that pooled cards cannot move between players.",
+    "MTR 9.1": "Two-Headed Giant matches are one game with drawn games not counting, so play continues until a team wins.",
+    "MTR 9.2": "Teammates in Two-Headed Giant may communicate with each other at any time during play.",
+    "MTR 9.3": "Two-Headed Giant play-draw choice, which must be made before either teammate looks at their hand.",
+    "MTR 9.4": "Two-Headed Giant pregame steps: primary and secondary player designation, shuffling, drawing, and mulligans.",
+    "MTR 9.5": "Constructed Two-Headed Giant rules: unified decks, no sideboards, and one extra card banned in all such events.",
+    "MTR 9.6": "Two-Headed Giant Limited rules: booster counts per team and a shared sideboard of cards outside starting decks.",
+    "MTR 9.7": "Two-Headed Giant booster drafts, where teams pick two cards per pack into a pool shared by both players.",
+    "MTR 10.1": "Minimum players or teams needed for a rated DCI-sanctioned tournament, and reporting a tournament as Did Not Occur.",
+    "MTR 10.2": "Minimum round counts for rated individual and team tournaments, announcing rounds, and variable round endings.",
+    "MTR 10.3": "Invitation-only tournaments: the Premier invitation policy and sanctioning invitation-only non-Premier events.",
+    "MTR 10.4": "Default Swiss pairing, playoff bracket pairings, Pro Tour seeding, and pairing rules for booster draft playoffs.",
+    "MTR A": "Summary of rule changes between the current and previous versions of the Tournament Rules.",
+    "MTR B": "Default time limits for matches and rounds, deck construction and registration, and per-pick draft timing.",
+    "MTR C": "Explains match points, game points, match-win and game-win percentages, and the tiebreaker minimums and byes.",
+    "MTR D": "Recommended play booster mix per format and set for Limited events, with effective dates.",
+    "MTR E": "Recommended number of Swiss rounds and playoff cut sizes for tournaments by player or team count.",
+    "MTR F": "Minimum Rules Enforcement Level for each sanctioned program, such as Friday Night Magic and Pro Tour.",
+    "MTR 1": "Tournament roles, eligibility, registration, judges, spectators, and Rules Enforcement Levels for sanctioned events.",
+    "MTR 2": "Match structure, play/draw, pregame steps, match endings, concessions, decklists, deck checks, appeals, drops, notes, electronics, and video.",
+    "MTR 3": "Tiebreakers, authorized cards, proxies, substitutes, sleeves, marked cards, shuffling, sideboarding, and format legality.",
+    "MTR 4": "Player communication, shortcuts, out-of-order sequencing, loops, triggers, team talk, game layout, and reversing decisions.",
+    "MTR 5": "Cheating, bribery, wagering, unsporting conduct, slow play, and outside assistance violations at sanctioned events.",
+    "MTR 6": "Constructed deck size, card legality, and the permitted sets and banned or restricted lists for each Constructed format.",
+    "MTR 7": "Limited deck minimums, product handling, card use, continuous construction, sealed registration, pods, and draft procedures.",
+    "MTR 8": "Team names, composition, communication, unified deck construction, Team Rochester Draft, and team sealed play.",
+    "MTR 9": "Two-Headed Giant match structure, communication, play-draw, pregame steps, constructed and limited rules, and drafts.",
+    "MTR 10": "Sanctioning requirements: minimum participation, round counts, invitation-only events, and pairing algorithms."
+  },
+  "tags": {
+    "MTR Introduction": [
+      "tournament-procedure",
+      "rel-regular",
+      "rel-competitive"
+    ],
+    "MTR 1.1": [
+      "tournament-procedure",
+      "formats",
+      "rel-regular"
+    ],
+    "MTR 1.2": [
+      "tournament-procedure",
+      "hidden-information",
+      "communication"
+    ],
+    "MTR 1.3": [
+      "tournament-procedure",
+      "judge-procedure",
+      "eligibility"
+    ],
+    "MTR 1.4": [
+      "tournament-procedure",
+      "eligibility",
+      "judge-procedure"
+    ],
+    "MTR 1.5": [
+      "tournament-procedure",
+      "registration",
+      "eligibility"
+    ],
+    "MTR 1.6": [
+      "tournament-procedure",
+      "tournament-organizer",
+      "product"
+    ],
+    "MTR 1.7": [
+      "judge-procedure",
+      "tournament-procedure",
+      "appeals"
+    ],
+    "MTR 1.8": [
+      "judge-procedure",
+      "tournament-procedure",
+      "game-play-error"
+    ],
+    "MTR 1.9": [
+      "tournament-procedure",
+      "pairings",
+      "tournament-error"
+    ],
+    "MTR 1.10": [
+      "tournament-procedure",
+      "game-state",
+      "communication"
+    ],
+    "MTR 1.11": [
+      "spectators",
+      "tournament-procedure",
+      "judge-procedure"
+    ],
+    "MTR 1.12": [
+      "rel-regular",
+      "rel-competitive",
+      "tournament-procedure"
+    ],
+    "MTR 2.1": [
+      "tournament-procedure",
+      "match-structure",
+      "formats"
+    ],
+    "MTR 2.2": [
+      "play-draw-rule",
+      "game-start",
+      "tournament-procedure"
+    ],
+    "MTR 2.3": [
+      "game-start",
+      "mulligan",
+      "shuffling"
+    ],
+    "MTR 2.4": [
+      "game-end",
+      "turn-structure",
+      "tournament-procedure"
+    ],
+    "MTR 2.5": [
+      "concession",
+      "tournament-procedure",
+      "bribery"
+    ],
+    "MTR 2.6": [
+      "time-extensions",
+      "tournament-procedure",
+      "slow-play"
+    ],
+    "MTR 2.7": [
+      "deck-registration",
+      "deck-construction",
+      "tournament-procedure"
+    ],
+    "MTR 2.8": [
+      "deck-problems",
+      "tournament-procedure",
+      "judge-procedure"
+    ],
+    "MTR 2.9": [
+      "judge-procedure",
+      "appeals",
+      "tournament-procedure"
+    ],
+    "MTR 2.10": [
+      "dropping",
+      "tournament-procedure",
+      "bribery"
+    ],
+    "MTR 2.11": [
+      "notes",
+      "hidden-information",
+      "tournament-procedure"
+    ],
+    "MTR 2.12": [
+      "electronic-devices",
+      "communication",
+      "tournament-procedure"
+    ],
+    "MTR 2.13": [
+      "video-coverage",
+      "spectators",
+      "judge-procedure"
+    ],
+    "MTR 3.1": [
+      "tiebreakers",
+      "tournament-procedure",
+      "scoring"
+    ],
+    "MTR 3.2": [
+      "formats",
+      "tournament-procedure",
+      "team-format"
+    ],
+    "MTR 3.3": [
+      "deck-construction",
+      "card-legality",
+      "artistic-modifications"
+    ],
+    "MTR 3.4": [
+      "proxy",
+      "deck-construction",
+      "judge-procedure"
+    ],
+    "MTR 3.5": [
+      "double-faced",
+      "substitute-cards",
+      "deck-construction"
+    ],
+    "MTR 3.6": [
+      "card-identification",
+      "oracle-text",
+      "communication"
+    ],
+    "MTR 3.7": [
+      "formats",
+      "new-releases",
+      "deck-construction"
+    ],
+    "MTR 3.8": [
+      "game-markers",
+      "library",
+      "zones"
+    ],
+    "MTR 3.9": [
+      "die-rolling",
+      "tournament-procedure",
+      "randomization"
+    ],
+    "MTR 3.10": [
+      "shuffling",
+      "library",
+      "tournament-procedure"
+    ],
+    "MTR 3.11": [
+      "sleeves",
+      "deck-construction",
+      "judge-procedure"
+    ],
+    "MTR 3.12": [
+      "marked-cards",
+      "hidden-information",
+      "judge-procedure"
+    ],
+    "MTR 3.13": [
+      "hidden-information",
+      "communication",
+      "tournament-procedure"
+    ],
+    "MTR 3.14": [
+      "battlefield",
+      "tapped",
+      "game-layout"
+    ],
+    "MTR 3.15": [
+      "graveyard",
+      "zones",
+      "formats"
+    ],
+    "MTR 3.16": [
+      "sideboard",
+      "deck-construction",
+      "outside-the-game"
+    ],
+    "MTR 4.1": [
+      "communication",
+      "hidden-information",
+      "status-information"
+    ],
+    "MTR 4.2": [
+      "shortcuts",
+      "priority",
+      "communication"
+    ],
+    "MTR 4.3": [
+      "communication",
+      "timing",
+      "priority"
+    ],
+    "MTR 4.4": [
+      "loops",
+      "shortcuts",
+      "communication"
+    ],
+    "MTR 4.5": [
+      "triggered-abilities",
+      "missed-trigger",
+      "communication"
+    ],
+    "MTR 4.6": [
+      "communication",
+      "team-format",
+      "multiplayer"
+    ],
+    "MTR 4.7": [
+      "game-layout",
+      "battlefield",
+      "lands"
+    ],
+    "MTR 4.8": [
+      "communication",
+      "judge-procedure",
+      "takeback"
+    ],
+    "MTR 4.9": [
+      "day-night",
+      "communication",
+      "judge-procedure"
+    ],
+    "MTR 5.1": [
+      "cheating",
+      "penalties",
+      "infraction"
+    ],
+    "MTR 5.2": [
+      "bribery",
+      "tournament-violations",
+      "penalties"
+    ],
+    "MTR 5.3": [
+      "wagering",
+      "tournament-violations",
+      "penalties"
+    ],
+    "MTR 5.4": [
+      "unsporting-conduct",
+      "penalties",
+      "tournament-violations"
+    ],
+    "MTR 5.5": [
+      "slow-play",
+      "penalties",
+      "tournament-violations"
+    ],
+    "MTR 5.6": [
+      "outside-assistance",
+      "tournament-violations",
+      "drafting"
+    ],
+    "MTR 6.1": [
+      "deck-construction",
+      "formats",
+      "sideboard"
+    ],
+    "MTR 6.2": [
+      "card-legality",
+      "banned-restricted",
+      "formats"
+    ],
+    "MTR 6.3": [
+      "formats",
+      "deck-construction",
+      "banned-restricted"
+    ],
+    "MTR 6.4": [
+      "formats",
+      "deck-construction",
+      "banned-restricted"
+    ],
+    "MTR 6.5": [
+      "formats",
+      "banned-restricted",
+      "deck-construction"
+    ],
+    "MTR 6.6": [
+      "formats",
+      "banned-restricted",
+      "deck-construction"
+    ],
+    "MTR 6.7": [
+      "formats",
+      "deck-construction",
+      "banned-restricted"
+    ],
+    "MTR 7.1": [
+      "deck-construction",
+      "sideboard",
+      "drafting"
+    ],
+    "MTR 7.2": [
+      "card-use",
+      "deck-construction",
+      "formats"
+    ],
+    "MTR 7.3": [
+      "deck-construction",
+      "sideboard",
+      "formats"
+    ],
+    "MTR 7.4": [
+      "product",
+      "judge-procedure",
+      "drafting"
+    ],
+    "MTR 7.5": [
+      "sealed",
+      "deck-registration",
+      "deck-construction"
+    ],
+    "MTR 7.6": [
+      "drafting",
+      "pods",
+      "tournament-procedure"
+    ],
+    "MTR 7.7": [
+      "drafting",
+      "hidden-information",
+      "tournament-procedure"
+    ],
+    "MTR 8.1": [
+      "team-format",
+      "tournament-procedure",
+      "judge-procedure"
+    ],
+    "MTR 8.2": [
+      "team-format",
+      "eligibility",
+      "tournament-procedure"
+    ],
+    "MTR 8.3": [
+      "communication",
+      "team-format",
+      "multiplayer"
+    ],
+    "MTR 8.4": [
+      "deck-construction",
+      "team-format",
+      "banned-restricted"
+    ],
+    "MTR 8.5": [
+      "drafting",
+      "team-format",
+      "tournament-procedure"
+    ],
+    "MTR 8.6": [
+      "sealed",
+      "team-format",
+      "deck-construction"
+    ],
+    "MTR 9.1": [
+      "two-headed-giant",
+      "match-structure",
+      "team-format"
+    ],
+    "MTR 9.2": [
+      "two-headed-giant",
+      "communication",
+      "team-format"
+    ],
+    "MTR 9.3": [
+      "two-headed-giant",
+      "play-draw-rule",
+      "game-start"
+    ],
+    "MTR 9.4": [
+      "two-headed-giant",
+      "game-start",
+      "mulligan"
+    ],
+    "MTR 9.5": [
+      "two-headed-giant",
+      "banned-restricted",
+      "deck-construction"
+    ],
+    "MTR 9.6": [
+      "two-headed-giant",
+      "sideboard",
+      "deck-construction"
+    ],
+    "MTR 9.7": [
+      "two-headed-giant",
+      "drafting",
+      "team-format"
+    ],
+    "MTR 10.1": [
+      "sanctioning",
+      "participation",
+      "tournament-procedure"
+    ],
+    "MTR 10.2": [
+      "sanctioning",
+      "rounds",
+      "tournament-procedure"
+    ],
+    "MTR 10.3": [
+      "sanctioning",
+      "eligibility",
+      "tournament-procedure"
+    ],
+    "MTR 10.4": [
+      "pairings",
+      "sanctioning",
+      "drafting"
+    ],
+    "MTR A": [
+      "tournament-procedure",
+      "changelog",
+      "formats"
+    ],
+    "MTR B": [
+      "time-limits",
+      "slow-play",
+      "drafting"
+    ],
+    "MTR C": [
+      "tiebreakers",
+      "scoring",
+      "tournament-procedure"
+    ],
+    "MTR D": [
+      "product",
+      "formats",
+      "drafting"
+    ],
+    "MTR E": [
+      "pairings",
+      "rounds",
+      "sanctioning"
+    ],
+    "MTR F": [
+      "rel-regular",
+      "rel-competitive",
+      "rel-professional"
+    ],
+    "MTR 1": [
+      "tournament-procedure",
+      "judge-procedure",
+      "rel-regular"
+    ],
+    "MTR 2": [
+      "tournament-procedure",
+      "match-structure",
+      "deck-registration"
+    ],
+    "MTR 3": [
+      "tournament-procedure",
+      "deck-construction",
+      "formats"
+    ],
+    "MTR 4": [
+      "communication",
+      "shortcuts",
+      "tournament-procedure"
+    ],
+    "MTR 5": [
+      "tournament-violations",
+      "penalties",
+      "infraction"
+    ],
+    "MTR 6": [
+      "formats",
+      "deck-construction",
+      "banned-restricted"
+    ],
+    "MTR 7": [
+      "formats",
+      "deck-construction",
+      "drafting"
+    ],
+    "MTR 8": [
+      "team-format",
+      "deck-construction",
+      "drafting"
+    ],
+    "MTR 9": [
+      "two-headed-giant",
+      "team-format",
+      "formats"
+    ],
+    "MTR 10": [
+      "tournament-procedure",
+      "pairings",
+      "sanctioning"
+    ]
+  },
+  "aliases": {
+    "magic tournament rules": [
+      "MTR Introduction"
+    ],
+    "mtr": [
+      "MTR Introduction"
+    ],
+    "which rules apply at a sanctioned event": [
+      "MTR Introduction"
+    ],
+    "tournament fundamentals": [
+      "MTR 1"
+    ],
+    "tournament mechanics": [
+      "MTR 2"
+    ],
+    "constructed rules": [
+      "MTR 6"
+    ],
+    "limited rules": [
+      "MTR 7"
+    ],
+    "team rules": [
+      "MTR 8"
+    ],
+    "two-headed giant rules": [
+      "MTR 9"
+    ],
+    "sanctioning rules": [
+      "MTR 10"
+    ],
+    "tournament type": [
+      "MTR 1.1"
+    ],
+    "casual vs rated": [
+      "MTR 1.1"
+    ],
+    "rated tournament": [
+      "MTR 1.1"
+    ],
+    "premier event": [
+      "MTR 1.1"
+    ],
+    "can they publish my decklist": [
+      "MTR 1.2"
+    ],
+    "head judge": [
+      "MTR 1.7"
+    ],
+    "hj": [
+      "MTR 1.7"
+    ],
+    "floor judge": [
+      "MTR 1.8"
+    ],
+    "ask a judge": [
+      "MTR 1.8"
+    ],
+    "scorekeeper": [
+      "MTR 1.9"
+    ],
+    "spectator": [
+      "MTR 1.11"
+    ],
+    "can spectators watch": [
+      "MTR 1.11"
+    ],
+    "spectator asks to pause": [
+      "MTR 1.11"
+    ],
+    "rel": [
+      "MTR 1.12"
+    ],
+    "rules enforcement level": [
+      "MTR 1.12"
+    ],
+    "judges playing in event": [
+      "MTR 1.4"
+    ],
+    "can a judge play": [
+      "MTR 1.4"
+    ],
+    "age restriction": [
+      "MTR 1.4"
+    ],
+    "can a 12 year old play": [
+      "MTR 1.4"
+    ],
+    "register for event": [
+      "MTR 1.5"
+    ],
+    "wizards account": [
+      "MTR 1.5"
+    ],
+    "eventlink account": [
+      "MTR 1.5"
+    ],
+    "tournament organizer": [
+      "MTR 1.6"
+    ],
+    "must bring tokens": [
+      "MTR 1.10"
+    ],
+    "bring my own dice": [
+      "MTR 1.10"
+    ],
+    "player responsibilities": [
+      "MTR 1.10"
+    ],
+    "best of three": [
+      "MTR 2.1"
+    ],
+    "best of one": [
+      "MTR 2.1"
+    ],
+    "bo3": [
+      "MTR 2.1"
+    ],
+    "how many games to win": [
+      "MTR 2.1"
+    ],
+    "match is a draw": [
+      "MTR 2.1"
+    ],
+    "play or draw": [
+      "MTR 2.2"
+    ],
+    "choose to play first": [
+      "MTR 2.2"
+    ],
+    "dice roll to go first": [
+      "MTR 2.2"
+    ],
+    "coin flip to go first": [
+      "MTR 2.2"
+    ],
+    "who goes first": [
+      "MTR 2.2"
+    ],
+    "pregame": [
+      "MTR 2.3"
+    ],
+    "pre game steps": [
+      "MTR 2.3"
+    ],
+    "deck presentation": [
+      "MTR 2.3"
+    ],
+    "companion notice": [
+      "MTR 2.3"
+    ],
+    "time is called": [
+      "MTR 2.4"
+    ],
+    "time runs out": [
+      "MTR 2.4"
+    ],
+    "extra turns at end of time": [
+      "MTR 2.4"
+    ],
+    "additional turns": [
+      "MTR 2.4"
+    ],
+    "end of match": [
+      "MTR 2.4"
+    ],
+    "concede": [
+      "MTR 2.5"
+    ],
+    "conceding": [
+      "MTR 2.5"
+    ],
+    "intentional draw": [
+      "MTR 2.5"
+    ],
+    "agree to draw": [
+      "MTR 2.5"
+    ],
+    "0-0-3": [
+      "MTR 2.5"
+    ],
+    "time extension": [
+      "MTR 2.6"
+    ],
+    "extra time": [
+      "MTR 2.6"
+    ],
+    "decklist": [
+      "MTR 2.7"
+    ],
+    "submit decklist": [
+      "MTR 2.7"
+    ],
+    "change my decklist": [
+      "MTR 2.7"
+    ],
+    "deck registration": [
+      "MTR 2.7"
+    ],
+    "deck check": [
+      "MTR 2.8"
+    ],
+    "deck checks": [
+      "MTR 2.8"
+    ],
+    "appeal": [
+      "MTR 2.9"
+    ],
+    "appeals": [
+      "MTR 2.9"
+    ],
+    "appeal a ruling": [
+      "MTR 2.9"
+    ],
+    "drop": [
+      "MTR 2.10"
+    ],
+    "dropping": [
+      "MTR 2.10"
+    ],
+    "drop from event": [
+      "MTR 2.10"
+    ],
+    "no show": [
+      "MTR 2.10"
+    ],
+    "drop and reenter": [
+      "MTR 2.10"
+    ],
+    "notes": [
+      "MTR 2.11"
+    ],
+    "can i take notes": [
+      "MTR 2.11"
+    ],
+    "note sheet": [
+      "MTR 2.11"
+    ],
+    "notes during match": [
+      "MTR 2.11"
+    ],
+    "phone": [
+      "MTR 2.12"
+    ],
+    "phone at table": [
+      "MTR 2.12"
+    ],
+    "can i use my phone": [
+      "MTR 2.12"
+    ],
+    "electronic devices": [
+      "MTR 2.12"
+    ],
+    "digital decklist": [
+      "MTR 2.12"
+    ],
+    "laptop": [
+      "MTR 2.12"
+    ],
+    "video coverage": [
+      "MTR 2.13"
+    ],
+    "camera": [
+      "MTR 2.13"
+    ],
+    "streaming": [
+      "MTR 2.13"
+    ],
+    "video replay ruling": [
+      "MTR 2.13"
+    ],
+    "tiebreaker": [
+      "MTR 3.1"
+    ],
+    "tiebreakers": [
+      "MTR 3.1"
+    ],
+    "tie breaker": [
+      "MTR 3.1"
+    ],
+    "format categories": [
+      "MTR 3.2"
+    ],
+    "which formats are sanctioned": [
+      "MTR 3.2"
+    ],
+    "silver border": [
+      "MTR 3.3"
+    ],
+    "gold border": [
+      "MTR 3.3"
+    ],
+    "playtest card": [
+      "MTR 3.3"
+    ],
+    "altered art": [
+      "MTR 3.3"
+    ],
+    "artistic modification": [
+      "MTR 3.3"
+    ],
+    "non-english card": [
+      "MTR 3.3"
+    ],
+    "misprinted card": [
+      "MTR 3.3"
+    ],
+    "replacement card": [
+      "MTR 3.3"
+    ],
+    "lost card replacement": [
+      "MTR 3.3"
+    ],
+    "proxy": [
+      "MTR 3.4"
+    ],
+    "proxy card": [
+      "MTR 3.4"
+    ],
+    "proxy a foil": [
+      "MTR 3.4"
+    ],
+    "damaged card": [
+      "MTR 3.4"
+    ],
+    "substitute card": [
+      "MTR 3.5"
+    ],
+    "checklist card": [
+      "MTR 3.5"
+    ],
+    "double-faced card sleeves": [
+      "MTR 3.5"
+    ],
+    "dfc": [
+      "MTR 3.5"
+    ],
+    "card named": [
+      "MTR 3.6"
+    ],
+    "name the card": [
+      "MTR 3.6"
+    ],
+    "read oracle text": [
+      "MTR 3.6"
+    ],
+    "universes beyond name": [
+      "MTR 3.6"
+    ],
+    "new set legal": [
+      "MTR 3.7"
+    ],
+    "when is new set legal": [
+      "MTR 3.7"
+    ],
+    "prerelease legality": [
+      "MTR 3.7"
+    ],
+    "game marker": [
+      "MTR 3.8"
+    ],
+    "glass beads": [
+      "MTR 3.8"
+    ],
+    "marker on library": [
+      "MTR 3.8"
+    ],
+    "die roll": [
+      "MTR 3.9"
+    ],
+    "dice": [
+      "MTR 3.9"
+    ],
+    "dice rolling": [
+      "MTR 3.9"
+    ],
+    "d20 as d6": [
+      "MTR 3.9"
+    ],
+    "spindown": [
+      "MTR 3.9"
+    ],
+    "shuffle": [
+      "MTR 3.10"
+    ],
+    "shuffling": [
+      "MTR 3.10"
+    ],
+    "randomize deck": [
+      "MTR 3.10"
+    ],
+    "shuffle opponent deck": [
+      "MTR 3.10"
+    ],
+    "judge shuffle": [
+      "MTR 3.10"
+    ],
+    "sleeves": [
+      "MTR 3.11"
+    ],
+    "card sleeves": [
+      "MTR 3.11"
+    ],
+    "sleeved cards": [
+      "MTR 3.11"
+    ],
+    "holo sleeves": [
+      "MTR 3.11"
+    ],
+    "reflective sleeves": [
+      "MTR 3.11"
+    ],
+    "marked card": [
+      "MTR 3.12"
+    ],
+    "bent card": [
+      "MTR 3.12"
+    ],
+    "scratched card": [
+      "MTR 3.12"
+    ],
+    "hidden information": [
+      "MTR 3.13"
+    ],
+    "keep cards above table": [
+      "MTR 3.13"
+    ],
+    "tapped card": [
+      "MTR 3.14"
+    ],
+    "flipped card": [
+      "MTR 3.14"
+    ],
+    "turn card sideways": [
+      "MTR 3.14"
+    ],
+    "graveyard order": [
+      "MTR 3.15"
+    ],
+    "reorder graveyard": [
+      "MTR 3.15"
+    ],
+    "sideboard": [
+      "MTR 3.16"
+    ],
+    "sideboarding": [
+      "MTR 3.16"
+    ],
+    "outside the game": [
+      "MTR 3.16"
+    ],
+    "status information": [
+      "MTR 4.1"
+    ],
+    "free information": [
+      "MTR 4.1"
+    ],
+    "private information": [
+      "MTR 4.1"
+    ],
+    "derived information": [
+      "MTR 4.1"
+    ],
+    "can i bluff": [
+      "MTR 4.1"
+    ],
+    "announce life total": [
+      "MTR 4.1"
+    ],
+    "tournament shortcut": [
+      "MTR 4.2"
+    ],
+    "shortcut": [
+      "MTR 4.2"
+    ],
+    "pass priority": [
+      "MTR 4.2"
+    ],
+    "your turn": [
+      "MTR 4.2"
+    ],
+    "saying go": [
+      "MTR 4.2"
+    ],
+    "out of order": [
+      "MTR 4.3"
+    ],
+    "out-of-order": [
+      "MTR 4.3"
+    ],
+    "out of order sequencing": [
+      "MTR 4.3"
+    ],
+    "discard before untap": [
+      "MTR 4.3"
+    ],
+    "loop": [
+      "MTR 4.4"
+    ],
+    "loops": [
+      "MTR 4.4"
+    ],
+    "infinite loop": [
+      "MTR 4.4"
+    ],
+    "infinite combo": [
+      "MTR 4.4"
+    ],
+    "nondeterministic loop": [
+      "MTR 4.4"
+    ],
+    "stalling": [
+      "MTR 4.4",
+      "MTR 5.5"
+    ],
+    "triggered ability": [
+      "MTR 4.5"
+    ],
+    "forgot trigger": [
+      "MTR 4.5"
+    ],
+    "missed trigger": [
+      "MTR 4.5"
+    ],
+    "missed trigger communication": [
+      "MTR 4.5"
+    ],
+    "forgot to trigger": [
+      "MTR 4.5"
+    ],
+    "talk to teammate": [
+      "MTR 4.6",
+      "MTR 9.2"
+    ],
+    "team communication": [
+      "MTR 4.6",
+      "MTR 8.3"
+    ],
+    "game layout": [
+      "MTR 4.7"
+    ],
+    "battlefield layout": [
+      "MTR 4.7"
+    ],
+    "card placement": [
+      "MTR 4.7"
+    ],
+    "take back": [
+      "MTR 4.8"
+    ],
+    "takeback": [
+      "MTR 4.8"
+    ],
+    "misplay": [
+      "MTR 4.8"
+    ],
+    "i meant to play": [
+      "MTR 4.8"
+    ],
+    "undo": [
+      "MTR 4.8"
+    ],
+    "reverse a decision": [
+      "MTR 4.8"
+    ],
+    "day night": [
+      "MTR 4.9"
+    ],
+    "day/night": [
+      "MTR 4.9"
+    ],
+    "cheating": [
+      "MTR 5.1"
+    ],
+    "cheat": [
+      "MTR 5.1"
+    ],
+    "bribery": [
+      "MTR 5.2"
+    ],
+    "bribe": [
+      "MTR 5.2"
+    ],
+    "pay to drop": [
+      "MTR 5.2"
+    ],
+    "prize split": [
+      "MTR 5.2"
+    ],
+    "split the prizes": [
+      "MTR 5.2"
+    ],
+    "wagering": [
+      "MTR 5.3"
+    ],
+    "gambling": [
+      "MTR 5.3"
+    ],
+    "bet": [
+      "MTR 5.3"
+    ],
+    "side bets": [
+      "MTR 5.3"
+    ],
+    "ante": [
+      "MTR 5.3"
+    ],
+    "unsporting conduct": [
+      "MTR 5.4"
+    ],
+    "rude": [
+      "MTR 5.4"
+    ],
+    "profanity": [
+      "MTR 5.4"
+    ],
+    "insult a judge": [
+      "MTR 5.4"
+    ],
+    "slow play": [
+      "MTR 5.5"
+    ],
+    "taking too long": [
+      "MTR 5.5"
+    ],
+    "outside assistance": [
+      "MTR 5.6"
+    ],
+    "outside help": [
+      "MTR 5.6"
+    ],
+    "coaching": [
+      "MTR 5.6"
+    ],
+    "advice from spectator": [
+      "MTR 5.6"
+    ],
+    "deck has 59 cards": [
+      "MTR 6.1"
+    ],
+    "sixty cards": [
+      "MTR 6.1"
+    ],
+    "minimum deck size": [
+      "MTR 6.1"
+    ],
+    "sideboard of 15": [
+      "MTR 6.1"
+    ],
+    "four copies": [
+      "MTR 6.1"
+    ],
+    "playset limit": [
+      "MTR 6.1"
+    ],
+    "is my card legal": [
+      "MTR 6.2"
+    ],
+    "card legality": [
+      "MTR 6.2"
+    ],
+    "banned card": [
+      "MTR 6.2"
+    ],
+    "restricted card": [
+      "MTR 6.2"
+    ],
+    "standard": [
+      "MTR 6.3"
+    ],
+    "standard legal sets": [
+      "MTR 6.3"
+    ],
+    "modern": [
+      "MTR 6.4"
+    ],
+    "modern banned list": [
+      "MTR 6.4"
+    ],
+    "vintage": [
+      "MTR 6.5"
+    ],
+    "vintage restricted list": [
+      "MTR 6.5"
+    ],
+    "legacy": [
+      "MTR 6.6"
+    ],
+    "legacy banned list": [
+      "MTR 6.6"
+    ],
+    "black lotus": [
+      "MTR 6.5",
+      "MTR 6.6"
+    ],
+    "pioneer": [
+      "MTR 6.7"
+    ],
+    "pioneer banned list": [
+      "MTR 6.7"
+    ],
+    "deck has 39 cards": [
+      "MTR 7.1"
+    ],
+    "forty cards": [
+      "MTR 7.1"
+    ],
+    "limited deck size": [
+      "MTR 7.1"
+    ],
+    "extra cards are sideboard": [
+      "MTR 7.1"
+    ],
+    "what cards can i play": [
+      "MTR 7.2"
+    ],
+    "bring my own product": [
+      "MTR 7.2"
+    ],
+    "bring my own boosters": [
+      "MTR 7.2"
+    ],
+    "bring my own basics": [
+      "MTR 7.2"
+    ],
+    "can i use my own basics": [
+      "MTR 7.2"
+    ],
+    "conspiracy packs": [
+      "MTR 7.2"
+    ],
+    "unopened packs": [
+      "MTR 7.2"
+    ],
+    "how many boosters": [
+      "MTR 7.2",
+      "MTR D"
+    ],
+    "booster mix": [
+      "MTR D"
+    ],
+    "continuous construction": [
+      "MTR 7.3"
+    ],
+    "change deck between rounds": [
+      "MTR 7.3"
+    ],
+    "swap cards between matches": [
+      "MTR 7.3"
+    ],
+    "abnormal product": [
+      "MTR 7.4"
+    ],
+    "wrong rarity": [
+      "MTR 7.4"
+    ],
+    "no rares in pack": [
+      "MTR 7.4"
+    ],
+    "bad pack": [
+      "MTR 7.4"
+    ],
+    "two rares in pack": [
+      "MTR 7.4"
+    ],
+    "sealed registration": [
+      "MTR 7.5"
+    ],
+    "sealed pool registration": [
+      "MTR 7.5"
+    ],
+    "register sealed pool": [
+      "MTR 7.5"
+    ],
+    "draft pod": [
+      "MTR 7.6"
+    ],
+    "pod assembly": [
+      "MTR 7.6"
+    ],
+    "which pod": [
+      "MTR 7.6"
+    ],
+    "booster draft": [
+      "MTR 7.7"
+    ],
+    "draft procedure": [
+      "MTR 7.7"
+    ],
+    "drafting": [
+      "MTR 7.7"
+    ],
+    "draft pick": [
+      "MTR 7.7"
+    ],
+    "pass left": [
+      "MTR 7.7"
+    ],
+    "review picks": [
+      "MTR 7.7"
+    ],
+    "look at drafted cards": [
+      "MTR 7.7"
+    ],
+    "draft suspended": [
+      "MTR 7.7"
+    ],
+    "double masters draft": [
+      "MTR 7.7"
+    ],
+    "offensive team name": [
+      "MTR 8.1"
+    ],
+    "team name": [
+      "MTR 8.1"
+    ],
+    "team members": [
+      "MTR 8.2"
+    ],
+    "player a b c": [
+      "MTR 8.2"
+    ],
+    "team positions": [
+      "MTR 8.2"
+    ],
+    "unified deck construction": [
+      "MTR 8.4"
+    ],
+    "same card on team": [
+      "MTR 8.4"
+    ],
+    "rochester draft": [
+      "MTR 8.5"
+    ],
+    "team rochester": [
+      "MTR 8.5"
+    ],
+    "team sealed": [
+      "MTR 8.6"
+    ],
+    "team sealed deck": [
+      "MTR 8.6"
+    ],
+    "two-headed giant": [
+      "MTR 9.1"
+    ],
+    "two headed giant": [
+      "MTR 9.1"
+    ],
+    "2hg": [
+      "MTR 9.1"
+    ],
+    "2hg match": [
+      "MTR 9.1"
+    ],
+    "primary player": [
+      "MTR 9.4"
+    ],
+    "secondary player": [
+      "MTR 9.4"
+    ],
+    "2hg mulligan": [
+      "MTR 9.4"
+    ],
+    "2hg play first": [
+      "MTR 9.3"
+    ],
+    "team play first": [
+      "MTR 9.3"
+    ],
+    "2hg constructed": [
+      "MTR 9.5"
+    ],
+    "erayo": [
+      "MTR 9.5"
+    ],
+    "2hg limited": [
+      "MTR 9.6"
+    ],
+    "2hg shared sideboard": [
+      "MTR 9.6"
+    ],
+    "2hg booster draft": [
+      "MTR 9.7"
+    ],
+    "minimum players": [
+      "MTR 10.1"
+    ],
+    "how many players to sanction": [
+      "MTR 10.1"
+    ],
+    "did not occur": [
+      "MTR 10.1",
+      "MTR 10.2"
+    ],
+    "dno": [
+      "MTR 10.1",
+      "MTR 10.2"
+    ],
+    "how many rounds": [
+      "MTR 10.2",
+      "MTR E"
+    ],
+    "number of rounds": [
+      "MTR 10.2",
+      "MTR E"
+    ],
+    "swiss rounds": [
+      "MTR 10.2",
+      "MTR E"
+    ],
+    "invitation only": [
+      "MTR 10.3"
+    ],
+    "invite only": [
+      "MTR 10.3"
+    ],
+    "invitational": [
+      "MTR 10.3"
+    ],
+    "pairings": [
+      "MTR 10.4"
+    ],
+    "pairing algorithm": [
+      "MTR 10.4"
+    ],
+    "swiss pairing": [
+      "MTR 10.4"
+    ],
+    "how are players paired": [
+      "MTR 10.4"
+    ],
+    "playoff seeding": [
+      "MTR 10.4"
+    ],
+    "top 8 pairing": [
+      "MTR 10.4"
+    ],
+    "rules changes": [
+      "MTR A"
+    ],
+    "what changed": [
+      "MTR A"
+    ],
+    "changelog": [
+      "MTR A"
+    ],
+    "time limit": [
+      "MTR B"
+    ],
+    "round time": [
+      "MTR B"
+    ],
+    "how long is a round": [
+      "MTR B"
+    ],
+    "match time limit": [
+      "MTR B"
+    ],
+    "pick timer": [
+      "MTR B"
+    ],
+    "draft timing": [
+      "MTR B"
+    ],
+    "tiebreaker explanation": [
+      "MTR C"
+    ],
+    "match points": [
+      "MTR C"
+    ],
+    "game points": [
+      "MTR C"
+    ],
+    "opponent match win percentage": [
+      "MTR C"
+    ],
+    "omw": [
+      "MTR C"
+    ],
+    "fnm rel": [
+      "MTR F"
+    ],
+    "friday night magic rel": [
+      "MTR F"
+    ],
+    "pro tour rel": [
+      "MTR F"
+    ],
+    "program rel": [
+      "MTR F"
+    ]
+  }
+}

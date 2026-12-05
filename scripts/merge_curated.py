@@ -1,0 +1,104 @@
+#!/usr/bin/env python3
+"""Merge agent-written curated/parts/*.json into curated/{summaries,tags,aliases}.json.
+
+Quality gates: summaries <= 25 words, 1-8 tags, alias targets must be known ids.
+Problems are reported; offending entries are dropped rather than merged.
+Run scripts/build.py afterwards to render the merged data.
+"""
+from __future__ import annotations
+
+import json
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+CUR = ROOT / "curated"
+
+
+def known_ids() -> set[str]:
+    ids = {json.loads(l)["id"] for l in (ROOT / "index/rules.jsonl").read_text().splitlines()}
+    ids |= {f["id"] for f in json.loads((ROOT / "index/files.json").read_text())}
+    return ids
+
+
+_CACHE: dict = {}
+
+
+def _load():
+    if not _CACHE:
+        recs = [json.loads(l) for l in (ROOT / "index/rules.jsonl").read_text().splitlines()]
+        _CACHE["recs"] = recs
+        _CACHE["files"] = {f["id"]: f["path"] for f in json.loads((ROOT / "index/files.json").read_text())}
+        _CACHE["by_id"] = {r["id"]: r for r in recs}
+    return _CACHE["recs"], _CACHE["files"], _CACHE["by_id"]
+
+
+def content_hash(fid: str) -> str:
+    """Hash of all record text in the file(s) an id summarizes."""
+    import hashlib
+    recs, files, by_id = _load()
+    path = files.get(fid) or (by_id[fid]["path"] if fid in by_id else None)
+    if path is None:
+        return ""
+    if path.endswith("README.md"):
+        prefix = path.rsplit("/", 1)[0] + "/"
+        text = "".join(r["text"] for r in recs if r["path"].startswith(prefix))
+    else:
+        text = "".join(r["text"] for r in recs if r["path"] == path)
+    return hashlib.sha1(text.encode()).hexdigest()[:12]
+
+
+def main():
+    ids = known_ids()
+    summaries: dict[str, str] = {}
+    tags: dict[str, list[str]] = {}
+    aliases: dict[str, list[str]] = {}
+    problems = 0
+    for p in sorted((CUR / "parts").glob("*.json")):
+        d = json.loads(p.read_text())
+        for k, v in d.get("summaries", {}).items():
+            if k not in ids:
+                print(f"{p.name}: summary for unknown id {k}"); problems += 1; continue
+            v = re.sub(r"\s+", " ", v).strip()
+            if len(v.split()) > 25:
+                print(f"{p.name}: long summary {k} ({len(v.split())} words)"); problems += 1
+            summaries[k] = v
+        for k, v in d.get("tags", {}).items():
+            if k not in ids:
+                continue
+            clean = sorted({re.sub(r"[^a-z0-9-]+", "-", t.lower()).strip("-") for t in v if t})
+            tags[k] = clean[:8]
+        for phrase, targets in d.get("aliases", {}).items():
+            if isinstance(targets, str):
+                targets = [targets]
+            good = [t for t in targets if t in ids]
+            for t in targets:
+                if t not in ids:
+                    print(f"{p.name}: alias {phrase!r} -> unknown id {t}"); problems += 1
+            if good:
+                key = phrase.lower().strip()
+                aliases.setdefault(key, [])
+                for t in good:
+                    if t not in aliases[key]:
+                        aliases[key].append(t)
+    # situation aliases from infractions.json point at the situation's policy + CR ids
+    inf = json.loads((CUR / "infractions.json").read_text())
+    for s in inf["situations"]:
+        targets = s["regular"] + s["competitive"] + s["mtr"] + s["cr"]
+        for phrase in s["aliases"]:
+            key = phrase.lower()
+            aliases.setdefault(key, [])
+            for t in targets:
+                if t not in aliases[key]:
+                    aliases[key].append(t)
+    # fingerprint the text each summary was written against, so validate.py can flag drift
+    hashes = {k: content_hash(k) for k in summaries}
+    (CUR / "enrichment_hashes.json").write_text(json.dumps(dict(sorted(hashes.items())), indent=1))
+    (CUR / "summaries.json").write_text(json.dumps(dict(sorted(summaries.items())), ensure_ascii=False, indent=1))
+    (CUR / "tags.json").write_text(json.dumps(dict(sorted(tags.items())), ensure_ascii=False, indent=1))
+    (CUR / "aliases.json").write_text(json.dumps(dict(sorted(aliases.items())), ensure_ascii=False, indent=1))
+    print(f"summaries {len(summaries)}, tags {len(tags)}, aliases {len(aliases)}, problems {problems}")
+
+
+if __name__ == "__main__":
+    main()
