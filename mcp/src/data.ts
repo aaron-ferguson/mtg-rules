@@ -101,6 +101,8 @@ export class RulesData {
   relRule = "";
   bridges: { concept: string; cr: string[]; policy: string[] }[] = [];
   versions: Record<string, { name: string; effective: string; source: string }> = {};
+  /** Renumbering history (index/id_moves.json), oldest first: ids that moved when a document was updated. */
+  idMoves: { to_versions: Record<string, string>; moves: Record<string, string> }[] = [];
 
   // BM25 state
   private docTokens: Map<string, number>[] = [];
@@ -128,6 +130,7 @@ export class RulesData {
     this.relRule = inf.rel_rule;
     this.bridges = json("bridges.json", { bridges: [] }).bridges;
     this.versions = json("versions.json");
+    this.idMoves = json("id_moves.json", []);
     this.buildIndex();
   }
 
@@ -169,6 +172,16 @@ export class RulesData {
   normalizeId(input: string): string | null {
     const s = input.trim();
     if (this.byId.has(s)) return s;
+    for (const c of this.idCandidates(s)) if (this.byId.has(c)) return c;
+    // case-insensitive fallback
+    const low = s.toLowerCase();
+    for (const id of this.byId.keys()) if (id.toLowerCase() === low) return id;
+    return null;
+  }
+
+  /** Canonical id spellings for user input, whether or not the id exists in the current rules. */
+  idCandidates(input: string): string[] {
+    const s = input.trim();
     const m = s.match(/^(?:(cr|mtr|ipg|jar)\s*)?(.+)$/i);
     const doc = (m?.[1] ?? "").toUpperCase();
     let rest = (m?.[2] ?? s).trim().replace(/\.$/, "");
@@ -178,11 +191,35 @@ export class RulesData {
     else if (/^\d{3}(\.\d+[a-z]?)?$/.test(rest)) candidates.push(`CR ${rest}`);
     else if (/^section\s+\d$/i.test(rest)) candidates.push(`CR ${rest.toLowerCase()}`);
     else if (/^\d{1,2}(\.\d{1,2})?$/.test(rest)) candidates.push(`MTR ${rest}`, `IPG ${rest}`);
-    for (const c of candidates) if (this.byId.has(c)) return c;
-    // case-insensitive fallback
-    const low = s.toLowerCase();
-    for (const id of this.byId.keys()) if (id.toLowerCase() === low) return id;
-    return null;
+    return candidates;
+  }
+
+  /**
+   * Follow renumberings for an id cited under an older rules version.
+   * asOf: date of the rules the citation came from (anything Date can parse, e.g. "2026-08-07").
+   * Without asOf, only ids that no longer exist are followed. Returns the current id and each step.
+   */
+  resolveMoved(id: string, asOf?: string): { id: string; steps: { from: string; to: string; effective: string }[] } {
+    const cutoff = asOf ? Date.parse(asOf) : NaN;
+    const steps: { from: string; to: string; effective: string }[] = [];
+    let cur = id;
+    for (const h of this.idMoves) {
+      const to = h.moves[cur];
+      if (!to) continue;
+      const effective = h.to_versions[cur.split(" ")[0]] ?? "";
+      const applies = asOf ? !isNaN(cutoff) && cutoff < Date.parse(effective) : !this.byId.has(id);
+      if (!applies) continue;
+      steps.push({ from: cur, to, effective });
+      cur = to;
+    }
+    return { id: cur, steps };
+  }
+
+  /** Renumberings in which this id was given to a different rule's text: [{date, now}] */
+  formerMeanings(id: string): { effective: string; now: string }[] {
+    return this.idMoves
+      .filter((h) => h.moves[id])
+      .map((h) => ({ effective: h.to_versions[id.split(" ")[0]] ?? "", now: h.moves[id] }));
   }
 
   /** All records under an id: "CR 702.19" -> 702.19 + 702.19a..; "CR 702" -> everything in 702. */

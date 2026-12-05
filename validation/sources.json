@@ -1,0 +1,24 @@
+{
+ "_about": "Source policy for validation cases (owner decision 2026-12-05). A case whose source_url domain is not listed here is rejected by scripts/check_cases.py.",
+ "tiers": {
+  "authoritative": "Official Wizards text and Oracle card data. Treated as correct; a disagreement means our data or tooling is wrong.",
+  "credentialed": "Written by certified judges. Often but not always right, and older rulings may predate rule changes. Used only to test our answers: every disagreement is raised to the owner for joint review, never auto-applied.",
+  "blocked": "Anonymous or unvalidated answers. Never used."
+ },
+ "domains": {
+  "magic.wizards.com": "authoritative",
+  "wpn.wizards.com": "authoritative",
+  "media.wizards.com": "authoritative",
+  "gatherer.wizards.com": "authoritative",
+  "scryfall.com": "authoritative",
+  "api.scryfall.com": "authoritative",
+  "cranial-insertion.com": "credentialed",
+  "www.cranial-insertion.com": "credentialed",
+  "blogs.magicjudges.org": "credentialed",
+  "magicjudges.org": "credentialed",
+  "reddit.com": "blocked",
+  "www.reddit.com": "blocked",
+  "old.reddit.com": "blocked",
+  "huggingface.co": "blocked"
+ }
+}

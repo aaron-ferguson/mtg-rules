@@ -391,19 +391,27 @@ def apply_updates(updates: list[str], result: dict, current: dict, args) -> dict
     # carry curated references across renumbering (identical text, new id), then rebuild
     sys.path.insert(0, str(ROOT / "scripts"))
     import migrate_ids
-    moves = migrate_ids.build_map(old_index, new_index)
-    moves.update(migrate_ids.chunk_map(migrate_ids.referenced_ids(), new_index,
+    move_report: dict = {}
+    moves = migrate_ids.build_map(old_index, new_index, move_report)
+    referenced = migrate_ids.referenced_ids()  # before rewriting: ids as curated data knew them
+    moves.update(migrate_ids.chunk_map(referenced, new_index,
                                        json.loads((ROOT / "index" / "files.json").read_text())))
     moved_counts = migrate_ids.apply_map(moves)
     if moves:
         hist = ROOT / "curated" / "id_moves.json"
         data = json.loads(hist.read_text()) if hist.exists() else []
         versions = json.loads((ROOT / "index" / "versions.json").read_text())
-        data.append({"to_versions": {k: v["effective"] for k, v in versions.items() if not k.startswith("_")}, "moves": moves})
+        data.append({"to_versions": {k: v["effective"] for k, v in versions.items() if not k.startswith("_")},
+                     "moves": moves, "fuzzy": move_report["fuzzy"]})
         hist.write_text(json.dumps(data, indent=1))
         run([sys.executable, "scripts/build.py"])
         print(f"[migrate] {len(moves)} id moves applied to curated data: {moved_counts}")
     review_refs = curated_references_to(old_index, new_index, moves)
+    # near-miss renumberings: not migrated automatically; a human picks the right target
+    for a in move_report["ambiguous"]:
+        if a["old"] in referenced:
+            review_refs.append({"file": "curated/*", "id": a["old"],
+                                "reason": f"possibly renumbered to {a['candidate']} (similarity {a['similarity']}); not migrated"})
     for r in review_refs:
         print(f"[review] {r['file']} cites {r['id']}: {r['reason']}")
 
@@ -421,7 +429,8 @@ def apply_updates(updates: list[str], result: dict, current: dict, args) -> dict
                  "tail": "\n".join(tout.strip().splitlines()[-12:]) if tcode else ""}
     ok = validation["passed"] and (tests.get("skipped") or tests.get("passed")) and not review_refs
     return {"status": "updated" if ok else "needs_review", "applied": applied, "review_refs": review_refs,
-            "id_moves": {"count": len(moves), "rewritten": moved_counts}, "build": {k: stats.get(k) for k in ("cr_rules", "cr_subrules", "records", "broken_refs")},
+            "id_moves": {"count": len(moves), "rewritten": moved_counts, "fuzzy": len(move_report["fuzzy"]),
+                         "ambiguous": move_report["ambiguous"]}, "build": {k: stats.get(k) for k in ("cr_rules", "cr_subrules", "records", "broken_refs")},
             "validation": validation, "enrichment": enrichment, "tests": tests}
 
 

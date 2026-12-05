@@ -21,6 +21,7 @@ against an independent extraction (see [Quality](#quality)).
 - **By term**: [glossary](comprehensive-rules/glossary/README.md) or `index/glossary.json`.
 - **By topic or phrase**: every folder has a README table with a one-line summary per file; `index/aliases.json` maps player phrasing ("summoning sickness", "drew an extra card") to rule ids.
 - **Judge calls**: `index/infractions.json` maps situations to the JAR remedy (Regular REL), the IPG infraction (Competitive) and the related CR/MTR rules.
+- **Citations from older sources**: rule numbers shift when Wizards inserts rules (2026-11-06 moved *Taking Shortcuts* from 732 to 733). `index/id_moves.json` records every renumbering; the MCP `get_rule(id, as_of)` translates an old citation to the current rule.
 - **Via MCP**: `get_rule`, `search_rules`, `define`, `get_keyword`, `related`, `toc`, `get_infraction`, `get_card` and the `judge_ruling` prompt. See [mcp/README.md](mcp/README.md).
 
 ## Layout
@@ -32,23 +33,31 @@ tournament-rules/            GENERATED: MTR, one file per subsection, appendices
 infraction-procedure-guide/  GENERATED: IPG, one file per infraction (penalty in front-matter)
 judging-regular-rel/         GENERATED: JAR, one file per common issue
 index/                       GENERATED: machine-readable lookups (see index/README.md)
-curated/                     hand- and agent-written metadata: summaries, tags, aliases, infractions, bridges
-scripts/                     build.py, validate.py, merge_curated.py (+ parsers)
+curated/                     hand- and agent-written metadata: summaries, tags, aliases, infractions, bridges, id_moves
+scripts/                     build, validate, merge_curated, update_rules, migrate_ids, check_cases (+ parsers)
 mcp/                         TypeScript MCP server
 tests/scenarios.json         judge/rules scenarios with expected citations (search regression + eval set)
+validation/                  cases compared with judge rulings from approved sources; REVIEW.md lists conflicts
+audit/                       log of every rules-update run and per-update rule diffs
 ```
 
 Every content file has YAML front-matter (`id`, `title`, `source` with effective date, `rel`, `penalty`, `summary`, `tags`)
 and ends with **See also** links to the rules it cites. Files are capped at ~4k tokens (most are under 1k).
 
+**Stable interface.** Refer to rules by **official id plus effective date** (`CR 733.4`, Comprehensive Rules effective
+2026-11-06), or through the MCP server. File paths contain rule numbers (`733-taking-shortcuts.md`) and change when
+Wizards renumbers, so don't store them long-term. Ids are carried across renumberings by `index/id_moves.json`.
+
 ## Quality
 
 `make all` merges enrichment, rebuilds, validates and runs the tests. CI runs validation and tests on every push.
-- **Fidelity**: generated text is compared word-for-word with a second, independent PDF extraction (CR: 165,434 words; the only difference is the word "Glossary" in a heading).
+- **Fidelity**: generated text is compared word-for-word with a second, independent PDF extraction (CR: ~167k words; the only difference is the word "Glossary" in a heading).
 - **Structure**: every heading is checked against each document's table of contents; the build fails loudly if a new PDF breaks parsing.
 - **Links, ids, sizes**: all relative links resolve; ids are unique; curated data may only reference existing ids.
 - **Enrichment drift**: each summary stores a hash of the text it describes; `validate.py` lists summaries that are missing or stale after a rules update.
 - **Search regression**: `tests/scenarios.json` must keep ≥85% of expected citations in the top results (currently 26/27).
+- **Renumbering**: when a rules update shifts ids, curated data is migrated automatically (identical text, matching titles, or ≥85% similar text in the expected place) and every move is recorded; near misses go to review.
+- **Judge-ruling validation**: `validation/` compares our answers with rulings from approved credentialed sources. Reddit and other unvalidated sources are rejected by the checker. Disagreements are listed in `validation/REVIEW.md` for human review, never auto-applied.
 
 Updates are automated: a monthly job (also runnable manually) checks Wizards for new versions of all four
 documents, applies them, and records every run in [audit/](audit/CHANGELOG.md). See [UPDATING.md](UPDATING.md).

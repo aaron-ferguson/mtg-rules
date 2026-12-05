@@ -46,14 +46,14 @@ jobs:
     runs-on: macos-latest
     timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: "22"
       - name: Install tools
@@ -91,7 +91,7 @@ jobs:
       - name: Commit to main
         if: ${{ !inputs.dry_run && (steps.run.outputs.status == 'no_change' || (steps.run.outputs.status == 'updated' && !inputs.force_pr)) }}
         run: |
-          git add -A sources comprehensive-rules tournament-rules infraction-procedure-guide judging-regular-rel index audit README.md
+          git add -A sources comprehensive-rules tournament-rules infraction-procedure-guide judging-regular-rel index audit README.md curated tests
           msg="chore(rules): monthly check — no changes"
           [ "${{ steps.run.outputs.status }}" = "updated" ] && msg="Update rules documents ($(python -c "import json;r=json.load(open('audit/last_run.json'));print(', '.join(f'{d} {a[\"new_version\"]}' for d,a in r['applied'].items()))"))"
           git diff --cached --quiet || git commit -m "$msg"
@@ -104,7 +104,7 @@ jobs:
         run: |
           branch="rules-update/${{ steps.run.outputs.date }}-${{ github.run_id }}"
           git checkout -b "$branch"
-          git add -A sources comprehensive-rules tournament-rules infraction-procedure-guide judging-regular-rel index audit README.md
+          git add -A sources comprehensive-rules tournament-rules infraction-procedure-guide judging-regular-rel index audit README.md curated tests
           git commit -m "Rules update needs review (${{ steps.run.outputs.status }})"
           git push origin "$branch"
           python - > pr_body.md <<'EOF'

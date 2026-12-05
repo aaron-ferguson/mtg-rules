@@ -9,7 +9,9 @@ simultaneous pass, so chains like 732->733, 733->734 cannot cascade.
 Mapping rules (only unambiguous moves are applied):
   - subrules/sections/glossary: identical text under a different id
   - rule headings (CR 732 "Taking Shortcuts"): identical title under a different number
-  - file chunk ids (CR 107.4-16) are not mapped: they are regenerated; their enrichment goes stale
+  - subrules that moved AND were reworded: same parent rule, mutual best match, similarity >= 0.85 and
+    clearly ahead of the runner-up (fuzzy_map); near misses are reported as ambiguous for review
+  - re-split file chunk ids (CR 712.9-20): mapped to the file that now holds their first subrule (chunk_map)
 
     python3 scripts/migrate_ids.py OLD_rules.jsonl [NEW_rules.jsonl] [--dry-run]
     git show HEAD:index/rules.jsonl > /tmp/old.jsonl && python3 scripts/migrate_ids.py /tmp/old.jsonl
@@ -33,7 +35,9 @@ def load(path: Path) -> dict[str, dict]:
     return {r["id"]: r for r in (json.loads(l) for l in path.read_text().splitlines() if l.strip())}
 
 
-def build_map(old: dict, new: dict) -> dict[str, str]:
+def build_map(old: dict, new: dict, report: dict | None = None) -> dict[str, str]:
+    """old id -> new id. If `report` is given, it receives "fuzzy" (ids matched by similarity)
+    and "ambiguous" (near misses that need a human decision)."""
     m: dict[str, str] = {}
     # rule headings by (doc, title)
     old_rules = {(r["doc"], r["title"]): k for k, r in old.items() if r["kind"] == "rule"}
@@ -54,7 +58,83 @@ def build_map(old: dict, new: dict) -> dict[str, str]:
         nks = nt.get(key)
         if len(oks) == 1 and nks and len(nks) == 1 and nks[0] != oks[0]:
             m[oks[0]] = nks[0]
+    fz, ambiguous = fuzzy_map(old, new, m)
+    m.update(fz)
+    if report is not None:
+        report.update({"fuzzy": sorted(fz), "ambiguous": ambiguous})
     return m
+
+
+FUZZY_MIN = 0.85     # similarity needed to call a reworded subrule "the same rule"
+FUZZY_MARGIN = 0.05  # the best candidate must beat the runner-up by this much
+
+
+def _parent(r: dict) -> str | None:
+    return r.get("rule") if r["doc"] == "CR" else r["doc"]
+
+
+def fuzzy_map(old: dict, new: dict, exact: dict[str, str]) -> tuple[dict[str, str], list[dict]]:
+    """Subrules that moved AND were reworded (no identical text on the other side).
+
+    Candidates must be the same doc and kind, under the same parent rule (after the exact
+    rule-heading moves are applied). A pair is accepted only if it is each other's best match,
+    similarity >= FUZZY_MIN and clearly ahead of the runner-up. Everything else is returned as
+    ambiguous for review. An in-place edit (same id) is not a move.
+    """
+    from difflib import SequenceMatcher
+
+    old_texts = {(r["doc"], r["text"]) for r in old.values()}
+    new_texts = {(r["doc"], r["text"]) for r in new.values()}
+    kinds = ("numbered", "lettered", "section")
+    o_pool = [k for k, r in old.items() if r["kind"] in kinds and (r["doc"], r["text"]) not in new_texts and k not in exact]
+    n_pool = [k for k, r in new.items() if r["kind"] in kinds and (r["doc"], r["text"]) not in old_texts and k not in exact.values()]
+    rule_moves = {k[3:]: v[3:] for k, v in exact.items() if k.startswith("CR ") and v.startswith("CR ") and "." not in k}
+    by_parent: dict[tuple, list[str]] = {}
+    for k in n_pool:
+        r = new[k]
+        by_parent.setdefault((r["doc"], r["kind"], _parent(r)), []).append(k)
+
+    num_pat = re.compile(r"(?<![\d.])(" + "|".join(sorted(rule_moves, reverse=True)) + r")(?=[.\s,;:)”–a-z]|$)") if rule_moves else None
+
+    def renumbered(text: str) -> str:
+        """Old text with cross-references renumbered ("see rule 729" -> "730") so they don't count as edits."""
+        return num_pat.sub(lambda mm: rule_moves[mm.group(1)], text) if num_pat else text
+
+    def expected_id(k: str) -> str | None:
+        """Where a subrule lands if only its parent rule was renumbered: CR 724.1a -> CR 725.1a."""
+        mm = re.match(r"^CR (\d{3})(\..+)$", k)
+        return f"CR {rule_moves[mm.group(1)]}{mm.group(2)}" if mm and mm.group(1) in rule_moves else None
+
+    def sim(a: str, b: str) -> float:
+        sm = SequenceMatcher(None, a, b, autojunk=False)
+        return sm.ratio() if sm.real_quick_ratio() >= FUZZY_MIN and sm.quick_ratio() >= FUZZY_MIN else 0.0
+
+    best_old: dict[str, tuple[float, float, str]] = {}
+    for k in o_pool:
+        r = old[k]
+        parent = _parent(r)
+        parent = rule_moves.get(parent, parent) if r["doc"] == "CR" else parent
+        scores = sorted(((sim(renumbered(r["text"]), new[c]["text"]), c) for c in by_parent.get((r["doc"], r["kind"], parent), [])), reverse=True)
+        if scores and scores[0][0] > 0:
+            best_old[k] = (scores[0][0], scores[1][0] if len(scores) > 1 else 0.0, scores[0][1])
+    best_new: dict[str, tuple[float, str]] = {}
+    for k, (s, _, c) in best_old.items():
+        if s > best_new.get(c, (0.0, ""))[0]:
+            best_new[c] = (s, k)
+
+    moves, ambiguous = {}, []
+    for k, (s, runner_up, c) in best_old.items():
+        if c == k or s < FUZZY_MIN - 0.15:
+            continue  # in-place edit, or not similar at all
+        mutual = best_new.get(c, (0, ""))[1] == k
+        clear = s >= FUZZY_MIN and s - runner_up >= FUZZY_MARGIN
+        # near-identical siblings: accept the one in the expected position (same suffix, renumbered parent)
+        positional = c == expected_id(k) and s >= FUZZY_MIN - 0.05
+        if mutual and (clear or positional):
+            moves[k] = c
+        else:
+            ambiguous.append({"old": k, "candidate": c, "similarity": round(s, 3), "runner_up": round(runner_up, 3), "mutual": mutual})
+    return moves, ambiguous
 
 
 CHUNK = re.compile(r"^CR (\d{3}\.\d+)-\d+$")
@@ -123,7 +203,10 @@ def main():
     history = json.loads(hist.read_text()) if hist.exists() else []
     if any(all(target.get(d) == v for d, v in h["to_versions"].items()) for h in history) and "--force" not in sys.argv:
         sys.exit(f"Already migrated to {target} (curated/id_moves.json). Re-applying would shift ids twice. Use --force only if you know why.")
-    m = build_map(old, new)
+    report: dict = {}
+    m = build_map(old, new, report)
+    for a in report["ambiguous"]:
+        print(f"  ambiguous (not migrated, review): {a}")
     files = json.loads((ROOT / "index" / "files.json").read_text())
     m.update(chunk_map(referenced_ids(), new, files))
     print(f"{len(m)} id moves")
@@ -133,7 +216,7 @@ def main():
     print(("would rewrite" if dry else "rewrote"), json.dumps(counts, indent=1))
     (ROOT / "index").mkdir(exist_ok=True)
     if not dry:
-        history.append({"to_versions": target, "moves": m})
+        history.append({"to_versions": target, "moves": m, "fuzzy": report["fuzzy"]})
         hist.write_text(json.dumps(history, indent=1))
 
 

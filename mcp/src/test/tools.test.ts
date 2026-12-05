@@ -26,6 +26,20 @@ test("get_rule returns verbatim text, children and citation", () => {
   assert.doesNotMatch(one, /702\.19d/);
 });
 
+test("old citations follow recorded renumberings", () => {
+  // 2026-11-06 inserted rule 713: Taking Shortcuts moved 732 -> 733, Day and Night 731 -> 732
+  const old = T.getRule(d, "CR 732.4", false, "2026-08-07");
+  assert.match(old, /Renumbered:\*\* CR 732\.4 as cited under the rules of 2026-08-07 is now \*\*CR 733\.4\*\*/);
+  assert.match(old, /\*\*733\.4\.\*\* If a loop/);
+  // a citation made after the change is left alone
+  assert.doesNotMatch(T.getRule(d, "CR 732", false, "2026-12-01"), /Renumbered/);
+  // no date: current meaning plus a warning about the old one
+  const cur = T.getRule(d, "CR 732", false);
+  assert.match(cur, /Before then, CR 732 held the text that is now \*\*CR 733\*\* \(Taking Shortcuts\)/);
+  // ids that no longer exist are followed without a date (re-split file chunks)
+  assert.match(T.getRule(d, "CR 712.9-20", false), /now \*\*CR 712\*\*/);
+});
+
 test("glossary and keywords", () => {
   assert.match(T.define(d, "mana value"), /Mana Value/i);
   assert.match(T.getKeyword(d, "ward"), /702\.\d+a\*\* Ward/);

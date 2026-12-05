@@ -11,5 +11,6 @@
 | `infractions.json` | list of situations → JAR remedy / IPG infraction / CR rules | Judge rulings by REL (curated) |
 | `bridges.json` | CR concept ↔ tournament policy links | (curated) |
 | `versions.json` | doc → effective date and source file | Put in every citation |
+| `id_moves.json` | renumbering history: per update, old id → new id | Translate a citation from an older rules version (`get_rule(id, as_of)` in the MCP server) |
 
 Citation ids: `CR 702.19c`, `CR Glossary: Trample`, `MTR 3.4`, `IPG 2.1`, `JAR Common Issues: missed-trigger`.

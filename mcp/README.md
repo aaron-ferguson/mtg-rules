@@ -22,7 +22,7 @@ The server finds the repo automatically; set `MTG_RULES_DIR` to point it at a di
 
 | Tool | Purpose |
 |---|---|
-| `get_rule(id, include_children?)` | Verbatim text + citation: `702.19c`, `CR 613`, `CR section 5`, `MTR 3.4`, `MTR B`, `IPG 2.1`, `JAR Common Issues: missed-trigger` |
+| `get_rule(id, include_children?, as_of?)` | Verbatim text + citation: `702.19c`, `CR 613`, `CR section 5`, `MTR 3.4`, `MTR B`, `IPG 2.1`, `JAR Common Issues: missed-trigger`. `as_of` (YYYY-MM-DD) translates a citation from an older rules version to today's number; without it, renumbered ids carry a note |
 | `search_rules(query, doc?, rel?, limit?)` | BM25 + alias search across all documents; `rel` ranks JAR (regular) or IPG (competitive) first |
 | `define(term)` | CR glossary entry |
 | `get_keyword(name)` | All rules for a keyword ability/action |

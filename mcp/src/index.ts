@@ -22,11 +22,15 @@ server.registerTool(
   {
     title: "Get rule text",
     description:
-      "Exact, verbatim text of a rule by citation id, with source and effective date. Accepts CR numbers ('702.19c', 'CR 613', 'CR section 5'), MTR/IPG sections ('MTR 3.4', 'IPG 2.1', 'MTR B' for appendices), JAR ids ('JAR Common Issues: missed-trigger'). A CR rule or numbered subrule returns all its lettered subrules unless include_children=false.",
-    inputSchema: { id: z.string(), include_children: z.boolean().optional() },
+      "Exact, verbatim text of a rule by citation id, with source and effective date. Accepts CR numbers ('702.19c', 'CR 613', 'CR section 5'), MTR/IPG sections ('MTR 3.4', 'IPG 2.1', 'MTR B' for appendices), JAR ids ('JAR Common Issues: missed-trigger'). A CR rule or numbered subrule returns all its lettered subrules unless include_children=false. Rule numbers can shift when Wizards inserts rules: for a citation taken from an older source, pass as_of (the date of the rules it was written under, e.g. '2026-08-07') and the old number is translated to the current one. Without as_of, ids that were renumbered carry a note.",
+    inputSchema: {
+      id: z.string(),
+      include_children: z.boolean().optional(),
+      as_of: z.string().optional().describe("Date of the rules version the citation comes from (YYYY-MM-DD)"),
+    },
     annotations: RO,
   },
-  async ({ id, include_children }) => text(T.getRule(data, id, include_children ?? true)),
+  async ({ id, include_children, as_of }) => text(T.getRule(data, id, include_children ?? true, as_of)),
 );
 
 server.registerTool(

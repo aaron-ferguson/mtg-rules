@@ -25,7 +25,27 @@ function clip(s: string, path?: string): string {
   return s.slice(0, MAX_CHARS) + `\n\n…[truncated; read the full text at ${path ?? "the cited file"} or request a narrower id]`;
 }
 
-export function getRule(d: RulesData, id: string, includeChildren = true): string {
+function titleOf(d: RulesData, id: string): string {
+  const r = d.byId.get(id);
+  return r ? (r.doc === "CR" && r.rule_title && r.kind !== "rule" ? r.rule_title : r.title) : "";
+}
+
+export function getRule(d: RulesData, id: string, includeChildren = true, asOf?: string): string {
+  // Citations from older rules versions: follow recorded renumberings (index/id_moves.json)
+  let note = "";
+  const asked = d.normalizeId(id) ?? d.idCandidates(id)[0] ?? id.trim();
+  const moved = d.resolveMoved(asked, asOf);
+  if (moved.steps.length) {
+    const chain = moved.steps.map((st) => `${st.from} → ${st.to} (${st.effective})`).join(", ");
+    note = `> **Renumbered:** ${asked}${asOf ? ` as cited under the rules of ${asOf}` : ""} is now **${moved.id}** — ${titleOf(d, moved.id)}. History: ${chain}.\n\n`;
+    id = moved.id;
+  } else if (!asOf) {
+    const former = d.formerMeanings(asked);
+    if (former.length) {
+      const f = former[former.length - 1];
+      note = `> **Note:** rule numbers changed on ${f.effective}. Before then, ${asked} held the text that is now **${f.now}** (${titleOf(d, f.now)}). If this citation predates ${f.effective}, read ${f.now} instead, or pass as_of.\n\n`;
+    }
+  }
   const nid = d.normalizeId(id);
   if (!nid) {
     const hits = d.search(id, { limit: 5 });
@@ -35,7 +55,7 @@ export function getRule(d: RulesData, id: string, includeChildren = true): strin
   const recs = includeChildren ? d.children(nid) : [r];
   const head = r.doc === "CR" && r.rule && r.kind !== "rule" ? `# CR ${r.rule}. ${r.rule_title ?? r.title}\n\n` : "";
   const body = recs.map(fmtRecord).join("\n\n");
-  return clip(head + body + `\n\n${cite(d, r)}`, r.path);
+  return clip(note + head + body + `\n\n${cite(d, r)}`, r.path);
 }
 
 export function searchRules(d: RulesData, query: string, opts: { doc?: string; rel?: Rel; limit?: number }): string {
@@ -174,5 +194,5 @@ Produce a ruling using ONLY the official documents available through the mtg-rul
 Answer format:
 - **Ruling:** what to do now, step by step (the fix), and any penalty (Regular REL: usually none beyond education; say so).
 - **Why:** 2–4 sentences.
-- **Citations:** each as \`DOC id\` with a short verbatim quote, e.g. \`JAR Common Issues: missed-trigger\` — "…", \`CR 603.2\` — "…". Include document effective dates.
+- **Citations:** each as \`DOC id\` with a short verbatim quote, e.g. \`JAR Common Issues: missed-trigger\` — "…", \`CR 603.2\` — "…". Include document effective dates (rule numbers can change between versions; a citation is only unambiguous with its date).
 - **Confidence / caveats:** note anything uncertain. Never invent a rule number or quote; if the documents don't cover it, say so and recommend the Head Judge's discretion.`;

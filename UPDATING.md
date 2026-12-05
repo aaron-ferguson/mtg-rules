@@ -27,8 +27,9 @@ Renumbering is the main risk to judge rulings: when Wizards inserts a rule, late
 (e.g. 2026-11-06 moved *Taking Shortcuts* from 732 to 733). Ids stay valid but point at different text,
 so the job handles them in two steps:
 - **Migration** (`scripts/migrate_ids.py`, run automatically): rules whose text is identical but whose id changed,
-  rule headings matched by title, and re-split file chunks are rewritten in every curated file in one simultaneous
-  pass. The result is recorded in `curated/id_moves.json`. A migration is not idempotent, so the script refuses to
+  rule headings matched by title, subrules that moved *and* were reworded (≥85% similar, same parent rule, mutual
+  best match, or the near-identical sibling in the expected position), and re-split file chunks are rewritten in every
+  curated file in one simultaneous pass. Near misses are not migrated; if curated data cites one, the run goes to review. The result is recorded in `curated/id_moves.json`. A migration is not idempotent, so the script refuses to
   apply one twice.
 - **Review**: a curated reference is flagged only when the text it cites actually changed, ignoring renumbered
   cross-references inside rule text.
@@ -44,13 +45,16 @@ Latest documents: <https://magic.wizards.com/en/rules> (CR) and <https://wpn.wiz
    in `scripts/` for the new formatting quirk. Never edit the output.
 3. **Validate:** `make validate`.
    - `[fidelity]` must pass. A large missing/extra count means the parser dropped or duplicated text.
-   - `[curated] unknown id` means curated data points at a rule that was removed or renumbered. Update `curated/*.json`.
+   - `[curated] unknown id` means curated data points at a rule that was removed or renumbered. Run
+     `git show HEAD:index/rules.jsonl > /tmp/old.jsonl && python3 scripts/migrate_ids.py /tmp/old.jsonl` (the job does
+     this automatically), then fix anything left by hand.
    - `[enrichment] missing/stale` lists files whose text changed or that are new.
 4. **Re-enrich only what changed:** write a manifest of the listed ids (`[{id, path}]`) and run an agent per batch with
    `curated/ENRICHMENT_SPEC.md`. Agents write `curated/parts/<batch>.json`. Then run `make merge build validate`.
 5. **Review the diff:** `git diff --stat`, then skim the rule files that changed. The diff of `comprehensive-rules/` *is*
    the rules changelog for the release.
-6. **Test:** `make test`. The judge-scenario hit rate must stay ≥ 85%. If a scenario's expected rule was renumbered, update `tests/scenarios.json`.
+6. **Test:** `make test` and `make cases` (validation cases citing changed rules are flagged in `validation/REVIEW.md`).
+   The judge-scenario hit rate must stay ≥ 85%. Scenario ids are migrated automatically when rules are renumbered.
 7. Update the effective dates in the root `README.md` table, then commit as `Update CR to YYYY-MM-DD`.
 
 Tip: Wizards also publishes the CR as a `.txt` file. The parser currently reads the PDF. If formatting issues pile up,

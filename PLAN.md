@@ -1,6 +1,8 @@
 # Build Plan: AI-navigable MTG rules repository
 
-> **Status (2026-12-04):** Phases 1–5 are built. The repo has 587 content files, a validated word-for-word match with the sources, 593 agent-written summaries and 1,243 aliases, the MCP server (8 tools + `judge_ruling` prompt) and CI. Next: build the judge-assistant app on top of the MCP server and expand `tests/scenarios.json` with expected rulings.
+> **Status (2026-12-05):** Phases 1–6 are built. The repo has 591 content files, a validated word-for-word match with the sources, 597 agent-written summaries and 1,291 aliases, the MCP server (8 tools + `judge_ruling` prompt) and CI. The monthly update job applied CR 2026-11-06 and MTR 2026-02-27, including a renumbering of rules 713–733. Next: collect the first validation cases (`validation/`), then build the judge-assistant app on top of the MCP server.
+>
+> The source table below records the versions the project started from; current versions are in `README.md` and `index/versions.json`.
 
 ## Sources (current versions in repo root)
 
@@ -89,8 +91,15 @@ The plain file tree already works for any agent with file access. An MCP server 
 - `git init`, add the remote `aaron-ferguson/mtg-rules`, and make the first commit (pushing only on your go-ahead).
 - `UPDATING.md`: put the new PDF in `sources/`, run `build.py` and `validate.py`, and re-run enrichment only for rules that changed (diff on `rules.jsonl`).
 
+### Phase 6: Keeping current (added 2026-12-05)
+- **Update job** (`scripts/update_rules.py`, `.github/workflows/update-rules.yml`): monthly and manual; finds, downloads and applies new versions; audit log in `audit/`; clean updates commit to main, anything doubtful opens a PR.
+- **Renumbering** (`scripts/migrate_ids.py`): migrates curated ids across rule insertions; history in `curated/id_moves.json`; the MCP `get_rule(id, as_of)` translates old citations.
+- **Validation** (`validation/`, `scripts/check_cases.py`): judge rulings from approved sources are compared with ours; conflicts are raised for joint review; Reddit and unvalidated sources are blocked.
+
 ## Decisions
 - MCP server: **TypeScript**. Scryfall `get_card` is **included now**. Source PDFs are **committed**, and the work is **pushed to main**.
+- Rule ids stay the **official numbers** (readable, what judges cite); stability comes from automatic migration plus the move history, not from internal ids. File paths are not a stable interface.
+- Ruling sources: Gatherer/Scryfall are authoritative for cards; credentialed judge sources are test oracles whose disagreements go to the owner; Reddit and unvalidated sources are never used.
 
 ## Judge-assistant readiness (built in from Phase 1)
 The end goal is a tool where a judge at a casual event describes a situation and Claude
