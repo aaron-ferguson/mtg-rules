@@ -15,8 +15,11 @@ An FAQ-style quick reference for the most frequent mistakes, each with the resol
 An always-visible selector for **format** (Commander, Modern, Standard, ...) and **REL** (Regular, Competitive, Professional). Every screen filters through it: rulings, the quick reference, ban checks, rule history.
 - **Ban lists:** is card X banned in format Y, when, and the context of the ban.
 - **Rule history:** when a rule changed and why, using the existing `id_moves` data and release diffs.
-- Open: not every format/REL pairing is valid (to be defined); the selector must say so rather than guess.
-- Open: ban-list and ban-context data is not in `sources/`. It needs an approved source and the same verbatim, dated discipline as the rules. Per AGENTS.md, no unvalidated sources.
+- **Decided (owner, 2026-12-05): every format/REL pairing is valid.** Rules determine how cards interact; REL determines the penalty for breaking a rule. They are independent, so the format only selects the ban list (card legality) and never restricts which rules or penalties apply.
+- **Initial formats:** Standard, Modern, Legacy, Vintage, Premodern, Commander.
+- **Ban-list sources:** pulled online, not stored in `sources/` PDFs, so each entry must carry its source URL and retrieval date.
+  - Standard, Modern, Legacy, Vintage (incl. restricted), Commander: the official Wizards Banned & Restricted page (`magic.wizards.com/en/banned-restricted-list`, an approved authoritative domain); ban dates and context from Wizards' announcement posts on the same domain.
+  - **Premodern: open.** It is community-run, is not on the Wizards page, and its site is not on `validation/sources.json`. Needs an owner decision on the source and its tier.
 
 ## D4. Escalation and call log
 A judge submits the situation plus their ruling and reasoning to the head judge, or logs it for later reference.
