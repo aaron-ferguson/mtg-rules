@@ -1,8 +1,8 @@
 # Competitive landscape: tools that overlap with the judge assistant
 
-Researched 2026-12-05 from web search results only. **Most product pages could not be opened**
-(the session network blocked them), so entries below repeat what search snippets said. Nothing here
-is verified by using the product. Treat every claim as a lead, and re-check before relying on it.
+Researched 2026-12-05. Product pages were read directly where marked "read"; other entries come from search
+snippets only ("snippet") and are leads to re-check. Nobody has *used* any of these products yet, so accuracy
+claims are the makers' own.
 
 ## What we are building (for comparison)
 
@@ -13,38 +13,37 @@ Rulings are checked against outside judge sources (`validation/`).
 
 ## Findings
 
-| Tool | Kind | What it does (as reported) | Overlap | Source |
+| Tool | Kind | What it does | Overlap with us | Status / source |
 |---|---|---|---|---|
-| MTG Judge | AI rules assistant (web) | Says answers are grounded in the Comprehensive Rules plus Scryfall card search | High for CR and cards; REL and penalties not stated | [landing page](https://mtg-judge-landing.pages.dev/) |
-| Arbiter | AI rules judge, Discord, beta | "AI-powered rules judge" for Magic | Medium; sources and REL handling unknown | [site](https://s3website.pages.dev/arbiter) |
-| MagicJudge | iPhone app | "AI-powered assistant" for Magic rules | Medium; details unknown | [App Store](https://apps.apple.com/mx/app/magicjudge/id6738770397) |
-| JudgeBot | Discord bot | Pulls up policy and rules documents; modelled on the Scryfall bot | Lookup only, not rulings | search result summary only |
-| JudgeOrbit (2026) | Judge companion app | Infraction and penalty reference, penalty and fix guide | High for IPG/JAR; a judges forum post (Aug 2026) reports several inaccuracies in its penalty and fix guide | [forum post](https://apps.magicjudges.org/forum/post/304227/) |
-| MTG Guide (Michael Wybrow) | iOS app, paid | Offline, searchable cards, rulings, CR, MTR, IPG | Reference lookup, no situation-to-ruling reasoning | [App Store](https://apps.apple.com/us/app/mtg-guide/id378754271) |
-| Android judge app (unnamed) | App | Bundles CR, IPG, JAR, MTR with a quick reference for infraction scenarios | Medium | [forum post](https://apps.magicjudges.org/forum/post/304024/) |
-| mtg-oracle (gregario) | MCP server, MIT, Node | 14 tools: card search, rulings, legality, `lookup_rule`, `get_glossary`, `get_keyword`, Commander tools. Rules come from Academy Ruins, not the PDFs. README read in full. | Same MCP approach; CR only, no MTR/IPG/JAR, no REL | [README](https://raw.githubusercontent.com/gregario/mtg-oracle/main/README.md) |
-| mtg-mcp (PyPI) | MCP server | CR lookup by section or keyword, rules search | CR only | [PyPI](https://pypi.org/project/mtg-mcp) |
-| mtg-mcp-server (j4th) | MCP server | Rules support optional, off by default; CR section index | CR only | [Smithery](https://smithery.ai/server/j4th/mtg-mcp-server) |
-| ericraio/mtg-mcp | MCP server (Swift) | `search_rules`, `explain_concept` over CR sections | CR only | [listing](https://mcpservers.org/servers/ericraio/mtg-mcp) |
-| UrzaGPT | Research paper | LoRA-tuned LLMs for Magic (arXiv 2508.08382) | Research on model tuning, not a product; details not read | [arXiv](https://arxiv.org/html/2508.08382v1) |
-| Wizards of the Coast patent | Patent filing | Gameplay assistant that answers rules questions, scores its confidence, then rules or asks for more information (per Draftsim). No released product found. | Same end goal; an official entrant is a risk to watch | [Draftsim](https://draftsim.com/mtg-ai-assistant-wotc/) |
+| MTG Judge | AI rules assistant (web), free, voluntary tips; by Joemocode | Answers grounded in the CR and Scryfall card search, "with citations you can verify". Says it "is not always correct" and offers an in-app dispute button. No signup. Unofficial fan content. | High for CR and card interactions. Does not mention MTR, IPG, JAR, REL or penalties. | read: [landing page](https://mtg-judge-landing.pages.dev/) |
+| MagicJudge | iPhone app, free with in-app purchases; Ambicon ApS | "AI-powered assistant ... trained on the official MTG ruleset"; rule search, card tagging. Latest release notes say every answer is checked against the actual card text. 1 rating. | Medium. Official documents beyond "the ruleset" are not named. | read: [App Store](https://apps.apple.com/mx/app/magicjudge/id6738770397) |
+| JudgeOrbit | Android app for judges (iOS not yet available); by Daniel Chew | Offline CR, IPG, JAR, MTR; tournament and penalty tracking, quick reference, flashcards, ban-list checker. Posted to the judges forum 2026-05-08. | High for IPG/JAR reference. A Level 2 judge reported on 2026-08-05 wrong procedures for IPG 2.1-2.3 and wrong penalties for 4.1-4.2 in its penalty and fix guide. | read: [forum post](https://apps.magicjudges.org/forum/post/304227/) |
+| MTG Guide (Michael Wybrow) | iOS/iPad app, free with in-app purchases, 4.6 from 730 ratings | Offline cards, Gatherer rulings, and full CR, MTR, IPG text; searchable with linked cross-references. Database updates need Premium. | Reference lookup only, no situation-to-ruling reasoning. | read: [App Store](https://apps.apple.com/us/app/mtg-guide/id378754271) |
+| Wizards of the Coast patent | Patent application US-20260045140-A1, filed 2025-10-07, published 2026-02-12 | Chatbot answers rules questions, scores its confidence, then either rules or asks for more detail; example shown on a phone. Draftsim speculates it could join the Companion app. No product announced as of 2026-04-28. | Same end goal. An official entrant is the main long-term risk. | read: [Draftsim](https://draftsim.com/mtg-ai-assistant-wotc/) |
+| mtg-oracle (gregario) | MCP server, MIT, Node 18+ | 14 tools: card search, rulings, legality, `lookup_rule`, `get_glossary`, `get_keyword`, Commander tools. Rules come from Academy Ruins, not the PDFs. | Same MCP approach; CR only, no MTR/IPG/JAR, no REL. | read: [README](https://raw.githubusercontent.com/gregario/mtg-oracle/main/README.md) |
+| mtg-mcp (PyPI) | MCP server | CR lookup by section or keyword, rules search. | CR only. | snippet: [PyPI](https://pypi.org/project/mtg-mcp) |
+| mtg-mcp-server (j4th) | MCP server | Rules support optional, off by default; CR section index. | CR only. | snippet: [Smithery](https://smithery.ai/server/j4th/mtg-mcp-server) |
+| ericraio/mtg-mcp | MCP server (Swift) | `search_rules`, `explain_concept` over CR sections. | CR only. | snippet: [listing](https://mcpservers.org/servers/ericraio/mtg-mcp) |
+| Arbiter | Reported as an AI rules judge on Discord, beta | **Not confirmed.** The search result URL (`s3website.pages.dev/arbiter`) is a 404 page for an unrelated site. | Unknown. | unverified lead |
+| JudgeBot | Discord bot | Reported to pull up policy and rules documents, modelled on the Scryfall bot. | Lookup only, if accurate. | snippet only |
+
+Ruled out: **UrzaGPT** ([arXiv 2508.08382](https://arxiv.org/abs/2508.08382)) is a fine-tuned LLM for draft pick
+recommendations, not rules. The second judges-forum link from the first search turned out to be the same JudgeOrbit post.
 
 ## Takeaways (provisional)
 
 - **CR-only MCP lookup is already crowded.** Four open-source servers exist, so a CR lookup alone is not a differentiator.
-- **Gaps none of them were reported to cover** (unverified, since most pages were unread): MTR, IPG and JAR
+- **Gaps none of them were reported to cover** (from the pages read; MagicJudge details are thin): MTR, IPG and JAR
   as first-class sources; REL-aware consequences; IPG upgrade/downgrade tracking; dated citations that survive
   rule renumbering; and checking rulings against outside judge sources.
-- **Accuracy is the weak point of the apps.** JudgeOrbit reported errors suggest judges will distrust a penalty
-  guide that is not word-for-word from the IPG.
-- **AI chat tools (MTG Judge, Arbiter, MagicJudge) are the closest competitors** on user experience. None of their
-  accuracy claims were verified.
+- **Accuracy is the weak point of the apps.** JudgeOrbit has reported IPG errors on a judges forum, which suggests
+  judges will distrust a penalty guide that is not word-for-word from the IPG.
+- **MTG Judge and MagicJudge are the closest competitors** on user experience. Neither names MTR, IPG, JAR or REL;
+  their accuracy claims are their own and untested.
 
 ## Open items
 
-1. Open the unread pages (needs `mtg-judge-landing.pages.dev`, `s3website.pages.dev`, `arxiv.org`,
-   `apps.magicjudges.org`, `apps.apple.com` and `draftsim.com` allowed in the environment) and fill in price,
-   sources, REL handling and evaluation results.
-2. Try the closest competitors on the cases in `validation/cases.jsonl` and record where they disagree with us.
+1. Try MTG Judge and MagicJudge on the cases in `validation/cases.jsonl` and record where they disagree with us.
+2. Find the real Arbiter, if it exists, and JudgeBot.
 3. Check whether the Wizards patent has become a product.
 4. Per `discovery-conventions.md`, decide what evidence says a judge would use ours over these before building.

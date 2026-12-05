@@ -7,6 +7,6 @@ Read those on demand — do not import them here.
 ## Profile
 - collaboration: solo     # see collaboration-modes.md
 - company: none
-- release: released       # see environment-conventions.md
+- release: pre-release     # see environment-conventions.md
 
 @AGENTS.md
