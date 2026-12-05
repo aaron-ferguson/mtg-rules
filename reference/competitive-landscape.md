@@ -30,6 +30,24 @@ Rulings are checked against outside judge sources (`validation/`).
 Ruled out: **UrzaGPT** ([arXiv 2508.08382](https://arxiv.org/abs/2508.08382)) is a fine-tuned LLM for draft pick
 recommendations, not rules. The second judges-forum link from the first search turned out to be the same JudgeOrbit post.
 
+## Wizards patent application (US20260045140A1): what is known
+
+- **Status:** pending application, not a granted patent. Title: "Virtual artificial intelligence-based gameplay
+  assistant". Applicant: Wizards of the Coast LLC. Published 2026-02-12.
+- **Dates conflict:** Draftsim says filed 2025-10-07; a Google Patents search snippet says filed 2025-08-07 with
+  priority to provisional 63/680,599 (2024-08-07). Check the USPTO record.
+- **Described behaviour (secondary sources only):** a player sends a rules query to a chatbot; the assistant
+  computes an answer and a confidence score, then delivers a ruling or asks for more detail; it also maintains a
+  digital representation of the current game state, and has a response for scenarios it cannot resolve definitively.
+  The patent figure shows a phone, with an example about Tom Bombadil and Elspeth Conquers Death.
+- **Not known:** the claim language. Only the claims define what a patent covers, so overlap cannot be judged yet.
+  Google Patents refused automated access on 2026-12-05 (a "sending automated queries" block), and no workaround
+  was attempted.
+- **To finish:** read the claims in USPTO Patent Public Search and compare them with this project (a REL-aware,
+  citation-based judge assistant that does not track game state). The pending claims may also change before any
+  grant. This is not legal advice; a freedom-to-operate opinion from a patent attorney is the real answer and is
+  worth getting before any public launch.
+
 ## Takeaways (provisional)
 
 - **CR-only MCP lookup is already crowded.** Four open-source servers exist, so a CR lookup alone is not a differentiator.
