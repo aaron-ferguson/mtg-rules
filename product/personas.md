@@ -3,7 +3,7 @@
 Hand-written product documentation (not generated; safe to edit). Referenced by ID (e.g. `P3`) from research and design docs.
 
 > **Status: draft, 2026-12-05.** Personas are hypotheses drawn from a first, thin research pass (search summaries only).
-> Each is to be validated and revised after the full research pass in [research/](research/README.md) (to come).
+> Research: [research/2026-12-05-player-judge-research.md](research/2026-12-05-player-judge-research.md) (Reddit and iOS reviews not covered). Personas remain drafts until validated with real users.
 
 | ID | Persona | Primary document(s) | REL context |
 |---|---|---|---|
