@@ -39,6 +39,7 @@ mcp/                         TypeScript MCP server
 tests/scenarios.json         judge/rules scenarios with expected citations (search regression + eval set)
 validation/                  cases compared with judge rulings from approved sources; REVIEW.md lists conflicts
 audit/                       log of every rules-update run and per-update rule diffs
+reference/                   project reference docs (hand-written): competitive landscape
 ```
 
 Every content file has YAML front-matter (`id`, `title`, `source` with effective date, `rel`, `penalty`, `summary`, `tags`)
