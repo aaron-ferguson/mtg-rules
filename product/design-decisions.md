@@ -1,0 +1,32 @@
+# Design decisions
+
+Hand-written product documentation. Evidence: [research/2026-12-05-player-judge-research.md](research/2026-12-05-player-judge-research.md). Personas: [personas.md](personas.md).
+Status: **proposal, nothing built.** Decisions below are the owner's, 2026-12-05.
+
+## D1. One tool for all personas
+No persona-specific modes or apps. The same features serve P1 to P5. The format and REL lens (D3) changes what is shown, not who the app is for. (The "grinder double-check" need is met by fast, exact answers, not a separate mode.)
+
+## D2. Common-mistakes quick reference (replaces "missed-trigger helper")
+An FAQ-style quick reference for the most frequent mistakes, each with the resolution at the selected format and REL, the verbatim citation and its effective date. Missed triggers are one entry among many.
+- Candidate entries come from the research (missed triggers, backups and shortcuts, illegal cards in a deck, mulligan variants, drawing extra cards, etc.), then from `index/infractions.json`.
+- Open: choose the initial list by how often each appears in judge threads, not by guess.
+
+## D3. Global lens: format + competition level
+An always-visible selector for **format** (Commander, Modern, Standard, ...) and **REL** (Regular, Competitive, Professional). Every screen filters through it: rulings, the quick reference, ban checks, rule history.
+- **Ban lists:** is card X banned in format Y, when, and the context of the ban.
+- **Rule history:** when a rule changed and why, using the existing `id_moves` data and release diffs.
+- Open: not every format/REL pairing is valid (to be defined); the selector must say so rather than guess.
+- Open: ban-list and ban-context data is not in `sources/`. It needs an approved source and the same verbatim, dated discipline as the rules. Per AGENTS.md, no unvalidated sources.
+
+## D4. Escalation and call log
+A judge submits the situation plus their ruling and reasoning to the head judge, or logs it for later reference.
+- **Setting per event: "priming" on or off.**
+  - On: the head judge receives the situation and the original ruling and why, to move quickly.
+  - Off: the call is logged and referenceable after the fact; the head judge hears the situation first-hand and is not primed.
+- Open: this is the first feature that needs accounts, a server and shared state; privacy and who-can-see-what must be designed before it is built. It overlaps with Judge Orbit's call log, so confirm what it does first.
+
+## Build order (proposed)
+1. Lens (D3) and ask-a-ruling answers scoped by it.
+2. Common-mistakes quick reference (D2), which reuses the lens.
+3. Ban lists and rule history (D3), gated on a validated data source.
+4. Escalation (D4), gated on the server and privacy design.
