@@ -2,7 +2,7 @@
 id: "CR 504"
 title: "Draw Step"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "5. Turn Structure"
 summary: "Draw step: the active player draws a card, then receives priority."
 tags: ["hand", "phases-steps", "priority", "turn-structure"]

@@ -2,7 +2,7 @@
 id: "CR 210"
 title: "Defense"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "2. Parts of a Card"
 summary: "Defense numbers on battle cards and the defense counters they enter the battlefield with."
 tags: ["battles", "counters"]

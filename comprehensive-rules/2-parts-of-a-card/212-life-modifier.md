@@ -2,7 +2,7 @@
 id: "CR 212"
 title: "Life Modifier"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "2. Parts of a Card"
 summary: "Life modifiers on vanguard cards, which change the owner's starting life total."
 tags: ["characteristics", "game-start", "vanguard"]

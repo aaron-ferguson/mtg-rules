@@ -2,7 +2,7 @@
 id: "CR Glossary B"
 title: "Glossary Background – Buyback"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 ---
 # CR Glossary — Background – Buyback
 
@@ -10,7 +10,7 @@ source: "CR_2026-08-07.pdf (effective August 7, 2026)"
 
 ### Background
 An enchantment type that, in combination with the “choose a Background” ability, may allow a legendary enchantment card to be your commander. See rule 702.124, “Partner,” and rule 903, “Commander.”
-→ [702.124](../7-additional-rules/702-keyword-abilities/702.124-partner.md), [903](../9-casual-variants/903-commander.md)
+→ [702.124](../7-additional-rules/702-keyword-abilities/702.124-partner.md), [903](../9-casual-variants/903-commander/README.md)
 
 ### Backup
 A keyword ability that lets a creature give +1/+1 counters to itself or another when it enters the battlefield. If a different creature is chosen, that creature also temporarily gains one or more abilities. See rule 702.165, “Backup.” Banding, “Bands with Other” Banding is a keyword ability that modifies the rules for declaring attackers and assigning combat damage. “Bands with other” is a specialized version of the ability. See rule 702.22, “Banding.”
@@ -46,6 +46,10 @@ A keyword ability that makes other attacking creatures better in combat. See rul
 ### Battlefield
 A zone. The battlefield is the zone in which permanents exist. It used to be known as the “in-play” zone. See rule 403, “Battlefield.”
 → [403](../4-zones/403-battlefield.md)
+
+### Beam me up
+A keyword ability that lets a player cast an instant or sorcery spell from their graveyard by paying a specific cost and returning a creature they control to its owner’s hand. See rule 702.196, “Beam me up.”
+→ [702.196](../7-additional-rules/702-keyword-abilities/702.196-beam-me-up.md)
 
 ### Becomes
 A word used in some trigger events to indicate a change in status or characteristics. See rule 603.2e.
@@ -113,7 +117,7 @@ A group of unopened Magic cards from a particular expansion. Booster packs are u
 
 ### Brawl
 An option for the Commander casual variant. See rule 903.12, “Brawl Option.” Bury (Obsolete) A term that meant “put [a permanent] into its owner’s graveyard.” In general, cards that were printed with the term “bury” have received errata in the Oracle card reference to read, “Destroy [a permanent]. It can’t be regenerated,” or “Sacrifice [a permanent].”
-→ [903.12](../9-casual-variants/903-commander.md)
+→ [903.12](../9-casual-variants/903-commander/903.10-903.13.md)
 
 ### Bushido
 A keyword ability that can make a creature better in combat. See rule 702.45, “Bushido.”

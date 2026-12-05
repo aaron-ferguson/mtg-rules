@@ -2,10 +2,10 @@
 id: "CR 711"
 title: "Leveler Cards"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "7. Additional Rules"
-summary: "Leveler cards: level symbols, level counter ranges that set power, toughness and abilities, and default values."
-tags: ["characteristics", "keyword-ability", "level-counters", "leveler"]
+summary: "Leveler cards: level symbols, level counter ranges that set power, toughness and abilities."
+tags: ["counters", "keyword-ability", "level-counters", "leveler-cards"]
 ---
 # CR 711. Leveler Cards
 
@@ -25,7 +25,7 @@ tags: ["characteristics", "keyword-ability", "level-counters", "leveler"]
 
 **711.6.** In every zone other than the battlefield, a leveler card has the power and toughness denoted by its uppermost power/toughness box.
 
-**711.7.** Some enchantments have the subtype Class and associated abilities that give them a class level. These are not level up abilities and class levels do not interact with level counters. See rule 716, “Class Cards.”
+**711.7.** Some enchantments have the subtype Class and associated abilities that give them a class level. These are not level up abilities and class levels do not interact with level counters. See rule 717, “Class Cards.”
 
 ---
-See also: [702.87](702-keyword-abilities/702.87-level-up.md), [716](716-class-cards.md)
+See also: [702.87](702-keyword-abilities/702.87-level-up.md), [717](717-class-cards.md)

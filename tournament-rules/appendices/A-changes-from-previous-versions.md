@@ -2,7 +2,7 @@
 id: "MTR A"
 title: "Changes From Previous Versions"
 doc: "Magic: The Gathering Tournament Rules"
-source: "MTR_2025-04-21.pdf (effective April 21, 2025)"
+source: "MTR_2026-02-27.pdf (effective February 27, 2026)"
 rel: ["regular", "competitive", "professional"]
 summary: "Summary of rule changes between the current and previous versions of the Tournament Rules."
 tags: ["changelog", "formats", "tournament-procedure"]
@@ -13,12 +13,10 @@ tags: ["changelog", "formats", "tournament-procedure"]
 
 Only changes from the current version and the previous version of this document will be displayed in this appendix.
 
-**April 11, 2025**
+**February 27, 2026**
 
-3.7: New set added. 3.13: Switching away from ‘reveal’ as that has game meaning. 4.1: Adding speed to status information. 5.2: Rewards must come from outside-the-game to be Bribery. 6.3: New set added. 6.4: New set added. 6.7: New set added.
+3.7: New sets added. 6.3: New sets added. 6.4: New sets added. 6.7: New set added. Appendix D: Upcoming sets added.
 
-**March 31, 2025**
+**November 10, 2025**
 
-3.3: Language updated. 3.7: New sets added. 6.3: New sets added. 6.4: New sets added. 1 card banned. 6.6: 2 cards banned. 6.7: New sets added.
-
-**Appendix D: Upcoming sets added**
+3.7: New set added. 6.3: Three (3) cards banned. New set added. 6.4: New set added. 6.6: Two (2) cards banned. 6.7: One (1) card banned. New set added. Appendix D: Upcoming set added.

@@ -2,18 +2,19 @@
 
 [↑ Comprehensive Rules](../README.md)
 
-703 terms, one file per first letter (large letters split in two). Each term ends with links to its rules.
+708 terms, one file per first letter (large letters split in two). Each term ends with links to its rules.
 Machine lookup: `index/glossary.json` (term → text, refs, path).
 
-- [A](A.md): Abandon – Awaken (53 terms)
-- [B](B.md): Background – Buyback (29 terms)
+- [A](A.md): Abandon – Aura Swap (53 terms)
+- [A-2](A-2.md): Awaken – Awaken (1 terms)
+- [B](B.md): Background – Buyback (30 terms)
 - [C](C.md): Card – Convert (50 terms)
 - [C-2](C-2.md): Convoke – Cycling (13 terms)
 - [D](D.md): Damage – Dungeon (44 terms)
-- [E](E.md): Earthbend – Extra Turn (48 terms)
-- [F](F.md): Fabricate – Fused Split Spell (37 terms)
+- [E](E.md): Earthbend – Extra Turn (49 terms)
+- [F](F.md): Fabricate – Fused Split Spell (38 terms)
 - [G](G.md): General – Graveyard (10 terms)
-- [H](H.md): Hand – Hybrid Phyrexian Mana Symbols (18 terms)
+- [H](H.md): Hand – Hybrid Phyrexian Mana Symbols (19 terms)
 - [I](I.md): If – Islandwalk (26 terms)
 - [J](J.md): Job Select – Jump-Start (3 terms)
 - [K](K.md): Keyword Ability – Kindred (5 terms)

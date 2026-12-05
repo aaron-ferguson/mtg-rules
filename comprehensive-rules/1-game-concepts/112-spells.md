@@ -2,7 +2,7 @@
 id: "CR 112"
 title: "Spells"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "1. Game Concepts"
 summary: "Spells: a spell is a card on the stack, copies of spells, spell ownership and controller, and characteristics."
 tags: ["copy", "ownership", "spells", "stack"]

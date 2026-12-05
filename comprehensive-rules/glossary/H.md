@@ -2,7 +2,7 @@
 id: "CR Glossary H"
 title: "Glossary Hand – Hybrid Phyrexian Mana Symbols"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 ---
 # CR Glossary — Hand – Hybrid Phyrexian Mana Symbols
 
@@ -40,6 +40,10 @@ A keyword ability that exiles cards. A card exiled this way “haunts” a creat
 ### Heal
 To remove damage marked on a permanent. See rule 701.69, “Heal.”
 → [701.69](../7-additional-rules/701-keyword-actions/701.69-heal.md)
+
+### Heartwood Token
+A Heartwood token is a red and green artifact token with “{T}: Add {R} or {G}.” For more information about predefined tokens, see rule 111.10.
+→ [111.10](../1-game-concepts/111-tokens.md)
 
 ### Hexproof
 A keyword ability that precludes a permanent or player from being targeted by an opponent. See rule 702.11, “Hexproof.”

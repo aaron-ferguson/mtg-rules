@@ -2,10 +2,10 @@
 id: "CR 202"
 title: "Mana Cost and Color"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "2. Parts of a Card"
-summary: "Mana cost, mana symbols, object colors derived from mana costs, and mana value calculation."
-tags: ["characteristics", "colors", "mana"]
+summary: "Mana cost and color: how mana symbols set an object's color, and how mana value is calculated."
+tags: ["characteristics", "color", "costs", "mana"]
 ---
 # CR 202. Mana Cost and Color
 
@@ -37,7 +37,7 @@ tags: ["characteristics", "colors", "mana"]
 
 **202.3a** The mana value of an object with no mana cost is 0, unless that object is the back face of a nonmodal double-faced permanent or spell, or it is a melded permanent.
 
-**202.3b** The mana value of the back face of a nonmodal double-faced permanent or spell’s back face is calculated as though it had the mana cost of its front face. If a permanent or spell is a copy of the back face of a nonmodal double-faced object (even if the card representing that copy is itself a double-faced card), the mana value of the copy is 0.
+**202.3b** The mana value of the back face of a nonmodal double-faced permanent or spell’s back face is calculated as though it had the mana cost of its front face. If a permanent or spell is a copy of the back face of a nonmodal double-faced object (even if the card representing that copy is itself a double-faced card), the mana value of the copy is 0. (See rule 712, “Double-Faced Cards.”)
 
 > Example: Huntmaster of the Fells is a nonmodal double-faced card with mana cost {2}{R}{G}. Its mana value is 4. After it transforms to its other face (Ravager of the Fells), its mana value remains 4.
 
@@ -45,7 +45,7 @@ tags: ["characteristics", "colors", "mana"]
 
 > Example: Insectile Aberration is the back face of a nonmodal double-faced card whose front face has mana cost {U}. It becomes a copy of Ravager of the Fells. Its mana value becomes 0.
 
-**202.3c** The mana value of a melded permanent is calculated as though it had the combined mana cost of the front faces of each card that represents it. If a permanent is a copy of a melded permanent (even if that copy is represented by two other meld cards), the mana value of the copy is 0.
+**202.3c** The mana value of a melded permanent is calculated as though it had the combined mana cost of the front faces of each card that represents it. If a permanent is a copy of a melded permanent (even if that copy is represented by two other meld cards), the mana value of the copy is 0. (See rule 713, “Meld Cards.”)
 
 **202.3d** The mana value of a split card not on the stack or of a fused split spell on the stack is determined from the combined mana costs of its halves. Otherwise, while a split card is on the stack, the mana value of the spell is determined by the mana cost of the half that was chosen to be cast. See rule 709, “Split Cards.”
 
@@ -64,4 +64,4 @@ tags: ["characteristics", "colors", "mana"]
 **202.4.** Any additional cost listed in an object’s rules text or imposed by an effect isn’t part of the mana cost. (See rule 601, “Casting Spells.”) Such costs are paid at the same time as the spell’s other costs.
 
 ---
-See also: [107.4](../1-game-concepts/107-numbers-and-symbols/107.4-107.16.md), [107.4f](../1-game-concepts/107-numbers-and-symbols/107.4-107.16.md), [118.6](../1-game-concepts/118-costs.md), [305](../3-card-types/305-lands.md), [107.4e](../1-game-concepts/107-numbers-and-symbols/107.4-107.16.md), [204](204-color-indicator.md), [105.3](../1-game-concepts/105-colors.md), [709](../7-additional-rules/709-split-cards.md), [601](../6-spells-abilities-and-effects/601-casting-spells/README.md)
+See also: [107.4](../1-game-concepts/107-numbers-and-symbols/107.4-107.16.md), [107.4f](../1-game-concepts/107-numbers-and-symbols/107.4-107.16.md), [118.6](../1-game-concepts/118-costs.md), [305](../3-card-types/305-lands.md), [107.4e](../1-game-concepts/107-numbers-and-symbols/107.4-107.16.md), [204](204-color-indicator.md), [105.3](../1-game-concepts/105-colors.md), [712](../7-additional-rules/712-double-faced-cards.md), [713](../7-additional-rules/713-meld-cards.md), [709](../7-additional-rules/709-split-cards.md), [601](../6-spells-abilities-and-effects/601-casting-spells/README.md)

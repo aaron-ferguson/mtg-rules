@@ -2,10 +2,10 @@
 id: "CR 405"
 title: "Stack"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "4. Zones"
-summary: "The stack: ordering of spells and abilities, their controllers, and actions that do not use the stack."
-tags: ["priority", "special-actions", "stack"]
+summary: "The stack: how spells and abilities are ordered and resolved, and which game actions do not use the stack."
+tags: ["priority", "resolution", "stack", "triggered-abilities"]
 ---
 # CR 405. Stack
 
@@ -15,7 +15,7 @@ tags: ["priority", "special-actions", "stack"]
 
 **405.3.** If an effect puts two or more objects on the stack at the same time, those controlled by the active player are put on lowest, followed by each other player’s objects in APNAP order (see rule 101.4). If a player controls more than one of these objects, that player chooses their relative order on the stack.
 
-**405.4.** Each spell has all the characteristics of the card associated with it. Each activated or triggered ability that’s on the stack has the text of the ability that created it and no other characteristics. The controller of a spell is the player who cast it. The controller of an activated ability is the player who activated it. The controller of a triggered ability is the player who controlled the ability’s source when it triggered, unless it’s a delayed triggered ability. To determine the controller of a delayed triggered ability, see rules 603.7d–f.
+**405.4.** Each spell has all the characteristics of the card associated with it. Each activated or triggered ability that’s on the stack has the text of the ability that created it and no other characteristics. The controller of a spell is the player who cast it. The controller of an activated ability is the player who activated it. The controller of a triggered ability is the player who controlled the ability’s source when it triggered, unless it’s a delayed triggered ability. To determine the controller of a delayed triggered ability, see rules 603.7d–g.
 
 **405.5.** When all players pass in succession, the top (last-added) spell or ability on the stack resolves. If the stack is empty when all players pass, the current step or phase ends and the next begins.
 

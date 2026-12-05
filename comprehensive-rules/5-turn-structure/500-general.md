@@ -2,7 +2,7 @@
 id: "CR 500"
 title: "General"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "5. Turn Structure"
 summary: "Overview of turn phases and steps, how they end, effect expiry, and extra turns, phases and steps."
 tags: ["extra-turns", "mana", "phases-steps", "priority", "timing", "turn-structure"]

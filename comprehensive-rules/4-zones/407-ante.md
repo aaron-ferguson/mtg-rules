@@ -2,7 +2,7 @@
 id: "CR 407"
 title: "Ante"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "4. Zones"
 summary: "The ante zone and playing for ante, an optional variant forbidden in tournament play."
 tags: ["ante", "formats", "zones"]

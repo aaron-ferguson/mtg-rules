@@ -2,7 +2,7 @@
 id: "CR Glossary T"
 title: "Glossary The Ring – Typecycling"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 ---
 # CR Glossary — The Ring – Typecycling
 
@@ -125,7 +125,7 @@ A keyword ability that lets a player search their library for a replacement crea
 
 ### Transform
 To turn a double-faced card so its other face is up. See rule 701.27, “Transform.” Transforming Double-Faced Cards (Obsolete) An older name for nonmodal double-faced cards. See rule 712, “Double-Faced Cards.”
-→ [701.27](../7-additional-rules/701-keyword-actions/701.27-transform.md), [712](../7-additional-rules/712-double-faced-cards/README.md)
+→ [701.27](../7-additional-rules/701-keyword-actions/701.27-transform.md), [712](../7-additional-rules/712-double-faced-cards.md)
 
 ### Transmute
 A keyword ability that lets a player search their library for a replacement card. See rule 702.53, “Transmute.”

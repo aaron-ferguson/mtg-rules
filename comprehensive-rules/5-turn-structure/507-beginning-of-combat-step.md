@@ -2,7 +2,7 @@
 id: "CR 507"
 title: "Beginning of Combat Step"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "5. Turn Structure"
 summary: "Beginning of combat step: defending player choice in multiplayer games, then priority for the active player."
 tags: ["combat", "multiplayer", "phases-steps", "priority"]

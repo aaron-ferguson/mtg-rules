@@ -2,7 +2,7 @@
 id: "CR Glossary C"
 title: "Glossary Card – Convert"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 ---
 # CR Glossary — Card – Convert
 
@@ -24,8 +24,8 @@ A keyword ability that may let a player cast a random extra spell for no cost. S
 → [702.85](../7-additional-rules/702-keyword-abilities/702.85-cascade.md)
 
 ### Case
-An enchantment subtype. Cases have a “to solve” ability that set a condition its controller must meet in order for the “solved” ability to take effect. See rule 719, “Case Cards.”
-→ [719](../7-additional-rules/719-case-cards.md)
+An enchantment subtype. Cases have a “to solve” ability that set a condition its controller must meet in order for the “solved” ability to take effect. See rule 720, “Case Cards.”
+→ [720](../7-additional-rules/720-case-cards.md)
 
 ### Cast
 To take a card from where it is (usually the hand), put it on the stack, and pay its costs, so that it will eventually resolve and have its effect. See rule 601, “Casting Spells.” Caster (Obsolete) An obsolete term that referred to the player who cast a spell. In general, cards that were printed with the term “caster” have received errata in the Oracle card reference to say “controller.” Casting Cost (Obsolete) An obsolete term for mana cost. Cards printed with this text have received errata in the Oracle card reference.
@@ -65,7 +65,7 @@ Information that defines an object. See rule 109.3.
 
 ### Choose a Background
 A variant of the partner ability that lets two legendary permanent cards be your commander in the Commander variant rather than one if one of them has the “choose a Background” ability and the other is a Background enchantment card. See rule 702.124, “Partner,” and rule 903, “Commander.”
-→ [702.124](../7-additional-rules/702-keyword-abilities/702.124-partner.md), [903](../9-casual-variants/903-commander.md)
+→ [702.124](../7-additional-rules/702-keyword-abilities/702.124-partner.md), [903](../9-casual-variants/903-commander/README.md)
 
 ### Cipher
 A keyword ability that allows you to encode a card on a creature and cast that card whenever that creature deals combat damage to a player. See rule 702.99, “Cipher.”
@@ -80,8 +80,8 @@ To have a mini-contest involving the top cards of players’ libraries. See rule
 → [701.30](../7-additional-rules/701-keyword-actions/701.30-clash.md)
 
 ### Class
-An enchantment subtype. Classes have a number of class level abilities that increase their level and grant them new abilities. See rule 716, “Class Cards.”
-→ [716](../7-additional-rules/716-class-cards.md)
+An enchantment subtype. Classes have a number of class level abilities that increase their level and grant them new abilities. See rule 717, “Class Cards.”
+→ [717](../7-additional-rules/717-class-cards.md)
 
 ### Cleanup Step
 Part of the turn. This step is the second and final step of the ending phase. See rule 514, “Cleanup Step.”
@@ -114,7 +114,7 @@ A number printed on most cards that has no effect on game play. See rule 213, �
 
 ### Color Identity
 A set of colors that determines what cards may be included in a deck for the Commander casual variant. See rule 903.4.
-→ [903.4](../9-casual-variants/903-commander.md)
+→ [903.4](../9-casual-variants/903-commander/903.1-903.9.md)
 
 ### Color Indicator
 A characteristic of an object. See rule 105, “Colors,” and rule 204, “Color Indicator.”
@@ -144,11 +144,11 @@ A zone for certain specialized objects that have an overarching effect on the ga
 ### Commander
 1. A casual variant in which each deck is led by a legendary card (usually a creature). See rule 903, “Commander.”
 2. A designation given to one legendary card in each player’s deck in the Commander casual variant.
-→ [903](../9-casual-variants/903-commander.md)
+→ [903](../9-casual-variants/903-commander/README.md)
 
 ### Commander Draft
 A casual variant in which players participate in a booster draft and then play multiplayer games. See rule 903.13, “Commander Draft.”
-→ [903.13](../9-casual-variants/903-commander.md)
+→ [903.13](../9-casual-variants/903-commander/903.10-903.13.md)
 
 ### Commander Ninjutsu
 A variant of the ninjutsu ability. See rule 702.49, “Ninjutsu.”
@@ -156,7 +156,7 @@ A variant of the ninjutsu ability. See rule 702.49, “Ninjutsu.”
 
 ### Commander Tax
 Informal term for the additional cost to cast a commander based on the number of times a player has cast it previously this game. See rule 903.8.
-→ [903.8](../9-casual-variants/903-commander.md)
+→ [903.8](../9-casual-variants/903-commander/903.1-903.9.md)
 
 ### Companion
 A keyword ability that allows a player to choose one creature card from outside the game as a companion if the restriction of that card’s companion ability is met. Once a player has chosen a companion, that player may pay {3} to put it into their hand once during the game. See rule 702.139, “Companion.”
@@ -203,8 +203,8 @@ An effect that modifies characteristics of objects, modifies control of objects,
 → [108.4](../1-game-concepts/108-cards.md)
 
 ### Control Another Player
-To make all choices and decisions that player is allowed to make, or is told to make, by rules or by any objects. See rule 723, “Controlling Another Player.”
-→ [723](../7-additional-rules/723-controlling-another-player.md)
+To make all choices and decisions that player is allowed to make, or is told to make, by rules or by any objects. See rule 724, “Controlling Another Player.”
+→ [724](../7-additional-rules/724-controlling-another-player.md)
 
 ### Convert
 To turn a double-faced card so its other face is up. See rule 701.28, “Convert.” Converted Mana Cost (Obsolete) An obsolete term for mana value. Cards printed with this term have received errata in the Oracle card reference.

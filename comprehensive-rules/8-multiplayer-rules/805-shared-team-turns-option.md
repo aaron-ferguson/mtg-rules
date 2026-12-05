@@ -2,7 +2,7 @@
 id: "CR 805"
 title: "Shared Team Turns Option"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "8. Multiplayer Rules"
 summary: "Shared team turns option, where teams take turns, share priority, and attack and block as groups."
 tags: ["casual-variant", "multiplayer", "priority", "teams", "turn-structure"]

@@ -2,10 +2,10 @@
 id: "CR 103"
 title: "Starting the Game"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "1. Game Concepts"
-summary: "Starting a game: choosing the first player, deck setup, starting life totals, mulligans, and opening-hand actions."
-tags: ["game-start", "mulligan", "multiplayer", "shuffling"]
+summary: "Starting a game: choosing the first player, shuffling, starting life totals, opening hands and mulligans."
+tags: ["deck-construction", "game-start", "hand", "mulligan"]
 ---
 # CR 103. Starting the Game
 
@@ -19,7 +19,7 @@ tags: ["game-start", "mulligan", "multiplayer", "shuffling"]
 
 **103.2.** Some games require additional steps that are taken after the starting player has been determined. Perform the actions listed in 103.2a–e in order, as applicable.
 
-**103.2a** If any players are using sideboards (see rule 100.4) or cards being represented by substitute cards (see rule 713), those cards are set aside. After this happens, each player’s deck is considered their starting deck.
+**103.2a** If any players are using sideboards (see rule 100.4) or cards being represented by substitute cards (see rule 714), those cards are set aside. After this happens, each player’s deck is considered their starting deck.
 
 **103.2b** If any players wish to reveal a card with a companion ability that they own from outside the game, they may do so. A player may reveal no more than one card this way, and they may do so only if their deck fulfills the condition of that card’s companion ability. The revealed card remains outside the game. (See rule 702.139, “Companion.”)
 
@@ -74,4 +74,4 @@ tags: ["game-start", "mulligan", "multiplayer", "shuffling"]
 **103.8c** In all other multiplayer games, no player skips the draw step of their first turn.
 
 ---
-See also: [100.4](100-general.md), [713](../7-additional-rules/713-substitute-cards.md), [702.139](../7-additional-rules/702-keyword-abilities/702.139-companion.md), [903.6](../9-casual-variants/903-commander.md), [123](123-stickers.md), [905.4](../9-casual-variants/905-conspiracy-draft.md), [100.2d](100-general.md), [901](../9-casual-variants/901-planechase.md), [504](../5-turn-structure/504-draw-step.md)
+See also: [100.4](100-general.md), [714](../7-additional-rules/714-substitute-cards.md), [702.139](../7-additional-rules/702-keyword-abilities/702.139-companion.md), [903.6](../9-casual-variants/903-commander/903.1-903.9.md), [123](123-stickers.md), [905.4](../9-casual-variants/905-conspiracy-draft.md), [100.2d](100-general.md), [901](../9-casual-variants/901-planechase.md), [504](../5-turn-structure/504-draw-step.md)

@@ -2,7 +2,7 @@
 id: "CR 102"
 title: "Players"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "1. Game Concepts"
 summary: "Definitions of active and nonactive players, opponents, teammates, and 'your team' in multiplayer games."
 tags: ["control", "multiplayer"]

@@ -2,7 +2,7 @@
 id: "CR 607"
 title: "Linked Abilities"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "6. Spells, Abilities, and Effects"
 summary: "Linked abilities: paired abilities that refer to exiled cards, chosen values, or cards put onto the battlefield."
 tags: ["activated-abilities", "counters", "static-abilities", "triggered-abilities"]
@@ -70,4 +70,4 @@ tags: ["activated-abilities", "counters", "static-abilities", "triggered-abiliti
 > Example: A Vesuvan Doppelganger enters the battlefield as a copy of Voice of All, and the Doppelganger’s controller chooses blue. Later, the Doppelganger copies Quirion Elves, which has the ability, “{T}: Add one mana of the chosen color.” Even though a color was chosen for the Doppelganger, it wasn’t chosen for the ability linked to the mana ability copied from the Elves. If that mana ability of the Doppelganger is activated, it will not produce mana.
 
 ---
-See also: [712](../7-additional-rules/712-double-faced-cards/README.md), [614](614-replacement-effects/README.md), [603.11](603-handling-triggered-abilities/603.8-603.12.md), [601.2b](601-casting-spells/601.1-601.2.md), [702.72](../7-additional-rules/702-keyword-abilities/702.72-champion.md), [614.12b](614-replacement-effects/614.1-614.12.md)
+See also: [712](../7-additional-rules/712-double-faced-cards.md), [614](614-replacement-effects/README.md), [603.11](603-handling-triggered-abilities/603.8-603.12.md), [601.2b](601-casting-spells/601.1-601.2.md), [702.72](../7-additional-rules/702-keyword-abilities/702.72-champion.md), [614.12b](614-replacement-effects/614.1-614.12.md)

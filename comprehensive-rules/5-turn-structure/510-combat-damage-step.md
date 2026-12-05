@@ -2,10 +2,10 @@
 id: "CR 510"
 title: "Combat Damage Step"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "5. Turn Structure"
-summary: "Combat damage step: how each creature assigns combat damage, simultaneous damage, and the first-strike and double-strike extra step."
-tags: ["combat", "damage", "keyword-ability", "phases-steps"]
+summary: "Combat damage step: assigning and dealing combat damage, including first strike and double strike handling."
+tags: ["combat", "damage", "keyword-ability", "priority"]
 ---
 # CR 510. Combat Damage Step
 
@@ -21,7 +21,7 @@ tags: ["combat", "damage", "keyword-ability", "phases-steps"]
 
 **510.1d** A blocking creature assigns combat damage to the creatures it’s blocking. If it isn’t currently blocking any creatures (if, for example, they were destroyed or removed from combat), it assigns no combat damage. If it’s blocking exactly one creature, it assigns all its combat damage to that creature. If it’s blocking two or more creatures, it assigns its combat damage divided as its controller chooses among them.
 
-**510.1e** Once a player has assigned combat damage from each attacking or blocking creature they control, the total damage assignment (not solely the damage assignment of any individual attacking or blocking creature) is checked to see if it complies with the above rules. If it doesn’t, the combat damage assignment is illegal; the game returns to the moment before that player began to assign combat damage. (See rule 733, “Handling Illegal Actions.”)
+**510.1e** Once a player has assigned combat damage from each attacking or blocking creature they control, the total damage assignment (not solely the damage assignment of any individual attacking or blocking creature) is checked to see if it complies with the above rules. If it doesn’t, the combat damage assignment is illegal; the game returns to the moment before that player began to assign combat damage. (See rule 734, “Handling Illegal Actions.”)
 
 **510.2.** Second, all combat damage that’s been assigned is dealt simultaneously. This turn-based action doesn’t use the stack. No player has the chance to cast spells or activate abilities between the time combat damage is assigned and the time it’s dealt.
 
@@ -32,4 +32,4 @@ tags: ["combat", "damage", "keyword-ability", "phases-steps"]
 **510.4.** If at least one attacking or blocking creature has first strike (see rule 702.7) or double strike (see rule 702.4) as the combat damage step begins, the only creatures that assign combat damage in that step are those with first strike or double strike. After that step, instead of proceeding to the end of combat step, the phase gets a second combat damage step. The only creatures that assign combat damage in that step are the remaining attackers and blockers that had neither first strike nor double strike as the first combat damage step began, as well as the remaining attackers and blockers that currently have double strike. After that step, the phase proceeds to the end of combat step.
 
 ---
-See also: [733](../7-additional-rules/733-handling-illegal-actions.md), [117](../1-game-concepts/117-timing-and-priority.md), [603](../6-spells-abilities-and-effects/603-handling-triggered-abilities/README.md), [702.7](../7-additional-rules/702-keyword-abilities/702.7-first-strike.md), [702.4](../7-additional-rules/702-keyword-abilities/702.4-double-strike.md)
+See also: [734](../7-additional-rules/734-handling-illegal-actions.md), [117](../1-game-concepts/117-timing-and-priority.md), [603](../6-spells-abilities-and-effects/603-handling-triggered-abilities/README.md), [702.7](../7-additional-rules/702-keyword-abilities/702.7-first-strike.md), [702.4](../7-additional-rules/702-keyword-abilities/702.4-double-strike.md)

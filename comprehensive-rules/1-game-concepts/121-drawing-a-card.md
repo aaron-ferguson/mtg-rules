@@ -2,9 +2,9 @@
 id: "CR 121"
 title: "Drawing a Card"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "1. Game Concepts"
-summary: "Drawing cards: one draw at a time, drawing from an empty library, replacement of draws, and face-down drawn cards."
+summary: "Drawing cards: taking the top card of a library, drawing multiple cards, draws from an empty library and draw replacement."
 tags: ["game-end", "hand", "library", "replacement-effects"]
 ---
 # CR 121. Drawing a Card
@@ -39,9 +39,9 @@ tags: ["game-end", "hand", "library", "replacement-effects"]
 
 **121.7.** Some replacement effects and prevention effects result in one or more card draws. In such a case, if there are any parts of the original event that haven’t been replaced, those parts occur first, then the card draws happen one at a time.
 
-**121.8.** If a spell or ability causes a card to be drawn while another spell is being cast, the drawn card is kept face down until that spell becomes cast (see rule 601.2i) or until the casting process is reversed (see rule 733, “Handling Illegal Actions”). The same is true with relation to another ability being activated. If an effect allows or instructs a player to reveal the card as it’s being drawn, it’s revealed after the spell becomes cast or the ability becomes activated. While face down, the drawn card is considered to have no characteristics and can’t be used to pay any part of the cost of the spell or ability that would require the card to have specific characteristics.
+**121.8.** If a spell or ability causes a card to be drawn while another spell is being cast, the drawn card is kept face down until that spell becomes cast (see rule 601.2i) or until the casting process is reversed (see rule 734, “Handling Illegal Actions”). The same is true with relation to another ability being activated. If an effect allows or instructs a player to reveal the card as it’s being drawn, it’s revealed after the spell becomes cast or the ability becomes activated. While face down, the drawn card is considered to have no characteristics and can’t be used to pay any part of the cost of the spell or ability that would require the card to have specific characteristics.
 
 **121.9.** If an effect gives a player the option to reveal a card as they draw it, that player may look at that card as they draw it before choosing whether to reveal it.
 
 ---
-See also: [616.1g](../6-spells-abilities-and-effects/616-interaction-of-replacement-and-or-prevention-eff.md), [704](../7-additional-rules/704-state-based-actions.md), [601.2i](../6-spells-abilities-and-effects/601-casting-spells/601.1-601.2.md), [733](../7-additional-rules/733-handling-illegal-actions.md)
+See also: [616.1g](../6-spells-abilities-and-effects/616-interaction-of-replacement-and-or-prevention-eff.md), [704](../7-additional-rules/704-state-based-actions.md), [601.2i](../6-spells-abilities-and-effects/601-casting-spells/601.1-601.2.md), [734](../7-additional-rules/734-handling-illegal-actions.md)

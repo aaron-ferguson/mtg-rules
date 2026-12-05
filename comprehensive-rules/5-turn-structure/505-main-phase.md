@@ -2,10 +2,10 @@
 id: "CR 505"
 title: "Main Phase"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "5. Turn Structure"
-summary: "Main phases: precombat and postcombat, turn-based actions, and when lands and sorcery-speed spells can be played."
-tags: ["casting", "lands", "phases-steps", "priority", "turn-structure"]
+summary: "Main phases: the precombat and postcombat main phases, Saga and Attraction steps, and playing a land."
+tags: ["lands", "phases-steps", "priority", "turn-structure"]
 ---
 # CR 505. Main Phase
 
@@ -19,7 +19,7 @@ tags: ["casting", "lands", "phases-steps", "priority", "turn-structure"]
 
 **505.3.** First, but only if the players are playing an Archenemy game (see rule 904), the active player is the archenemy, and it’s the active player’s precombat main phase, the active player sets the top card of their scheme deck in motion (see rule 701.32). This turn-based action doesn’t use the stack.
 
-**505.4.** Second, if the active player controls one or more Saga enchantments and it’s the active player’s precombat main phase, the active player puts a lore counter on each Saga they control with one or more chapter abilities. (See rule 714, “Saga Cards.”) This turn-based action doesn’t use the stack.
+**505.4.** Second, if the active player controls one or more Saga enchantments and it’s the active player’s precombat main phase, the active player puts a lore counter on each Saga they control with one or more chapter abilities. (See rule 715, “Saga Cards.”) This turn-based action doesn’t use the stack.
 
 **505.5.** Third, if the active player controls one or more Attractions and it’s the active player’s precombat main phase, the active player rolls to visit their Attractions. (See rule 701.52, “Roll to Visit Your Attractions.”) This turn-based action doesn’t use the stack.
 
@@ -30,4 +30,4 @@ tags: ["casting", "lands", "phases-steps", "priority", "turn-structure"]
 **505.6b** During either main phase, the active player may play one land card from their hand if the stack is empty, if the player has priority, and if they haven’t played a land this turn (unless an effect states the player may play additional lands). This action doesn’t use the stack. Neither the land nor the action of playing the land is a spell or ability, so it can’t be countered, and players can’t respond to it with instants or activated abilities. (See rule 305, “Lands.”)
 
 ---
-See also: [506](506-combat-phase.md), [500.2](500-general.md), [701.32](../7-additional-rules/701-keyword-actions/701.32-set-in-motion.md), [904](../9-casual-variants/904-archenemy.md), [714](../7-additional-rules/714-saga-cards.md), [701.52](../7-additional-rules/701-keyword-actions/701.52-roll-to-visit-your-attractions.md), [117](../1-game-concepts/117-timing-and-priority.md), [305](../3-card-types/305-lands.md)
+See also: [506](506-combat-phase.md), [500.2](500-general.md), [701.32](../7-additional-rules/701-keyword-actions/701.32-set-in-motion.md), [904](../9-casual-variants/904-archenemy.md), [715](../7-additional-rules/715-saga-cards.md), [701.52](../7-additional-rules/701-keyword-actions/701.52-roll-to-visit-your-attractions.md), [117](../1-game-concepts/117-timing-and-priority.md), [305](../3-card-types/305-lands.md)

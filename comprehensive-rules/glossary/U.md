@@ -2,7 +2,7 @@
 id: "CR Glossary U"
 title: "Glossary Umbra Armor – Upkeep Step"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 ---
 # CR Glossary — Umbra Armor – Upkeep Step
 
@@ -53,8 +53,8 @@ One half of a split permanent is “unlocked” if it has the appropriate unlock
 → [709.5](../7-additional-rules/709-split-cards.md)
 
 ### Unprepared
-A permanent that becomes unprepared loses the prepared designation. See rule 722, “Preparation Cards.” See also Prepared.
-→ [722](../7-additional-rules/722-preparation-cards.md)
+A permanent that becomes unprepared loses the prepared designation. See rule 723, “Preparation Cards.” See also Prepared.
+→ [723](../7-additional-rules/723-preparation-cards.md)
 
 ### Untap
 To rotate a permanent back to the upright position from a sideways position. See rule 701.26, “Tap and Untap.”

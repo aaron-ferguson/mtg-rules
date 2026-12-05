@@ -2,7 +2,7 @@
 id: "CR 408"
 title: "Command"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "4. Zones"
 summary: "The command zone: reserved objects that are not permanents, including emblems and casual variant cards."
 tags: ["casual-variant", "command-zone", "zones"]

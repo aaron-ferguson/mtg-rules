@@ -2,10 +2,10 @@
 id: "CR 704"
 title: "State-Based Actions"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "7. Additional Rules"
-summary: "State-based actions checked automatically, such as zero life, lethal damage, zero toughness, legend rule and orphaned Auras."
-tags: ["auras", "counters", "damage", "legend-rule", "life", "state-based-actions"]
+summary: "State-based actions checked automatically, including zero life, lethal damage, legend rule and orphaned Auras."
+tags: ["auras", "damage", "legend-rule", "life", "state-based-actions"]
 ---
 # CR 704. State-Based Actions
 
@@ -55,7 +55,7 @@ tags: ["auras", "counters", "damage", "legend-rule", "life", "state-based-action
 
 **704.5r** If a permanent with an ability that says it can’t have more than N counters of a certain kind on it has more than N counters of that kind on it, all but N of those counters are removed from it.
 
-**704.5s** If the number of lore counters on a Saga permanent with one or more chapter abilities is greater than or equal to its final chapter number and it isn’t the source of a chapter ability that has triggered but not yet left the stack, that Saga’s controller sacrifices it. See rule 714, “Saga Cards.”
+**704.5s** If the number of lore counters on a Saga permanent with one or more chapter abilities is greater than or equal to its final chapter number and it isn’t the source of a chapter ability that has triggered but not yet left the stack, that Saga’s controller sacrifices it. See rule 715, “Saga Cards.”
 
 **704.5t** If a player’s venture marker is on the bottommost room of a dungeon card, and that dungeon card isn’t the source of a room ability that has triggered but not yet left the stack, the dungeon card’s owner removes it from the game. See rule 309, “Dungeons.”
 
@@ -94,4 +94,4 @@ tags: ["auras", "counters", "damage", "legend-rule", "life", "state-based-action
 > Example: You control Young Wolf, a 1/1 creature with undying, and it has a +1/+1 counter on it. A spell puts three -1/-1 counters on Young Wolf. Before state-based actions are performed, Young Wolf has one +1/+1 counter and three -1/-1 counters on it. After state-based actions are performed, Young Wolf is in the graveyard. When it was last on the battlefield, it had a +1/+1 counter on it, so undying will not trigger.
 
 ---
-See also: [603](../6-spells-abilities-and-effects/603-handling-triggered-abilities/README.md), [117](../1-game-concepts/117-timing-and-priority.md), [514](../5-turn-structure/514-cleanup-step.md), [714](714-saga-cards.md), [309](../3-card-types/309-dungeons.md), [702.158](702-keyword-abilities/702.158-space-sculptor.md), [310](../3-card-types/310-battles.md), [702.179](702-keyword-abilities/702.179-start-your-engines.md), [810](../8-multiplayer-rules/810-two-headed-giant-variant.md), [903](../9-casual-variants/903-commander.md), [904](../9-casual-variants/904-archenemy.md), [901](../9-casual-variants/901-planechase.md)
+See also: [603](../6-spells-abilities-and-effects/603-handling-triggered-abilities/README.md), [117](../1-game-concepts/117-timing-and-priority.md), [514](../5-turn-structure/514-cleanup-step.md), [715](715-saga-cards.md), [309](../3-card-types/309-dungeons.md), [702.158](702-keyword-abilities/702.158-space-sculptor.md), [310](../3-card-types/310-battles.md), [702.179](702-keyword-abilities/702.179-start-your-engines.md), [810](../8-multiplayer-rules/810-two-headed-giant-variant.md), [903](../9-casual-variants/903-commander/README.md), [904](../9-casual-variants/904-archenemy.md), [901](../9-casual-variants/901-planechase.md)

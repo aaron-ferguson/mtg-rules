@@ -2,6 +2,7 @@
  "CR 100": [
   "deck-construction",
   "formats",
+  "game-concepts",
   "sideboard",
   "tournament-procedure"
  ],
@@ -15,14 +16,15 @@
   "multiplayer"
  ],
  "CR 103": [
+  "deck-construction",
   "game-start",
-  "mulligan",
-  "multiplayer",
-  "shuffling"
+  "hand",
+  "mulligan"
  ],
  "CR 104": [
+  "concede",
+  "draw",
   "game-end",
-  "multiplayer",
   "state-based-actions"
  ],
  "CR 105": [
@@ -36,10 +38,10 @@
   "phases-steps"
  ],
  "CR 107": [
+  "costs",
   "counters",
-  "mana",
-  "numbers",
-  "planeswalkers"
+  "lands",
+  "mana"
  ],
  "CR 107.1-3": [
   "continuous-effects",
@@ -64,7 +66,8 @@
  "CR 109": [
   "characteristics",
   "control",
-  "ownership"
+  "ownership",
+  "zones"
  ],
  "CR 110": [
   "battlefield",
@@ -73,9 +76,9 @@
   "ownership"
  ],
  "CR 111": [
+  "artifacts",
   "battlefield",
   "copy",
-  "state-based-actions",
   "tokens"
  ],
  "CR 112": [
@@ -86,9 +89,9 @@
  ],
  "CR 113": [
   "activated-abilities",
+  "continuous-effects",
   "static-abilities",
-  "triggered-abilities",
-  "zones"
+  "triggered-abilities"
  ],
  "CR 114": [
   "command-zone",
@@ -135,9 +138,9 @@
   "replacement-effects"
  ],
  "CR 122": [
-  "continuous-effects",
+  "battlefield",
   "counters",
-  "layers",
+  "planeswalkers",
   "state-based-actions"
  ],
  "CR 123": [
@@ -152,14 +155,15 @@
   "tokens"
  ],
  "CR 201": [
-  "characteristics",
+  "card-types",
   "double-faced",
-  "names",
+  "naming",
   "split-cards"
  ],
  "CR 202": [
   "characteristics",
-  "colors",
+  "color",
+  "costs",
   "mana"
  ],
  "CR 203": [
@@ -172,9 +176,9 @@
  ],
  "CR 205": [
   "card-types",
-  "characteristics",
-  "subtypes",
-  "supertypes"
+  "creatures",
+  "enchantments",
+  "lands"
  ],
  "CR 205.1-2": [
   "card-types",
@@ -182,9 +186,10 @@
   "continuous-effects"
  ],
  "CR 205.3": [
+  "artifacts",
   "card-types",
   "creatures",
-  "subtypes"
+  "lands"
  ],
  "CR 205.4": [
   "lands",
@@ -196,9 +201,9 @@
   "formats"
  ],
  "CR 207": [
-  "abilities",
   "characteristics",
-  "keyword-ability"
+  "keyword-ability",
+  "static-abilities"
  ],
  "CR 208": [
   "characteristics",
@@ -244,7 +249,8 @@
  ],
  "CR 303": [
   "auras",
-  "card-types",
+  "battlefield",
+  "casting",
   "enchantments"
  ],
  "CR 304": [
@@ -333,8 +339,9 @@
  ],
  "CR 405": [
   "priority",
-  "special-actions",
-  "stack"
+  "resolution",
+  "stack",
+  "triggered-abilities"
  ],
  "CR 406": [
   "exile",
@@ -382,17 +389,16 @@
   "turn-structure"
  ],
  "CR 505": [
-  "casting",
   "lands",
   "phases-steps",
   "priority",
   "turn-structure"
  ],
  "CR 506": [
-  "casting",
   "combat",
   "phases-steps",
-  "timing"
+  "planeswalkers",
+  "turn-structure"
  ],
  "CR 507": [
   "combat",
@@ -403,20 +409,20 @@
  "CR 508": [
   "combat",
   "costs",
-  "phases-steps",
+  "planeswalkers",
   "triggered-abilities"
  ],
  "CR 509": [
   "combat",
   "costs",
-  "phases-steps",
+  "multiplayer",
   "triggered-abilities"
  ],
  "CR 510": [
   "combat",
   "damage",
   "keyword-ability",
-  "phases-steps"
+  "priority"
  ],
  "CR 511": [
   "combat",
@@ -447,33 +453,35 @@
  "CR 601": [
   "casting",
   "costs",
-  "targeting"
+  "stack",
+  "timing"
  ],
  "CR 601.1-2": [
   "casting",
   "costs",
-  "mana",
   "targeting",
   "timing"
  ],
  "CR 601.3-8": [
   "casting",
   "costs",
-  "keyword-ability",
+  "replacement-effects",
   "timing"
  ],
  "CR 602": [
   "activated-abilities",
-  "casting",
   "costs",
+  "stack",
   "timing"
  ],
  "CR 603": [
+  "game-play",
   "stack",
   "timing",
   "triggered-abilities"
  ],
  "CR 603.1-5": [
+  "priority",
   "stack",
   "timing",
   "triggered-abilities"
@@ -514,9 +522,10 @@
   "triggered-abilities"
  ],
  "CR 608": [
+  "permanents",
+  "resolution",
   "stack",
-  "targeting",
-  "timing"
+  "targeting"
  ],
  "CR 608.1": [
   "priority",
@@ -524,15 +533,16 @@
   "timing"
  ],
  "CR 608.2": [
-  "stack",
-  "targeting",
-  "timing"
- ],
- "CR 608.3": [
-  "battlefield",
-  "casting",
+  "instants",
+  "resolution",
   "stack",
   "targeting"
+ ],
+ "CR 608.3": [
+  "auras",
+  "permanents",
+  "resolution",
+  "stack"
  ],
  "CR 609": [
   "continuous-effects",
@@ -556,12 +566,13 @@
   "copy"
  ],
  "CR 613": [
+  "characteristics",
   "continuous-effects",
   "layers",
-  "static-abilities"
+  "timestamps"
  ],
  "CR 613.1-6": [
-  "card-types",
+  "characteristics",
   "continuous-effects",
   "copy",
   "layers"
@@ -573,8 +584,9 @@
   "timing"
  ],
  "CR 614": [
-  "continuous-effects",
+  "counters",
   "replacement-effects",
+  "tokens",
   "zones"
  ],
  "CR 614.1-12": [
@@ -604,11 +616,10 @@
   "game-start",
   "keyword-ability",
   "modal-spells",
-  "multiplayer",
-  "piles"
+  "multiplayer"
  ],
  "CR 701": [
-  "game-terms",
+  "index",
   "keyword-action"
  ],
  "CR 701.1": [
@@ -704,9 +715,11 @@
  ],
  "CR 701.27": [
   "double-faced",
-  "keyword-action"
+  "keyword-action",
+  "transform"
  ],
  "CR 701.28": [
+  "convert",
   "double-faced",
   "keyword-action"
  ],
@@ -777,7 +790,8 @@
  ],
  "CR 701.42": [
   "double-faced",
-  "keyword-action"
+  "keyword-action",
+  "meld"
  ],
  "CR 701.43": [
   "battlefield",
@@ -822,10 +836,12 @@
   "library"
  ],
  "CR 701.51": [
+  "attractions",
   "casual-variant",
   "keyword-action"
  ],
  "CR 701.52": [
+  "attractions",
   "casual-variant",
   "keyword-action"
  ],
@@ -919,6 +935,18 @@
   "keyword-action",
   "tokens"
  ],
+ "CR 701.71": [
+  "counters",
+  "keyword-action",
+  "planeswalkers",
+  "tokens"
+ ],
+ "CR 701.72": [
+  "artifacts",
+  "control",
+  "counters",
+  "keyword-action"
+ ],
  "CR 701.8": [
   "battlefield",
   "keyword-action",
@@ -930,8 +958,8 @@
   "keyword-action"
  ],
  "CR 702": [
-  "keyword-ability",
-  "rel-regular"
+  "index",
+  "keyword-ability"
  ],
  "CR 702.1": [
   "continuous-effects",
@@ -1328,7 +1356,6 @@
  "CR 702.160": [
   "card-types",
   "casting",
-  "costs",
   "keyword-ability"
  ],
  "CR 702.161": [
@@ -1543,6 +1570,12 @@
   "artifacts",
   "enchantments",
   "keyword-ability",
+  "static-abilities"
+ ],
+ "CR 702.196": [
+  "instants",
+  "keyword-ability",
+  "sorceries",
   "static-abilities"
  ],
  "CR 702.2": [
@@ -2042,14 +2075,12 @@
  "CR 703": [
   "combat",
   "damage",
-  "draw",
   "phases-steps",
   "turn-based-actions",
   "turn-structure"
  ],
  "CR 704": [
   "auras",
-  "counters",
   "damage",
   "legend-rule",
   "life",
@@ -2106,154 +2137,147 @@
   "flip-cards"
  ],
  "CR 711": [
-  "characteristics",
+  "counters",
   "keyword-ability",
   "level-counters",
-  "leveler"
+  "leveler-cards"
  ],
  "CR 712": [
   "double-faced",
   "index"
  ],
- "CR 712.1-8": [
-  "card-types",
-  "characteristics",
-  "double-faced",
-  "meld"
- ],
- "CR 712.21": [
+ "CR 713": [
+  "battlefield",
   "double-faced",
   "meld",
-  "replacement-effects",
   "zones"
  ],
- "CR 712.9-20": [
-  "casting",
+ "CR 713.8": [
   "double-faced",
-  "face-down",
-  "transform"
+  "meld",
+  "zones"
  ],
- "CR 713": [
+ "CR 714": [
   "deck-construction",
   "double-faced",
   "hidden-information",
   "substitute-cards"
  ],
- "CR 714": [
+ "CR 715": [
   "chapter-abilities",
   "lore-counters",
   "saga",
   "triggered-abilities"
  ],
- "CR 715": [
+ "CR 716": [
   "adventurer",
   "alternative-characteristics",
   "casting",
   "exile"
  ],
- "CR 716": [
+ "CR 717": [
   "class",
   "keyword-ability",
   "level",
   "static-abilities"
  ],
- "CR 717": [
+ "CR 718": [
   "attractions",
   "casual-variant",
   "command-zone",
   "keyword-action"
  ],
- "CR 718": [
+ "CR 719": [
   "casting",
   "characteristics",
   "mana-cost",
   "prototype"
  ],
- "CR 719": [
+ "CR 720": [
   "case",
   "designation",
   "solved",
   "triggered-abilities"
  ],
- "CR 720": [
+ "CR 721": [
   "alternative-characteristics",
   "casting",
   "library",
   "omen"
  ],
- "CR 721": [
+ "CR 722": [
   "card-types",
   "charge-counters",
   "static-abilities",
   "station"
  ],
- "CR 722": [
+ "CR 723": [
   "copy",
   "exile",
   "preparation",
   "prepared"
  ],
- "CR 723": [
+ "CR 724": [
   "control",
   "controlling-another-player",
   "hidden-information",
   "multiplayer"
  ],
- "CR 724": [
+ "CR 725": [
   "combat",
   "phases-steps",
   "stack",
   "turn-structure"
  ],
- "CR 725": [
+ "CR 726": [
   "designation",
   "monarch",
   "multiplayer",
   "triggered-abilities"
  ],
- "CR 726": [
+ "CR 727": [
   "designation",
   "dungeons",
   "initiative",
   "triggered-abilities"
  ],
- "CR 727": [
+ "CR 728": [
   "commander",
   "game-end",
   "game-start",
   "restart"
  ],
- "CR 728": [
+ "CR 729": [
   "counters",
   "life",
   "rad-counters",
   "triggered-abilities"
  ],
- "CR 729": [
+ "CR 730": [
   "casual-variant",
   "game-start",
   "subgame",
   "zones"
  ],
- "CR 730": [
+ "CR 731": [
   "battlefield",
   "merge",
   "merged-permanent",
   "mutate"
  ],
- "CR 731": [
+ "CR 732": [
   "day-and-night",
   "designation",
   "turn-structure",
   "untap-step"
  ],
- "CR 732": [
+ "CR 733": [
   "game-play-error",
   "loops",
   "shortcuts",
   "tournament-procedure"
  ],
- "CR 733": [
+ "CR 734": [
   "game-play-error",
   "illegal-actions",
   "priority",
@@ -2354,8 +2378,21 @@
   "casual-variant",
   "command-zone",
   "commander",
+  "deck-construction"
+ ],
+ "CR 903.1-9": [
+  "casual-variant",
+  "commander",
+  "commander-zone",
   "deck-construction",
-  "formats"
+  "multiplayer"
+ ],
+ "CR 903.10-13": [
+  "casual-variant",
+  "commander",
+  "deck-construction",
+  "game-end",
+  "multiplayer"
  ],
  "CR 904": [
   "casual-variant",
@@ -2371,53 +2408,49 @@
   "multiplayer"
  ],
  "CR section 1": [
-  "costs",
-  "damage",
+  "game-start",
+  "index",
   "mana",
   "priority"
  ],
  "CR section 2": [
   "card-types",
-  "characteristics",
-  "creatures"
+  "index"
  ],
  "CR section 3": [
   "card-types",
-  "creatures",
-  "lands"
+  "index"
  ],
  "CR section 4": [
-  "graveyard",
-  "library",
+  "index",
   "zones"
  ],
  "CR section 5": [
-  "extra-turns",
+  "index",
   "phases-steps",
-  "timing",
   "turn-structure"
  ],
  "CR section 6": [
-  "activated-abilities",
   "casting",
   "continuous-effects",
-  "replacement-effects",
-  "triggered-abilities"
+  "index",
+  "replacement-effects"
  ],
  "CR section 7": [
-  "additional-rules",
-  "index"
+  "index",
+  "keyword-ability",
+  "state-based-actions",
+  "turn-based-actions"
  ],
  "CR section 8": [
-  "casual-variant",
-  "formats",
+  "index",
   "multiplayer"
  ],
  "CR section 9": [
   "casual-variant",
-  "command-zone",
   "commander",
-  "formats"
+  "formats",
+  "index"
  ],
  "IPG 1": [
   "infraction",

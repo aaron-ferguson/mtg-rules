@@ -89,9 +89,9 @@
   "path": "comprehensive-rules/glossary/A.md"
  },
  "Adventurer Card": {
-  "text": "Cards with a two-part card frame (one part of which is inset on the left) on a single card where the alternative characteristics include the Adventure spell type. See rule 715, “Adventurer Cards.”",
+  "text": "Cards with a two-part card frame (one part of which is inset on the left) on a single card where the alternative characteristics include the Adventure spell type. See rule 716, “Adventurer Cards.”",
   "refs": [
-   "CR 715"
+   "CR 716"
   ],
   "path": "comprehensive-rules/glossary/A.md"
  },
@@ -271,6 +271,13 @@
   ],
   "path": "comprehensive-rules/glossary/A.md"
  },
+ "Assimilate": {
+  "text": "A keyword action that lets a player gain control of a creature and put a +1/+1 counter on it or put a creature card onto the battlefield under their control with a +1/+1 counter on it. In either case, it’s a Borg artifact creature with no other creature types. See rule 701.72, “Assimilate.”",
+  "refs": [
+   "CR 701.72"
+  ],
+  "path": "comprehensive-rules/glossary/A.md"
+ },
  "Assist": {
   "text": "A keyword ability that lets another player help you pay for a spell. See rule 702.132, “Assist.” At End of Turn (Obsolete) A trigger condition printed on abilities that triggered at the beginning of the end step (which is not the last thing to happen in the turn). Cards that were printed with that text have received errata in the Oracle card reference to say “at the beginning of the end step” or “at the beginning of the next end step.” See rule 513, “End Step.”",
   "refs": [
@@ -343,18 +350,18 @@
   "path": "comprehensive-rules/glossary/A.md"
  },
  "Attraction": {
-  "text": "An artifact type seen only on nontraditional Magic cards in the Unfinity expansion. See rule 717, “Attraction Cards,” rule 701.51, “Open an Attraction,” and rule 701.52, “Roll to Visit Your Attractions.”",
+  "text": "An artifact type seen only on nontraditional Magic cards in the Unfinity expansion. See rule 718, “Attraction Cards,” rule 701.51, “Open an Attraction,” and rule 701.52, “Roll to Visit Your Attractions.”",
   "refs": [
    "CR 701.51",
    "CR 701.52",
-   "CR 717"
+   "CR 718"
   ],
   "path": "comprehensive-rules/glossary/A.md"
  },
  "Attraction Deck": {
-  "text": "An optional deck of at least three (in limited play) or ten (in constructed play) Attraction cards that can be used to support play with some cards from the Unfinity expansion. See rule 717.2.",
+  "text": "An optional deck of at least three (in limited play) or ten (in constructed play) Attraction cards that can be used to support play with some cards from the Unfinity expansion. See rule 718.2.",
   "refs": [
-   "CR 717.2"
+   "CR 718.2"
   ],
   "path": "comprehensive-rules/glossary/A.md"
  },
@@ -378,7 +385,7 @@
   "refs": [
    "CR 702.113"
   ],
-  "path": "comprehensive-rules/glossary/A.md"
+  "path": "comprehensive-rules/glossary/A-2.md"
  },
  "Background": {
   "text": "An enchantment type that, in combination with the “choose a Background” ability, may allow a legendary enchantment card to be your commander. See rule 702.124, “Partner,” and rule 903, “Commander.”",
@@ -447,6 +454,13 @@
   "text": "A zone. The battlefield is the zone in which permanents exist. It used to be known as the “in-play” zone. See rule 403, “Battlefield.”",
   "refs": [
    "CR 403"
+  ],
+  "path": "comprehensive-rules/glossary/B.md"
+ },
+ "Beam me up": {
+  "text": "A keyword ability that lets a player cast an instant or sorcery spell from their graveyard by paying a specific cost and returning a creature they control to its owner’s hand. See rule 702.196, “Beam me up.”",
+  "refs": [
+   "CR 702.196"
   ],
   "path": "comprehensive-rules/glossary/B.md"
  },
@@ -611,9 +625,9 @@
   "path": "comprehensive-rules/glossary/C.md"
  },
  "Case": {
-  "text": "An enchantment subtype. Cases have a “to solve” ability that set a condition its controller must meet in order for the “solved” ability to take effect. See rule 719, “Case Cards.”",
+  "text": "An enchantment subtype. Cases have a “to solve” ability that set a condition its controller must meet in order for the “solved” ability to take effect. See rule 720, “Case Cards.”",
   "refs": [
-   "CR 719"
+   "CR 720"
   ],
   "path": "comprehensive-rules/glossary/C.md"
  },
@@ -710,9 +724,9 @@
   "path": "comprehensive-rules/glossary/C.md"
  },
  "Class": {
-  "text": "An enchantment subtype. Classes have a number of class level abilities that increase their level and grant them new abilities. See rule 716, “Class Cards.”",
+  "text": "An enchantment subtype. Classes have a number of class level abilities that increase their level and grant them new abilities. See rule 717, “Class Cards.”",
   "refs": [
-   "CR 716"
+   "CR 717"
   ],
   "path": "comprehensive-rules/glossary/C.md"
  },
@@ -927,9 +941,9 @@
   "path": "comprehensive-rules/glossary/C.md"
  },
  "Control Another Player": {
-  "text": "To make all choices and decisions that player is allowed to make, or is told to make, by rules or by any objects. See rule 723, “Controlling Another Player.”",
+  "text": "To make all choices and decisions that player is allowed to make, or is told to make, by rules or by any objects. See rule 724, “Controlling Another Player.”",
   "refs": [
-   "CR 723"
+   "CR 724"
   ],
   "path": "comprehensive-rules/glossary/C.md"
  },
@@ -1053,18 +1067,18 @@
   "path": "comprehensive-rules/glossary/D.md"
  },
  "Day": {
-  "text": "Along with night, a designation the game can have. See rule 731, “Day and Night,” and rule 702.145, “Daybound and Nightbound.”",
+  "text": "Along with night, a designation the game can have. See rule 732, “Day and Night,” and rule 702.145, “Daybound and Nightbound.”",
   "refs": [
    "CR 702.145",
-   "CR 731"
+   "CR 732"
   ],
   "path": "comprehensive-rules/glossary/D.md"
  },
  "Daybound": {
-  "text": "An ability found on the front faces of some double-faced cards. Cards with daybound and nightbound are face up when it’s day and face down when it’s night. See rule 702.145, “Daybound and Nightbound,” and rule 731, “Day and Night.”",
+  "text": "An ability found on the front faces of some double-faced cards. Cards with daybound and nightbound are face up when it’s day and face down when it’s night. See rule 702.145, “Daybound and Nightbound,” and rule 732, “Day and Night.”",
   "refs": [
    "CR 702.145",
-   "CR 731"
+   "CR 732"
   ],
   "path": "comprehensive-rules/glossary/D.md"
  },
@@ -1406,6 +1420,13 @@
   ],
   "path": "comprehensive-rules/glossary/E.md"
  },
+ "Empower Jace": {
+  "text": "A keyword action that gives you a Jace planeswalker token and/or puts loyalty counters on a Jace token you already have. See rule 701.71, “Empower Jace.”",
+  "refs": [
+   "CR 701.71"
+  ],
+  "path": "comprehensive-rules/glossary/E.md"
+ },
  "Enchant": {
   "text": "A keyword ability that defines what an Aura spell can target and what an Aura permanent can be attached to. See rule 303, “Enchantments,” and rule 702.5, “Enchant.”",
   "refs": [
@@ -1465,16 +1486,16 @@
   "path": "comprehensive-rules/glossary/E.md"
  },
  "End the Combat Phase": {
-  "text": "To “end the combat phase” as the result of an effect is to perform an expedited process that skips everything else that would happen that phase. See rule 724, “Ending Turns and Phases.”",
+  "text": "To “end the combat phase” as the result of an effect is to perform an expedited process that skips everything else that would happen that phase. See rule 725, “Ending Turns and Phases.”",
   "refs": [
-   "CR 724"
+   "CR 725"
   ],
   "path": "comprehensive-rules/glossary/E.md"
  },
  "End the Turn": {
-  "text": "To “end the turn” as the result of an effect is to perform an expedited process that skips nearly everything else that would happen that turn. See rule 724, “Ending Turns and Phases.”",
+  "text": "To “end the turn” as the result of an effect is to perform an expedited process that skips nearly everything else that would happen that turn. See rule 725, “Ending Turns and Phases.”",
   "refs": [
-   "CR 724"
+   "CR 725"
   ],
   "path": "comprehensive-rules/glossary/E.md"
  },
@@ -1486,9 +1507,9 @@
   "path": "comprehensive-rules/glossary/E.md"
  },
  "Endure": {
-  "text": "A keyword ability that lets you choose put +1/+1 counters on a creature or create a Spirit creature token. See rule 702.62, “Endure.”",
+  "text": "A keyword ability that lets you choose put +1/+1 counters on a creature or create a Spirit creature token. See rule 701.63, “Endure.”",
   "refs": [
-   "CR 702.62"
+   "CR 701.63"
   ],
   "path": "comprehensive-rules/glossary/E.md"
  },
@@ -1695,6 +1716,13 @@
   "text": "A keyword ability that lets you choose whether to create Servo tokens or put +1/+1 counters on a creature. See rule 702.123, “Fabricate.”",
   "refs": [
    "CR 702.123"
+  ],
+  "path": "comprehensive-rules/glossary/F.md"
+ },
+ "Face a Dilemma": {
+  "text": "To “face a dilemma” is to choose one or more modes for a modal spell or ability. See rule 700.17.",
+  "refs": [
+   "CR 700.17"
   ],
   "path": "comprehensive-rules/glossary/F.md"
  },
@@ -2080,6 +2108,13 @@
   ],
   "path": "comprehensive-rules/glossary/H.md"
  },
+ "Heartwood Token": {
+  "text": "A Heartwood token is a red and green artifact token with “{T}: Add {R} or {G}.” For more information about predefined tokens, see rule 111.10.",
+  "refs": [
+   "CR 111.10"
+  ],
+  "path": "comprehensive-rules/glossary/H.md"
+ },
  "Hexproof": {
   "text": "A keyword ability that precludes a permanent or player from being targeted by an opponent. See rule 702.11, “Hexproof.”",
   "refs": [
@@ -2156,9 +2191,9 @@
   "path": "comprehensive-rules/glossary/I.md"
  },
  "Illegal Action": {
-  "text": "An action that violates the rules of the game and/or requirements or restrictions created by effects. See rule 733, “Handling Illegal Actions.”",
+  "text": "An action that violates the rules of the game and/or requirements or restrictions created by effects. See rule 734, “Handling Illegal Actions.”",
   "refs": [
-   "CR 733"
+   "CR 734"
   ],
   "path": "comprehensive-rules/glossary/I.md"
  },
@@ -2265,9 +2300,9 @@
   "path": "comprehensive-rules/glossary/I.md"
  },
  "Initiative": {
-  "text": "A designation a player can have. Some effects instruct a player to take the initiative. The player with the initiative ventures into Undercity whenever they take the initiative and at the beginning of their upkeep. See rule 726, “The Initiative.”",
+  "text": "A designation a player can have. Some effects instruct a player to take the initiative. The player with the initiative ventures into Undercity whenever they take the initiative and at the beginning of their upkeep. See rule 727, “The Initiative.”",
   "refs": [
-   "CR 726"
+   "CR 727"
   ],
   "path": "comprehensive-rules/glossary/I.md"
  },
@@ -2472,9 +2507,9 @@
   "path": "comprehensive-rules/glossary/L.md"
  },
  "Level": {
-  "text": "A numerical designation a permanent may have. A Class enchantment’s level determines what other abilities it has. See rule 716, “Class Cards.”",
+  "text": "A numerical designation a permanent may have. A Class enchantment’s level determines what other abilities it has. See rule 717, “Class Cards.”",
   "refs": [
-   "CR 716"
+   "CR 717"
   ],
   "path": "comprehensive-rules/glossary/L.md"
  },
@@ -2487,10 +2522,10 @@
   "path": "comprehensive-rules/glossary/L.md"
  },
  "Level Up": {
-  "text": "A keyword ability that can put level counters on a creature. See rule 702.87, “Level Up.” For class level abilities of Class cards, see rule 716, “Class Cards.”",
+  "text": "A keyword ability that can put level counters on a creature. See rule 702.87, “Level Up.” For class level abilities of Class cards, see rule 717, “Class Cards.”",
   "refs": [
    "CR 702.87",
-   "CR 716"
+   "CR 717"
   ],
   "path": "comprehensive-rules/glossary/L.md"
  },
@@ -2586,9 +2621,9 @@
   "path": "comprehensive-rules/glossary/L.md"
  },
  "Loop": {
-  "text": "A set of actions that could be repeated indefinitely. See rule 732, “Taking Shortcuts.”",
+  "text": "A set of actions that could be repeated indefinitely. See rule 733, “Taking Shortcuts.”",
   "refs": [
-   "CR 732"
+   "CR 733"
   ],
   "path": "comprehensive-rules/glossary/L.md"
  },
@@ -2625,9 +2660,9 @@
   "path": "comprehensive-rules/glossary/M.md"
  },
  "Main Game": {
-  "text": "The game in which a spell (or ability) that created a subgame was cast (or activated). See rule 729, “Subgames.”",
+  "text": "The game in which a spell (or ability) that created a subgame was cast (or activated). See rule 730, “Subgames.”",
   "refs": [
-   "CR 729"
+   "CR 730"
   ],
   "path": "comprehensive-rules/glossary/M.md"
  },
@@ -2753,9 +2788,9 @@
   "path": "comprehensive-rules/glossary/M.md"
  },
  "Meld Cards": {
-  "text": "Cards with a Magic card face on one side and half of an oversized Magic card face on the other. See rule 712, “Double-Faced Cards.”",
+  "text": "Cards with a Magic card face on one side and half of an oversized Magic card face on the other. See rule 713, “Meld Cards.”",
   "refs": [
-   "CR 712"
+   "CR 713"
   ],
   "path": "comprehensive-rules/glossary/M.md"
  },
@@ -2781,9 +2816,9 @@
   "path": "comprehensive-rules/glossary/M.md"
  },
  "Merged Permanent": {
-  "text": "A card or token may merge with a permanent to form a merged permanent. This merged permanent is represented by more than one card and/or token. See rule 730, “Merging with Permanents.”",
+  "text": "A card or token may merge with a permanent to form a merged permanent. This merged permanent is represented by more than one card and/or token. See rule 731, “Merging with Permanents.”",
   "refs": [
-   "CR 730"
+   "CR 731"
   ],
   "path": "comprehensive-rules/glossary/M.md"
  },
@@ -2842,9 +2877,9 @@
   "path": "comprehensive-rules/glossary/M.md"
  },
  "Monarch": {
-  "text": "A designation a player can have. Some effects instruct a player to become the monarch. The monarch draws a card at the beginning of their end step. Dealing combat damage to the monarch steals the title from that player. See rule 725, “The Monarch.” Mono Artifact (Obsolete) An obsolete term that appeared on the type line of artifacts with activated abilities that caused the artifact to become tapped as a cost. Cards printed with this text have received errata in the Oracle card reference to simply say “Artifact,” and those abilities now include the tap symbol in their costs.",
+  "text": "A designation a player can have. Some effects instruct a player to become the monarch. The monarch draws a card at the beginning of their end step. Dealing combat damage to the monarch steals the title from that player. See rule 726, “The Monarch.” Mono Artifact (Obsolete) An obsolete term that appeared on the type line of artifacts with activated abilities that caused the artifact to become tapped as a cost. Cards printed with this text have received errata in the Oracle card reference to simply say “Artifact,” and those abilities now include the tap symbol in their costs.",
   "refs": [
-   "CR 725"
+   "CR 726"
   ],
   "path": "comprehensive-rules/glossary/M.md"
  },
@@ -2952,10 +2987,10 @@
   "path": "comprehensive-rules/glossary/M.md"
  },
  "Mutating Creature Spell": {
-  "text": "A creature spell cast using the mutate keyword ability. As it resolves, if its target creature is legal, it merges with the target creature. The resulting creature has all characteristics of the topmost component and has the abilities of each component. See rule 702.140, “Mutate,” and rule 730, “Merging with Permanents.”",
+  "text": "A creature spell cast using the mutate keyword ability. As it resolves, if its target creature is legal, it merges with the target creature. The resulting creature has all characteristics of the topmost component and has the abilities of each component. See rule 702.140, “Mutate,” and rule 731, “Merging with Permanents.”",
   "refs": [
    "CR 702.140",
-   "CR 730"
+   "CR 731"
   ],
   "path": "comprehensive-rules/glossary/M.md"
  },
@@ -2974,18 +3009,18 @@
   "path": "comprehensive-rules/glossary/N.md"
  },
  "Night": {
-  "text": "Along with day, a designation the game can have. See rule 731, “Day and Night,” and rule 702.145, “Daybound and Nightbound.”",
+  "text": "Along with day, a designation the game can have. See rule 732, “Day and Night,” and rule 702.145, “Daybound and Nightbound.”",
   "refs": [
    "CR 702.145",
-   "CR 731"
+   "CR 732"
   ],
   "path": "comprehensive-rules/glossary/N.md"
  },
  "Nightbound": {
-  "text": "An ability found on the back faces of some double-faced cards. Cards with daybound and nightbound are face up when it’s day and face down when it’s night. See rule 702.145, “Daybound and Nightbound,” and rule 731, “Day and Night.”",
+  "text": "An ability found on the back faces of some double-faced cards. Cards with daybound and nightbound are face up when it’s day and face down when it’s night. See rule 702.145, “Daybound and Nightbound,” and rule 732, “Day and Night.”",
   "refs": [
    "CR 702.145",
-   "CR 731"
+   "CR 732"
   ],
   "path": "comprehensive-rules/glossary/N.md"
  },
@@ -3039,9 +3074,9 @@
   "path": "comprehensive-rules/glossary/O.md"
  },
  "Omen Card": {
-  "text": "Cards with a two-part card frame (one part of which is inset on the left) on a single card where the alternative characteristics include the Omen spell type. See rule 720, “Omen Cards.”",
+  "text": "Cards with a two-part card frame (one part of which is inset on the left) on a single card where the alternative characteristics include the Omen spell type. See rule 721, “Omen Cards.”",
   "refs": [
-   "CR 720"
+   "CR 721"
   ],
   "path": "comprehensive-rules/glossary/O.md"
  },
@@ -3422,23 +3457,23 @@
   "path": "comprehensive-rules/glossary/P.md"
  },
  "Preparation Card": {
-  "text": "Cards with a two-part card frame (one part of which is inset on the right) on a single card. See rule 722, “Preparation Cards.”",
+  "text": "Cards with a two-part card frame (one part of which is inset on the right) on a single card. See rule 723, “Preparation Cards.”",
   "refs": [
-   "CR 722"
+   "CR 723"
   ],
   "path": "comprehensive-rules/glossary/P.md"
  },
  "Prepare Spell": {
-  "text": "The inset frame of a preparation card that includes its alternative characteristics. See rule 722, “Preparation Cards.”",
+  "text": "The inset frame of a preparation card that includes its alternative characteristics. See rule 723, “Preparation Cards.”",
   "refs": [
-   "CR 722"
+   "CR 723"
   ],
   "path": "comprehensive-rules/glossary/P.md"
  },
  "Prepared": {
-  "text": "A designation a permanent may have that allows you to cast a copy of that card with its alternative characteristics. See rule 722, “Preparation Cards.”",
+  "text": "A designation a permanent may have that allows you to cast a copy of that card with its alternative characteristics. See rule 723, “Preparation Cards.”",
   "refs": [
-   "CR 722"
+   "CR 723"
   ],
   "path": "comprehensive-rules/glossary/P.md"
  },
@@ -3492,17 +3527,17 @@
   "path": "comprehensive-rules/glossary/P-2.md"
  },
  "Prototype": {
-  "text": "An ability which allows a prototype card to be cast with a secondary set of characteristics. See rule 718, “Prototype Cards,” and rule 702.160, “Prototype.”",
+  "text": "An ability which allows a prototype card to be cast with a secondary set of characteristics. See rule 719, “Prototype Cards,” and rule 702.160, “Prototype.”",
   "refs": [
    "CR 702.160",
-   "CR 718"
+   "CR 719"
   ],
   "path": "comprehensive-rules/glossary/P-2.md"
  },
  "Prototype Card": {
-  "text": "Cards with a two-part card frame (one part of which is inset under the type line) on a single card. See rule 718, “Prototype Cards.”",
+  "text": "Cards with a two-part card frame (one part of which is inset under the type line) on a single card. See rule 719, “Prototype Cards.”",
   "refs": [
-   "CR 718"
+   "CR 719"
   ],
   "path": "comprehensive-rules/glossary/P-2.md"
  },
@@ -3535,10 +3570,10 @@
   "path": "comprehensive-rules/glossary/P-2.md"
  },
  "Rad Counter": {
-  "text": "A type of counter a player can have that causes that player to mill cards at the beginning of their precombat main phase, then lose 1 life and remove one rad counter for each nonland card milled this way. See rule 122, “Counters,” and rule 728, “Rad Counters.”",
+  "text": "A type of counter a player can have that causes that player to mill cards at the beginning of their precombat main phase, then lose 1 life and remove one rad counter for each nonland card milled this way. See rule 122, “Counters,” and rule 729, “Rad Counters.”",
   "refs": [
    "CR 122",
-   "CR 728"
+   "CR 729"
   ],
   "path": "comprehensive-rules/glossary/R.md"
  },
@@ -3696,9 +3731,9 @@
   "path": "comprehensive-rules/glossary/R.md"
  },
  "Restart the Game": {
-  "text": "To immediately end the current game and restart it. See rule 727, “Restarting the Game.”",
+  "text": "To immediately end the current game and restart it. See rule 728, “Restarting the Game.”",
   "refs": [
-   "CR 727"
+   "CR 728"
   ],
   "path": "comprehensive-rules/glossary/R.md"
  },
@@ -3804,9 +3839,9 @@
   "path": "comprehensive-rules/glossary/S.md"
  },
  "Saga": {
-  "text": "An enchantment subtype. Sagas have a number of chapter abilities that take effect over a number of turns to tell a story. See rule 714, “Saga Cards.”",
+  "text": "An enchantment subtype. Sagas have a number of chapter abilities that take effect over a number of turns to tell a story. See rule 715, “Saga Cards.”",
   "refs": [
-   "CR 714"
+   "CR 715"
   ],
   "path": "comprehensive-rules/glossary/S.md"
  },
@@ -3895,9 +3930,9 @@
   "path": "comprehensive-rules/glossary/S.md"
  },
  "Shortcut": {
-  "text": "A mutually understood way for the game to advance forward a number of game choices (either taking an action or passing priority) without players needing to explicitly identify each such choice. See rule 732, “Taking Shortcuts.”",
+  "text": "A mutually understood way for the game to advance forward a number of game choices (either taking an action or passing priority) without players needing to explicitly identify each such choice. See rule 733, “Taking Shortcuts.”",
   "refs": [
-   "CR 732"
+   "CR 733"
   ],
   "path": "comprehensive-rules/glossary/S.md"
  },
@@ -3974,10 +4009,10 @@
   "path": "comprehensive-rules/glossary/S.md"
  },
  "Solved": {
-  "text": "1. A designation a Case may have, allowing its last ability to affect the game. See rule 719, “Case Cards.”\n2. A keyword ability of Case cards that affects the game only if the Case has the solved designation. See rule 702.169, “Solved.”",
+  "text": "1. A designation a Case may have, allowing its last ability to affect the game. See rule 720, “Case Cards.”\n2. A keyword ability of Case cards that affects the game only if the Case has the solved designation. See rule 702.169, “Solved.”",
   "refs": [
    "CR 702.169",
-   "CR 719"
+   "CR 720"
   ],
   "path": "comprehensive-rules/glossary/S.md"
  },
@@ -4181,17 +4216,17 @@
   "path": "comprehensive-rules/glossary/S.md"
  },
  "Station": {
-  "text": "A keyword ability that lets you tap creatures to add charge counters to station cards. See rule 702.184, “Station,” and rule 721, “Station Cards.”",
+  "text": "A keyword ability that lets you tap creatures to add charge counters to station cards. See rule 702.184, “Station,” and rule 722, “Station Cards.”",
   "refs": [
    "CR 702.184",
-   "CR 721"
+   "CR 722"
   ],
   "path": "comprehensive-rules/glossary/S.md"
  },
  "Station Cards": {
-  "text": "Cards with striated text boxes, one or more station symbols, and the station ability. See rule 721, “Station Cards.”",
+  "text": "Cards with striated text boxes, one or more station symbols, and the station ability. See rule 722, “Station Cards.”",
   "refs": [
-   "CR 721"
+   "CR 722"
   ],
   "path": "comprehensive-rules/glossary/S.md"
  },
@@ -4252,16 +4287,16 @@
   "path": "comprehensive-rules/glossary/S-2.md"
  },
  "Subgame": {
-  "text": "A completely separate Magic game created by an effect. See rule 729, “Subgames.”",
+  "text": "A completely separate Magic game created by an effect. See rule 730, “Subgames.”",
   "refs": [
-   "CR 729"
+   "CR 730"
   ],
   "path": "comprehensive-rules/glossary/S-2.md"
  },
  "Substitute Card": {
-  "text": "A game supplement with a Magic card back that can be used to represent a double-faced card or meld card. See rule 713, “Substitute Cards.”",
+  "text": "A game supplement with a Magic card back that can be used to represent a double-faced card or meld card. See rule 714, “Substitute Cards.”",
   "refs": [
-   "CR 713"
+   "CR 714"
   ],
   "path": "comprehensive-rules/glossary/S-2.md"
  },
@@ -4756,9 +4791,9 @@
   "path": "comprehensive-rules/glossary/U.md"
  },
  "Unprepared": {
-  "text": "A permanent that becomes unprepared loses the prepared designation. See rule 722, “Preparation Cards.” See also Prepared.",
+  "text": "A permanent that becomes unprepared loses the prepared designation. See rule 723, “Preparation Cards.” See also Prepared.",
   "refs": [
-   "CR 722"
+   "CR 723"
   ],
   "path": "comprehensive-rules/glossary/U.md"
  },

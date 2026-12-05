@@ -6,8 +6,8 @@ quickly and cheaply. Includes an [MCP server](mcp/README.md) with Scryfall card 
 
 | Document | Folder | Effective | Use it for |
 |---|---|---|---|
-| Comprehensive Rules (CR) | [comprehensive-rules/](comprehensive-rules/README.md) | 2026-08-07 | How the game works: every game rule, keyword and glossary term |
-| Magic Tournament Rules (MTR) | [tournament-rules/](tournament-rules/README.md) | 2025-04-21 | Tournament procedure at **all** RELs: communication, shortcuts, proxies, formats, banned lists |
+| Comprehensive Rules (CR) | [comprehensive-rules/](comprehensive-rules/README.md) | 2026-11-06 | How the game works: every game rule, keyword and glossary term |
+| Magic Tournament Rules (MTR) | [tournament-rules/](tournament-rules/README.md) | 2026-02-27 | Tournament procedure at **all** RELs: communication, shortcuts, proxies, formats, banned lists |
 | Judging at Regular REL (JAR) | [judging-regular-rel/](judging-regular-rel/README.md) | 2024-09-23 | **Fixing errors at casual events** (FNM, prereleases, store play) |
 | Infraction Procedure Guide (IPG) | [infraction-procedure-guide/](infraction-procedure-guide/README.md) | 2024-09-23 | Infractions and penalties at **Competitive/Professional** REL only |
 

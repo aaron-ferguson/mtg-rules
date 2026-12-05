@@ -2,10 +2,10 @@
 id: "CR 201"
 title: "Name"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "2. Parts of a Card"
-summary: "Card names: sameness and difference of names, choosing names, interchangeable names, and alternate names."
-tags: ["characteristics", "double-faced", "names", "split-cards"]
+summary: "Card names: sameness and difference of names, choosing a card name, interchangeable names and alternate names."
+tags: ["card-types", "double-faced", "naming", "split-cards"]
 ---
 # CR 201. Name
 
@@ -43,7 +43,7 @@ tags: ["characteristics", "double-faced", "names", "split-cards"]
 
 **201.4e** If a player wants to choose the name of the combined back face of a meld pair, the player may do so. (See rule 713.) If a player is instructed to choose a card name with certain characteristics, use only the characteristics of the combined back face to determine if this name can be chosen.
 
-**201.4f** If a player wants to choose an adventurer card’s alternative name, the player may do so. (See rule 715.) If a player is instructed to choose a card name with certain characteristics, use the card’s characteristics as modified by its alternative characteristics to determine if this name can be chosen.
+**201.4f** If a player wants to choose the alternative name of an adventurer card, omen card, or preparation card, the player may do so. (See rules 716, 721, and 723.) If a player is instructed to choose a card name with certain characteristics, use the card’s characteristics as modified by its alternative characteristics to determine if this name can be chosen.
 
 **201.4g** Some cards have interchangeable names (see rule 201.3). For all game purposes, these cards have the same name. If a player chooses the name of a card which has interchangeable names, the name of each of those cards has been chosen.
 
@@ -66,4 +66,4 @@ tags: ["characteristics", "double-faced", "names", "split-cards"]
 **201.6.** Promotional or alternate-art versions of some cards feature a secondary title bar below the name line. The card’s name as listed in the Oracle card reference is displayed in the secondary title bar, and an alternate name appears in the upper left corner. For the purposes of deck construction, game rules, and effects, these cards have only the card name specified in the secondary title bar. Rules text may also refer to a card’s alternate name; instances of the alternate name that are present in rules text refer to the name specified in the secondary title bar. The alternate name has no effect on game play.
 
 ---
-See also: [213.1d](213-information-below-the-text-box.md), [108.1](../1-game-concepts/108-cards.md), [709](../7-additional-rules/709-split-cards.md), [710](../7-additional-rules/710-flip-cards.md), [712](../7-additional-rules/712-double-faced-cards/README.md), [713](../7-additional-rules/713-substitute-cards.md), [715](../7-additional-rules/715-adventurer-cards.md)
+See also: [213.1d](213-information-below-the-text-box.md), [108.1](../1-game-concepts/108-cards.md), [709](../7-additional-rules/709-split-cards.md), [710](../7-additional-rules/710-flip-cards.md), [712](../7-additional-rules/712-double-faced-cards.md), [713](../7-additional-rules/713-meld-cards.md), [716](../7-additional-rules/716-adventurer-cards.md), [721](../7-additional-rules/721-omen-cards.md), [723](../7-additional-rules/723-preparation-cards.md)

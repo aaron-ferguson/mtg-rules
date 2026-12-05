@@ -23,7 +23,7 @@
   {"id": "s20", "rel": "any", "query": "mulligan bottom cards opening hand", "expect_any": ["CR 103.5"], "also": ["MTR 2.3"]},
   {"id": "s21", "rel": "any", "query": "can I use a proxy at a store event", "expect_any": ["MTR 3.4"]},
   {"id": "s22", "rel": "any", "query": "is the opponent required to tell me how many cards are in their hand", "expect_any": ["MTR 4.1"]},
-  {"id": "s23", "rel": "any", "query": "infinite loop of mandatory actions game is a draw", "expect_any": ["CR 104.4b", "CR 732.4"], "also": ["MTR 4.4"]},
+  {"id": "s23", "rel": "any", "query": "infinite loop of mandatory actions game is a draw", "expect_any": ["CR 104.4b", "CR 733.4"], "also": ["MTR 4.4"]},
   {"id": "s24", "rel": "any", "query": "player said go meaning pass turn shortcut", "expect_any": ["MTR 4.2"]},
   {"id": "s25", "rel": "any", "query": "ward triggered ability counter unless pays", "expect_any": ["CR 702.21"]},
   {"id": "s26", "rel": "any", "query": "what is the minimum match time limit", "expect_any": ["MTR B"]},

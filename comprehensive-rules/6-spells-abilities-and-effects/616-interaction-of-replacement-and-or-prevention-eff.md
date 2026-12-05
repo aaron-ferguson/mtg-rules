@@ -2,7 +2,7 @@
 id: "CR 616"
 title: "Interaction of Replacement and/or Prevention Effects"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "6. Spells, Abilities, and Effects"
 summary: "Ordering when two or more replacement or prevention effects apply to the same event."
 tags: ["ordering", "prevention", "replacement-effects"]

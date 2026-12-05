@@ -2,7 +2,7 @@
 id: "CR 120"
 title: "Damage"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "1. Game Concepts"
 summary: "Damage: which objects can be dealt damage, its results on players and permanents, lifelink, wither, and the damage process."
 tags: ["damage", "keyword-ability", "replacement-effects", "state-based-actions"]

@@ -2,7 +2,7 @@
 id: "CR 800"
 title: "General"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "8. Multiplayer Rules"
 summary: "General rules for multiplayer games, covering players leaving mid-game, control effects, and turn-order changes."
 tags: ["control", "game-start", "multiplayer", "turn-structure", "zones"]

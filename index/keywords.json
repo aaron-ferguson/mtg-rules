@@ -69,6 +69,11 @@
   "type": "keyword action",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.45-assemble.md"
  },
+ "Assimilate": {
+  "id": "CR 701.72",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.72-assimilate.md"
+ },
  "Assist": {
   "id": "CR 702.132",
   "type": "keyword ability",
@@ -108,6 +113,11 @@
   "id": "CR 702.91",
   "type": "keyword ability",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.91-battle-cry.md"
+ },
+ "Beam me up": {
+  "id": "CR 702.196",
+  "type": "keyword ability",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.196-beam-me-up.md"
  },
  "Behold": {
   "id": "CR 701.4",
@@ -378,6 +388,11 @@
   "id": "CR 702.119",
   "type": "keyword ability",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.119-emerge.md"
+ },
+ "Empower Jace": {
+  "id": "CR 701.71",
+  "type": "keyword action",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.71-empower-jace.md"
  },
  "Enchant": {
   "id": "CR 702.5",

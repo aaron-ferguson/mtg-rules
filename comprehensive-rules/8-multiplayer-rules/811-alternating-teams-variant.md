@@ -2,7 +2,7 @@
 id: "CR 811"
 title: "Alternating Teams Variant"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "8. Multiplayer Rules"
 summary: "Alternating Teams variant, with teams seated alternately and attacks limited to adjacent opponents."
 tags: ["casual-variant", "formats", "multiplayer", "teams"]

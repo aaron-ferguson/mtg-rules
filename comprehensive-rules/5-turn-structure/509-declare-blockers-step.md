@@ -2,14 +2,14 @@
 id: "CR 509"
 title: "Declare Blockers Step"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "5. Turn Structure"
-summary: "Declare blockers step: choosing and assigning blockers, block costs and triggers, and how attacking creatures become blocked."
-tags: ["combat", "costs", "phases-steps", "triggered-abilities"]
+summary: "Declare blockers step: choosing blocking creatures, paying block costs, and triggers for blocks and blocked creatures."
+tags: ["combat", "costs", "multiplayer", "triggered-abilities"]
 ---
 # CR 509. Declare Blockers Step
 
-**509.1.** First, the defending player declares blockers. This turn-based action doesn’t use the stack. To declare blockers, the defending player follows the steps below, in order. If at any point during the declaration of blockers, the defending player is unable to comply with any of the steps listed below, the declaration is illegal; the game returns to the moment before the declaration (see rule 733, “Handling Illegal Actions”).
+**509.1.** First, the defending player declares blockers. This turn-based action doesn’t use the stack. To declare blockers, the defending player follows the steps below, in order. If at any point during the declaration of blockers, the defending player is unable to comply with any of the steps listed below, the declaration is illegal; the game returns to the moment before the declaration (see rule 734, “Handling Illegal Actions”).
 
 **509.1a** The defending player chooses which creatures they control, if any, will block. The chosen creatures must be untapped and they can’t also be battles. For each of the chosen creatures, the defending player chooses one creature for it to block that’s attacking that player, a planeswalker they control, or a battle they protect.
 
@@ -62,4 +62,4 @@ tags: ["combat", "costs", "phases-steps", "triggered-abilities"]
 **509.4b** A creature that’s put onto the battlefield blocking isn’t affected by requirements or restrictions that apply to the declaration of blockers.
 
 ---
-See also: [733](../7-additional-rules/733-handling-illegal-actions.md), [605](../6-spells-abilities-and-effects/605-mana-abilities.md), [506.4](506-combat-phase.md), [117](../1-game-concepts/117-timing-and-priority.md), [603](../6-spells-abilities-and-effects/603-handling-triggered-abilities/README.md)
+See also: [734](../7-additional-rules/734-handling-illegal-actions.md), [605](../6-spells-abilities-and-effects/605-mana-abilities.md), [506.4](506-combat-phase.md), [117](../1-game-concepts/117-timing-and-priority.md), [603](../6-spells-abilities-and-effects/603-handling-triggered-abilities/README.md)

@@ -2,7 +2,7 @@
 id: "MTR C"
 title: "Tiebreaker Explanation"
 doc: "Magic: The Gathering Tournament Rules"
-source: "MTR_2025-04-21.pdf (effective April 21, 2025)"
+source: "MTR_2026-02-27.pdf (effective February 27, 2026)"
 rel: ["regular", "competitive", "professional"]
 summary: "Explains match points, game points, match-win and game-win percentages, and the tiebreaker minimums and byes."
 tags: ["scoring", "tiebreakers", "tournament-procedure"]
@@ -38,7 +38,7 @@ These three players competed in an 8-round tournament, although only the first p
 
 ```text
 Tournament                                                              Match-win
-                       Match Points           Rounds Played
+                        Match Points          Rounds Played
   Record                                                                Percentage
     5-2-1                    16                       8              16/(8*3) = 0.667
   1-3-0, then                                                        3/(4*3) = 0.25, so
@@ -66,7 +66,7 @@ Game Record by Match                         Game Points
 ```
 
 - Round 1: 2 wins (6 game points)
-- Round 2: 2 wins and 1 loss (6 game points)           21               10          21/(3*10) = 0.70
+- Round 2: 2 wins and 1 loss (6 game points)            21              10          21/(3*10) = 0.70
 - Round 3: 1 win and 2 losses (3 game points)
 - Round 4: 2 wins (6 game points)
 - Round 1: 1 win and 2 losses (3 game points)

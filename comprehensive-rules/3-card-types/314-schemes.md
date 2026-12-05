@@ -2,7 +2,7 @@
 id: "CR 314"
 title: "Schemes"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "3. Card Types"
 summary: "Scheme cards for Archenemy: command zone placement, ownership, and face-down scheme rules."
 tags: ["casual-variant", "command-zone", "schemes"]

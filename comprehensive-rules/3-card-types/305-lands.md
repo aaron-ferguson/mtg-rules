@@ -2,7 +2,7 @@
 id: "CR 305"
 title: "Lands"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "3. Card Types"
 summary: "Lands: playing them as special actions, land play limits, and basic land types."
 tags: ["card-types", "lands", "mana"]

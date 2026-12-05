@@ -2,7 +2,7 @@
 id: "CR 101"
 title: "The Magic Golden Rules"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "1. Game Concepts"
 summary: "Precedence rules: card text overrides the rules, 'can't' beats 'can', impossible instructions, and APNAP choice order."
 tags: ["continuous-effects", "multiplayer", "timing"]

@@ -2,8 +2,8 @@
 id: "CR section 8"
 title: "Multiplayer Rules"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
-summary: "Index of the multiplayer rules section, covering general multiplayer rules and optional variants."
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
+summary: "Index of Section 8 multiplayer rules: general multiplayer rules and optional variants."
 ---
 # CR Section 8: Multiplayer Rules
 
@@ -12,7 +12,7 @@ summary: "Index of the multiplayer rules section, covering general multiplayer r
 | Rule | Title | Summary | Tokens |
 |---|---|---|---|
 | [800](800-general.md) | General | General rules for multiplayer games, covering players leaving mid-game, control effects, and turn-order changes. | 1.9k |
-| [801](801-limited-range-of-influence-option.md) | Limited Range of Influence Option | Limited range of influence option, restricting which seats a player can affect, attack, or target. | 3.0k |
+| [801](801-limited-range-of-influence-option.md) | Limited Range of Influence Option | Limited range of influence option, restricting which seats a player can affect, attack or target. | 3.0k |
 | [802](802-attack-multiple-players-option.md) | Attack Multiple Players Option | Attack multiple players option, letting the active player attack several opponents in one combat. | 822 |
 | [803](803-attack-left-and-attack-right-options.md) | Attack Left and Attack Right Options | Attack left and attack right options, limiting attacks to the adjacent opponent on one side. | 154 |
 | [804](804-deploy-creatures-option.md) | Deploy Creatures Option | Deploy creatures option, letting teammates give each other control of creatures. | 85 |

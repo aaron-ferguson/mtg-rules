@@ -2,7 +2,7 @@
 id: "CR 106"
 title: "Mana"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "1. Game Concepts"
 summary: "Mana types, the mana pool and when it empties, restricted mana, hybrid and Phyrexian mana, and tapping for mana."
 tags: ["costs", "mana", "phases-steps"]

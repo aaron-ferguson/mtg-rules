@@ -2,10 +2,10 @@
 id: "CR 700"
 title: "General"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "7. Additional Rules"
-summary: "General game terms such as modal spells, piles, dies, devotion, historic, party, modified, crimes and expend."
-tags: ["devotion", "game-start", "keyword-ability", "modal-spells", "multiplayer", "piles"]
+summary: "General game terms defined in one place, such as modal spells, piles, dies, devotion, historic, party and crimes."
+tags: ["devotion", "game-start", "keyword-ability", "modal-spells", "multiplayer"]
 ---
 # CR 700. General
 
@@ -88,6 +88,8 @@ tags: ["devotion", "game-start", "keyword-ability", "modal-spells", "multiplayer
 **700.15.** The term enter[s] is short for “enter[s] the battlefield.”
 
 **700.16.** Some cards refer to worthy creatures. A creature is worthy if it’s legendary, isn’t a Villain, and is red and/or white.
+
+**700.17.** Some abilities trigger when a player “faces a dilemma.” A player faces a dilemma whenever they choose one or more modes for a spell or ability. Some effects refer to whether a player has “faced a dilemma this turn.” This means that player has chosen one or more modes for a spell or ability this turn. An effect that refers to the number of dilemmas a player has faced in a turn counts the number of spells and/or abilities the player has chosen one or more modes for that turn.
 
 ---
 See also: [601.2b](../6-spells-abilities-and-effects/601-casting-spells/601.1-601.2.md), [603.3c](../6-spells-abilities-and-effects/603-handling-triggered-abilities/603.1-603.5.md), [601.2c](../6-spells-abilities-and-effects/601-casting-spells/601.1-601.2.md), [707.10](707-copying-objects/707.10-707.14.md), [601.2f](../6-spells-abilities-and-effects/601-casting-spells/601.1-601.2.md), [613.10](../6-spells-abilities-and-effects/613-interaction-of-continuous-effects/613.7-613.11.md), [613](../6-spells-abilities-and-effects/613-interaction-of-continuous-effects/README.md), [301.5](../3-card-types/301-artifacts.md), [303.4](../3-card-types/303-enchantments.md), [122](../1-game-concepts/122-counters.md)

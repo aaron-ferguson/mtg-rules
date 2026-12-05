@@ -2,9 +2,9 @@
 id: "CR 701"
 title: "Keyword Actions"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "7. Additional Rules"
-summary: "Index of keyword actions: game verbs like destroy, scry, and manifest, one file per action."
+summary: "Index of keyword actions: game verbs like destroy, scry and manifest, one file per action."
 ---
 # CR 701. Keyword Actions
 
@@ -22,7 +22,7 @@ One file per keyword action. Find a keyword fast: `index/keywords.json`, or grep
 | [701.6](701.6-counter.md) | Counter | Countering spells and abilities, removing them from the stack without resolving them. | 77 |
 | [701.7](701.7-create.md) | Create | Creating tokens with specified characteristics, and how replacement effects apply to them. | 185 |
 | [701.8](701.8-destroy.md) | Destroy | Destroying permanents: moving them to the graveyard, and the only ways destruction happens. | 129 |
-| [701.9](701.9-discard.md) | Discard | Discarding cards from hand, including who chooses and random or hidden-zone discards. | 188 |
+| [701.9](701.9-discard.md) | Discard | Discarding cards from hand, who chooses the card, and random or hidden-zone discards. | 188 |
 | [701.10](701.10-double.md) | Double | Doubling power, toughness, counters, life, mana and damage, including negative-value cases. | 384 |
 | [701.11](701.11-triple.md) | Triple | Tripling creature power and toughness, including negative-value cases. | 246 |
 | [701.12](701.12-exchange.md) | Exchange | Exchanging control, life totals, zone cards, numbers and text boxes between objects or players. | 751 |
@@ -40,8 +40,8 @@ One file per keyword action. Find a keyword fast: `index/keywords.json`, or grep
 | [701.24](701.24-shuffle.md) | Shuffle | Shuffling libraries and face-down piles, and how found cards and shuffle triggers work. | 747 |
 | [701.25](701.25-surveil.md) | Surveil | Surveil N: looking at top cards and putting any into the graveyard or back on top. | 164 |
 | [701.26](701.26-tap-and-untap.md) | Tap and Untap | Tapping and untapping permanents, and which permanents can be tapped or untapped. | 60 |
-| [701.27](701.27-transform.md) | Transform | Transforming double-faced permanents to their other face, and related limits. | 528 |
-| [701.28](701.28-convert.md) | Convert | Converting permanents to their other face, which follows the transform rules. | 354 |
+| [701.27](701.27-transform.md) | Transform | Transforming double-faced permanents to their other face, and the limits on transforming. | 1.2k |
+| [701.28](701.28-convert.md) | Convert | Converting double-faced permanents to their other face, following the transform rules. | 485 |
 | [701.29](701.29-fateseal.md) | Fateseal | Fateseal N: looking at an opponent's library top and arranging those cards. | 51 |
 | [701.30](701.30-clash.md) | Clash | Clashing: revealing top cards and comparing mana values to find the winner. | 135 |
 | [701.31](701.31-planeswalk.md) | Planeswalk | Planeswalking in Planechase: moving plane and phenomenon cards on the planar deck. | 221 |
@@ -55,7 +55,7 @@ One file per keyword action. Find a keyword fast: `index/keywords.json`, or grep
 | [701.39](701.39-bolster.md) | Bolster | Bolster N: putting +1/+1 counters on your creature with the least toughness. | 44 |
 | [701.40](701.40-manifest.md) | Manifest | Manifesting cards face down as 2/2 creatures and turning them face up. | 538 |
 | [701.41](701.41-support.md) | Support | Support N: putting +1/+1 counters on up to N other target creatures. | 53 |
-| [701.42](701.42-meld.md) | Meld | Melding meld pairs into one combined permanent represented by two cards. | 198 |
+| [701.42](701.42-meld.md) | Meld | Melding a meld pair into one combined permanent represented by two cards. | 196 |
 | [701.43](701.43-exert.md) | Exert | Exerting permanents so they don't untap during your next untap step. | 160 |
 | [701.44](701.44-explore.md) | Explore | Explore: revealing the top card, taking a land or adding a +1/+1 counter. | 253 |
 | [701.45](701.45-assemble.md) | Assemble | Assemble, an Unstable-set keyword for putting Contraptions onto the battlefield. | 80 |
@@ -65,7 +65,7 @@ One file per keyword action. Find a keyword fast: `index/keywords.json`, or grep
 | [701.49](701.49-venture-into-the-dungeon.md) | Venture into the Dungeon | Venturing into dungeons: moving the venture marker through rooms and completing dungeons. | 411 |
 | [701.50](701.50-connive.md) | Connive | Conniving: drawing and discarding, with +1/+1 counters for nonland discards. | 322 |
 | [701.51](701.51-open-an-attraction.md) | Open an Attraction | Opening Attractions from an Attraction deck and the triggers that follow. | 165 |
-| [701.52](701.52-roll-to-visit-your-attractions.md) | Roll to Visit Your Attractions | Rolling a die to visit Attractions and trigger their visit abilities. | 80 |
+| [701.52](701.52-roll-to-visit-your-attractions.md) | Roll to Visit Your Attractions | Rolling a six-sided die to visit Attractions and trigger their visit abilities. | 80 |
 | [701.53](701.53-incubate.md) | Incubate | Incubate N: creating an Incubator token with +1/+1 counters and its back face. | 84 |
 | [701.54](701.54-the-ring-tempts-you.md) | The Ring Tempts You | The Ring tempting players: choosing a Ring-bearer and the Ring emblem's escalating abilities. | 384 |
 | [701.55](701.55-face-a-villainous-choice.md) | Face a Villainous Choice | Villainous choices: a player picks one of two options and performs the chosen actions. | 224 |
@@ -84,3 +84,5 @@ One file per keyword action. Find a keyword fast: `index/keywords.json`, or grep
 | [701.68](701.68-blight.md) | Blight | Blight N: putting -1/-1 counters on a creature you control. | 159 |
 | [701.69](701.69-heal.md) | Heal | Healing marked damage on permanents by removing it. | 61 |
 | [701.70](701.70-recruit.md) | Recruit | Recruit: loot, then create a 1/1 Human Soldier if a nonland card was discarded. | 37 |
+| [701.71](701.71-empower-jace.md) | Empower Jace | Keyword action empower Jace: creating a Jace planeswalker token if needed, then adding loyalty counters to one you control. | 65 |
+| [701.72](701.72-assimilate.md) | Assimilate | Keyword action assimilate: gaining control of a permanent, or putting a card onto the battlefield, with a +1/+1 counter. | 151 |

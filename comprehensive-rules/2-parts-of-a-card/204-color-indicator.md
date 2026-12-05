@@ -2,7 +2,7 @@
 id: "CR 204"
 title: "Color Indicator"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "2. Parts of a Card"
 summary: "Color indicators, the colored circle showing an object's color when it lacks a mana cost."
 tags: ["characteristics", "colors"]

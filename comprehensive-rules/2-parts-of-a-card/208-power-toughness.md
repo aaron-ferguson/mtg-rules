@@ -2,9 +2,9 @@
 id: "CR 208"
 title: "Power/Toughness"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "2. Parts of a Card"
-summary: "Power and toughness, star values, base power and toughness, and noncreature power rules."
+summary: "Power and toughness: printed values, star characteristics, base power and toughness, and noncreature permanents."
 tags: ["characteristics", "continuous-effects", "creatures"]
 ---
 # CR 208. Power/Toughness
@@ -19,7 +19,7 @@ tags: ["characteristics", "continuous-effects", "creatures"]
 
 **208.2b** The card may have a static ability that creates a replacement effect that sets the creature’s power and toughness to one of a number of specific values as it enters the battlefield or is turned face up. (See rule 614, “Replacement Effects.”) Such an ability is worded “As [this creature] enters . . . ,” “As [this creature] is turned face up . . . ,” or “[This creature] enters as . . .” and lists two or more specific power and toughness values (and may also list additional characteristics). The characteristics chosen or determined with these effects affect the creature’s copiable values. (See rule 707.2.) While the card isn’t on the battlefield, its power and toughness are each considered to be 0.
 
-**208.3.** A noncreature permanent has no power or toughness, even if it’s a card with a power and toughness printed on it (such as a Vehicle). A noncreature object not on the battlefield has power or toughness only if it has a power and toughness printed on it.
+**208.3.** A noncreature permanent has no power or toughness, even if it’s a card with a power and toughness printed on it (such as a Vehicle). A noncreature object not on the battlefield has power or toughness only if it has a power and toughness printed on it that isn’t part of any of its abilities.
 
 **208.3a** If an effect would be created that sets the base power and/or toughness of a noncreature permanent, or otherwise modifies its power and/or toughness, that effect is created even though it doesn’t do anything unless that permanent becomes a creature.
 

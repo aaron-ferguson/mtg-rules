@@ -2,7 +2,7 @@
 id: "CR 905"
 title: "Conspiracy Draft"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "9. Casual Variants"
 summary: "Conspiracy Draft variant, covering drafting cards and then playing a multiplayer game with conspiracy cards."
 tags: ["casual-variant", "deck-construction", "formats", "multiplayer"]

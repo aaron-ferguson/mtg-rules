@@ -2,7 +2,7 @@
 id: "MTR 1"
 title: "Tournament Fundamentals"
 doc: "Magic: The Gathering Tournament Rules"
-source: "MTR_2025-04-21.pdf (effective April 21, 2025)"
+source: "MTR_2026-02-27.pdf (effective February 27, 2026)"
 rel: ["regular", "competitive", "professional"]
 summary: "Tournament roles, eligibility, registration, judges, spectators, and Rules Enforcement Levels for sanctioned events."
 ---
@@ -15,7 +15,7 @@ summary: "Tournament roles, eligibility, registration, judges, spectators, and R
 | [1.1](1.1-tournament-types.md) | Tournament Types | Rated versus casual tournaments, Premier versus non-Premier events, and Limited versus Constructed formats. | 173 |
 | [1.2](1.2-publishing-tournament-information.md) | Publishing Tournament Information | When Wizards and organizers may publish tournament information such as decklists, transcripts, and penalties. | 125 |
 | [1.3](1.3-tournament-roles.md) | Tournament Roles | The tournament roles defined for sanctioned events, from organizer and judges to scorekeeper, player and spectator. | 128 |
-| [1.4](1.4-participation-eligibility.md) | Participation Eligibility | Who may play or serve as a tournament official, including age limits, suspensions, and officials playing their own events. | 752 |
+| [1.4](1.4-participation-eligibility.md) | Participation Eligibility | Who may play or serve as a tournament official, including age limits, suspensions, and officials playing their own events. | 763 |
 | [1.5](1.5-registration.md) | Registration | Identifying information players need to register, including Wizards Accounts for EventLink tournaments. | 103 |
 | [1.6](1.6-tournament-organizer.md) | Tournament Organizer | The Tournament Organizer's responsibilities for sanctioning, venue, advertising, staffing, and supplying product. | 110 |
 | [1.7](1.7-head-judge.md) | Head Judge | The Head Judge's role as final judicial authority, covering appeals, rulings, and delegating duties to floor judges. | 316 |

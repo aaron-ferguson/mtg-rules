@@ -2,7 +2,7 @@
 id: "CR 609"
 title: "Effects"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "6. Spells, Abilities, and Effects"
 summary: "Effects in general: what counts as an effect, impossible instructions, ties, and damage sources."
 tags: ["continuous-effects", "damage", "effects"]

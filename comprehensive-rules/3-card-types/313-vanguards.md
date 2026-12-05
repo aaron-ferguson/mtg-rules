@@ -2,7 +2,7 @@
 id: "CR 313"
 title: "Vanguards"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "3. Card Types"
 summary: "Vanguard cards: hand and life modifiers, ownership, and abilities that work in the command zone."
 tags: ["casual-variant", "command-zone", "vanguard"]

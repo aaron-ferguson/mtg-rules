@@ -2,7 +2,7 @@
 id: "CR 402"
 title: "Hand"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "4. Zones"
 summary: "The hand: drawing, maximum hand size, and who may look at which hand."
 tags: ["hand", "hidden-information", "zones"]

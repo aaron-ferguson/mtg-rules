@@ -2,7 +2,7 @@
 id: "CR 900"
 title: "General"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "9. Casual Variants"
 summary: "General introduction to casual variants, which use supplemental zones, rules, and cards."
 tags: ["casual-variant", "formats"]

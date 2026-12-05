@@ -2,10 +2,10 @@
 id: "CR 122"
 title: "Counters"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "1. Game Concepts"
-summary: "Counters: what counters do, +1/+1 and -1/-1 interaction, keyword and special counters, and moving counters."
-tags: ["continuous-effects", "counters", "layers", "state-based-actions"]
+summary: "Counters: their effects on objects and players, how they interact on permanents, moving counters and counter triggers."
+tags: ["battlefield", "counters", "planeswalkers", "state-based-actions"]
 ---
 # CR 122. Counters
 
@@ -23,11 +23,11 @@ tags: ["continuous-effects", "counters", "layers", "state-based-actions"]
 
 **122.1f** If a player has ten or more poison counters, that player loses the game as a state-based action. See rule 704. A player is “poisoned” if they have one or more poison counters. (See rule 810 for additional rules for Two-Headed Giant games.)
 
-**122.1g** The number of defense counters on a battle on the battlefield indicates how much defense it has. A battle with 0 defense is put into its owner’s graveyard if it isn’t the source of an ability that has triggered but not yet left the stack. This state-based action doesn’t use the stack. See rule 704.
+**122.1g** The number of defense counters on a battle on the battlefield indicates how much defense it has. A Siege battle with 0 defense is put into its owner’s graveyard if it isn’t the source of an ability that has triggered but not yet left the stack. A non-Siege battle with 0 defense is put into its owner’s graveyard. These state-based actions don’t use the stack. See rule 704.
 
 **122.1h** One or more finality counters on a permanent create a single replacement effect that stops the permanent from going to the graveyard. That effect is “If this permanent would be put into a graveyard from the battlefield, exile it instead.”
 
-**122.1i** One or more rad counters on a player cause a triggered ability to trigger at the beginning of that player’s precombat main phase. See rule 728, “Rad Counters.”
+**122.1i** One or more rad counters on a player cause a triggered ability to trigger at the beginning of that player’s precombat main phase. See rule 729, “Rad Counters.”
 
 **122.1j** A hone counter on an Equipment gives +1/+0 to any creature that Equipment is attached to.
 
@@ -50,4 +50,4 @@ tags: ["continuous-effects", "counters", "layers", "state-based-actions"]
 **122.9.** If an activated ability of an object instructs a player to put its counters on another object and sacrificing the object with those counters is a cost to activate that ability, the player doesn’t move counters from one object to the other. Rather, the player puts the same number of each kind of counter the first object had onto the second object. If the ability specified what kind(s) of counters to place, the player puts the same number of each of those kinds of counters the first object had onto the second object.
 
 ---
-See also: [613.4c](../6-spells-abilities-and-effects/613-interaction-of-continuous-effects/613.1-613.6.md), [613.1f](../6-spells-abilities-and-effects/613-interaction-of-continuous-effects/613.1-613.6.md), [614](../6-spells-abilities-and-effects/614-replacement-effects/README.md), [615](../6-spells-abilities-and-effects/615-prevention-effects.md), [704](../7-additional-rules/704-state-based-actions.md), [810](../8-multiplayer-rules/810-two-headed-giant-variant.md), [728](../7-additional-rules/728-rad-counters.md), [400.7](../4-zones/400-general.md)
+See also: [613.4c](../6-spells-abilities-and-effects/613-interaction-of-continuous-effects/613.1-613.6.md), [613.1f](../6-spells-abilities-and-effects/613-interaction-of-continuous-effects/613.1-613.6.md), [614](../6-spells-abilities-and-effects/614-replacement-effects/README.md), [615](../6-spells-abilities-and-effects/615-prevention-effects.md), [704](../7-additional-rules/704-state-based-actions.md), [810](../8-multiplayer-rules/810-two-headed-giant-variant.md), [729](../7-additional-rules/729-rad-counters.md), [400.7](../4-zones/400-general.md)

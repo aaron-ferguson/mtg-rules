@@ -2,10 +2,10 @@
 id: "CR 303"
 title: "Enchantments"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "3. Card Types"
-summary: "Enchantments, including Auras and their attachment rules, plus Saga, Class and Role subtypes."
-tags: ["auras", "card-types", "enchantments"]
+summary: "Enchantments: casting and entering the battlefield, Aura attachment and legality, and the Saga, Class and Role subtypes."
+tags: ["auras", "battlefield", "casting", "enchantments"]
 ---
 # CR 303. Enchantments
 
@@ -41,13 +41,13 @@ tags: ["auras", "card-types", "enchantments"]
 
 **303.4m** An ability of a permanent that refers to the “enchanted [object or player]” refers to whatever object or player that permanent is attached to, even if the permanent with the ability isn’t an Aura.
 
-**303.5.** Some enchantments have the subtype “Saga.” See rule 714 for more information about Saga cards.
+**303.5.** Some enchantments have the subtype “Saga.” See rule 715 for more information about Saga cards.
 
-**303.6.** Some enchantments have the subtype “Class.” See rule 716 for more information about Class cards.
+**303.6.** Some enchantments have the subtype “Class.” See rule 717 for more information about Class cards.
 
 **303.7.** Some Aura enchantments also have the subtype “Role.”
 
 **303.7a** If a permanent has more than one Role controlled by the same player attached to it, each of those Roles except the one with the most recent timestamp is put into its owner’s graveyard. This is a state-based action. See rule 704.
 
 ---
-See also: [601](../6-spells-abilities-and-effects/601-casting-spells/README.md), [205.3h](../2-parts-of-a-card/205-type-line/205.3.md), [702.5](../7-additional-rules/702-keyword-abilities/702.5-enchant.md), [704](../7-additional-rules/704-state-based-actions.md), [714](../7-additional-rules/714-saga-cards.md), [716](../7-additional-rules/716-class-cards.md)
+See also: [601](../6-spells-abilities-and-effects/601-casting-spells/README.md), [205.3h](../2-parts-of-a-card/205-type-line/205.3.md), [702.5](../7-additional-rules/702-keyword-abilities/702.5-enchant.md), [704](../7-additional-rules/704-state-based-actions.md), [715](../7-additional-rules/715-saga-cards.md), [717](../7-additional-rules/717-class-cards.md)

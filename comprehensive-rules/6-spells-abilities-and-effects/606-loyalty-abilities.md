@@ -2,7 +2,7 @@
 id: "CR 606"
 title: "Loyalty Abilities"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "6. Spells, Abilities, and Effects"
 summary: "Loyalty abilities: planeswalker loyalty costs, once-per-turn activation, and negative loyalty limits."
 tags: ["activated-abilities", "costs", "counters", "planeswalkers"]

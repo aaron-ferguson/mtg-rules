@@ -2,9 +2,9 @@
 id: "CR 107"
 title: "Numbers and Symbols"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "1. Game Concepts"
-summary: "Numbers, the X variable, and game symbols such as mana, tap, loyalty, energy and ticket symbols."
+summary: "Numbers and symbols index: integers, the X variable, and mana, tap, loyalty, energy and ticket symbols."
 ---
 # CR 107. Numbers and Symbols
 

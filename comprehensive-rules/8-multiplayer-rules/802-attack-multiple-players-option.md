@@ -2,7 +2,7 @@
 id: "CR 802"
 title: "Attack Multiple Players Option"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "8. Multiplayer Rules"
 summary: "Attack multiple players option, letting the active player attack several opponents in one combat."
 tags: ["attacking", "casual-variant", "combat", "multiplayer"]

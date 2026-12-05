@@ -2,15 +2,15 @@
 id: "CR Glossary R"
 title: "Glossary Rad Counter – Rules Text"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 ---
 # CR Glossary — Rad Counter – Rules Text
 
 [↑ Glossary index](README.md)
 
 ### Rad Counter
-A type of counter a player can have that causes that player to mill cards at the beginning of their precombat main phase, then lose 1 life and remove one rad counter for each nonland card milled this way. See rule 122, “Counters,” and rule 728, “Rad Counters.”
-→ [122](../1-game-concepts/122-counters.md), [728](../7-additional-rules/728-rad-counters.md)
+A type of counter a player can have that causes that player to mill cards at the beginning of their precombat main phase, then lose 1 life and remove one rad counter for each nonland card milled this way. See rule 122, “Counters,” and rule 729, “Rad Counters.”
+→ [122](../1-game-concepts/122-counters.md), [729](../7-additional-rules/729-rad-counters.md)
 
 ### Rampage
 A keyword ability that can make a creature better in combat. See rule 702.23, “Rampage.”
@@ -100,8 +100,8 @@ To cast an instant spell or activate an ability while another spell or ability i
 → [117.7](../1-game-concepts/117-timing-and-priority.md)
 
 ### Restart the Game
-To immediately end the current game and restart it. See rule 727, “Restarting the Game.”
-→ [727](../7-additional-rules/727-restarting-the-game.md)
+To immediately end the current game and restart it. See rule 728, “Restarting the Game.”
+→ [728](../7-additional-rules/728-restarting-the-game.md)
 
 ### Restriction
 An effect that precludes one or more creatures from attacking or blocking. See rules 508.1c and 509.1b.

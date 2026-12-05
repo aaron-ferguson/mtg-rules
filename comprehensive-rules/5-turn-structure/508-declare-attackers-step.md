@@ -2,14 +2,14 @@
 id: "CR 508"
 title: "Declare Attackers Step"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "5. Turn Structure"
-summary: "Declare attackers step: choosing and tapping attackers, attack triggers, costs to attack, and skipping blockers when none attack."
-tags: ["combat", "costs", "phases-steps", "triggered-abilities"]
+summary: "Declare attackers step: choosing and tapping attacking creatures, paying attack costs and attack triggers."
+tags: ["combat", "costs", "planeswalkers", "triggered-abilities"]
 ---
 # CR 508. Declare Attackers Step
 
-**508.1.** First, the active player declares attackers. This turn-based action doesn’t use the stack. To declare attackers, the active player follows the steps below, in order. If at any point during the declaration of attackers, the active player is unable to comply with any of the steps listed below, the declaration is illegal; the game returns to the moment before the declaration (see rule 733, “Handling Illegal Actions”).
+**508.1.** First, the active player declares attackers. This turn-based action doesn’t use the stack. To declare attackers, the active player follows the steps below, in order. If at any point during the declaration of attackers, the active player is unable to comply with any of the steps listed below, the declaration is illegal; the game returns to the moment before the declaration (see rule 734, “Handling Illegal Actions”).
 
 **508.1a** The active player chooses which creatures that they control, if any, will attack. The chosen creatures must be untapped, they can’t also be battles, and each one must either have haste or have been controlled by the active player continuously since the turn began.
 
@@ -71,6 +71,8 @@ tags: ["combat", "costs", "phases-steps", "triggered-abilities"]
 
 **508.4d** A creature that’s put onto the battlefield attacking during the declare blockers step, combat damage step, or end of combat step enters the battlefield as an unblocked creature. It remains unblocked until it is removed from combat, an effect says it becomes blocked, or the combat phase ends, whichever comes first.
 
+**508.4e** If more than one effect causes a creature to be put onto the battlefield attacking, any specifications those effects have regarding which player, planeswalker, or battle that creature is attacking still apply, regardless of the order in which those effects are applied.
+
 **508.5.** If an ability of an attacking creature refers to a defending player, or a spell or ability refers to both an attacking creature and a defending player, then unless otherwise specified, the defending player it’s referring to is the player that creature is attacking, the controller of the planeswalker that creature is attacking, or the protector of the battle that creature is attacking. If that creature is no longer attacking, the defending player it’s referring to is the player that creature was attacking before it was removed from combat, the controller of the planeswalker that creature was attacking before it was removed from combat, or the protector of the battle that creature was attacking before it was removed from combat.
 
 **508.5a** In a multiplayer game, any rule, object, or effect that refers to a “defending player” refers to one specific defending player, not to all of the defending players. If a spell or ability could apply to multiple attacking creatures, the appropriate defending player is individually determined for each of those attacking creatures. If there are multiple defending players that could be chosen, the controller of the spell or ability chooses one.
@@ -92,4 +94,4 @@ tags: ["combat", "costs", "phases-steps", "triggered-abilities"]
 **508.8.** If no creatures are declared as attackers or put onto the battlefield attacking, skip the declare blockers and combat damage steps.
 
 ---
-See also: [733](../7-additional-rules/733-handling-illegal-actions.md), [702.22](../7-additional-rules/702-keyword-abilities/702.22-banding.md), [605](../6-spells-abilities-and-effects/605-mana-abilities.md), [506.4](506-combat-phase.md), [117](../1-game-concepts/117-timing-and-priority.md), [603](../6-spells-abilities-and-effects/603-handling-triggered-abilities/README.md), [509.3g](509-declare-blockers-step.md), [802](../8-multiplayer-rules/802-attack-multiple-players-option.md), [801](../8-multiplayer-rules/801-limited-range-of-influence-option.md)
+See also: [734](../7-additional-rules/734-handling-illegal-actions.md), [702.22](../7-additional-rules/702-keyword-abilities/702.22-banding.md), [605](../6-spells-abilities-and-effects/605-mana-abilities.md), [506.4](506-combat-phase.md), [117](../1-game-concepts/117-timing-and-priority.md), [603](../6-spells-abilities-and-effects/603-handling-triggered-abilities/README.md), [509.3g](509-declare-blockers-step.md), [802](../8-multiplayer-rules/802-attack-multiple-players-option.md), [801](../8-multiplayer-rules/801-limited-range-of-influence-option.md)

@@ -2,10 +2,10 @@
 id: "CR 104"
 title: "Ending the Game"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "1. Game Concepts"
-summary: "How a game ends: winning, losing, conceding, draws, and state-based loss conditions such as zero life or poison."
-tags: ["game-end", "multiplayer", "state-based-actions"]
+summary: "Ways a game is won, lost, drawn or restarted, including concession, life and poison loss, and draws."
+tags: ["concede", "draw", "game-end", "state-based-actions"]
 ---
 # CR 104. Ending the Game
 
@@ -67,7 +67,7 @@ tags: ["game-end", "multiplayer", "state-based-actions"]
 
 **104.5.** If a player loses the game, that player leaves the game. If the game is a draw for a player, that player leaves the game. The multiplayer rules handle what happens when a player leaves the game; see rule 800.4.
 
-**104.6.** One card (Karn Liberated) restarts the game. All players still in the game when it restarts then immediately begin a new game. See rule 727, “Restarting the Game.”
+**104.6.** One card (Karn Liberated) restarts the game. All players still in the game when it restarts then immediately begin a new game. See rule 728, “Restarting the Game.”
 
 ---
-See also: [809.5](../8-multiplayer-rules/809-emperor-variant.md), [704](../7-additional-rules/704-state-based-actions.md), [801](../8-multiplayer-rules/801-limited-range-of-influence-option.md), [903.10](../9-casual-variants/903-commander.md), [100.6](100-general.md), [800.4](../8-multiplayer-rules/800-general.md), [727](../7-additional-rules/727-restarting-the-game.md)
+See also: [809.5](../8-multiplayer-rules/809-emperor-variant.md), [704](../7-additional-rules/704-state-based-actions.md), [801](../8-multiplayer-rules/801-limited-range-of-influence-option.md), [903.10](../9-casual-variants/903-commander/903.10-903.13.md), [100.6](100-general.md), [800.4](../8-multiplayer-rules/800-general.md), [728](../7-additional-rules/728-restarting-the-game.md)

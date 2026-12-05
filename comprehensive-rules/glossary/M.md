@@ -2,7 +2,7 @@
 id: "CR Glossary M"
 title: "Glossary Madness – Myriad"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 ---
 # CR Glossary — Madness – Myriad
 
@@ -13,8 +13,8 @@ A keyword ability that lets a player cast a card they discard. See rule 702.35, 
 → [702.35](../7-additional-rules/702-keyword-abilities/702.35-madness.md)
 
 ### Main Game
-The game in which a spell (or ability) that created a subgame was cast (or activated). See rule 729, “Subgames.”
-→ [729](../7-additional-rules/729-subgames.md)
+The game in which a spell (or ability) that created a subgame was cast (or activated). See rule 730, “Subgames.”
+→ [730](../7-additional-rules/730-subgames.md)
 
 ### Main Phase
 Part of the turn. The first, or precombat, main phase is the second phase of the turn. The second, or postcombat, main phase is the fourth phase of the turn. See rule 505, “Main Phase.”
@@ -82,8 +82,8 @@ To turn two members of a meld pair so their back faces are up and combined into 
 → [701.42](../7-additional-rules/701-keyword-actions/701.42-meld.md)
 
 ### Meld Cards
-Cards with a Magic card face on one side and half of an oversized Magic card face on the other. See rule 712, “Double-Faced Cards.”
-→ [712](../7-additional-rules/712-double-faced-cards/README.md)
+Cards with a Magic card face on one side and half of an oversized Magic card face on the other. See rule 713, “Meld Cards.”
+→ [713](../7-additional-rules/713-meld-cards.md)
 
 ### Melee
 A keyword ability that improves an attacking creature based on the number of opponents you attacked. See rule 702.121, “Melee.”
@@ -98,8 +98,8 @@ A keyword ability that lets your bigger creatures power up your smaller creature
 → [702.134](../7-additional-rules/702-keyword-abilities/702.134-mentor.md)
 
 ### Merged Permanent
-A card or token may merge with a permanent to form a merged permanent. This merged permanent is represented by more than one card and/or token. See rule 730, “Merging with Permanents.”
-→ [730](../7-additional-rules/730-merging-with-permanents.md)
+A card or token may merge with a permanent to form a merged permanent. This merged permanent is represented by more than one card and/or token. See rule 731, “Merging with Permanents.”
+→ [731](../7-additional-rules/731-merging-with-permanents.md)
 
 ### Mill
 To mill a number of cards, a player puts that many cards from the top of their library into their graveyard. See rule 701.17.
@@ -122,7 +122,7 @@ A spell or ability is “modal” if it has two or more options in a bulleted li
 
 ### Modal Double-Faced Cards
 One kind of double-faced card. Modal double-faced cards can be played with either of their two faces up. See rule 712, “Double-Faced Cards.”
-→ [712](../7-additional-rules/712-double-faced-cards/README.md)
+→ [712](../7-additional-rules/712-double-faced-cards.md)
 
 ### Modified
 A modified creature is a creature that has a counter on it, is equipped, or is enchanted by an Aura its controller also controls. See rule 700.9.
@@ -133,8 +133,8 @@ A keyword ability that has a permanent enter the battlefield with +1/+1 counters
 → [702.43](../7-additional-rules/702-keyword-abilities/702.43-modular.md)
 
 ### Monarch
-A designation a player can have. Some effects instruct a player to become the monarch. The monarch draws a card at the beginning of their end step. Dealing combat damage to the monarch steals the title from that player. See rule 725, “The Monarch.” Mono Artifact (Obsolete) An obsolete term that appeared on the type line of artifacts with activated abilities that caused the artifact to become tapped as a cost. Cards printed with this text have received errata in the Oracle card reference to simply say “Artifact,” and those abilities now include the tap symbol in their costs.
-→ [725](../7-additional-rules/725-the-monarch.md)
+A designation a player can have. Some effects instruct a player to become the monarch. The monarch draws a card at the beginning of their end step. Dealing combat damage to the monarch steals the title from that player. See rule 726, “The Monarch.” Mono Artifact (Obsolete) An obsolete term that appeared on the type line of artifacts with activated abilities that caused the artifact to become tapped as a cost. Cards printed with this text have received errata in the Oracle card reference to simply say “Artifact,” and those abilities now include the tap symbol in their costs.
+→ [726](../7-additional-rules/726-the-monarch.md)
 
 ### Monocolored
 An object with exactly one color is monocolored. Colorless objects aren’t monocolored. See rule 105, “Colors,” and rule 202, “Mana Cost and Color.”
@@ -194,8 +194,8 @@ A keyword that lets a creature card be cast as a mutating creature spell. See ru
 → [702.140](../7-additional-rules/702-keyword-abilities/702.140-mutate.md)
 
 ### Mutating Creature Spell
-A creature spell cast using the mutate keyword ability. As it resolves, if its target creature is legal, it merges with the target creature. The resulting creature has all characteristics of the topmost component and has the abilities of each component. See rule 702.140, “Mutate,” and rule 730, “Merging with Permanents.”
-→ [702.140](../7-additional-rules/702-keyword-abilities/702.140-mutate.md), [730](../7-additional-rules/730-merging-with-permanents.md)
+A creature spell cast using the mutate keyword ability. As it resolves, if its target creature is legal, it merges with the target creature. The resulting creature has all characteristics of the topmost component and has the abilities of each component. See rule 702.140, “Mutate,” and rule 731, “Merging with Permanents.”
+→ [702.140](../7-additional-rules/702-keyword-abilities/702.140-mutate.md), [731](../7-additional-rules/731-merging-with-permanents.md)
 
 ### Myriad
 Myriad is a triggered ability that effectively lets a creature attack in all possible directions. See rule 702.116, “Myriad.”

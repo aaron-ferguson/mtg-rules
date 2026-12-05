@@ -2,7 +2,7 @@
 id: "CR 123"
 title: "Stickers"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "1. Game Concepts"
 summary: "Stickers: name, ability, power/toughness and art stickers placed on objects, ticket costs, and sticker sheet access."
 tags: ["continuous-effects", "ownership", "stickers", "zones"]

@@ -2,7 +2,7 @@
 id: "CR 809"
 title: "Emperor Variant"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "8. Multiplayer Rules"
 summary: "Emperor variant, with teams of three made up of an emperor and generals, and range-of-influence limits."
 tags: ["casual-variant", "formats", "multiplayer", "teams"]

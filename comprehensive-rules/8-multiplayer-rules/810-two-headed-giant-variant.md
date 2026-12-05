@@ -2,7 +2,7 @@
 id: "CR 810"
 title: "Two-Headed Giant Variant"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "8. Multiplayer Rules"
 summary: "Two-Headed Giant variant, with two-player teams sharing a life total and poison counters."
 tags: ["casual-variant", "formats", "life-total", "multiplayer", "teams"]

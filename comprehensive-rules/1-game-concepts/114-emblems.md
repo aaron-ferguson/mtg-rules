@@ -2,7 +2,7 @@
 id: "CR 114"
 title: "Emblems"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "1. Game Concepts"
 summary: "Emblems: markers in the command zone that carry abilities and no other characteristics, not cards or permanents."
 tags: ["command-zone", "ownership", "static-abilities"]

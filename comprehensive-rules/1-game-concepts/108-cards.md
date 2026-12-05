@@ -2,7 +2,7 @@
 id: "CR 108"
 title: "Cards"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "1. Game Concepts"
 summary: "What counts as a card, traditional versus nontraditional cards, card ownership, and cards without controllers."
 tags: ["casual-variant", "deck-construction", "ownership"]

@@ -2,10 +2,10 @@
 id: "CR 111"
 title: "Tokens"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "1. Game Concepts"
-summary: "Tokens: creation, characteristics and names, predefined token types like Treasure and Clue, and ceasing to exist."
-tags: ["battlefield", "copy", "state-based-actions", "tokens"]
+summary: "Tokens: how they are created, their owners and characteristics, ceasing to exist, and predefined tokens such as Treasure."
+tags: ["artifacts", "battlefield", "copy", "tokens"]
 ---
 # CR 111. Tokens
 
@@ -78,6 +78,8 @@ tags: ["battlefield", "copy", "state-based-actions", "tokens"]
 **111.10v** A Mutagen token is a colorless Mutagen artifact token with “{1}, {T}, Sacrifice this token: Put a +1/+1 counter on target creature. Activate only as a sorcery.”
 
 **111.10w** A Vibranium token is a colorless Vibranium artifact token with indestructible and “{T}: Add {C}. This mana can’t be spent to cast a nonartifact spell.”
+
+**111.10x** A Heartwood token is a red and green Heartwood artifact token with “{T}: Add {R} or {G}.”
 
 **111.11.** If an effect instructs a player to create a token by name, doesn’t define any other characteristics for that token, and the name is not one of the types in the list of predefined tokens above, that player uses the card with that name in the Oracle card reference to determine the characteristics of that token.
 

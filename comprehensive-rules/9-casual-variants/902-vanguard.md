@@ -2,7 +2,7 @@
 id: "CR 902"
 title: "Vanguard"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "9. Casual Variants"
 summary: "Vanguard variant, where vanguard cards modify starting life, starting hand, and maximum hand size."
 tags: ["casual-variant", "command-zone", "formats", "game-start"]

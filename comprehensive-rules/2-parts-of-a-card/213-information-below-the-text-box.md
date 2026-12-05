@@ -2,7 +2,7 @@
 id: "CR 213"
 title: "Information Below the Text Box"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "2. Parts of a Card"
 summary: "Information printed below the text box, such as collector numbers, rarity and legal text."
 tags: ["characteristics", "formats"]

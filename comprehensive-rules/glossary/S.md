@@ -2,7 +2,7 @@
 id: "CR Glossary S"
 title: "Glossary Sacrifice – Station Cards"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 ---
 # CR Glossary — Sacrifice – Station Cards
 
@@ -21,8 +21,8 @@ A designation given to a creature whose saddle ability has resolved. See rule 70
 → [702.171](../7-additional-rules/702-keyword-abilities/702.171-saddle.md)
 
 ### Saga
-An enchantment subtype. Sagas have a number of chapter abilities that take effect over a number of turns to tell a story. See rule 714, “Saga Cards.”
-→ [714](../7-additional-rules/714-saga-cards.md)
+An enchantment subtype. Sagas have a number of chapter abilities that take effect over a number of turns to tell a story. See rule 715, “Saga Cards.”
+→ [715](../7-additional-rules/715-saga-cards.md)
 
 ### Scavenge
 A keyword ability that allows you to exile a creature card from your graveyard to put +1/+1 counters on a creature. See rule 702.97, “Scavenge.”
@@ -73,8 +73,8 @@ A counter that protects a permanent from being damaged or destroyed. See rule 12
 → [122.1c](../1-game-concepts/122-counters.md)
 
 ### Shortcut
-A mutually understood way for the game to advance forward a number of game choices (either taking an action or passing priority) without players needing to explicitly identify each such choice. See rule 732, “Taking Shortcuts.”
-→ [732](../7-additional-rules/732-taking-shortcuts.md)
+A mutually understood way for the game to advance forward a number of game choices (either taking an action or passing priority) without players needing to explicitly identify each such choice. See rule 733, “Taking Shortcuts.”
+→ [733](../7-additional-rules/733-taking-shortcuts.md)
 
 ### Shroud
 A keyword ability that precludes a permanent or player from being targeted. See rule 702.18, “Shroud.”
@@ -118,9 +118,9 @@ The snow mana symbol {S} represents a cost that can be paid with one mana produc
 → [107.4h](../1-game-concepts/107-numbers-and-symbols/107.4-107.16.md)
 
 ### Solved
-1. A designation a Case may have, allowing its last ability to affect the game. See rule 719, “Case Cards.”
+1. A designation a Case may have, allowing its last ability to affect the game. See rule 720, “Case Cards.”
 2. A keyword ability of Case cards that affects the game only if the Case has the solved designation. See rule 702.169, “Solved.”
-→ [702.169](../7-additional-rules/702-keyword-abilities/702.169-solved.md), [719](../7-additional-rules/719-case-cards.md)
+→ [702.169](../7-additional-rules/702-keyword-abilities/702.169-solved.md), [720](../7-additional-rules/720-case-cards.md)
 
 ### Sorcery
 A card type. A sorcery is not a permanent. See rule 307, “Sorceries.”
@@ -235,9 +235,9 @@ A kind of ability. Static abilities do something all the time rather than being 
 → [113](../1-game-concepts/113-abilities.md), [604](../6-spells-abilities-and-effects/604-handling-static-abilities.md)
 
 ### Station
-A keyword ability that lets you tap creatures to add charge counters to station cards. See rule 702.184, “Station,” and rule 721, “Station Cards.”
-→ [702.184](../7-additional-rules/702-keyword-abilities/702.184-station.md), [721](../7-additional-rules/721-station-cards.md)
+A keyword ability that lets you tap creatures to add charge counters to station cards. See rule 702.184, “Station,” and rule 722, “Station Cards.”
+→ [702.184](../7-additional-rules/702-keyword-abilities/702.184-station.md), [722](../7-additional-rules/722-station-cards.md)
 
 ### Station Cards
-Cards with striated text boxes, one or more station symbols, and the station ability. See rule 721, “Station Cards.”
-→ [721](../7-additional-rules/721-station-cards.md)
+Cards with striated text boxes, one or more station symbols, and the station ability. See rule 722, “Station Cards.”
+→ [722](../7-additional-rules/722-station-cards.md)

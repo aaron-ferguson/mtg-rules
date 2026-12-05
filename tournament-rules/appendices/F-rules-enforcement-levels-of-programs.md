@@ -2,7 +2,7 @@
 id: "MTR F"
 title: "Rules Enforcement Levels of Programs"
 doc: "Magic: The Gathering Tournament Rules"
-source: "MTR_2025-04-21.pdf (effective April 21, 2025)"
+source: "MTR_2026-02-27.pdf (effective February 27, 2026)"
 rel: ["regular", "competitive", "professional"]
 summary: "Minimum Rules Enforcement Level for each sanctioned program, such as Friday Night Magic and Pro Tour."
 tags: ["rel-competitive", "rel-professional", "rel-regular"]
@@ -19,6 +19,7 @@ The following chart indicates the appropriate (minimum) Rules Enforcement level 
       Friday Night Magic                                          Regular
            Game Day                                  Regular (Competitive recommended)
           Launch Party                                            Regular
+     Limited Championship                                       Professional
            Prerelease                                             Regular
             Pro Tour                                            Professional
        Pro Tour Qualifier                                       Competitive
@@ -29,6 +30,12 @@ Regional Championship Qualifiers                                Competitive
       Store Championship                             Regular (Competitive recommended)
       World Championship                                        Professional
 ```
+
+© 2026 Viacom International Inc. All Rights Reserved. Nickelodeon, Teenage Mutant Ninja Turtles, and all related titles, logos and characters are trademarks of Viacom International Inc.
+
+©2025 Viacom International Inc. All Rights Reserved. Nickelodeon, Nickelodeon Avatar: The Last Airbender and all related titles, logos and characters are trademarks of Viacom International Inc.
+
+© 2025 MARVEL
 
 © SQUARE ENIX IMAGE ILLUSTRATION:© YOSHITAKA AMANO
 

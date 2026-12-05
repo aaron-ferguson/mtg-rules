@@ -2,7 +2,7 @@
 id: "CR 708"
 title: "Face-Down Spells and Permanents"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "7. Additional Rules"
 summary: "Face-down spells and permanents: their characteristics, turning face up, looking at them, and revealing them."
 tags: ["characteristics", "face-down", "hidden-information", "morph"]

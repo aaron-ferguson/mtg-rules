@@ -2,7 +2,7 @@
 id: "CR Glossary I"
 title: "Glossary If – Islandwalk"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 ---
 # CR Glossary — If – Islandwalk
 
@@ -12,8 +12,8 @@ source: "CR_2026-08-07.pdf (effective August 7, 2026)"
 See Intervening “If” Clause.
 
 ### Illegal Action
-An action that violates the rules of the game and/or requirements or restrictions created by effects. See rule 733, “Handling Illegal Actions.”
-→ [733](../7-additional-rules/733-handling-illegal-actions.md)
+An action that violates the rules of the game and/or requirements or restrictions created by effects. See rule 734, “Handling Illegal Actions.”
+→ [734](../7-additional-rules/734-handling-illegal-actions.md)
 
 ### Illegal Target
 A target that no longer exists or no longer meets the specifications stated by the spell or ability that’s targeting it. See rule 608.2b.
@@ -75,8 +75,8 @@ A keyword ability that can exile the top card of a player’s library. See rule 
 → [702.115](../7-additional-rules/702-keyword-abilities/702.115-ingest.md)
 
 ### Initiative
-A designation a player can have. Some effects instruct a player to take the initiative. The player with the initiative ventures into Undercity whenever they take the initiative and at the beginning of their upkeep. See rule 726, “The Initiative.”
-→ [726](../7-additional-rules/726-the-initiative.md)
+A designation a player can have. Some effects instruct a player to take the initiative. The player with the initiative ventures into Undercity whenever they take the initiative and at the beginning of their upkeep. See rule 727, “The Initiative.”
+→ [727](../7-additional-rules/727-the-initiative.md)
 
 ### Instant
 A card type. An instant is not a permanent. See rule 304, “Instants.”

@@ -2,7 +2,7 @@
 id: "CR 710"
 title: "Flip Cards"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "7. Additional Rules"
 summary: "Flip cards: normal and flipped characteristics, how flipping works, and keeping flipped status clear on the battlefield."
 tags: ["battlefield", "characteristics", "flip-cards"]

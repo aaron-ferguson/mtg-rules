@@ -2,8 +2,8 @@
 id: "CR section 3"
 title: "Card Types"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
-summary: "Overview of the card types, from artifacts and creatures to lands and nontraditional types."
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
+summary: "Index of Section 3 on card types, from artifacts and creatures to lands and nontraditional types."
 ---
 # CR Section 3: Card Types
 
@@ -14,7 +14,7 @@ summary: "Overview of the card types, from artifacts and creatures to lands and 
 | [300](300-general.md) | General | The fifteen card types and how objects with multiple card types or kindred types behave. | 170 |
 | [301](301-artifacts.md) | Artifacts | Artifacts: casting, Equipment and Fortification attachment, and Vehicles becoming creatures. | 1.1k |
 | [302](302-creatures.md) | Creatures | Creatures: casting, creature subtypes, power and toughness, attacking, and summoning sickness. | 510 |
-| [303](303-enchantments.md) | Enchantments | Enchantments, including Auras and their attachment rules, plus Saga, Class and Role subtypes. | 1.2k |
+| [303](303-enchantments.md) | Enchantments | Enchantments: casting and entering the battlefield, Aura attachment and legality, and the Saga, Class and Role subtypes. | 1.2k |
 | [304](304-instants.md) | Instants | Instants: casting, resolution, and the rule that they cannot enter the battlefield. | 285 |
 | [305](305-lands.md) | Lands | Lands: playing them as special actions, land play limits, and basic land types. | 784 |
 | [306](306-planeswalkers.md) | Planeswalkers | Planeswalkers: casting, loyalty counters, loyalty abilities, and being attacked. | 637 |

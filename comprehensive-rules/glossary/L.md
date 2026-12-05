@@ -2,7 +2,7 @@
 id: "CR Glossary L"
 title: "Glossary Land – Loyalty Ability"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 ---
 # CR Glossary — Land – Loyalty Ability
 
@@ -57,16 +57,16 @@ An amount of damage greater than or equal to a creature’s toughness. See rules
 → [120.4a](../1-game-concepts/120-damage.md), [120.6](../1-game-concepts/120-damage.md), [510.1](../5-turn-structure/510-combat-damage-step.md), [704.5g](../7-additional-rules/704-state-based-actions.md)
 
 ### Level
-A numerical designation a permanent may have. A Class enchantment’s level determines what other abilities it has. See rule 716, “Class Cards.”
-→ [716](../7-additional-rules/716-class-cards.md)
+A numerical designation a permanent may have. A Class enchantment’s level determines what other abilities it has. See rule 717, “Class Cards.”
+→ [717](../7-additional-rules/717-class-cards.md)
 
 ### Level Symbol
 A symbol that represents a keyword ability indicating abilities, power, and toughness a leveler card may have. See rule 107.8 and rule 711, “Leveler Cards.”
 → [107.8](../1-game-concepts/107-numbers-and-symbols/107.4-107.16.md), [711](../7-additional-rules/711-leveler-cards.md)
 
 ### Level Up
-A keyword ability that can put level counters on a creature. See rule 702.87, “Level Up.” For class level abilities of Class cards, see rule 716, “Class Cards.”
-→ [702.87](../7-additional-rules/702-keyword-abilities/702.87-level-up.md), [716](../7-additional-rules/716-class-cards.md)
+A keyword ability that can put level counters on a creature. See rule 702.87, “Level Up.” For class level abilities of Class cards, see rule 717, “Class Cards.”
+→ [702.87](../7-additional-rules/702-keyword-abilities/702.87-level-up.md), [717](../7-additional-rules/717-class-cards.md)
 
 ### Leveler Cards
 Cards with striated text boxes and three power/toughness boxes. See rule 711, “Leveler Cards.”
@@ -122,12 +122,12 @@ Informal term for the current system of mulligan rules. See rule 103.5.
 → [103.5](../1-game-concepts/103-starting-the-game.md)
 
 ### Loop
-A set of actions that could be repeated indefinitely. See rule 732, “Taking Shortcuts.”
-→ [732](../7-additional-rules/732-taking-shortcuts.md)
+A set of actions that could be repeated indefinitely. See rule 733, “Taking Shortcuts.”
+→ [733](../7-additional-rules/733-taking-shortcuts.md)
 
 ### Lose the Game
 There are several ways to lose the game. See rule 104, “Ending the Game,” rule 810.8 (for additional rules for Two-Headed Giant games), rule 809.5 (for additional rules for Emperor games), and rule 903.10 (for an additional rule for Commander games).
-→ [810.8](../8-multiplayer-rules/810-two-headed-giant-variant.md), [809.5](../8-multiplayer-rules/809-emperor-variant.md), [903.10](../9-casual-variants/903-commander.md), [104](../1-game-concepts/104-ending-the-game.md)
+→ [810.8](../8-multiplayer-rules/810-two-headed-giant-variant.md), [809.5](../8-multiplayer-rules/809-emperor-variant.md), [903.10](../9-casual-variants/903-commander/903.10-903.13.md), [104](../1-game-concepts/104-ending-the-game.md)
 
 ### Loyalty
 1. Part of a card that only planeswalker cards have. A planeswalker card’s loyalty is printed in its lower right corner. See rule 209, “Loyalty.”

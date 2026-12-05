@@ -2,7 +2,7 @@
 id: "MTR E"
 title: "Recommended Number of Rounds in Swiss Tournaments"
 doc: "Magic: The Gathering Tournament Rules"
-source: "MTR_2025-04-21.pdf (effective April 21, 2025)"
+source: "MTR_2026-02-27.pdf (effective February 27, 2026)"
 rel: ["regular", "competitive", "professional"]
 summary: "Recommended number of Swiss rounds and playoff cut sizes for tournaments by player or team count."
 tags: ["pairings", "rounds", "sanctioning"]

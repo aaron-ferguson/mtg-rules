@@ -1,6 +1,6 @@
 # Magic: The Gathering Tournament Rules
 
-Source: `sources/MTR_2025-04-21.pdf`, **effective April 21, 2025**. Text is verbatim; line wraps joined, bullets and tables preserved.
+Source: `sources/MTR_2026-02-27.pdf`, **effective February 27, 2026**. Text is verbatim; line wraps joined, bullets and tables preserved.
 
 Applies at **all** Rules Enforcement Levels (Regular, Competitive, Professional). Takes precedence over the Comprehensive Rules where they conflict.
 

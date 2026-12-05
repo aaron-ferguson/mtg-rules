@@ -2,7 +2,7 @@
 id: "MTR Introduction"
 title: "Introduction"
 doc: "Magic: The Gathering Tournament Rules"
-source: "MTR_2025-04-21.pdf (effective April 21, 2025)"
+source: "MTR_2026-02-27.pdf (effective February 27, 2026)"
 rel: ["regular", "competitive", "professional"]
 summary: "Overview of the Magic Tournament Rules: their scope, precedence over other documents, and how they are updated."
 tags: ["rel-competitive", "rel-regular", "tournament-procedure"]

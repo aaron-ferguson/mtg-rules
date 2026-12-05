@@ -5,6 +5,9 @@
  "0-0-3": [
   "MTR 2.5"
  ],
+ "21 combat damage from commander": [
+  "CR 903.10-13"
+ ],
  "2hg": [
   "MTR 9.1",
   "CR 810"
@@ -29,6 +32,9 @@
  ],
  "2hg shared sideboard": [
   "MTR 9.6"
+ ],
+ "40 life commander": [
+  "CR 103"
  ],
  "abandon": [
   "CR 701.33"
@@ -61,7 +67,8 @@
   "CR 701.2"
  ],
  "activate an ability": [
-  "CR 701.2"
+  "CR 701.2",
+  "CR 602"
  ],
  "activate only as a sorcery": [
   "CR 602"
@@ -89,10 +96,10 @@
   "MTR 2.4"
  ],
  "adventure": [
-  "CR 715"
+  "CR 716"
  ],
  "adventurer": [
-  "CR 715"
+  "CR 716"
  ],
  "advice from spectator": [
   "MTR 5.6",
@@ -138,7 +145,8 @@
   "CR 811"
  ],
  "alternative cost": [
-  "CR 118"
+  "CR 118",
+  "CR 601.3-8"
  ],
  "amass": [
   "CR 701.47"
@@ -205,6 +213,9 @@
  "assemble": [
   "CR 701.45"
  ],
+ "assimilate": [
+  "CR 701.72"
+ ],
  "assist": [
   "CR 702.132"
  ],
@@ -228,7 +239,7 @@
   "CR 702.83"
  ],
  "attraction": [
-  "CR 717"
+  "CR 718"
  ],
  "aura": [
   "CR 303"
@@ -236,11 +247,17 @@
  "aura destroyed instead": [
   "CR 702.89"
  ],
+ "aura resolves": [
+  "CR 608.3"
+ ],
  "aura swap": [
   "CR 702.65"
  ],
  "aura target gone": [
   "CR 608.3"
+ ],
+ "aura with no legal target": [
+  "CR 303"
  ],
  "awaken": [
   "CR 702.113"
@@ -250,7 +267,7 @@
   "JAR Common Issues: other-game-errors",
   "IPG 2.5",
   "MTR 4.8",
-  "CR 733",
+  "CR 734",
   "CR 704"
  ],
  "backup": [
@@ -295,6 +312,9 @@
  "bargained": [
   "CR 702.166b"
  ],
+ "base power": [
+  "CR 208"
+ ],
  "basic land": [
   "CR 205.4",
   "CR 305"
@@ -310,6 +330,9 @@
  ],
  "battlefield layout": [
   "MTR 4.7"
+ ],
+ "beam me up": [
+  "CR 702.196"
  ],
  "beginning of combat": [
   "CR 507"
@@ -378,6 +401,9 @@
  "block trigger": [
   "CR 509"
  ],
+ "blocked creature": [
+  "CR 509"
+ ],
  "blocked creature damage": [
   "CR 510"
  ],
@@ -411,7 +437,8 @@
   "CR 401"
  ],
  "brawl": [
-  "CR 903"
+  "CR 903",
+  "CR 903.10-13"
  ],
  "bribe": [
   "MTR 5.2",
@@ -485,6 +512,10 @@
  "can't beats can": [
   "CR 101"
  ],
+ "can't effect": [
+  "CR 614",
+  "CR 614.13-17"
+ ],
  "can't lose life": [
   "CR 119"
  ],
@@ -518,7 +549,8 @@
  ],
  "card type": [
   "CR 205.1-2",
-  "CR 300"
+  "CR 300",
+  "CR 205"
  ],
  "card types": [
   "CR section 3",
@@ -528,16 +560,18 @@
   "CR 702.85"
  ],
  "case": [
-  "CR 719"
+  "CR 720"
  ],
  "cast a spell": [
-  "CR 701.5"
+  "CR 701.5",
+  "CR 601.1-2"
  ],
  "cast as though it had flash": [
   "CR 601.3-8"
  ],
  "casting a spell": [
-  "CR 601"
+  "CR 601",
+  "CR 601.1-2"
  ],
  "casual event rules": [
   "JAR Overview"
@@ -574,13 +608,13 @@
   "CR 311"
  ],
  "chapter ability": [
-  "CR 714"
+  "CR 715"
  ],
  "characteristics": [
   "CR 109"
  ],
  "charge counter": [
-  "CR 721"
+  "CR 722"
  ],
  "cheat": [
   "MTR 5.1"
@@ -624,7 +658,7 @@
   "CR 303"
  ],
  "class level": [
-  "CR 716"
+  "CR 717"
  ],
  "cleanup": [
   "CR 514"
@@ -674,10 +708,12 @@
   "CR 213"
  ],
  "color identity": [
-  "CR 903"
+  "CR 903",
+  "CR 903.1-9"
  ],
  "color indicator": [
-  "CR 204"
+  "CR 204",
+  "CR 202"
  ],
  "color pair": [
   "CR 105"
@@ -696,16 +732,26 @@
   "CR 506"
  ],
  "command zone": [
-  "CR 408"
+  "CR 408",
+  "CR 903"
  ],
  "commander": [
-  "CR 903"
+  "CR 903",
+  "CR 903.1-9"
+ ],
+ "commander color identity": [
+  "CR 903.1-9"
  ],
  "commander damage": [
-  "CR 903"
+  "CR 903",
+  "CR 903.10-13"
+ ],
+ "commander deck construction": [
+  "CR 903.1-9"
  ],
  "commander draft": [
-  "CR 903"
+  "CR 903",
+  "CR 903.10-13"
  ],
  "commander ninjutsu": [
   "CR 702.49"
@@ -713,8 +759,14 @@
  "commander partner": [
   "CR 702.124"
  ],
+ "commander returns to command zone": [
+  "CR 903.1-9"
+ ],
  "commander tax": [
   "CR 903"
+ ],
+ "commander zone": [
+  "CR 903.1-9"
  ],
  "committing a crime": [
   "CR 700"
@@ -773,10 +825,11 @@
   "MTR 7.3"
  ],
  "continuous effect": [
-  "CR 611"
+  "CR 611",
+  "CR 613"
  ],
  "control another player": [
-  "CR 723"
+  "CR 724"
  ],
  "controller": [
   "CR 109",
@@ -794,6 +847,10 @@
  "copiable values": [
   "CR 707.1-7"
  ],
+ "copy": [
+  "CR 707",
+  "CR 707.1-7"
+ ],
  "copy a double-faced card": [
   "CR 707.8-9"
  ],
@@ -806,8 +863,14 @@
  "copy of a spell": [
   "CR 112"
  ],
+ "copy of a token": [
+  "CR 111"
+ ],
  "copy token": [
   "CR 111"
+ ],
+ "copying objects": [
+  "CR 707"
  ],
  "cost": [
   "CR 118"
@@ -844,7 +907,7 @@
   "IPG 2.5",
   "IPG 1.4",
   "MTR 4.8",
-  "CR 733",
+  "CR 734",
   "CR 704"
  ],
  "creature type": [
@@ -853,6 +916,9 @@
  ],
  "crew": [
   "CR 702.122"
+ ],
+ "crime": [
+  "CR 700"
  ],
  "cumulative upkeep": [
   "CR 702.24"
@@ -879,7 +945,8 @@
   "CR 702.109"
  ],
  "day and night": [
-  "CR 731"
+  "CR 732",
+  "CR 502"
  ],
  "day and night untap": [
   "CR 502"
@@ -983,7 +1050,8 @@
   "CR 310"
  ],
  "delayed trigger": [
-  "CR 603.6-7"
+  "CR 603.6-7",
+  "CR 603"
  ],
  "delve": [
   "CR 702.66"
@@ -1004,7 +1072,7 @@
   "MTR 4.2",
   "MTR 4.3",
   "MTR 4.8",
-  "CR 732",
+  "CR 733",
   "CR 117"
  ],
  "destroy": [
@@ -1077,7 +1145,8 @@
   "CR 404"
  ],
  "discard to hand size": [
-  "CR 514"
+  "CR 514",
+  "CR 703"
  ],
  "discover": [
   "CR 701.57"
@@ -1111,13 +1180,17 @@
   "MTR 7.7"
  ],
  "double strike": [
-  "CR 702.4"
+  "CR 702.4",
+  "CR 510"
  ],
  "double strike second damage step": [
   "CR 510"
  ],
+ "double-faced": [
+  "CR 712"
+ ],
  "double-faced card": [
-  "CR 712.1-8"
+  "CR 712"
  ],
  "double-faced card sleeves": [
   "MTR 3.5"
@@ -1252,6 +1325,9 @@
  "emperor": [
   "CR 809"
  ],
+ "empower jace": [
+  "CR 701.71"
+ ],
  "enchant": [
   "CR 303",
   "CR 702.5"
@@ -1278,10 +1354,10 @@
   "CR 513"
  ],
  "end the combat phase": [
-  "CR 724"
+  "CR 725"
  ],
  "end the turn": [
-  "CR 724"
+  "CR 725"
  ],
  "ending phase": [
   "CR 512"
@@ -1291,6 +1367,9 @@
  ],
  "enduring story": [
   "CR 702.195b"
+ ],
+ "energy counter": [
+  "CR 107.4-16"
  ],
  "energy symbol": [
   "CR 107.4-16"
@@ -1306,6 +1385,9 @@
  ],
  "enters the battlefield trigger": [
   "CR 603.6-7"
+ ],
+ "enters with counters": [
+  "CR 614"
  ],
  "entwine": [
   "CR 702.42"
@@ -1454,7 +1536,8 @@
   "CR 505"
  ],
  "first strike": [
-  "CR 702.7"
+  "CR 702.7",
+  "CR 510"
  ],
  "first strike damage step": [
   "CR 510"
@@ -1578,7 +1661,7 @@
   "IPG 2.5",
   "IPG 1.4",
   "MTR 4.8",
-  "CR 733",
+  "CR 734",
   "CR 704"
  ],
  "forgot to draw": [
@@ -1586,7 +1669,7 @@
   "JAR Common Issues: other-game-errors",
   "IPG 1.4",
   "MTR 4.8",
-  "CR 733",
+  "CR 734",
   "CR 704"
  ],
  "forgot to exalt": [
@@ -1614,6 +1697,7 @@
   "MTR 4.5",
   "IPG 2.1",
   "JAR Common Issues: missed-trigger",
+  "CR 603.1-5",
   "CR 603",
   "CR 603.2",
   "CR 603.3"
@@ -1654,7 +1738,7 @@
   "MTR 4.2",
   "MTR 4.3",
   "MTR 4.8",
-  "CR 732",
+  "CR 733",
   "CR 117"
  ],
  "free-for-all": [
@@ -1708,6 +1792,9 @@
  ],
  "game points": [
   "MTR C"
+ ],
+ "game terms": [
+  "CR 700"
  ],
  "gift": [
   "CR 702.174"
@@ -1794,7 +1881,7 @@
   "MTR 4.2",
   "MTR 4.3",
   "MTR 4.8",
-  "CR 732",
+  "CR 733",
   "CR 117"
  ],
  "head judge": [
@@ -1854,7 +1941,7 @@
   "MTR 4.2",
   "MTR 4.3",
   "MTR 4.8",
-  "CR 732",
+  "CR 733",
   "CR 117"
  ],
  "how many cards in their hand": [
@@ -1864,7 +1951,7 @@
   "MTR 4.2",
   "MTR 4.3",
   "MTR 4.8",
-  "CR 732",
+  "CR 733",
   "CR 117"
  ],
  "how many games to win": [
@@ -1881,7 +1968,7 @@
   "JAR Common Issues: other-game-errors",
   "IPG 4.7",
   "MTR 4.4",
-  "CR 732",
+  "CR 733",
   "CR 104.4b"
  ],
  "hybrid mana": [
@@ -1906,14 +1993,14 @@
   "CR 706"
  ],
  "illegal action": [
-  "CR 733"
+  "CR 734"
  ],
  "illegal attack": [
   "IPG 2.5",
   "JAR Common Issues: other-game-errors",
   "IPG 1.4",
   "MTR 4.8",
-  "CR 733",
+  "CR 734",
   "CR 704"
  ],
  "illegal block": [
@@ -1921,7 +2008,7 @@
   "IPG 2.5",
   "IPG 1.4",
   "MTR 4.8",
-  "CR 733",
+  "CR 734",
   "CR 704"
  ],
  "illegal card in deck": [
@@ -1942,16 +2029,17 @@
   "IPG 2.5",
   "IPG 1.4",
   "MTR 4.8",
-  "CR 733",
+  "CR 734",
   "CR 704"
  ],
  "illegal target": [
   "CR 115",
+  "CR 608.2",
   "JAR Common Issues: other-game-errors",
   "IPG 2.5",
   "IPG 1.4",
   "MTR 4.8",
-  "CR 733",
+  "CR 734",
   "CR 704"
  ],
  "illustration": [
@@ -1989,11 +2077,11 @@
   "MTR 4.4",
   "JAR Common Issues: other-game-errors",
   "IPG 4.7",
-  "CR 732",
+  "CR 733",
   "CR 104.4b"
  ],
  "infinite loop": [
-  "CR 732",
+  "CR 733",
   "MTR 4.4",
   "JAR Common Issues: other-game-errors",
   "IPG 4.7",
@@ -2006,13 +2094,14 @@
   "CR 702.115"
  ],
  "initiative": [
-  "CR 726"
+  "CR 727"
  ],
  "instant": [
   "CR 304"
  ],
  "instead": [
-  "CR 614.1-12"
+  "CR 614.1-12",
+  "CR 614"
  ],
  "insufficient shuffling": [
   "IPG 3.9"
@@ -2074,7 +2163,10 @@
   "CR 702.14"
  ],
  "it becomes day": [
-  "CR 731"
+  "CR 732"
+ ],
+ "jace planeswalker token": [
+  "CR 701.71"
  ],
  "job select": [
   "CR 702.182"
@@ -2095,7 +2187,7 @@
   "CR 111"
  ],
  "karn liberated": [
-  "CR 727"
+  "CR 728"
  ],
  "keep cards above table": [
   "MTR 3.13"
@@ -2103,8 +2195,14 @@
  "keep hand": [
   "CR 103"
  ],
+ "keyword abilities": [
+  "CR 702"
+ ],
  "keyword action": [
   "CR 701.1"
+ ],
+ "keyword actions": [
+  "CR 701"
  ],
  "keyword counter": [
   "CR 122"
@@ -2168,11 +2266,16 @@
   "CR 704"
  ],
  "legendary": [
-  "CR 205.4"
+  "CR 205.4",
+  "CR 205"
  ],
  "lethal damage": [
   "CR 120",
   "CR 704"
+ ],
+ "level counter": [
+  "CR 711",
+  "CR 702.87"
  ],
  "level counters": [
   "CR 711"
@@ -2268,20 +2371,23 @@
   "MTR 4.4",
   "JAR Common Issues: other-game-errors",
   "IPG 4.7",
-  "CR 732",
+  "CR 733",
   "CR 104.4b"
  ],
  "loops": [
   "MTR 4.4"
  ],
  "lore counter": [
-  "CR 714"
+  "CR 715"
  ],
  "lose life": [
   "CR 119"
  ],
  "lose life when blocked": [
   "CR 702.130"
+ ],
+ "lose the game": [
+  "CR 104"
  ],
  "lose unspent mana": [
   "CR 106"
@@ -2332,10 +2438,10 @@
   "CR 202"
  ],
  "mandate of peace": [
-  "CR 724"
+  "CR 725"
  ],
  "mandatory loop": [
-  "CR 732"
+  "CR 733"
  ],
  "manifest": [
   "CR 701.40"
@@ -2393,13 +2499,21 @@
  ],
  "meld": [
   "CR 701.42",
-  "CR 712.1-8"
+  "CR 712",
+  "CR 713"
  ],
  "meld pair": [
-  "CR 712.1-8"
+  "CR 712",
+  "CR 713",
+  "CR 701.42",
+  "CR 713.8"
+ ],
+ "melded permanent": [
+  "CR 713",
+  "CR 713.8"
  ],
  "melded permanent dies": [
-  "CR 712.21"
+  "CR 713.8"
  ],
  "melee": [
   "CR 702.121"
@@ -2411,10 +2525,10 @@
   "CR 702.134"
  ],
  "merge": [
-  "CR 730"
+  "CR 731"
  ],
  "merged permanent": [
-  "CR 730"
+  "CR 731"
  ],
  "mill": [
   "CR 701.17"
@@ -2448,6 +2562,7 @@
   "MTR 4.5",
   "IPG 2.1",
   "JAR Common Issues: missed-trigger",
+  "CR 603.1-5",
   "CR 603",
   "CR 603.2",
   "CR 603.3"
@@ -2465,7 +2580,7 @@
   "MTR 4.2",
   "MTR 4.3",
   "MTR 4.8",
-  "CR 732",
+  "CR 733",
   "CR 117"
  ],
  "mobilize": [
@@ -2487,7 +2602,7 @@
   "CR 702.43"
  ],
  "monarch": [
-  "CR 725"
+  "CR 726"
  ],
  "monstrosity": [
   "CR 701.37"
@@ -2533,6 +2648,9 @@
  "multiplayer": [
   "CR section 8"
  ],
+ "multiplayer rules": [
+  "CR section 8"
+ ],
  "multiple replacement effects": [
   "CR 616"
  ],
@@ -2543,7 +2661,7 @@
   "MTR 4.2",
   "MTR 4.3",
   "MTR 4.8",
-  "CR 732",
+  "CR 733",
   "CR 117"
  ],
  "must bring tokens": [
@@ -2553,11 +2671,17 @@
   "CR 111"
  ],
  "mutate": [
-  "CR 730",
+  "CR 731",
+  "CR 702.140"
+ ],
+ "mutating creature": [
   "CR 702.140"
  ],
  "myriad": [
   "CR 702.116"
+ ],
+ "name a card": [
+  "CR 201"
  ],
  "name sticker": [
   "CR 123"
@@ -2632,6 +2756,9 @@
  "numbers and symbols": [
   "CR 107"
  ],
+ "object": [
+  "CR 109"
+ ],
  "offensive team name": [
   "MTR 8.1"
  ],
@@ -2647,7 +2774,7 @@
   "CR 702.175"
  ],
  "omen": [
-  "CR 720"
+  "CR 721"
  ],
  "omw": [
   "MTR C"
@@ -2681,7 +2808,7 @@
   "MTR 4.2",
   "MTR 4.3",
   "MTR 4.8",
-  "CR 732",
+  "CR 733",
   "CR 117"
  ],
  "opponent match win percentage": [
@@ -2696,6 +2823,9 @@
   "MTR 3.3",
   "CR 100.2a",
   "CR 100.4a"
+ ],
+ "orphaned aura": [
+  "CR 704"
  ],
  "out of order": [
   "MTR 4.3"
@@ -2734,7 +2864,7 @@
   "IPG 2.5",
   "IPG 1.4",
   "MTR 4.8",
-  "CR 733",
+  "CR 734",
   "CR 704"
  ],
  "pair creatures": [
@@ -2795,6 +2925,9 @@
  "permanent spell fizzles": [
   "CR 608.3"
  ],
+ "permanent spell resolves": [
+  "CR 608.3"
+ ],
  "permanent types": [
   "CR 110"
  ],
@@ -2811,7 +2944,8 @@
   "CR 500"
  ],
  "phasing": [
-  "CR 702.26"
+  "CR 702.26",
+  "CR 502"
  ],
  "phasing during untap": [
   "CR 502"
@@ -2915,6 +3049,9 @@
  "player responsibilities": [
   "MTR 1.10"
  ],
+ "playing a card": [
+  "CR 601.1-2"
+ ],
  "playing slowly": [
   "JAR General Unwanted Behaviors",
   "IPG 3.3",
@@ -2948,7 +3085,9 @@
  "poison counters": [
   "CR 702.70",
   "CR 702.90",
-  "CR 702.164c"
+  "CR 702.164c",
+  "CR 122",
+  "CR 104"
  ],
  "poison counters on a team": [
   "CR 810"
@@ -2987,10 +3126,10 @@
   "MTR 1.1"
  ],
  "preparation": [
-  "CR 722"
+  "CR 723"
  ],
  "prepared": [
-  "CR 722"
+  "CR 723"
  ],
  "prerelease legality": [
   "MTR 3.7"
@@ -3044,7 +3183,7 @@
   "CR 310"
  ],
  "prototype": [
-  "CR 718",
+  "CR 719",
   "CR 702.160"
  ],
  "provoke": [
@@ -3068,15 +3207,18 @@
  "proxy card": [
   "MTR 3.4"
  ],
+ "proxy for double-faced": [
+  "CR 714"
+ ],
  "public zone": [
   "CR 400"
  ],
  "rad counter": [
   "CR 122",
-  "CR 728"
+  "CR 729"
  ],
  "radiation": [
-  "CR 728"
+  "CR 729"
  ],
  "rampage": [
   "CR 702.23"
@@ -3116,7 +3258,7 @@
   "CR 702.17"
  ],
  "read ahead": [
-  "CR 714",
+  "CR 715",
   "CR 702.155"
  ],
  "read oracle text": [
@@ -3187,7 +3329,9 @@
   "MTR 3.3"
  ],
  "replacement effect": [
-  "CR 614.1-12"
+  "CR 614.1-12",
+  "CR 614",
+  "CR 614.13-17"
  ],
  "replacement effect ordering": [
   "CR 616"
@@ -3202,17 +3346,20 @@
   "MTR 4.2",
   "MTR 4.3",
   "MTR 4.8",
-  "CR 732",
+  "CR 733",
   "CR 117"
  ],
  "reroll": [
   "CR 706"
  ],
+ "resolve a spell": [
+  "CR 608.2"
+ ],
  "respond to a spell": [
   "CR 117"
  ],
  "restart the game": [
-  "CR 727"
+  "CR 728"
  ],
  "restricted card": [
   "MTR 6.2"
@@ -3240,7 +3387,7 @@
   "IPG 2.5",
   "IPG 1.4",
   "MTR 4.8",
-  "CR 733",
+  "CR 734",
   "CR 704"
  ],
  "ring-bearer": [
@@ -3289,7 +3436,8 @@
   "CR 104.3a"
  ],
  "roll to visit": [
-  "CR 717"
+  "CR 718",
+  "CR 701.52"
  ],
  "roll to visit your attractions": [
   "CR 701.52"
@@ -3323,7 +3471,7 @@
   "IPG 2.5",
   "IPG 1.4",
   "MTR 4.8",
-  "CR 733",
+  "CR 734",
   "CR 704"
  ],
  "running out the clock": [
@@ -3346,7 +3494,7 @@
  ],
  "saga": [
   "CR 303",
-  "CR 714"
+  "CR 715"
  ],
  "said no blocks": [
   "JAR Common Issues: other-game-errors",
@@ -3355,7 +3503,7 @@
   "MTR 4.2",
   "MTR 4.3",
   "MTR 4.8",
-  "CR 732",
+  "CR 733",
   "CR 117"
  ],
  "same card on team": [
@@ -3463,7 +3611,7 @@
   "CR 702.28"
  ],
  "shahrazad": [
-  "CR 729"
+  "CR 730"
  ],
  "shard token": [
   "CR 111"
@@ -3478,7 +3626,7 @@
   "CR 122"
  ],
  "shortcut": [
-  "CR 732",
+  "CR 733",
   "MTR 4.2"
  ],
  "shortcut dispute": [
@@ -3488,7 +3636,7 @@
   "MTR 4.2",
   "MTR 4.3",
   "MTR 4.8",
-  "CR 732",
+  "CR 733",
   "CR 117"
  ],
  "showed my picks": [
@@ -3502,7 +3650,8 @@
  ],
  "shuffle": [
   "CR 701.24",
-  "MTR 3.10"
+  "MTR 3.10",
+  "CR 103"
  ],
  "shuffle opponent deck": [
   "MTR 3.10"
@@ -3546,10 +3695,12 @@
   "CR 500"
  ],
  "skip a step": [
-  "CR 500"
+  "CR 500",
+  "CR 614"
  ],
  "skip a turn": [
-  "CR 614.1-12"
+  "CR 614.1-12",
+  "CR 614"
  ],
  "skulk": [
   "CR 702.118"
@@ -3581,7 +3732,7 @@
   "CR 107.4-16"
  ],
  "solved": [
-  "CR 719",
+  "CR 720",
   "CR 702.169"
  ],
  "sorcery": [
@@ -3626,6 +3777,12 @@
  ],
  "spell ability": [
   "CR 113"
+ ],
+ "spell on the stack": [
+  "CR 405"
+ ],
+ "spells abilities and effects": [
+  "CR section 6"
  ],
  "spindown": [
   "MTR 3.9"
@@ -3703,6 +3860,9 @@
  "state trigger": [
   "CR 603.8-12"
  ],
+ "state-based action": [
+  "CR 704"
+ ],
  "state-based actions": [
   "CR 704"
  ],
@@ -3710,7 +3870,7 @@
   "CR 113"
  ],
  "station": [
-  "CR 721",
+  "CR 722",
   "CR 702.184"
  ],
  "status information": [
@@ -3748,13 +3908,13 @@
   "CR 122"
  ],
  "subgame": [
-  "CR 729"
+  "CR 730"
  ],
  "submit decklist": [
   "MTR 2.7"
  ],
  "substitute card": [
-  "CR 713",
+  "CR 714",
   "MTR 3.5"
  ],
  "subtype": [
@@ -3770,7 +3930,8 @@
   "CR 702.44"
  ],
  "supertype": [
-  "CR 205.4"
+  "CR 205.4",
+  "CR 205"
  ],
  "supervillain rumble": [
   "CR 904"
@@ -3818,10 +3979,10 @@
   "MTR 4.8"
  ],
  "take back an illegal action": [
-  "CR 733"
+  "CR 734"
  ],
  "take the initiative": [
-  "CR 726"
+  "CR 727"
  ],
  "takeback": [
   "MTR 4.8"
@@ -3976,9 +4137,13 @@
   "CR 701.56"
  ],
  "timestamp": [
-  "CR 613.7-11"
+  "CR 613.7-11",
+  "CR 613"
  ],
  "token": [
+  "CR 111"
+ ],
+ "token ceases to exist": [
   "CR 111"
  ],
  "token leaves battlefield": [
@@ -4055,10 +4220,13 @@
  ],
  "transform": [
   "CR 701.27",
-  "CR 712.9-20"
+  "CR 712"
  ],
  "transformed": [
-  "CR 712.9-20"
+  "CR 712"
+ ],
+ "transforms": [
+  "CR 701.27"
  ],
  "transmute": [
   "CR 702.53"
@@ -4100,6 +4268,9 @@
   "CR section 5",
   "CR 500"
  ],
+ "turn-based action": [
+  "CR 703"
+ ],
  "two headed giant": [
   "MTR 9.1"
  ],
@@ -4134,6 +4305,9 @@
  ],
  "undaunted": [
   "CR 702.125"
+ ],
+ "undercity": [
+  "CR 727"
  ],
  "undo": [
   "MTR 4.8"
@@ -4178,7 +4352,8 @@
   "CR 701.26"
  ],
  "untap step": [
-  "CR 502"
+  "CR 502",
+  "CR 703"
  ],
  "untap step doesn't untap": [
   "CR 502"
@@ -4199,6 +4374,9 @@
  ],
  "vanishing": [
   "CR 702.63"
+ ],
+ "variable x": [
+  "CR 107"
  ],
  "vehicle": [
   "CR 301"
@@ -4240,7 +4418,7 @@
   "MTR 5.4"
  ],
  "visit": [
-  "CR 717",
+  "CR 718",
   "CR 702.159"
  ],
  "vote": [
@@ -4282,6 +4460,9 @@
  "what is x": [
   "CR 107.1-3"
  ],
+ "when can i cast": [
+  "CR 601.3-8"
+ ],
  "when is new set legal": [
   "MTR 3.7"
  ],
@@ -4298,7 +4479,11 @@
   "MTR Introduction"
  ],
  "who goes first": [
-  "MTR 2.2"
+  "MTR 2.2",
+  "CR 103"
+ ],
+ "win the game": [
+  "CR 104"
  ],
  "wither": [
   "CR 120",
@@ -4308,7 +4493,7 @@
   "MTR 1.5"
  ],
  "word of command": [
-  "CR 723"
+  "CR 724"
  ],
  "world rule": [
   "CR 205.4",
@@ -4335,7 +4520,7 @@
   "IPG 2.5",
   "IPG 1.4",
   "MTR 4.8",
-  "CR 733",
+  "CR 734",
   "CR 704"
  ],
  "wrong decklist": [
@@ -4348,7 +4533,8 @@
   "MTR 7.4"
  ],
  "x in mana cost": [
-  "CR 107.1-3"
+  "CR 107.1-3",
+  "CR 107"
  ],
  "x spell": [
   "CR 107.1-3"
@@ -4361,6 +4547,9 @@
  ],
  "zero cost": [
   "CR 118"
+ ],
+ "zero life": [
+  "CR 704"
  ],
  "zero loyalty": [
   "CR 704"

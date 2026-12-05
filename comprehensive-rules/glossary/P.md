@@ -2,7 +2,7 @@
 id: "CR Glossary P"
 title: "Glossary Paired – Prize"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 ---
 # CR Glossary — Paired – Prize
 
@@ -14,7 +14,7 @@ A term that describes a creature that’s been affected by a soulbond ability. S
 
 ### Paradigm
 A keyword ability that allows you to cast a copy of a spell at the beginning of each of your first main phases. See rule 702.192, “Paradigm.” Partner, “Partner—[text],” “Partner with [name]” A keyword ability that lets two legendary cards be your commander in the Commander variant rather than one. “Partner with [name]” is a specialized version of the ability that works even outside of the Commander variant to help two cards reach the battlefield together. See rule 702.124, “Partner,” and rule 903, “Commander.”
-→ [702.192](../7-additional-rules/702-keyword-abilities/702.192-paradigm.md), [702.124](../7-additional-rules/702-keyword-abilities/702.124-partner.md), [903](../9-casual-variants/903-commander.md)
+→ [702.192](../7-additional-rules/702-keyword-abilities/702.192-paradigm.md), [702.124](../7-additional-rules/702-keyword-abilities/702.124-partner.md), [903](../9-casual-variants/903-commander/README.md)
 
 ### Party
 Some cards refer to the number of creatures in your party. A player’s party includes up to one each of Cleric, Rogue, Warrior, and Wizard. See rule 700.8.
@@ -183,16 +183,16 @@ A one-time activated ability found on permanents that costs less during the turn
 The first main phase of a turn. See Main Phase.
 
 ### Preparation Card
-Cards with a two-part card frame (one part of which is inset on the right) on a single card. See rule 722, “Preparation Cards.”
-→ [722](../7-additional-rules/722-preparation-cards.md)
+Cards with a two-part card frame (one part of which is inset on the right) on a single card. See rule 723, “Preparation Cards.”
+→ [723](../7-additional-rules/723-preparation-cards.md)
 
 ### Prepare Spell
-The inset frame of a preparation card that includes its alternative characteristics. See rule 722, “Preparation Cards.”
-→ [722](../7-additional-rules/722-preparation-cards.md)
+The inset frame of a preparation card that includes its alternative characteristics. See rule 723, “Preparation Cards.”
+→ [723](../7-additional-rules/723-preparation-cards.md)
 
 ### Prepared
-A designation a permanent may have that allows you to cast a copy of that card with its alternative characteristics. See rule 722, “Preparation Cards.”
-→ [722](../7-additional-rules/722-preparation-cards.md)
+A designation a permanent may have that allows you to cast a copy of that card with its alternative characteristics. See rule 723, “Preparation Cards.”
+→ [723](../7-additional-rules/723-preparation-cards.md)
 
 ### Prevent
 A word used by prevention effects to indicate what damage will not be dealt. See rule 615, “Prevention Effects.”

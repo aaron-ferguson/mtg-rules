@@ -2,7 +2,7 @@
 id: "CR 119"
 title: "Life"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "1. Game Concepts"
 summary: "Life totals: starting life, gaining and losing life, paying life, and effects that prevent life changes."
 tags: ["game-end", "life", "state-based-actions"]
@@ -44,4 +44,4 @@ tags: ["game-end", "life", "state-based-actions"]
 **119.10.** Some replacement effects are written, “If [a player] would gain life, . . . .” Such abilities are treated as though they are written, “If a source would cause [a player] to gain life, . . . .” If a player gains 0 life, no life gain event would occur, and these effects won’t apply.
 
 ---
-See also: [810](../8-multiplayer-rules/810-two-headed-giant-variant.md), [902](../9-casual-variants/902-vanguard.md), [903](../9-casual-variants/903-commander.md), [903.12](../9-casual-variants/903-commander.md), [904](../9-casual-variants/904-archenemy.md), [120.3](120-damage.md), [704](../7-additional-rules/704-state-based-actions.md)
+See also: [810](../8-multiplayer-rules/810-two-headed-giant-variant.md), [902](../9-casual-variants/902-vanguard.md), [903](../9-casual-variants/903-commander/README.md), [903.12](../9-casual-variants/903-commander/903.10-903.13.md), [904](../9-casual-variants/904-archenemy.md), [120.3](120-damage.md), [704](../7-additional-rules/704-state-based-actions.md)

@@ -2,7 +2,7 @@
 id: "CR 901"
 title: "Planechase"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "9. Casual Variants"
 summary: "Planechase variant, covering planar decks, plane and phenomenon cards, and the planar die."
 tags: ["casual-variant", "command-zone", "formats", "planechase"]

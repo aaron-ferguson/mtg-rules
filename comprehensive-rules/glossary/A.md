@@ -1,10 +1,10 @@
 ---
 id: "CR Glossary A"
-title: "Glossary Abandon – Awaken"
+title: "Glossary Abandon – Aura Swap"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 ---
-# CR Glossary — Abandon – Awaken
+# CR Glossary — Abandon – Aura Swap
 
 [↑ Glossary index](README.md)
 
@@ -58,8 +58,8 @@ A cost a spell may have that its controller may pay (or, in some cases, must pay
 → [118](../1-game-concepts/118-costs.md), [601](../6-spells-abilities-and-effects/601-casting-spells/README.md)
 
 ### Adventurer Card
-Cards with a two-part card frame (one part of which is inset on the left) on a single card where the alternative characteristics include the Adventure spell type. See rule 715, “Adventurer Cards.”
-→ [715](../7-additional-rules/715-adventurer-cards.md)
+Cards with a two-part card frame (one part of which is inset on the left) on a single card where the alternative characteristics include the Adventure spell type. See rule 716, “Adventurer Cards.”
+→ [716](../7-additional-rules/716-adventurer-cards.md)
 
 ### Affinity
 A keyword ability that reduces how much mana you need to spend to cast a spell. See rule 702.41, “Affinity.”
@@ -128,7 +128,7 @@ See Active Player, Nonactive Player Order.
 
 ### Archenemy Commander
 A Commander game that follows a modified version of the Archenemy rules. See rule 903, “Commander,” and rule 904, “Archenemy.”
-→ [903](../9-casual-variants/903-commander.md), [904](../9-casual-variants/904-archenemy.md)
+→ [903](../9-casual-variants/903-commander/README.md), [904](../9-casual-variants/904-archenemy.md)
 
 ### Artifact
 A card type. An artifact is a permanent. See rule 301, “Artifacts.”
@@ -160,6 +160,10 @@ Assemble is a keyword action in the Unstable set that puts Contraptions onto the
 ### Assign Combat Damage
 To determine how an attacking or blocking creature will deal its combat damage. See rule 510, “Combat Damage Step.”
 → [510](../5-turn-structure/510-combat-damage-step.md)
+
+### Assimilate
+A keyword action that lets a player gain control of a creature and put a +1/+1 counter on it or put a creature card onto the battlefield under their control with a +1/+1 counter on it. In either case, it’s a Borg artifact creature with no other creature types. See rule 701.72, “Assimilate.”
+→ [701.72](../7-additional-rules/701-keyword-actions/701.72-assimilate.md)
 
 ### Assist
 A keyword ability that lets another player help you pay for a spell. See rule 702.132, “Assist.” At End of Turn (Obsolete) A trigger condition printed on abilities that triggered at the beginning of the end step (which is not the last thing to happen in the turn). Cards that were printed with that text have received errata in the Oracle card reference to say “at the beginning of the end step” or “at the beginning of the next end step.” See rule 513, “End Step.”
@@ -202,12 +206,12 @@ An ability that triggers when a creature “attacks and isn’t blocked” trigg
 → [509.1h](../5-turn-structure/509-declare-blockers-step.md)
 
 ### Attraction
-An artifact type seen only on nontraditional Magic cards in the Unfinity expansion. See rule 717, “Attraction Cards,” rule 701.51, “Open an Attraction,” and rule 701.52, “Roll to Visit Your Attractions.”
-→ [701.51](../7-additional-rules/701-keyword-actions/701.51-open-an-attraction.md), [701.52](../7-additional-rules/701-keyword-actions/701.52-roll-to-visit-your-attractions.md), [717](../7-additional-rules/717-attraction-cards.md)
+An artifact type seen only on nontraditional Magic cards in the Unfinity expansion. See rule 718, “Attraction Cards,” rule 701.51, “Open an Attraction,” and rule 701.52, “Roll to Visit Your Attractions.”
+→ [701.51](../7-additional-rules/701-keyword-actions/701.51-open-an-attraction.md), [701.52](../7-additional-rules/701-keyword-actions/701.52-roll-to-visit-your-attractions.md), [718](../7-additional-rules/718-attraction-cards.md)
 
 ### Attraction Deck
-An optional deck of at least three (in limited play) or ten (in constructed play) Attraction cards that can be used to support play with some cards from the Unfinity expansion. See rule 717.2.
-→ [717.2](../7-additional-rules/717-attraction-cards.md)
+An optional deck of at least three (in limited play) or ten (in constructed play) Attraction cards that can be used to support play with some cards from the Unfinity expansion. See rule 718.2.
+→ [718.2](../7-additional-rules/718-attraction-cards.md)
 
 ### Aura
 An enchantment subtype. Aura spells target objects or players, and Aura permanents are attached to objects or players. See rule 303, “Enchantments,” and rule 702.5, “Enchant.”
@@ -216,7 +220,3 @@ An enchantment subtype. Aura spells target objects or players, and Aura permanen
 ### Aura Swap
 A keyword ability that lets you exchange an Aura on the battlefield with one in your hand. See rule 702.65, “Aura Swap.”
 → [702.65](../7-additional-rules/702-keyword-abilities/702.65-aura-swap.md)
-
-### Awaken
-A keyword ability that lets you turn a land you control into a creature. See rule 702.113, “Awaken.”
-→ [702.113](../7-additional-rules/702-keyword-abilities/702.113-awaken.md)

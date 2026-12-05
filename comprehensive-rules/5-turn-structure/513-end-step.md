@@ -2,7 +2,7 @@
 id: "CR 513"
 title: "End Step"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "5. Turn Structure"
 summary: "End step: no turn-based actions, priority for the active player, and how end-step triggers added during the step are handled."
 tags: ["phases-steps", "timing", "triggered-abilities", "turn-structure"]

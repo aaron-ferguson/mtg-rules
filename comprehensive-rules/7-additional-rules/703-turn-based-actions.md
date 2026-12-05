@@ -2,10 +2,10 @@
 id: "CR 703"
 title: "Turn-Based Actions"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "7. Additional Rules"
-summary: "Turn-based actions that happen automatically at specific steps and phases, such as untap, draw, combat damage and cleanup."
-tags: ["combat", "damage", "draw", "phases-steps", "turn-based-actions", "turn-structure"]
+summary: "Turn-based actions that happen automatically at set steps, such as untap, draw, combat damage and cleanup discards."
+tags: ["combat", "damage", "phases-steps", "turn-based-actions", "turn-structure"]
 ---
 # CR 703. Turn-Based Actions
 
@@ -29,7 +29,7 @@ tags: ["combat", "damage", "draw", "phases-steps", "turn-based-actions", "turn-s
 
 **703.4e** In an Archenemy game (see rule 904), immediately after the archenemy’s precombat main phase begins, that player sets the top card of their scheme deck in motion. See rule 701.32.
 
-**703.4f** Immediately after a player’s precombat main phase begins, that player puts a lore counter on each Saga enchantment they control with one or more chapter abilities. In an Archenemy game, this happens after the archenemy’s scheme action. See rule 714, “Saga Cards.”
+**703.4f** Immediately after a player’s precombat main phase begins, that player puts a lore counter on each Saga enchantment they control with one or more chapter abilities. In an Archenemy game, this happens after the archenemy’s scheme action. See rule 715, “Saga Cards.”
 
 **703.4g** Immediately after the action of placing lore counters has been completed, if the active player controls any Attractions, that player rolls to visit their Attractions. See rule 701.52, “Roll to Visit Your Attractions.”
 
@@ -50,4 +50,4 @@ tags: ["combat", "damage", "draw", "phases-steps", "turn-based-actions", "turn-s
 **703.4q** As each step or phase ends, any unspent mana left in a player’s mana pool empties. See rule 500.5.
 
 ---
-See also: [603](../6-spells-abilities-and-effects/603-handling-triggered-abilities/README.md), [502.1](../5-turn-structure/502-untap-step.md), [502.2](../5-turn-structure/502-untap-step.md), [502.3](../5-turn-structure/502-untap-step.md), [504.1](../5-turn-structure/504-draw-step.md), [701.32](701-keyword-actions/701.32-set-in-motion.md), [904](../9-casual-variants/904-archenemy.md), [714](714-saga-cards.md), [701.52](701-keyword-actions/701.52-roll-to-visit-your-attractions.md), [507.1](../5-turn-structure/507-beginning-of-combat-step.md), [508.1](../5-turn-structure/508-declare-attackers-step.md), [509.1](../5-turn-structure/509-declare-blockers-step.md), [510.1](../5-turn-structure/510-combat-damage-step.md), [510.2](../5-turn-structure/510-combat-damage-step.md), [514.1](../5-turn-structure/514-cleanup-step.md), [514.2](../5-turn-structure/514-cleanup-step.md), [500.5](../5-turn-structure/500-general.md)
+See also: [603](../6-spells-abilities-and-effects/603-handling-triggered-abilities/README.md), [502.1](../5-turn-structure/502-untap-step.md), [502.2](../5-turn-structure/502-untap-step.md), [502.3](../5-turn-structure/502-untap-step.md), [504.1](../5-turn-structure/504-draw-step.md), [701.32](701-keyword-actions/701.32-set-in-motion.md), [904](../9-casual-variants/904-archenemy.md), [715](715-saga-cards.md), [701.52](701-keyword-actions/701.52-roll-to-visit-your-attractions.md), [507.1](../5-turn-structure/507-beginning-of-combat-step.md), [508.1](../5-turn-structure/508-declare-attackers-step.md), [509.1](../5-turn-structure/509-declare-blockers-step.md), [510.1](../5-turn-structure/510-combat-damage-step.md), [510.2](../5-turn-structure/510-combat-damage-step.md), [514.1](../5-turn-structure/514-cleanup-step.md), [514.2](../5-turn-structure/514-cleanup-step.md), [500.5](../5-turn-structure/500-general.md)

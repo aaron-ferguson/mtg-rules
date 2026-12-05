@@ -2,7 +2,7 @@
 id: "CR Glossary O"
 title: "Glossary Object – Owner"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 ---
 # CR Glossary — Object – Owner
 
@@ -21,8 +21,8 @@ A keyword ability that allows you to pay an additional cost as you cast a creatu
 → [702.175](../7-additional-rules/702-keyword-abilities/702.175-offspring.md)
 
 ### Omen Card
-Cards with a two-part card frame (one part of which is inset on the left) on a single card where the alternative characteristics include the Omen spell type. See rule 720, “Omen Cards.”
-→ [720](../7-additional-rules/720-omen-cards.md)
+Cards with a two-part card frame (one part of which is inset on the left) on a single card where the alternative characteristics include the Omen spell type. See rule 721, “Omen Cards.”
+→ [721](../7-additional-rules/721-omen-cards.md)
 
 ### One-Shot Effect
 An effect that does something just once and doesn’t have a duration. See rule 610, “One-Shot Effects.” See also Continuous Effects.

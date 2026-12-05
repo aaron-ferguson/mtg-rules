@@ -2,7 +2,7 @@
 id: "CR Glossary E"
 title: "Glossary Earthbend – Extra Turn"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 ---
 # CR Glossary — Earthbend – Extra Turn
 
@@ -14,7 +14,7 @@ A keyword action that causes a land to become a 0/0 creature with haste in addit
 
 ### Echo
 A keyword ability that imposes a cost to keep a permanent on the battlefield. See rule 702.30, “Echo.” EDH (Obsolete) An older name for the Commander casual variant. See rule 903, “Commander.”
-→ [702.30](../7-additional-rules/702-keyword-abilities/702.30-echo.md), [903](../9-casual-variants/903-commander.md)
+→ [702.30](../7-additional-rules/702-keyword-abilities/702.30-echo.md), [903](../9-casual-variants/903-commander/README.md)
 
 ### Effect
 Something that happens in the game as a result of a spell or ability. See rule 609, “Effects.”
@@ -39,6 +39,10 @@ The middle player on each team in an Emperor game. See rule 809, “Emperor Vari
 ### Emperor Variant
 A multiplayer variant played among three-player teams. See rule 809, “Emperor Variant.”
 → [809](../8-multiplayer-rules/809-emperor-variant.md)
+
+### Empower Jace
+A keyword action that gives you a Jace planeswalker token and/or puts loyalty counters on a Jace token you already have. See rule 701.71, “Empower Jace.”
+→ [701.71](../7-additional-rules/701-keyword-actions/701.71-empower-jace.md)
 
 ### Enchant
 A keyword ability that defines what an Aura spell can target and what an Aura permanent can be attached to. See rule 303, “Enchantments,” and rule 702.5, “Enchant.”
@@ -73,20 +77,20 @@ Part of the turn. This step is the first step of the ending phase. See rule 513,
 → [513](../5-turn-structure/513-end-step.md)
 
 ### End the Combat Phase
-To “end the combat phase” as the result of an effect is to perform an expedited process that skips everything else that would happen that phase. See rule 724, “Ending Turns and Phases.”
-→ [724](../7-additional-rules/724-ending-turns-and-phases.md)
+To “end the combat phase” as the result of an effect is to perform an expedited process that skips everything else that would happen that phase. See rule 725, “Ending Turns and Phases.”
+→ [725](../7-additional-rules/725-ending-turns-and-phases.md)
 
 ### End the Turn
-To “end the turn” as the result of an effect is to perform an expedited process that skips nearly everything else that would happen that turn. See rule 724, “Ending Turns and Phases.”
-→ [724](../7-additional-rules/724-ending-turns-and-phases.md)
+To “end the turn” as the result of an effect is to perform an expedited process that skips nearly everything else that would happen that turn. See rule 725, “Ending Turns and Phases.”
+→ [725](../7-additional-rules/725-ending-turns-and-phases.md)
 
 ### Ending Phase
 Part of the turn. This phase is the fifth and final phase of the turn. See rule 512, “Ending Phase.”
 → [512](../5-turn-structure/512-ending-phase.md)
 
 ### Endure
-A keyword ability that lets you choose put +1/+1 counters on a creature or create a Spirit creature token. See rule 702.62, “Endure.”
-→ [702.62](../7-additional-rules/702-keyword-abilities/702.62-suspend.md)
+A keyword ability that lets you choose put +1/+1 counters on a creature or create a Spirit creature token. See rule 701.63, “Endure.”
+→ [701.63](../7-additional-rules/701-keyword-actions/701.63-endure.md)
 
 ### Enduring Story
 A designation a player can have. The storied keyword causes a player to get this designation once they control three permanents that are artifacts, Sagas, and/or legendary. See rule 702.195, “Storied.”

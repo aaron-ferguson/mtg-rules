@@ -2,7 +2,7 @@
 id: "CR 116"
 title: "Special Actions"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "1. Game Concepts"
 summary: "Special actions taken with priority that skip the stack, such as playing lands, turning face up, suspend and foretell."
 tags: ["priority", "special-actions", "timing"]

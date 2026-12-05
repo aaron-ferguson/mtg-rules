@@ -2,7 +2,7 @@
 id: "CR 118"
 title: "Costs"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "1. Game Concepts"
 summary: "Costs: paying mana and life, zero-cost and unpayable costs, additional and alternative costs, and cost reductions."
 tags: ["alternative-costs", "costs", "life", "mana"]

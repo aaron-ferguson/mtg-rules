@@ -2,7 +2,7 @@
 id: "CR 406"
 title: "Exile"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "4. Zones"
 summary: "Exile: exiling objects, face-down exiled cards, and piles for linked and returning cards."
 tags: ["exile", "linked-abilities", "zones"]

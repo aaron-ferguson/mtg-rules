@@ -2,7 +2,7 @@
 id: "CR 904"
 title: "Archenemy"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "9. Casual Variants"
 summary: "Archenemy variant, with a team against one archenemy using scheme cards, plus related options."
 tags: ["casual-variant", "command-zone", "formats", "multiplayer", "teams"]
@@ -54,4 +54,4 @@ tags: ["casual-variant", "command-zone", "formats", "multiplayer", "teams"]
 **904.13d** The archenemy’s scheme deck must contain at least ten cards, and each card must have a different English name.
 
 ---
-See also: [808](../8-multiplayer-rules/808-team-vs-team-variant.md), [802](../8-multiplayer-rules/802-attack-multiple-players-option.md), [805](../8-multiplayer-rules/805-shared-team-turns-option.md), [314](../3-card-types/314-schemes.md), [701.32](../7-additional-rules/701-keyword-actions/701.32-set-in-motion.md), [704](../7-additional-rules/704-state-based-actions.md), [701.33](../7-additional-rules/701-keyword-actions/701.33-abandon.md), [903](903-commander.md), [810.8](../8-multiplayer-rules/810-two-headed-giant-variant.md), [810.9](../8-multiplayer-rules/810-two-headed-giant-variant.md)
+See also: [808](../8-multiplayer-rules/808-team-vs-team-variant.md), [802](../8-multiplayer-rules/802-attack-multiple-players-option.md), [805](../8-multiplayer-rules/805-shared-team-turns-option.md), [314](../3-card-types/314-schemes.md), [701.32](../7-additional-rules/701-keyword-actions/701.32-set-in-motion.md), [704](../7-additional-rules/704-state-based-actions.md), [701.33](../7-additional-rules/701-keyword-actions/701.33-abandon.md), [903](903-commander/README.md), [810.8](../8-multiplayer-rules/810-two-headed-giant-variant.md), [810.9](../8-multiplayer-rules/810-two-headed-giant-variant.md)

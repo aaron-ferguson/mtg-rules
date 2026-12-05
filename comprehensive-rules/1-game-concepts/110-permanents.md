@@ -2,7 +2,7 @@
 id: "CR 110"
 title: "Permanents"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "1. Game Concepts"
 summary: "Permanents: the six permanent types, ownership and control, and status categories like tapped and untapped."
 tags: ["battlefield", "card-types", "control", "ownership"]

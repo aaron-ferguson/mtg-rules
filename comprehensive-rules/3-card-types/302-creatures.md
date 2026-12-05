@@ -2,7 +2,7 @@
 id: "CR 302"
 title: "Creatures"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "3. Card Types"
 summary: "Creatures: casting, creature subtypes, power and toughness, attacking, and summoning sickness."
 tags: ["card-types", "combat", "creatures"]

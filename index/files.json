@@ -4,11 +4,12 @@
   "doc": "CR",
   "title": "General",
   "path": "comprehensive-rules/1-game-concepts/100-general.md",
-  "tokens": 1206,
-  "summary": "General scope of Magic rules: two-player and multiplayer games, deck sizes, sideboards, and tournament matches.",
+  "tokens": 1212,
+  "summary": "General scope of the rules: player counts, deck and sideboard definitions, tournaments and casual card features.",
   "tags": [
    "deck-construction",
    "formats",
+   "game-concepts",
    "sideboard",
    "tournament-procedure"
   ]
@@ -43,13 +44,13 @@
   "doc": "CR",
   "title": "Starting the Game",
   "path": "comprehensive-rules/1-game-concepts/103-starting-the-game.md",
-  "tokens": 2143,
-  "summary": "Starting a game: choosing the first player, deck setup, starting life totals, mulligans, and opening-hand actions.",
+  "tokens": 2144,
+  "summary": "Starting a game: choosing the first player, shuffling, starting life totals, opening hands and mulligans.",
   "tags": [
+   "deck-construction",
    "game-start",
-   "mulligan",
-   "multiplayer",
-   "shuffling"
+   "hand",
+   "mulligan"
   ]
  },
  {
@@ -57,11 +58,12 @@
   "doc": "CR",
   "title": "Ending the Game",
   "path": "comprehensive-rules/1-game-concepts/104-ending-the-game.md",
-  "tokens": 1366,
-  "summary": "How a game ends: winning, losing, conceding, draws, and state-based loss conditions such as zero life or poison.",
+  "tokens": 1368,
+  "summary": "Ways a game is won, lost, drawn or restarted, including concession, life and poison loss, and draws.",
   "tags": [
+   "concede",
+   "draw",
    "game-end",
-   "multiplayer",
    "state-based-actions"
   ]
  },
@@ -83,7 +85,7 @@
   "doc": "CR",
   "title": "Mana",
   "path": "comprehensive-rules/1-game-concepts/106-mana.md",
-  "tokens": 1707,
+  "tokens": 1708,
   "summary": "Mana types, the mana pool and when it empties, restricted mana, hybrid and Phyrexian mana, and tapping for mana.",
   "tags": [
    "costs",
@@ -109,7 +111,7 @@
   "doc": "CR",
   "title": "Numbers and Symbols (107.4–107.16)",
   "path": "comprehensive-rules/1-game-concepts/107-numbers-and-symbols/107.4-107.16.md",
-  "tokens": 2267,
+  "tokens": 2268,
   "summary": "Mana, hybrid, Phyrexian and snow symbols; tap, untap, loyalty, level, energy, Saga, Class and other game symbols.",
   "tags": [
    "costs",
@@ -148,12 +150,13 @@
   "doc": "CR",
   "title": "Objects",
   "path": "comprehensive-rules/1-game-concepts/109-objects.md",
-  "tokens": 1094,
-  "summary": "What counts as an object, how descriptions like card or spell are read, characteristics, controllers, and 'you'.",
+  "tokens": 1097,
+  "summary": "Objects: what counts as an object, how controllers are determined, and what 'you', 'source' and 'card' refer to.",
   "tags": [
    "characteristics",
    "control",
-   "ownership"
+   "ownership",
+   "zones"
   ]
  },
  {
@@ -161,7 +164,7 @@
   "doc": "CR",
   "title": "Permanents",
   "path": "comprehensive-rules/1-game-concepts/110-permanents.md",
-  "tokens": 1093,
+  "tokens": 1094,
   "summary": "Permanents: the six permanent types, ownership and control, and status categories like tapped and untapped.",
   "tags": [
    "battlefield",
@@ -175,12 +178,12 @@
   "doc": "CR",
   "title": "Tokens",
   "path": "comprehensive-rules/1-game-concepts/111-tokens.md",
-  "tokens": 2312,
-  "summary": "Tokens: creation, characteristics and names, predefined token types like Treasure and Clue, and ceasing to exist.",
+  "tokens": 2337,
+  "summary": "Tokens: how they are created, their owners and characteristics, ceasing to exist, and predefined tokens such as Treasure.",
   "tags": [
+   "artifacts",
    "battlefield",
    "copy",
-   "state-based-actions",
    "tokens"
   ]
  },
@@ -203,13 +206,13 @@
   "doc": "CR",
   "title": "Abilities",
   "path": "comprehensive-rules/1-game-concepts/113-abilities.md",
-  "tokens": 3485,
-  "summary": "Abilities: spell, activated, triggered and static categories, where they function, sources, and granting or removing them.",
+  "tokens": 3489,
+  "summary": "Abilities: the kinds of abilities, where they function, their sources and controllers, and effects that add or remove them.",
   "tags": [
    "activated-abilities",
+   "continuous-effects",
    "static-abilities",
-   "triggered-abilities",
-   "zones"
+   "triggered-abilities"
   ]
  },
  {
@@ -230,7 +233,7 @@
   "doc": "CR",
   "title": "Targets",
   "path": "comprehensive-rules/1-game-concepts/115-targets.md",
-  "tokens": 2333,
+  "tokens": 2334,
   "summary": "Targets: what makes a spell or ability targeted, legal target rules, changing targets, and divided effects.",
   "tags": [
    "stack",
@@ -284,7 +287,7 @@
   "doc": "CR",
   "title": "Life",
   "path": "comprehensive-rules/1-game-concepts/119-life.md",
-  "tokens": 1074,
+  "tokens": 1080,
   "summary": "Life totals: starting life, gaining and losing life, paying life, and effects that prevent life changes.",
   "tags": [
    "game-end",
@@ -311,8 +314,8 @@
   "doc": "CR",
   "title": "Drawing a Card",
   "path": "comprehensive-rules/1-game-concepts/121-drawing-a-card.md",
-  "tokens": 1240,
-  "summary": "Drawing cards: one draw at a time, drawing from an empty library, replacement of draws, and face-down drawn cards.",
+  "tokens": 1242,
+  "summary": "Drawing cards: taking the top card of a library, drawing multiple cards, draws from an empty library and draw replacement.",
   "tags": [
    "game-end",
    "hand",
@@ -325,12 +328,12 @@
   "doc": "CR",
   "title": "Counters",
   "path": "comprehensive-rules/1-game-concepts/122-counters.md",
-  "tokens": 1751,
-  "summary": "Counters: what counters do, +1/+1 and -1/-1 interaction, keyword and special counters, and moving counters.",
+  "tokens": 1773,
+  "summary": "Counters: their effects on objects and players, how they interact on permanents, moving counters and counter triggers.",
   "tags": [
-   "continuous-effects",
+   "battlefield",
    "counters",
-   "layers",
+   "planeswalkers",
    "state-based-actions"
   ]
  },
@@ -339,7 +342,7 @@
   "doc": "CR",
   "title": "Stickers",
   "path": "comprehensive-rules/1-game-concepts/123-stickers.md",
-  "tokens": 2600,
+  "tokens": 2601,
   "summary": "Stickers: name, ability, power/toughness and art stickers placed on objects, ticket costs, and sticker sheet access.",
   "tags": [
    "continuous-effects",
@@ -366,12 +369,12 @@
   "doc": "CR",
   "title": "Name",
   "path": "comprehensive-rules/2-parts-of-a-card/201-name.md",
-  "tokens": 2241,
-  "summary": "Card names: sameness and difference of names, choosing names, interchangeable names, and alternate names.",
+  "tokens": 2277,
+  "summary": "Card names: sameness and difference of names, choosing a card name, interchangeable names and alternate names.",
   "tags": [
-   "characteristics",
+   "card-types",
    "double-faced",
-   "names",
+   "naming",
    "split-cards"
   ]
  },
@@ -380,11 +383,12 @@
   "doc": "CR",
   "title": "Mana Cost and Color",
   "path": "comprehensive-rules/2-parts-of-a-card/202-mana-cost-and-color.md",
-  "tokens": 1508,
-  "summary": "Mana cost, mana symbols, object colors derived from mana costs, and mana value calculation.",
+  "tokens": 1554,
+  "summary": "Mana cost and color: how mana symbols set an object's color, and how mana value is calculated.",
   "tags": [
    "characteristics",
-   "colors",
+   "color",
+   "costs",
    "mana"
   ]
  },
@@ -393,7 +397,7 @@
   "doc": "CR",
   "title": "Illustration",
   "path": "comprehensive-rules/2-parts-of-a-card/203-illustration.md",
-  "tokens": 130,
+  "tokens": 131,
   "summary": "The illustration printed on a card, which has no effect on game play.",
   "tags": [
    "characteristics",
@@ -405,7 +409,7 @@
   "doc": "CR",
   "title": "Color Indicator",
   "path": "comprehensive-rules/2-parts-of-a-card/204-color-indicator.md",
-  "tokens": 164,
+  "tokens": 165,
   "summary": "Color indicators, the colored circle showing an object's color when it lacks a mana cost.",
   "tags": [
    "characteristics",
@@ -430,12 +434,13 @@
   "doc": "CR",
   "title": "Type Line (205.3)",
   "path": "comprehensive-rules/2-parts-of-a-card/205-type-line/205.3.md",
-  "tokens": 2258,
-  "summary": "Subtypes: rules and complete lists of artifact, enchantment, land, planeswalker, spell, creature and plane types.",
+  "tokens": 2378,
+  "summary": "Subtypes: how they are printed, the separate subtype lists for each card type, and obsolete or changed subtypes.",
   "tags": [
+   "artifacts",
    "card-types",
    "creatures",
-   "subtypes"
+   "lands"
   ]
  },
  {
@@ -468,12 +473,12 @@
   "doc": "CR",
   "title": "Text Box",
   "path": "comprehensive-rules/2-parts-of-a-card/207-text-box.md",
-  "tokens": 893,
-  "summary": "The text box: reminder text, flavor text, ability words, decorative icons and the chaos symbol.",
+  "tokens": 913,
+  "summary": "Text box: rules text, reminder text, flavor text, ability words and decorative icons.",
   "tags": [
-   "abilities",
    "characteristics",
-   "keyword-ability"
+   "keyword-ability",
+   "static-abilities"
   ]
  },
  {
@@ -481,8 +486,8 @@
   "doc": "CR",
   "title": "Power/Toughness",
   "path": "comprehensive-rules/2-parts-of-a-card/208-power-toughness.md",
-  "tokens": 1130,
-  "summary": "Power and toughness, star values, base power and toughness, and noncreature power rules.",
+  "tokens": 1147,
+  "summary": "Power and toughness: printed values, star characteristics, base power and toughness, and noncreature permanents.",
   "tags": [
    "characteristics",
    "continuous-effects",
@@ -494,7 +499,7 @@
   "doc": "CR",
   "title": "Loyalty",
   "path": "comprehensive-rules/2-parts-of-a-card/209-loyalty.md",
-  "tokens": 280,
+  "tokens": 281,
   "summary": "Loyalty numbers on planeswalker cards and the rules for loyalty abilities.",
   "tags": [
    "activated-abilities",
@@ -545,7 +550,7 @@
   "doc": "CR",
   "title": "Information Below the Text Box",
   "path": "comprehensive-rules/2-parts-of-a-card/213-information-below-the-text-box.md",
-  "tokens": 432,
+  "tokens": 433,
   "summary": "Information printed below the text box, such as collector numbers, rarity and legal text.",
   "tags": [
    "characteristics",
@@ -557,7 +562,7 @@
   "doc": "CR",
   "title": "General",
   "path": "comprehensive-rules/3-card-types/300-general.md",
-  "tokens": 260,
+  "tokens": 261,
   "summary": "The fifteen card types and how objects with multiple card types or kindred types behave.",
   "tags": [
    "card-types",
@@ -569,7 +574,7 @@
   "doc": "CR",
   "title": "Artifacts",
   "path": "comprehensive-rules/3-card-types/301-artifacts.md",
-  "tokens": 1328,
+  "tokens": 1329,
   "summary": "Artifacts: casting, Equipment and Fortification attachment, and Vehicles becoming creatures.",
   "tags": [
    "artifacts",
@@ -595,11 +600,12 @@
   "doc": "CR",
   "title": "Enchantments",
   "path": "comprehensive-rules/3-card-types/303-enchantments.md",
-  "tokens": 1440,
-  "summary": "Enchantments, including Auras and their attachment rules, plus Saga, Class and Role subtypes.",
+  "tokens": 1450,
+  "summary": "Enchantments: casting and entering the battlefield, Aura attachment and legality, and the Saga, Class and Role subtypes.",
   "tags": [
    "auras",
-   "card-types",
+   "battlefield",
+   "casting",
    "enchantments"
   ]
  },
@@ -608,7 +614,7 @@
   "doc": "CR",
   "title": "Instants",
   "path": "comprehensive-rules/3-card-types/304-instants.md",
-  "tokens": 413,
+  "tokens": 414,
   "summary": "Instants: casting, resolution, and the rule that they cannot enter the battlefield.",
   "tags": [
    "card-types",
@@ -621,7 +627,7 @@
   "doc": "CR",
   "title": "Lands",
   "path": "comprehensive-rules/3-card-types/305-lands.md",
-  "tokens": 959,
+  "tokens": 960,
   "summary": "Lands: playing them as special actions, land play limits, and basic land types.",
   "tags": [
    "card-types",
@@ -634,7 +640,7 @@
   "doc": "CR",
   "title": "Planeswalkers",
   "path": "comprehensive-rules/3-card-types/306-planeswalkers.md",
-  "tokens": 878,
+  "tokens": 879,
   "summary": "Planeswalkers: casting, loyalty counters, loyalty abilities, and being attacked.",
   "tags": [
    "counters",
@@ -699,7 +705,7 @@
   "doc": "CR",
   "title": "Planes",
   "path": "comprehensive-rules/3-card-types/311-planes.md",
-  "tokens": 681,
+  "tokens": 682,
   "summary": "Planes: planar controller, chaos abilities, and the rules for Planechase casual play.",
   "tags": [
    "casual-variant",
@@ -751,7 +757,7 @@
   "doc": "CR",
   "title": "Conspiracies",
   "path": "comprehensive-rules/3-card-types/315-conspiracies.md",
-  "tokens": 488,
+  "tokens": 489,
   "summary": "Conspiracy cards for limited play: command zone setup, hidden agenda, and ownership.",
   "tags": [
    "casual-variant",
@@ -777,7 +783,7 @@
   "doc": "CR",
   "title": "Library",
   "path": "comprehensive-rules/4-zones/401-library.md",
-  "tokens": 513,
+  "tokens": 514,
   "summary": "The library: its hidden order, revealing the top card, and placing cards at specific positions.",
   "tags": [
    "hidden-information",
@@ -790,7 +796,7 @@
   "doc": "CR",
   "title": "Hand",
   "path": "comprehensive-rules/4-zones/402-hand.md",
-  "tokens": 268,
+  "tokens": 269,
   "summary": "The hand: drawing, maximum hand size, and who may look at which hand.",
   "tags": [
    "hand",
@@ -828,12 +834,13 @@
   "doc": "CR",
   "title": "Stack",
   "path": "comprehensive-rules/4-zones/405-stack.md",
-  "tokens": 1171,
-  "summary": "The stack: ordering of spells and abilities, their controllers, and actions that do not use the stack.",
+  "tokens": 1177,
+  "summary": "The stack: how spells and abilities are ordered and resolved, and which game actions do not use the stack.",
   "tags": [
    "priority",
-   "special-actions",
-   "stack"
+   "resolution",
+   "stack",
+   "triggered-abilities"
   ]
  },
  {
@@ -841,7 +848,7 @@
   "doc": "CR",
   "title": "Exile",
   "path": "comprehensive-rules/4-zones/406-exile.md",
-  "tokens": 966,
+  "tokens": 967,
   "summary": "Exile: exiling objects, face-down exiled cards, and piles for linked and returning cards.",
   "tags": [
    "exile",
@@ -854,7 +861,7 @@
   "doc": "CR",
   "title": "Ante",
   "path": "comprehensive-rules/4-zones/407-ante.md",
-  "tokens": 389,
+  "tokens": 390,
   "summary": "The ante zone and playing for ante, an optional variant forbidden in tournament play.",
   "tags": [
    "ante",
@@ -896,7 +903,7 @@
   "doc": "CR",
   "title": "Beginning Phase",
   "path": "comprehensive-rules/5-turn-structure/501-beginning-phase.md",
-  "tokens": 99,
+  "tokens": 100,
   "summary": "Beginning phase: its three steps untap, upkeep and draw, in order.",
   "tags": [
    "phases-steps",
@@ -908,7 +915,7 @@
   "doc": "CR",
   "title": "Untap Step",
   "path": "comprehensive-rules/5-turn-structure/502-untap-step.md",
-  "tokens": 576,
+  "tokens": 577,
   "summary": "Untap step: phasing, day and night checks, and untapping the active player's permanents, with no priority.",
   "tags": [
    "phases-steps",
@@ -922,7 +929,7 @@
   "doc": "CR",
   "title": "Upkeep Step",
   "path": "comprehensive-rules/5-turn-structure/503-upkeep-step.md",
-  "tokens": 284,
+  "tokens": 285,
   "summary": "Upkeep step: no turn-based actions, triggers resolve first, then the active player gets priority.",
   "tags": [
    "phases-steps",
@@ -936,7 +943,7 @@
   "doc": "CR",
   "title": "Draw Step",
   "path": "comprehensive-rules/5-turn-structure/504-draw-step.md",
-  "tokens": 141,
+  "tokens": 142,
   "summary": "Draw step: the active player draws a card, then receives priority.",
   "tags": [
    "hand",
@@ -950,10 +957,9 @@
   "doc": "CR",
   "title": "Main Phase",
   "path": "comprehensive-rules/5-turn-structure/505-main-phase.md",
-  "tokens": 872,
-  "summary": "Main phases: precombat and postcombat, turn-based actions, and when lands and sorcery-speed spells can be played.",
+  "tokens": 866,
+  "summary": "Main phases: the precombat and postcombat main phases, Saga and Attraction steps, and playing a land.",
   "tags": [
-   "casting",
    "lands",
    "phases-steps",
    "priority",
@@ -965,13 +971,13 @@
   "doc": "CR",
   "title": "Combat Phase",
   "path": "comprehensive-rules/5-turn-structure/506-combat-phase.md",
-  "tokens": 2462,
-  "summary": "Combat phase: its five steps, attacking and defending players, what can attack or block, and combat-timed casting.",
+  "tokens": 2545,
+  "summary": "Combat phase overview: its five steps, attacking and defending players, and removing permanents from combat.",
   "tags": [
-   "casting",
    "combat",
    "phases-steps",
-   "timing"
+   "planeswalkers",
+   "turn-structure"
   ]
  },
  {
@@ -979,7 +985,7 @@
   "doc": "CR",
   "title": "Beginning of Combat Step",
   "path": "comprehensive-rules/5-turn-structure/507-beginning-of-combat-step.md",
-  "tokens": 220,
+  "tokens": 221,
   "summary": "Beginning of combat step: defending player choice in multiplayer games, then priority for the active player.",
   "tags": [
    "combat",
@@ -993,12 +999,12 @@
   "doc": "CR",
   "title": "Declare Attackers Step",
   "path": "comprehensive-rules/5-turn-structure/508-declare-attackers-step.md",
-  "tokens": 3269,
-  "summary": "Declare attackers step: choosing and tapping attackers, attack triggers, costs to attack, and skipping blockers when none attack.",
+  "tokens": 3334,
+  "summary": "Declare attackers step: choosing and tapping attacking creatures, paying attack costs and attack triggers.",
   "tags": [
    "combat",
    "costs",
-   "phases-steps",
+   "planeswalkers",
    "triggered-abilities"
   ]
  },
@@ -1007,12 +1013,12 @@
   "doc": "CR",
   "title": "Declare Blockers Step",
   "path": "comprehensive-rules/5-turn-structure/509-declare-blockers-step.md",
-  "tokens": 2581,
-  "summary": "Declare blockers step: choosing and assigning blockers, block costs and triggers, and how attacking creatures become blocked.",
+  "tokens": 2580,
+  "summary": "Declare blockers step: choosing blocking creatures, paying block costs, and triggers for blocks and blocked creatures.",
   "tags": [
    "combat",
    "costs",
-   "phases-steps",
+   "multiplayer",
    "triggered-abilities"
   ]
  },
@@ -1021,13 +1027,13 @@
   "doc": "CR",
   "title": "Combat Damage Step",
   "path": "comprehensive-rules/5-turn-structure/510-combat-damage-step.md",
-  "tokens": 1143,
-  "summary": "Combat damage step: how each creature assigns combat damage, simultaneous damage, and the first-strike and double-strike extra step.",
+  "tokens": 1136,
+  "summary": "Combat damage step: assigning and dealing combat damage, including first strike and double strike handling.",
   "tags": [
    "combat",
    "damage",
    "keyword-ability",
-   "phases-steps"
+   "priority"
   ]
  },
  {
@@ -1060,7 +1066,7 @@
   "doc": "CR",
   "title": "End Step",
   "path": "comprehensive-rules/5-turn-structure/513-end-step.md",
-  "tokens": 390,
+  "tokens": 391,
   "summary": "End step: no turn-based actions, priority for the active player, and how end-step triggers added during the step are handled.",
   "tags": [
    "phases-steps",
@@ -1074,7 +1080,7 @@
   "doc": "CR",
   "title": "Cleanup Step",
   "path": "comprehensive-rules/5-turn-structure/514-cleanup-step.md",
-  "tokens": 393,
+  "tokens": 394,
   "summary": "Cleanup step: discarding to hand size, removing damage and ending until-end-of-turn effects, and rare priority exceptions.",
   "tags": [
    "continuous-effects",
@@ -1101,12 +1107,11 @@
   "doc": "CR",
   "title": "Casting Spells (601.1–601.2)",
   "path": "comprehensive-rules/6-spells-abilities-and-effects/601-casting-spells/601.1-601.2.md",
-  "tokens": 2212,
-  "summary": "Casting spells: terminology change from playing, and the ordered steps of proposing a spell.",
+  "tokens": 2216,
+  "summary": "Casting spells: the change from 'playing' to 'casting' terminology and the ordered steps for proposing a spell.",
   "tags": [
    "casting",
    "costs",
-   "mana",
    "targeting",
    "timing"
   ]
@@ -1116,12 +1121,12 @@
   "doc": "CR",
   "title": "Casting Spells (601.3–601.8)",
   "path": "comprehensive-rules/6-spells-abilities-and-effects/601-casting-spells/601.3-601.8.md",
-  "tokens": 1642,
-  "summary": "Who may cast spells, flash permissions, and choices made while casting a spell.",
+  "tokens": 1652,
+  "summary": "Casting spells: when casting may begin, flash permissions, alternative characteristics and cost-changing effects.",
   "tags": [
    "casting",
    "costs",
-   "keyword-ability",
+   "replacement-effects",
    "timing"
   ]
  },
@@ -1130,12 +1135,12 @@
   "doc": "CR",
   "title": "Activating Activated Abilities",
   "path": "comprehensive-rules/6-spells-abilities-and-effects/602-activating-activated-abilities.md",
-  "tokens": 1537,
-  "summary": "Activating activated abilities: cost before the colon, activation steps, and timing restrictions.",
+  "tokens": 1539,
+  "summary": "Activated abilities: their cost and effect structure, the activation steps, and timing or use restrictions.",
   "tags": [
    "activated-abilities",
-   "casting",
    "costs",
+   "stack",
    "timing"
   ]
  },
@@ -1144,9 +1149,10 @@
   "doc": "CR",
   "title": "Handling Triggered Abilities (603.1–603.5)",
   "path": "comprehensive-rules/6-spells-abilities-and-effects/603-handling-triggered-abilities/603.1-603.5.md",
-  "tokens": 2121,
-  "summary": "Triggered abilities: trigger conditions, going on the stack, intervening-if clauses, and optional effects.",
+  "tokens": 2130,
+  "summary": "Triggered abilities: trigger conditions, automatic triggering, putting triggers on the stack, intervening-if and optional effects.",
   "tags": [
+   "priority",
    "stack",
    "timing",
    "triggered-abilities"
@@ -1185,7 +1191,7 @@
   "doc": "CR",
   "title": "Handling Static Abilities",
   "path": "comprehensive-rules/6-spells-abilities-and-effects/604-handling-static-abilities.md",
-  "tokens": 808,
+  "tokens": 809,
   "summary": "Static abilities: continuous effects while in play, characteristic-defining abilities, and statics that work outside play.",
   "tags": [
    "characteristics",
@@ -1198,7 +1204,7 @@
   "doc": "CR",
   "title": "Mana Abilities",
   "path": "comprehensive-rules/6-spells-abilities-and-effects/605-mana-abilities.md",
-  "tokens": 1103,
+  "tokens": 1104,
   "summary": "Mana abilities: which activated and triggered abilities qualify, and how they resolve without the stack.",
   "tags": [
    "activated-abilities",
@@ -1226,7 +1232,7 @@
   "doc": "CR",
   "title": "Linked Abilities",
   "path": "comprehensive-rules/6-spells-abilities-and-effects/607-linked-abilities.md",
-  "tokens": 2810,
+  "tokens": 2809,
   "summary": "Linked abilities: paired abilities that refer to exiled cards, chosen values, or cards put onto the battlefield.",
   "tags": [
    "activated-abilities",
@@ -1253,12 +1259,13 @@
   "doc": "CR",
   "title": "Resolving Spells and Abilities (608.2)",
   "path": "comprehensive-rules/6-spells-abilities-and-effects/608-resolving-spells-and-abilities/608.2.md",
-  "tokens": 2767,
-  "summary": "Resolving instants, sorceries, and abilities: target legality, following instructions, and final cleanup.",
+  "tokens": 2816,
+  "summary": "Resolving instants, sorceries and abilities: checking targets, following instructions in order, and leaving the stack.",
   "tags": [
+   "instants",
+   "resolution",
    "stack",
-   "targeting",
-   "timing"
+   "targeting"
   ]
  },
  {
@@ -1266,13 +1273,13 @@
   "doc": "CR",
   "title": "Resolving Spells and Abilities (608.3)",
   "path": "comprehensive-rules/6-spells-abilities-and-effects/608-resolving-spells-and-abilities/608.3.md",
-  "tokens": 841,
-  "summary": "Resolving permanent spells: entering the battlefield, Aura attachment, and outcomes when they cannot resolve.",
+  "tokens": 842,
+  "summary": "Resolving permanent spells: entering the battlefield, Aura attachment, mutating, and copies of permanent spells.",
   "tags": [
-   "battlefield",
-   "casting",
-   "stack",
-   "targeting"
+   "auras",
+   "permanents",
+   "resolution",
+   "stack"
   ]
  },
  {
@@ -1280,7 +1287,7 @@
   "doc": "CR",
   "title": "Effects",
   "path": "comprehensive-rules/6-spells-abilities-and-effects/609-effects.md",
-  "tokens": 1252,
+  "tokens": 1253,
   "summary": "Effects in general: what counts as an effect, impossible instructions, ties, and damage sources.",
   "tags": [
    "continuous-effects",
@@ -1293,7 +1300,7 @@
   "doc": "CR",
   "title": "One-Shot Effects",
   "path": "comprehensive-rules/6-spells-abilities-and-effects/610-one-shot-effects.md",
-  "tokens": 962,
+  "tokens": 963,
   "summary": "One-shot effects: single actions, delayed effects, and objects returning after until-events.",
   "tags": [
    "effects",
@@ -1320,7 +1327,7 @@
   "doc": "CR",
   "title": "Text-Changing Effects",
   "path": "comprehensive-rules/6-spells-abilities-and-effects/612-text-changing-effects.md",
-  "tokens": 902,
+  "tokens": 903,
   "summary": "Text-changing effects: which words can change, token names, and exchanging or copying full text.",
   "tags": [
    "card-types",
@@ -1333,10 +1340,10 @@
   "doc": "CR",
   "title": "Interaction of Continuous Effects (613.1–613.6)",
   "path": "comprehensive-rules/6-spells-abilities-and-effects/613-interaction-of-continuous-effects/613.1-613.6.md",
-  "tokens": 2136,
-  "summary": "Layer system for continuous effects: the order of layers 1 through 7 and how effects apply.",
+  "tokens": 2143,
+  "summary": "Layers: the order of applying continuous effects to characteristics, from copiable values through ability changes.",
   "tags": [
-   "card-types",
+   "characteristics",
    "continuous-effects",
    "copy",
    "layers"
@@ -1347,7 +1354,7 @@
   "doc": "CR",
   "title": "Interaction of Continuous Effects (613.7–613.11)",
   "path": "comprehensive-rules/6-spells-abilities-and-effects/613-interaction-of-continuous-effects/613.7-613.11.md",
-  "tokens": 1891,
+  "tokens": 1892,
   "summary": "Timestamps, dependency, and ordering of player-affecting, rules-modifying, and cost-modifying continuous effects.",
   "tags": [
    "continuous-effects",
@@ -1375,8 +1382,8 @@
   "doc": "CR",
   "title": "Replacement Effects (614.13–614.17)",
   "path": "comprehensive-rules/6-spells-abilities-and-effects/614-replacement-effects/614.13-614.17.md",
-  "tokens": 1483,
-  "summary": "Replacement effects for zone changes, self-replacement, token and counter replacements, and can't effects.",
+  "tokens": 1447,
+  "summary": "Replacement effects for permanents changing zones, choosing objects, token and counter replacements, and can't effects.",
   "tags": [
    "counters",
    "replacement-effects",
@@ -1389,7 +1396,7 @@
   "doc": "CR",
   "title": "Prevention Effects",
   "path": "comprehensive-rules/6-spells-abilities-and-effects/615-prevention-effects.md",
-  "tokens": 1548,
+  "tokens": 1549,
   "summary": "Prevention effects: shields, next-damage prevention, unpreventable damage, and prevention triggers.",
   "tags": [
    "damage",
@@ -1415,15 +1422,14 @@
   "doc": "CR",
   "title": "General",
   "path": "comprehensive-rules/7-additional-rules/700-general.md",
-  "tokens": 2940,
-  "summary": "General game terms such as modal spells, piles, dies, devotion, historic, party, modified, crimes and expend.",
+  "tokens": 3062,
+  "summary": "General game terms defined in one place, such as modal spells, piles, dies, devotion, historic, party and crimes.",
   "tags": [
    "devotion",
    "game-start",
    "keyword-ability",
    "modal-spells",
-   "multiplayer",
-   "piles"
+   "multiplayer"
   ]
  },
  {
@@ -1431,7 +1437,7 @@
   "doc": "CR",
   "title": "General",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.1-general.md",
-  "tokens": 161,
+  "tokens": 162,
   "summary": "General introduction to keyword actions: specialized game verbs whose meanings are defined in the rules.",
   "tags": [
    "game-terms",
@@ -1443,7 +1449,7 @@
   "doc": "CR",
   "title": "Activate",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.2-activate.md",
-  "tokens": 224,
+  "tokens": 225,
   "summary": "Activating an activated ability: putting it on the stack and paying its costs.",
   "tags": [
    "activated-abilities",
@@ -1456,7 +1462,7 @@
   "doc": "CR",
   "title": "Attach",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.3-attach.md",
-  "tokens": 512,
+  "tokens": 513,
   "summary": "Attaching Auras, Equipment and Fortifications to objects or players, and unattaching Equipment.",
   "tags": [
    "auras",
@@ -1469,7 +1475,7 @@
   "doc": "CR",
   "title": "Behold",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.4-behold.md",
-  "tokens": 208,
+  "tokens": 209,
   "summary": "Behold: revealing a matching card from hand or choosing a matching permanent you control.",
   "tags": [
    "hidden-information",
@@ -1495,7 +1501,7 @@
   "doc": "CR",
   "title": "Counter",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.6-counter.md",
-  "tokens": 177,
+  "tokens": 178,
   "summary": "Countering spells and abilities, removing them from the stack without resolving them.",
   "tags": [
    "control",
@@ -1508,7 +1514,7 @@
   "doc": "CR",
   "title": "Create",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.7-create.md",
-  "tokens": 292,
+  "tokens": 293,
   "summary": "Creating tokens with specified characteristics, and how replacement effects apply to them.",
   "tags": [
    "keyword-action",
@@ -1535,7 +1541,7 @@
   "title": "Discard",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.9-discard.md",
   "tokens": 306,
-  "summary": "Discarding cards from hand, including who chooses and random or hidden-zone discards.",
+  "summary": "Discarding cards from hand, who chooses the card, and random or hidden-zone discards.",
   "tags": [
    "graveyard",
    "hand",
@@ -1547,7 +1553,7 @@
   "doc": "CR",
   "title": "Double",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.10-double.md",
-  "tokens": 534,
+  "tokens": 535,
   "summary": "Doubling power, toughness, counters, life, mana and damage, including negative-value cases.",
   "tags": [
    "continuous-effects",
@@ -1560,7 +1566,7 @@
   "doc": "CR",
   "title": "Triple",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.11-triple.md",
-  "tokens": 378,
+  "tokens": 379,
   "summary": "Tripling creature power and toughness, including negative-value cases.",
   "tags": [
    "continuous-effects",
@@ -1573,7 +1579,7 @@
   "doc": "CR",
   "title": "Exchange",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.12-exchange.md",
-  "tokens": 935,
+  "tokens": 936,
   "summary": "Exchanging control, life totals, zone cards, numbers and text boxes between objects or players.",
   "tags": [
    "control",
@@ -1600,7 +1606,7 @@
   "doc": "CR",
   "title": "Fight",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.14-fight.md",
-  "tokens": 263,
+  "tokens": 264,
   "summary": "Fighting: creatures each deal damage equal to their power to the other.",
   "tags": [
    "combat",
@@ -1638,7 +1644,7 @@
   "doc": "CR",
   "title": "Mill",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.17-mill.md",
-  "tokens": 456,
+  "tokens": 457,
   "summary": "Milling cards from the top of a library into the graveyard, and how many can be milled.",
   "tags": [
    "graveyard",
@@ -1651,7 +1657,7 @@
   "doc": "CR",
   "title": "Play",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.18-play.md",
-  "tokens": 457,
+  "tokens": 458,
   "summary": "Playing lands and cards, and how playing differs from casting or activating.",
   "tags": [
    "casting",
@@ -1702,7 +1708,7 @@
   "doc": "CR",
   "title": "Scry",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.22-scry.md",
-  "tokens": 299,
+  "tokens": 300,
   "summary": "Scry N: looking at top cards and arranging them on top or bottom of your library.",
   "tags": [
    "keyword-action",
@@ -1727,7 +1733,7 @@
   "doc": "CR",
   "title": "Shuffle",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.24-shuffle.md",
-  "tokens": 881,
+  "tokens": 882,
   "summary": "Shuffling libraries and face-down piles, and how found cards and shuffle triggers work.",
   "tags": [
    "keyword-action",
@@ -1753,7 +1759,7 @@
   "doc": "CR",
   "title": "Tap and Untap",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.26-tap-and-untap.md",
-  "tokens": 162,
+  "tokens": 163,
   "summary": "Tapping and untapping permanents, and which permanents can be tapped or untapped.",
   "tags": [
    "battlefield",
@@ -1765,11 +1771,12 @@
   "doc": "CR",
   "title": "Transform",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.27-transform.md",
-  "tokens": 672,
-  "summary": "Transforming double-faced permanents to their other face, and related limits.",
+  "tokens": 1335,
+  "summary": "Transforming double-faced permanents to their other face, and the limits on transforming.",
   "tags": [
    "double-faced",
-   "keyword-action"
+   "keyword-action",
+   "transform"
   ]
  },
  {
@@ -1777,9 +1784,10 @@
   "doc": "CR",
   "title": "Convert",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.28-convert.md",
-  "tokens": 503,
-  "summary": "Converting permanents to their other face, which follows the transform rules.",
+  "tokens": 649,
+  "summary": "Converting double-faced permanents to their other face, following the transform rules.",
   "tags": [
+   "convert",
    "double-faced",
    "keyword-action"
   ]
@@ -1789,7 +1797,7 @@
   "doc": "CR",
   "title": "Fateseal",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.29-fateseal.md",
-  "tokens": 144,
+  "tokens": 145,
   "summary": "Fateseal N: looking at an opponent's library top and arranging those cards.",
   "tags": [
    "keyword-action",
@@ -1825,7 +1833,7 @@
   "doc": "CR",
   "title": "Set in Motion",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.32-set-in-motion.md",
-  "tokens": 274,
+  "tokens": 275,
   "summary": "Setting schemes in motion in Archenemy games.",
   "tags": [
    "casual-variant",
@@ -1849,7 +1857,7 @@
   "doc": "CR",
   "title": "Proliferate",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.34-proliferate.md",
-  "tokens": 243,
+  "tokens": 244,
   "summary": "Proliferating: adding a counter of each kind to chosen permanents or players.",
   "tags": [
    "counters",
@@ -1862,7 +1870,7 @@
   "doc": "CR",
   "title": "Detain",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.35-detain.md",
-  "tokens": 148,
+  "tokens": 149,
   "summary": "Detaining permanents so they can't attack, block or activate abilities for a time.",
   "tags": [
    "keyword-action",
@@ -1923,7 +1931,7 @@
   "doc": "CR",
   "title": "Manifest",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.40-manifest.md",
-  "tokens": 715,
+  "tokens": 716,
   "summary": "Manifesting cards face down as 2/2 creatures and turning them face up.",
   "tags": [
    "card-types",
@@ -1936,7 +1944,7 @@
   "doc": "CR",
   "title": "Support",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.41-support.md",
-  "tokens": 144,
+  "tokens": 145,
   "summary": "Support N: putting +1/+1 counters on up to N other target creatures.",
   "tags": [
    "counters",
@@ -1948,11 +1956,12 @@
   "doc": "CR",
   "title": "Meld",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.42-meld.md",
-  "tokens": 311,
-  "summary": "Melding meld pairs into one combined permanent represented by two cards.",
+  "tokens": 308,
+  "summary": "Melding a meld pair into one combined permanent represented by two cards.",
   "tags": [
    "double-faced",
-   "keyword-action"
+   "keyword-action",
+   "meld"
   ]
  },
  {
@@ -1960,7 +1969,7 @@
   "doc": "CR",
   "title": "Exert",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.43-exert.md",
-  "tokens": 298,
+  "tokens": 299,
   "summary": "Exerting permanents so they don't untap during your next untap step.",
   "tags": [
    "battlefield",
@@ -1972,7 +1981,7 @@
   "doc": "CR",
   "title": "Explore",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.44-explore.md",
-  "tokens": 358,
+  "tokens": 359,
   "summary": "Explore: revealing the top card, taking a land or adding a +1/+1 counter.",
   "tags": [
    "counters",
@@ -1997,7 +2006,7 @@
   "doc": "CR",
   "title": "Adapt",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.46-adapt.md",
-  "tokens": 113,
+  "tokens": 114,
   "summary": "Adapt N: adding +1/+1 counters only if the permanent has none.",
   "tags": [
    "counters",
@@ -2009,7 +2018,7 @@
   "doc": "CR",
   "title": "Amass",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.47-amass.md",
-  "tokens": 282,
+  "tokens": 283,
   "summary": "Amass: creating or growing an Army token with +1/+1 counters, and subtype rules.",
   "tags": [
    "counters",
@@ -2022,7 +2031,7 @@
   "doc": "CR",
   "title": "Learn",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.48-learn.md",
-  "tokens": 141,
+  "tokens": 142,
   "summary": "Learn: an optional discard and draw, or fetching a Lesson from outside the game.",
   "tags": [
    "hand",
@@ -2035,7 +2044,7 @@
   "doc": "CR",
   "title": "Venture into the Dungeon",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.49-venture-into-the-dungeon.md",
-  "tokens": 557,
+  "tokens": 558,
   "summary": "Venturing into dungeons: moving the venture marker through rooms and completing dungeons.",
   "tags": [
    "casual-variant",
@@ -2048,7 +2057,7 @@
   "doc": "CR",
   "title": "Connive",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.50-connive.md",
-  "tokens": 434,
+  "tokens": 435,
   "summary": "Conniving: drawing and discarding, with +1/+1 counters for nonland discards.",
   "tags": [
    "counters",
@@ -2061,9 +2070,10 @@
   "doc": "CR",
   "title": "Open an Attraction",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.51-open-an-attraction.md",
-  "tokens": 284,
+  "tokens": 288,
   "summary": "Opening Attractions from an Attraction deck and the triggers that follow.",
   "tags": [
+   "attractions",
    "casual-variant",
    "keyword-action"
   ]
@@ -2073,9 +2083,10 @@
   "doc": "CR",
   "title": "Roll to Visit Your Attractions",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.52-roll-to-visit-your-attractions.md",
-  "tokens": 210,
-  "summary": "Rolling a die to visit Attractions and trigger their visit abilities.",
+  "tokens": 217,
+  "summary": "Rolling a six-sided die to visit Attractions and trigger their visit abilities.",
   "tags": [
+   "attractions",
    "casual-variant",
    "keyword-action"
   ]
@@ -2098,7 +2109,7 @@
   "doc": "CR",
   "title": "The Ring Tempts You",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.54-the-ring-tempts-you.md",
-  "tokens": 503,
+  "tokens": 504,
   "summary": "The Ring tempting players: choosing a Ring-bearer and the Ring emblem's escalating abilities.",
   "tags": [
    "combat",
@@ -2111,7 +2122,7 @@
   "doc": "CR",
   "title": "Face a Villainous Choice",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.55-face-a-villainous-choice.md",
-  "tokens": 387,
+  "tokens": 388,
   "summary": "Villainous choices: a player picks one of two options and performs the chosen actions.",
   "tags": [
    "control",
@@ -2123,7 +2134,7 @@
   "doc": "CR",
   "title": "Time Travel",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.56-time-travel.md",
-  "tokens": 192,
+  "tokens": 193,
   "summary": "Time travel: adding or removing time counters on permanents and suspended cards.",
   "tags": [
    "counters",
@@ -2148,7 +2159,7 @@
   "doc": "CR",
   "title": "Cloak",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.58-cloak.md",
-  "tokens": 703,
+  "tokens": 704,
   "summary": "Cloaking cards face down as 2/2 ward {2} creatures and turning them face up.",
   "tags": [
    "double-faced",
@@ -2222,7 +2233,7 @@
   "doc": "CR",
   "title": "Harness",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.64-harness.md",
-  "tokens": 208,
+  "tokens": 209,
   "summary": "Harnessing permanents, a designation with no rules meaning of its own.",
   "tags": [
    "designation",
@@ -2235,7 +2246,7 @@
   "doc": "CR",
   "title": "Airbend",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.65-airbend.md",
-  "tokens": 200,
+  "tokens": 201,
   "summary": "Airbend: exiling objects that their owner may later cast for {2}.",
   "tags": [
    "exile",
@@ -2284,7 +2295,7 @@
   "doc": "CR",
   "title": "Heal",
   "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.69-heal.md",
-  "tokens": 146,
+  "tokens": 147,
   "summary": "Healing marked damage on permanents by removing it.",
   "tags": [
    "damage",
@@ -2302,6 +2313,34 @@
    "hand",
    "keyword-action",
    "tokens"
+  ]
+ },
+ {
+  "id": "CR 701.71",
+  "doc": "CR",
+  "title": "Empower Jace",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.71-empower-jace.md",
+  "tokens": 180,
+  "summary": "Keyword action empower Jace: creating a Jace planeswalker token if needed, then adding loyalty counters to one you control.",
+  "tags": [
+   "counters",
+   "keyword-action",
+   "planeswalkers",
+   "tokens"
+  ]
+ },
+ {
+  "id": "CR 701.72",
+  "doc": "CR",
+  "title": "Assimilate",
+  "path": "comprehensive-rules/7-additional-rules/701-keyword-actions/701.72-assimilate.md",
+  "tokens": 291,
+  "summary": "Keyword action assimilate: gaining control of a permanent, or putting a card onto the battlefield, with a +1/+1 counter.",
+  "tags": [
+   "artifacts",
+   "control",
+   "counters",
+   "keyword-action"
   ]
  },
  {
@@ -2336,7 +2375,7 @@
   "doc": "CR",
   "title": "Defender",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.3-defender.md",
-  "tokens": 144,
+  "tokens": 145,
   "summary": "Defender keyword, which prevents a creature from attacking, and redundancy of repeated instances.",
   "tags": [
    "combat",
@@ -2349,7 +2388,7 @@
   "doc": "CR",
   "title": "Double Strike",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.4-double-strike.md",
-  "tokens": 454,
+  "tokens": 455,
   "summary": "Double strike keyword and how it changes the combat damage step into two damage steps.",
   "tags": [
    "combat",
@@ -2389,7 +2428,7 @@
   "doc": "CR",
   "title": "First Strike",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.7-first-strike.md",
-  "tokens": 474,
+  "tokens": 475,
   "summary": "First strike keyword, its combat damage step rules, and how granting or removing it affects damage.",
   "tags": [
    "combat",
@@ -2416,7 +2455,7 @@
   "doc": "CR",
   "title": "Flying",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.9-flying.md",
-  "tokens": 213,
+  "tokens": 214,
   "summary": "Flying evasion keyword and the blocking restrictions it places on creatures without flying or reach.",
   "tags": [
    "combat",
@@ -2429,7 +2468,7 @@
   "doc": "CR",
   "title": "Haste",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.10-haste.md",
-  "tokens": 259,
+  "tokens": 260,
   "summary": "Haste keyword, letting creatures attack or use tap abilities without continuous control since turn start.",
   "tags": [
    "combat",
@@ -2443,7 +2482,7 @@
   "doc": "CR",
   "title": "Hexproof",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.11-hexproof.md",
-  "tokens": 505,
+  "tokens": 506,
   "summary": "Hexproof keyword protecting permanents and players from opponents' targeting, including hexproof-from-quality variants.",
   "tags": [
    "control",
@@ -2456,7 +2495,7 @@
   "doc": "CR",
   "title": "Indestructible",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.12-indestructible.md",
-  "tokens": 207,
+  "tokens": 208,
   "summary": "Indestructible keyword, which stops permanents from being destroyed, including by lethal damage.",
   "tags": [
    "damage",
@@ -2469,7 +2508,7 @@
   "doc": "CR",
   "title": "Intimidate",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.13-intimidate.md",
-  "tokens": 197,
+  "tokens": 198,
   "summary": "Intimidate evasion keyword restricting blockers to artifact creatures and creatures sharing a color.",
   "tags": [
    "combat",
@@ -2496,7 +2535,7 @@
   "doc": "CR",
   "title": "Lifelink",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.15-lifelink.md",
-  "tokens": 383,
+  "tokens": 384,
   "summary": "Lifelink keyword, where damage dealt by the source causes its controller to gain that much life.",
   "tags": [
    "damage",
@@ -2509,7 +2548,7 @@
   "doc": "CR",
   "title": "Protection",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.16-protection.md",
-  "tokens": 1347,
+  "tokens": 1348,
   "summary": "Protection keyword and its effects on targeting, damage, blocking, enchanting and equipping, plus variants.",
   "tags": [
    "keyword-ability",
@@ -2600,7 +2639,7 @@
   "doc": "CR",
   "title": "Rampage",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.23-rampage.md",
-  "tokens": 240,
+  "tokens": 241,
   "summary": "Rampage triggered ability granting bonus power and toughness for each extra blocker.",
   "tags": [
    "combat",
@@ -2613,7 +2652,7 @@
   "doc": "CR",
   "title": "Cumulative Upkeep",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.24-cumulative-upkeep.md",
-  "tokens": 558,
+  "tokens": 559,
   "summary": "Cumulative upkeep triggered ability that adds age counters and escalating upkeep payments.",
   "tags": [
    "counters",
@@ -2626,7 +2665,7 @@
   "doc": "CR",
   "title": "Flanking",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.25-flanking.md",
-  "tokens": 214,
+  "tokens": 215,
   "summary": "Flanking triggered ability that gives non-flanking blockers -1/-1 during the declare blockers step.",
   "tags": [
    "combat",
@@ -2639,7 +2678,7 @@
   "doc": "CR",
   "title": "Phasing",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.26-phasing.md",
-  "tokens": 1243,
+  "tokens": 1244,
   "summary": "Phasing keyword: phasing out and in, its effect on permanents, attachments and related rules.",
   "tags": [
    "battlefield",
@@ -2653,7 +2692,7 @@
   "doc": "CR",
   "title": "Buyback",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.27-buyback.md",
-  "tokens": 261,
+  "tokens": 262,
   "summary": "Buyback additional cost that returns an instant or sorcery to hand instead of the graveyard.",
   "tags": [
    "casting",
@@ -2667,7 +2706,7 @@
   "doc": "CR",
   "title": "Shadow",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.28-shadow.md",
-  "tokens": 196,
+  "tokens": 197,
   "summary": "Shadow evasion keyword restricting blocking between creatures with shadow and without shadow.",
   "tags": [
    "combat",
@@ -2680,7 +2719,7 @@
   "doc": "CR",
   "title": "Cycling",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.29-cycling.md",
-  "tokens": 559,
+  "tokens": 560,
   "summary": "Cycling activated ability that discards a card to draw, plus typecycling variants.",
   "tags": [
    "activated-abilities",
@@ -2694,7 +2733,7 @@
   "doc": "CR",
   "title": "Echo",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.30-echo.md",
-  "tokens": 203,
+  "tokens": 204,
   "summary": "Echo triggered upkeep ability requiring payment of an echo cost to keep a permanent.",
   "tags": [
    "costs",
@@ -2720,7 +2759,7 @@
   "doc": "CR",
   "title": "Fading",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.32-fading.md",
-  "tokens": 165,
+  "tokens": 166,
   "summary": "Fading keyword: fade counters on entry, removed each upkeep, with sacrifice when none remain.",
   "tags": [
    "counters",
@@ -2733,7 +2772,7 @@
   "doc": "CR",
   "title": "Kicker",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.33-kicker.md",
-  "tokens": 728,
+  "tokens": 729,
   "summary": "Kicker and multikicker optional additional costs for spells, and their kicked-only linked effects.",
   "tags": [
    "casting",
@@ -2760,7 +2799,7 @@
   "doc": "CR",
   "title": "Madness",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.35-madness.md",
-  "tokens": 376,
+  "tokens": 377,
   "summary": "Madness keyword: discarded cards are exiled and may be cast for a madness cost.",
   "tags": [
    "casting",
@@ -2774,7 +2813,7 @@
   "doc": "CR",
   "title": "Fear",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.36-fear.md",
-  "tokens": 176,
+  "tokens": 177,
   "summary": "Fear evasion keyword restricting blocking to artifact and black creatures.",
   "tags": [
    "combat",
@@ -2827,7 +2866,7 @@
   "doc": "CR",
   "title": "Storm",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.40-storm.md",
-  "tokens": 183,
+  "tokens": 184,
   "summary": "Storm triggered ability copying a spell for each other spell cast earlier this turn.",
   "tags": [
    "copy",
@@ -2840,7 +2879,7 @@
   "doc": "CR",
   "title": "Affinity",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.41-affinity.md",
-  "tokens": 168,
+  "tokens": 169,
   "summary": "Affinity cost reduction for spells based on permanents of a given type the caster controls.",
   "tags": [
    "costs",
@@ -2866,7 +2905,7 @@
   "doc": "CR",
   "title": "Modular",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.43-modular.md",
-  "tokens": 205,
+  "tokens": 206,
   "summary": "Modular keyword: entering with +1/+1 counters and moving them to an artifact creature on death.",
   "tags": [
    "counters",
@@ -2892,7 +2931,7 @@
   "doc": "CR",
   "title": "Bushido",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.45-bushido.md",
-  "tokens": 190,
+  "tokens": 191,
   "summary": "Bushido triggered ability giving bonus power and toughness when blocking or becoming blocked.",
   "tags": [
    "combat",
@@ -2905,7 +2944,7 @@
   "doc": "CR",
   "title": "Soulshift",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.46-soulshift.md",
-  "tokens": 180,
+  "tokens": 181,
   "summary": "Soulshift triggered ability returning a Spirit card from graveyard to hand.",
   "tags": [
    "graveyard",
@@ -2918,7 +2957,7 @@
   "doc": "CR",
   "title": "Splice",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.47-splice.md",
-  "tokens": 712,
+  "tokens": 713,
   "summary": "Splice keyword: revealing cards from hand to add their rules text to a spell.",
   "tags": [
    "casting",
@@ -2932,7 +2971,7 @@
   "doc": "CR",
   "title": "Offering",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.48-offering.md",
-  "tokens": 384,
+  "tokens": 385,
   "summary": "Offering keyword, sacrificing a permanent to reduce a spell's cost and cast it at instant speed.",
   "tags": [
    "casting",
@@ -2946,7 +2985,7 @@
   "doc": "CR",
   "title": "Ninjutsu",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.49-ninjutsu.md",
-  "tokens": 364,
+  "tokens": 365,
   "summary": "Ninjutsu and commander ninjutsu abilities for putting a card onto the battlefield attacking.",
   "tags": [
    "activated-abilities",
@@ -2960,7 +2999,7 @@
   "doc": "CR",
   "title": "Epic",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.50-epic.md",
-  "tokens": 246,
+  "tokens": 247,
   "summary": "Epic spell ability that stops casting spells and copies the spell each upkeep.",
   "tags": [
    "casting",
@@ -2973,7 +3012,7 @@
   "doc": "CR",
   "title": "Convoke",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.51-convoke.md",
-  "tokens": 385,
+  "tokens": 386,
   "summary": "Convoke alternative payment letting creatures be tapped to help pay a spell's mana cost.",
   "tags": [
    "costs",
@@ -3013,7 +3052,7 @@
   "doc": "CR",
   "title": "Bloodthirst",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.54-bloodthirst.md",
-  "tokens": 221,
+  "tokens": 222,
   "summary": "Bloodthirst static ability adding +1/+1 counters if an opponent was dealt damage this turn.",
   "tags": [
    "damage",
@@ -3039,7 +3078,7 @@
   "doc": "CR",
   "title": "Replicate",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.56-replicate.md",
-  "tokens": 355,
+  "tokens": 356,
   "summary": "Replicate keyword, copying a spell once for each time its replicate cost was paid.",
   "tags": [
    "casting",
@@ -3053,7 +3092,7 @@
   "doc": "CR",
   "title": "Forecast",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.57-forecast.md",
-  "tokens": 244,
+  "tokens": 245,
   "summary": "Forecast activated ability usable from hand during the upkeep, once per turn.",
   "tags": [
    "activated-abilities",
@@ -3093,7 +3132,7 @@
   "doc": "CR",
   "title": "Ripple",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.60-ripple.md",
-  "tokens": 261,
+  "tokens": 262,
   "summary": "Ripple triggered ability revealing top cards and casting same-named cards without paying their costs.",
   "tags": [
    "casting",
@@ -3122,7 +3161,7 @@
   "doc": "CR",
   "title": "Suspend",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.62-suspend.md",
-  "tokens": 462,
+  "tokens": 463,
   "summary": "Suspend, the hand-to-exile keyword for casting a card later with time counters, and its counter and casting rules.",
   "tags": [
    "casting",
@@ -3180,7 +3219,7 @@
   "doc": "CR",
   "title": "Delve",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.66-delve.md",
-  "tokens": 211,
+  "tokens": 212,
   "summary": "Delve, letting a spell's generic mana be paid by exiling cards from your graveyard.",
   "tags": [
    "costs",
@@ -3194,7 +3233,7 @@
   "doc": "CR",
   "title": "Fortify",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.67-fortify.md",
-  "tokens": 214,
+  "tokens": 215,
   "summary": "Fortify, the activated ability of Fortification cards that attaches them to lands you control.",
   "tags": [
    "activated-abilities",
@@ -3319,7 +3358,7 @@
   "doc": "CR",
   "title": "Prowl",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.76-prowl.md",
-  "tokens": 253,
+  "tokens": 254,
   "summary": "Prowl, a static ability allowing an alternative cost after combat damage of a matching creature type.",
   "tags": [
    "casting",
@@ -3333,7 +3372,7 @@
   "doc": "CR",
   "title": "Reinforce",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.77-reinforce.md",
-  "tokens": 238,
+  "tokens": 239,
   "summary": "Reinforce, an activated ability of cards in hand that discards the card to add +1/+1 counters.",
   "tags": [
    "activated-abilities",
@@ -3347,7 +3386,7 @@
   "doc": "CR",
   "title": "Conspire",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.78-conspire.md",
-  "tokens": 344,
+  "tokens": 345,
   "summary": "Conspire, an additional cost of tapping matching-color creatures to copy a spell.",
   "tags": [
    "casting",
@@ -3389,7 +3428,7 @@
   "doc": "CR",
   "title": "Retrace",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.81-retrace.md",
-  "tokens": 234,
+  "tokens": 235,
   "summary": "Retrace, casting a card from the graveyard by discarding a land card as an additional cost.",
   "tags": [
    "casting",
@@ -3403,7 +3442,7 @@
   "doc": "CR",
   "title": "Devour",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.82-devour.md",
-  "tokens": 274,
+  "tokens": 275,
   "summary": "Devour, sacrificing creatures as a permanent enters to add +1/+1 counters, including the quality variant.",
   "tags": [
    "counters",
@@ -3430,7 +3469,7 @@
   "doc": "CR",
   "title": "Unearth",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.84-unearth.md",
-  "tokens": 200,
+  "tokens": 201,
   "summary": "Unearth, an activated ability returning a graveyard card to the battlefield with haste until end step.",
   "tags": [
    "activated-abilities",
@@ -3444,7 +3483,7 @@
   "doc": "CR",
   "title": "Cascade",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.85-cascade.md",
-  "tokens": 357,
+  "tokens": 358,
   "summary": "Cascade, a triggered ability exiling cards from the library until a cheaper nonland card is found.",
   "tags": [
    "casting",
@@ -3458,7 +3497,7 @@
   "doc": "CR",
   "title": "Annihilator",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.86-annihilator.md",
-  "tokens": 172,
+  "tokens": 173,
   "summary": "Annihilator, a triggered ability making the defending player sacrifice permanents when the creature attacks.",
   "tags": [
    "combat",
@@ -3472,8 +3511,8 @@
   "doc": "CR",
   "title": "Level Up",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.87-level-up.md",
-  "tokens": 276,
-  "summary": "Level up, the activated ability adding level counters, and how it differs from Class levels.",
+  "tokens": 275,
+  "summary": "Level up activated ability adding level counters, and how it differs from Class levels.",
   "tags": [
    "activated-abilities",
    "counters",
@@ -3500,7 +3539,7 @@
   "doc": "CR",
   "title": "Umbra Armor",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.89-umbra-armor.md",
-  "tokens": 214,
+  "tokens": 215,
   "summary": "Umbra armor, a static Aura ability destroying the Aura instead of the enchanted permanent, including totem armor.",
   "tags": [
    "auras",
@@ -3514,7 +3553,7 @@
   "doc": "CR",
   "title": "Infect",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.90-infect.md",
-  "tokens": 321,
+  "tokens": 322,
   "summary": "Infect, a static ability giving poison counters to players and -1/-1 counters to creatures.",
   "tags": [
    "counters",
@@ -3541,7 +3580,7 @@
   "doc": "CR",
   "title": "Living Weapon",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.92-living-weapon.md",
-  "tokens": 157,
+  "tokens": 158,
   "summary": "Living weapon, a triggered ability creating a 0/0 Germ token and attaching the Equipment to it.",
   "tags": [
    "equipment",
@@ -3569,7 +3608,7 @@
   "doc": "CR",
   "title": "Miracle",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.94-miracle.md",
-  "tokens": 277,
+  "tokens": 278,
   "summary": "Miracle, revealing a card as the first drawn this turn to cast it for its miracle cost.",
   "tags": [
    "casting",
@@ -3583,7 +3622,7 @@
   "doc": "CR",
   "title": "Soulbond",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.95-soulbond.md",
-  "tokens": 464,
+  "tokens": 465,
   "summary": "Soulbond, triggered abilities that pair creatures and the rules for when pairs form or end.",
   "tags": [
    "creatures",
@@ -3610,7 +3649,7 @@
   "doc": "CR",
   "title": "Scavenge",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.97-scavenge.md",
-  "tokens": 183,
+  "tokens": 184,
   "summary": "Scavenge, an activated ability exiling a graveyard card to put +1/+1 counters on a creature.",
   "tags": [
    "activated-abilities",
@@ -3624,7 +3663,7 @@
   "doc": "CR",
   "title": "Unleash",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.98-unleash.md",
-  "tokens": 168,
+  "tokens": 169,
   "summary": "Unleash, letting a creature enter with a +1/+1 counter that stops it from blocking while the counter remains.",
   "tags": [
    "blocking",
@@ -3638,7 +3677,7 @@
   "doc": "CR",
   "title": "Cipher",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.99-cipher.md",
-  "tokens": 374,
+  "tokens": 375,
   "summary": "Cipher, encoding a spell card on a creature that copies it on combat damage to a player.",
   "tags": [
    "casting",
@@ -3652,7 +3691,7 @@
   "doc": "CR",
   "title": "Evolve",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.100-evolve.md",
-  "tokens": 254,
+  "tokens": 255,
   "summary": "Evolve, a triggered ability adding +1/+1 counters when a larger creature enters under your control.",
   "tags": [
    "counters",
@@ -3666,7 +3705,7 @@
   "doc": "CR",
   "title": "Extort",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.101-extort.md",
-  "tokens": 177,
+  "tokens": 178,
   "summary": "Extort, a triggered ability draining opponents when you cast a spell and pay the extort cost.",
   "tags": [
    "casting",
@@ -3694,7 +3733,7 @@
   "doc": "CR",
   "title": "Bestow",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.103-bestow.md",
-  "tokens": 768,
+  "tokens": 769,
   "summary": "Bestow, casting a creature as an Aura for its bestow cost, and what happens when the Aura stops being bestowed.",
   "tags": [
    "auras",
@@ -3722,7 +3761,7 @@
   "doc": "CR",
   "title": "Dethrone",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.105-dethrone.md",
-  "tokens": 177,
+  "tokens": 178,
   "summary": "Dethrone, a triggered ability adding a +1/+1 counter when attacking the player with the most life.",
   "tags": [
    "combat",
@@ -3736,7 +3775,7 @@
   "doc": "CR",
   "title": "Hidden Agenda",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.106-hidden-agenda.md",
-  "tokens": 487,
+  "tokens": 488,
   "summary": "Hidden agenda and double agenda, conspiracy cards that secretly name cards when put into the command zone.",
   "tags": [
    "command-zone",
@@ -3750,7 +3789,7 @@
   "doc": "CR",
   "title": "Outlast",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.107-outlast.md",
-  "tokens": 142,
+  "tokens": 143,
   "summary": "Outlast, an activated sorcery-speed ability adding a +1/+1 counter to the creature and tapping it.",
   "tags": [
    "activated-abilities",
@@ -3763,7 +3802,7 @@
   "doc": "CR",
   "title": "Prowess",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.108-prowess.md",
-  "tokens": 162,
+  "tokens": 163,
   "summary": "Prowess, a triggered ability giving +1/+1 until end of turn when you cast a noncreature spell.",
   "tags": [
    "casting",
@@ -3803,7 +3842,7 @@
   "doc": "CR",
   "title": "Menace",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.111-menace.md",
-  "tokens": 180,
+  "tokens": 181,
   "summary": "Menace, an evasion ability requiring two or more creatures to block the creature.",
   "tags": [
    "blocking",
@@ -3845,7 +3884,7 @@
   "doc": "CR",
   "title": "Devoid",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.114-devoid.md",
-  "tokens": 170,
+  "tokens": 171,
   "summary": "Devoid, a characteristic-defining ability making an object colorless, even outside the game.",
   "tags": [
    "characteristic-defining",
@@ -3858,7 +3897,7 @@
   "doc": "CR",
   "title": "Ingest",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.115-ingest.md",
-  "tokens": 168,
+  "tokens": 169,
   "summary": "Ingest, a triggered ability exiling the top card of a player's library after combat damage.",
   "tags": [
    "combat",
@@ -3872,7 +3911,7 @@
   "doc": "CR",
   "title": "Myriad",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.116-myriad.md",
-  "tokens": 231,
+  "tokens": 232,
   "summary": "Myriad, a triggered ability creating tapped attacking token copies for each other opponent, exiled at end of combat.",
   "tags": [
    "combat",
@@ -3886,7 +3925,7 @@
   "doc": "CR",
   "title": "Surge",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.117-surge.md",
-  "tokens": 240,
+  "tokens": 241,
   "summary": "Surge, an alternative cost usable if you or a teammate cast another spell this turn.",
   "tags": [
    "casting",
@@ -3914,7 +3953,7 @@
   "doc": "CR",
   "title": "Emerge",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.119-emerge.md",
-  "tokens": 435,
+  "tokens": 436,
   "summary": "Emerge, an alternative cost of sacrificing a creature to reduce the spell's total cost by its mana value.",
   "tags": [
    "casting",
@@ -3969,7 +4008,7 @@
   "doc": "CR",
   "title": "Fabricate",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.123-fabricate.md",
-  "tokens": 182,
+  "tokens": 183,
   "summary": "Fabricate, a triggered ability choosing +1/+1 counters or Servo tokens when the permanent enters.",
   "tags": [
    "counters",
@@ -3983,7 +4022,7 @@
   "doc": "CR",
   "title": "Partner",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.124-partner.md",
-  "tokens": 1132,
+  "tokens": 1143,
   "summary": "Partner abilities that let two legendary cards serve as co-commanders in Commander decks.",
   "tags": [
    "casual-variant",
@@ -3997,7 +4036,7 @@
   "doc": "CR",
   "title": "Undaunted",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.125-undaunted.md",
-  "tokens": 194,
+  "tokens": 195,
   "summary": "Undaunted, a spell cost reduction of one generic mana for each opponent.",
   "tags": [
    "casting",
@@ -4025,7 +4064,7 @@
   "doc": "CR",
   "title": "Aftermath",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.127-aftermath.md",
-  "tokens": 219,
+  "tokens": 220,
   "summary": "Aftermath, letting one half of a split card be cast only from the graveyard.",
   "tags": [
    "casting",
@@ -4067,7 +4106,7 @@
   "doc": "CR",
   "title": "Afflict",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.130-afflict.md",
-  "tokens": 163,
+  "tokens": 164,
   "summary": "Afflict, a triggered ability making the defending player lose life when the creature becomes blocked.",
   "tags": [
    "combat",
@@ -4081,7 +4120,7 @@
   "doc": "CR",
   "title": "Ascend",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.131-ascend.md",
-  "tokens": 321,
+  "tokens": 322,
   "summary": "Ascend keyword: gaining the city's blessing when controlling ten or more permanents, on spells and permanents.",
   "tags": [
    "keyword-ability",
@@ -4123,7 +4162,7 @@
   "doc": "CR",
   "title": "Mentor",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.134-mentor.md",
-  "tokens": 223,
+  "tokens": 224,
   "summary": "Mentor keyword: attack trigger putting a +1/+1 counter on a smaller attacking creature.",
   "tags": [
    "combat",
@@ -4151,7 +4190,7 @@
   "doc": "CR",
   "title": "Riot",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.136-riot.md",
-  "tokens": 155,
+  "tokens": 156,
   "summary": "Riot keyword: entering with a +1/+1 counter or gaining haste instead.",
   "tags": [
    "counters",
@@ -4164,7 +4203,7 @@
   "doc": "CR",
   "title": "Spectacle",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.137-spectacle.md",
-  "tokens": 221,
+  "tokens": 222,
   "summary": "Spectacle keyword: alternative casting cost usable if an opponent lost life this turn.",
   "tags": [
    "casting",
@@ -4205,8 +4244,8 @@
   "doc": "CR",
   "title": "Mutate",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.140-mutate.md",
-  "tokens": 560,
-  "summary": "Mutate keyword: casting a creature to merge with a non-Human creature you own; mutated permanents.",
+  "tokens": 555,
+  "summary": "Mutate: casting a creature spell to merge with a non-Human creature you own.",
   "tags": [
    "battlefield",
    "casting",
@@ -4219,7 +4258,7 @@
   "doc": "CR",
   "title": "Encore",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.141-encore.md",
-  "tokens": 204,
+  "tokens": 205,
   "summary": "Encore keyword: exiling a card from your graveyard to make hasty attacking token copies for opponents.",
   "tags": [
    "activated-abilities",
@@ -4246,7 +4285,7 @@
   "doc": "CR",
   "title": "Foretell",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.143-foretell.md",
-  "tokens": 672,
+  "tokens": 673,
   "summary": "Foretell keyword: exiling a card face down for {2} to cast it later for its foretell cost.",
   "tags": [
    "casting",
@@ -4274,8 +4313,8 @@
   "doc": "CR",
   "title": "Daybound and Nightbound",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.145-daybound-and-nightbound.md",
-  "tokens": 523,
-  "summary": "Daybound and nightbound: double-faced permanents that transform with the day and night designations.",
+  "tokens": 518,
+  "summary": "Daybound and nightbound, the double-faced keywords that transform with day and night.",
   "tags": [
    "day-and-night",
    "double-faced",
@@ -4288,7 +4327,7 @@
   "doc": "CR",
   "title": "Disturb",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.146-disturb.md",
-  "tokens": 232,
+  "tokens": 228,
   "summary": "Disturb keyword: casting a double-faced card transformed from the graveyard for its disturb cost.",
   "tags": [
    "casting",
@@ -4330,7 +4369,7 @@
   "doc": "CR",
   "title": "Training",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.149-training.md",
-  "tokens": 236,
+  "tokens": 237,
   "summary": "Training keyword: attack trigger adding a +1/+1 counter when attacking with a greater-power creature.",
   "tags": [
    "combat",
@@ -4344,7 +4383,7 @@
   "doc": "CR",
   "title": "Compleated",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.150-compleated.md",
-  "tokens": 204,
+  "tokens": 205,
   "summary": "Compleated keyword: planeswalkers entering with less loyalty when Phyrexian mana was paid with life.",
   "tags": [
    "costs",
@@ -4358,7 +4397,7 @@
   "doc": "CR",
   "title": "Reconfigure",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.151-reconfigure.md",
-  "tokens": 230,
+  "tokens": 231,
   "summary": "Reconfigure keyword: attaching an Equipment to a creature you control and unattaching it, as sorcery.",
   "tags": [
    "activated-abilities",
@@ -4386,7 +4425,7 @@
   "doc": "CR",
   "title": "Casualty",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.153-casualty.md",
-  "tokens": 344,
+  "tokens": 345,
   "summary": "Casualty keyword: optionally sacrificing a creature with enough power to copy the spell.",
   "tags": [
    "casting",
@@ -4414,8 +4453,8 @@
   "doc": "CR",
   "title": "Read Ahead",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.155-read-ahead.md",
-  "tokens": 280,
-  "summary": "Read ahead keyword on Sagas: choosing the starting chapter when the Saga enters the battlefield.",
+  "tokens": 274,
+  "summary": "Read ahead on Sagas: choosing a starting chapter when the Saga enters.",
   "tags": [
    "battlefield",
    "enchantments",
@@ -4427,7 +4466,7 @@
   "doc": "CR",
   "title": "Ravenous",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.156-ravenous.md",
-  "tokens": 208,
+  "tokens": 209,
   "summary": "Ravenous keyword: entering with X +1/+1 counters, drawing a card if X is 5 or more.",
   "tags": [
    "counters",
@@ -4441,7 +4480,7 @@
   "doc": "CR",
   "title": "Squad",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.157-squad.md",
-  "tokens": 365,
+  "tokens": 366,
   "summary": "Squad keyword: paying additional costs to create token copies of the creature when it enters.",
   "tags": [
    "casting",
@@ -4455,7 +4494,7 @@
   "doc": "CR",
   "title": "Space Sculptor",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.158-space-sculptor.md",
-  "tokens": 480,
+  "tokens": 481,
   "summary": "Space sculptor keyword: creatures gain alpha, beta or gamma sector designations.",
   "tags": [
    "creatures",
@@ -4468,8 +4507,8 @@
   "doc": "CR",
   "title": "Visit",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.159-visit.md",
-  "tokens": 277,
-  "summary": "Visit keyword on Attractions: effects triggered by rolling to visit lit-up numbers, plus prize claims.",
+  "tokens": 274,
+  "summary": "Visit on Attractions: abilities triggered by rolling lit-up numbers, plus prize claims.",
   "tags": [
    "attractions",
    "keyword-ability",
@@ -4481,12 +4520,11 @@
   "doc": "CR",
   "title": "Prototype",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.160-prototype.md",
-  "tokens": 195,
-  "summary": "Prototype keyword: casting a card with an alternative set of power, toughness and mana cost.",
+  "tokens": 190,
+  "summary": "Prototype: casting a card with an alternative power, toughness and mana cost.",
   "tags": [
    "card-types",
    "casting",
-   "costs",
    "keyword-ability"
   ]
  },
@@ -4495,7 +4533,7 @@
   "doc": "CR",
   "title": "Living Metal",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.161-living-metal.md",
-  "tokens": 152,
+  "tokens": 153,
   "summary": "Living metal keyword: a Vehicle is an artifact creature during its controller's turn.",
   "tags": [
    "artifacts",
@@ -4536,7 +4574,7 @@
   "doc": "CR",
   "title": "Toxic",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.164-toxic.md",
-  "tokens": 273,
+  "tokens": 274,
   "summary": "Toxic keyword: combat damage to players gives poison counters equal to total toxic value.",
   "tags": [
    "combat",
@@ -4550,7 +4588,7 @@
   "doc": "CR",
   "title": "Backup",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.165-backup.md",
-  "tokens": 401,
+  "tokens": 402,
   "summary": "Backup keyword: entering with +1/+1 counters and possibly granting printed abilities to another creature.",
   "tags": [
    "counters",
@@ -4564,7 +4602,7 @@
   "doc": "CR",
   "title": "Bargain",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.166-bargain.md",
-  "tokens": 445,
+  "tokens": 446,
   "summary": "Bargain keyword: optional additional cost of sacrificing an artifact, enchantment or token.",
   "tags": [
    "casting",
@@ -4606,8 +4644,8 @@
   "doc": "CR",
   "title": "Solved",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.169-solved.md",
-  "tokens": 270,
-  "summary": "Solved keyword on Case cards: ability text that works only once the Case is solved.",
+  "tokens": 268,
+  "summary": "Solved on Case cards: ability text that works only once the Case is solved.",
   "tags": [
    "activated-abilities",
    "keyword-ability",
@@ -4620,7 +4658,7 @@
   "doc": "CR",
   "title": "Plot",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.170-plot.md",
-  "tokens": 479,
+  "tokens": 480,
   "summary": "Plot keyword: exiling a card from hand for a plot cost, then casting it later without its mana cost.",
   "tags": [
    "casting",
@@ -4648,7 +4686,7 @@
   "doc": "CR",
   "title": "Spree",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.172-spree.md",
-  "tokens": 246,
+  "tokens": 247,
   "summary": "Spree keyword on modal spells: choose one or more modes and pay each mode's additional cost.",
   "tags": [
    "casting",
@@ -4661,7 +4699,7 @@
   "doc": "CR",
   "title": "Freerunning",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.173-freerunning.md",
-  "tokens": 258,
+  "tokens": 259,
   "summary": "Freerunning keyword: alternative cost after combat damage from an Assassin or commander.",
   "tags": [
    "casting",
@@ -4689,7 +4727,7 @@
   "doc": "CR",
   "title": "Offspring",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.175-offspring.md",
-  "tokens": 209,
+  "tokens": 210,
   "summary": "Offspring keyword: optional extra cost to create a 1/1 token copy when the creature enters.",
   "tags": [
    "casting",
@@ -4703,7 +4741,7 @@
   "doc": "CR",
   "title": "Impending",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.176-impending.md",
-  "tokens": 404,
+  "tokens": 405,
   "summary": "Impending keyword: alternative cost so the permanent enters with time counters and is not a creature.",
   "tags": [
    "casting",
@@ -4730,7 +4768,7 @@
   "doc": "CR",
   "title": "Max Speed",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.178-max-speed.md",
-  "tokens": 216,
+  "tokens": 217,
   "summary": "Max speed keyword: static ability granted while the player's speed is 4.",
   "tags": [
    "keyword-ability",
@@ -4742,7 +4780,7 @@
   "doc": "CR",
   "title": "Start Your Engines!",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.179-start-your-engines.md",
-  "tokens": 399,
+  "tokens": 400,
   "summary": "Start your engines! keyword and the speed system: setting speed, increasing it, and max speed.",
   "tags": [
    "keyword-ability",
@@ -4756,7 +4794,7 @@
   "doc": "CR",
   "title": "Harmonize",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.180-harmonize.md",
-  "tokens": 381,
+  "tokens": 382,
   "summary": "Harmonize keyword: casting from the graveyard by tapping a creature to reduce generic cost.",
   "tags": [
    "casting",
@@ -4770,7 +4808,7 @@
   "doc": "CR",
   "title": "Mobilize",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.181-mobilize.md",
-  "tokens": 161,
+  "tokens": 162,
   "summary": "Mobilize keyword: attack trigger creating temporary attacking Warrior tokens.",
   "tags": [
    "combat",
@@ -4784,7 +4822,7 @@
   "doc": "CR",
   "title": "Job Select",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.182-job-select.md",
-  "tokens": 152,
+  "tokens": 153,
   "summary": "Job select keyword: Equipment creates a Hero token when it enters and attaches itself to it.",
   "tags": [
    "equipment",
@@ -4798,7 +4836,7 @@
   "doc": "CR",
   "title": "Tiered",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.183-tiered.md",
-  "tokens": 165,
+  "tokens": 166,
   "summary": "Tiered keyword on modal spells: choose one mode and pay its additional cost.",
   "tags": [
    "casting",
@@ -4811,8 +4849,8 @@
   "doc": "CR",
   "title": "Station",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.184-station.md",
-  "tokens": 331,
-  "summary": "Station keyword: tapping creatures to put charge counters on a Station permanent, as sorcery.",
+  "tokens": 328,
+  "summary": "Station: tapping creatures to add charge counters to a permanent, as a sorcery.",
   "tags": [
    "activated-abilities",
    "costs",
@@ -4839,7 +4877,7 @@
   "doc": "CR",
   "title": "∞ (Infinity)",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.186-infinity.md",
-  "tokens": 192,
+  "tokens": 193,
   "summary": "Infinity keyword on Infinity cards: ability text active while the permanent is harnessed.",
   "tags": [
    "keyword-ability",
@@ -4851,7 +4889,7 @@
   "doc": "CR",
   "title": "Mayhem",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.187-mayhem.md",
-  "tokens": 278,
+  "tokens": 279,
   "summary": "Mayhem keyword: casting from the graveyard if the card was discarded this turn, possibly for a cost.",
   "tags": [
    "casting",
@@ -4865,7 +4903,7 @@
   "doc": "CR",
   "title": "Web-slinging",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.188-web-slinging.md",
-  "tokens": 249,
+  "tokens": 250,
   "summary": "Web-slinging keyword: casting for an alternative cost by returning a tapped creature to hand.",
   "tags": [
    "casting",
@@ -4878,7 +4916,7 @@
   "doc": "CR",
   "title": "Firebending",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.189-firebending.md",
-  "tokens": 187,
+  "tokens": 188,
   "summary": "Firebending keyword: attack trigger adding red mana that persists through the end of combat.",
   "tags": [
    "combat",
@@ -4934,7 +4972,7 @@
   "doc": "CR",
   "title": "Power-up",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.193-power-up.md",
-  "tokens": 264,
+  "tokens": 265,
   "summary": "Power-up keyword: activated ability cost reduced by the permanent's mana cost if it entered this turn.",
   "tags": [
    "activated-abilities",
@@ -4961,7 +4999,7 @@
   "doc": "CR",
   "title": "Storied",
   "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.195-storied.md",
-  "tokens": 273,
+  "tokens": 274,
   "summary": "Storied keyword: enduring story designation gained after controlling three artifacts, Sagas or legendaries.",
   "tags": [
    "artifacts",
@@ -4971,16 +5009,29 @@
   ]
  },
  {
+  "id": "CR 702.196",
+  "doc": "CR",
+  "title": "Beam me up",
+  "path": "comprehensive-rules/7-additional-rules/702-keyword-abilities/702.196-beam-me-up.md",
+  "tokens": 383,
+  "summary": "The beam me up keyword, found on some instants and sorceries, and its cost and static ability rules.",
+  "tags": [
+   "instants",
+   "keyword-ability",
+   "sorceries",
+   "static-abilities"
+  ]
+ },
+ {
   "id": "CR 703",
   "doc": "CR",
   "title": "Turn-Based Actions",
   "path": "comprehensive-rules/7-additional-rules/703-turn-based-actions.md",
-  "tokens": 1341,
-  "summary": "Turn-based actions that happen automatically at specific steps and phases, such as untap, draw, combat damage and cleanup.",
+  "tokens": 1337,
+  "summary": "Turn-based actions that happen automatically at set steps, such as untap, draw, combat damage and cleanup discards.",
   "tags": [
    "combat",
    "damage",
-   "draw",
    "phases-steps",
    "turn-based-actions",
    "turn-structure"
@@ -4991,11 +5042,10 @@
   "doc": "CR",
   "title": "State-Based Actions",
   "path": "comprehensive-rules/7-additional-rules/704-state-based-actions.md",
-  "tokens": 2796,
-  "summary": "State-based actions checked automatically, such as zero life, lethal damage, zero toughness, legend rule and orphaned Auras.",
+  "tokens": 2792,
+  "summary": "State-based actions checked automatically, including zero life, lethal damage, legend rule and orphaned Auras.",
   "tags": [
    "auras",
-   "counters",
    "damage",
    "legend-rule",
    "life",
@@ -5034,8 +5084,8 @@
   "doc": "CR",
   "title": "Copying Objects (707.1–707.7)",
   "path": "comprehensive-rules/7-additional-rules/707-copying-objects/707.1-707.7.md",
-  "tokens": 2016,
-  "summary": "Copying objects: what a copy acquires, copiable values, copies entering as copies, and copying permanents and linked abilities.",
+  "tokens": 2008,
+  "summary": "Copying objects: what a copy acquires, copiable values, and copies entering as copies.",
   "tags": [
    "clones",
    "copiable-values",
@@ -5048,8 +5098,8 @@
   "doc": "CR",
   "title": "Copying Objects (707.8–707.9)",
   "path": "comprehensive-rules/7-additional-rules/707-copying-objects/707.8-707.9.md",
-  "tokens": 1849,
-  "summary": "Copying double-faced and melded permanents, double-faced token copies, and copy effects with modifications or exceptions.",
+  "tokens": 1858,
+  "summary": "Copying double-faced and melded permanents, double-faced token copies, and copy modifications and exceptions.",
   "tags": [
    "copy",
    "copy-effects",
@@ -5062,7 +5112,7 @@
   "doc": "CR",
   "title": "Copying Objects (707.10–707.14)",
   "path": "comprehensive-rules/7-additional-rules/707-copying-objects/707.10-707.14.md",
-  "tokens": 2046,
+  "tokens": 2047,
   "summary": "Copying spells and abilities, choosing new targets for copies, casting copies, and copying cards by name or from graveyards.",
   "tags": [
    "casting",
@@ -5076,7 +5126,7 @@
   "doc": "CR",
   "title": "Face-Down Spells and Permanents",
   "path": "comprehensive-rules/7-additional-rules/708-face-down-spells-and-permanents.md",
-  "tokens": 1364,
+  "tokens": 1365,
   "summary": "Face-down spells and permanents: their characteristics, turning face up, looking at them, and revealing them.",
   "tags": [
    "characteristics",
@@ -5104,7 +5154,7 @@
   "doc": "CR",
   "title": "Flip Cards",
   "path": "comprehensive-rules/7-additional-rules/710-flip-cards.md",
-  "tokens": 660,
+  "tokens": 661,
   "summary": "Flip cards: normal and flipped characteristics, how flipping works, and keeping flipped status clear on the battlefield.",
   "tags": [
    "battlefield",
@@ -5117,63 +5167,47 @@
   "doc": "CR",
   "title": "Leveler Cards",
   "path": "comprehensive-rules/7-additional-rules/711-leveler-cards.md",
-  "tokens": 633,
-  "summary": "Leveler cards: level symbols, level counter ranges that set power, toughness and abilities, and default values.",
+  "tokens": 628,
+  "summary": "Leveler cards: level symbols, level counter ranges that set power, toughness and abilities.",
   "tags": [
-   "characteristics",
+   "counters",
    "keyword-ability",
    "level-counters",
-   "leveler"
+   "leveler-cards"
   ]
  },
  {
-  "id": "CR 712.1-8",
+  "id": "CR 712",
   "doc": "CR",
-  "title": "Double-Faced Cards (712.1–712.8)",
-  "path": "comprehensive-rules/7-additional-rules/712-double-faced-cards/712.1-712.8.md",
-  "tokens": 2074,
-  "summary": "Double-faced cards: face types and symbols, meld pairs, viewing both faces, and which face's characteristics apply.",
-  "tags": [
-   "card-types",
-   "characteristics",
-   "double-faced",
-   "meld"
-  ]
- },
- {
-  "id": "CR 712.9-20",
-  "doc": "CR",
-  "title": "Double-Faced Cards (712.9–712.20)",
-  "path": "comprehensive-rules/7-additional-rules/712-double-faced-cards/712.9-712.20.md",
-  "tokens": 1812,
-  "summary": "Double-faced cards: transforming and converting, casting or entering with a chosen face, and face-down rules.",
-  "tags": [
-   "casting",
-   "double-faced",
-   "face-down",
-   "transform"
-  ]
- },
- {
-  "id": "CR 712.21",
-  "doc": "CR",
-  "title": "Double-Faced Cards (712.21)",
-  "path": "comprehensive-rules/7-additional-rules/712-double-faced-cards/712.21.md",
-  "tokens": 1098,
-  "summary": "Melded permanents leaving the battlefield: two cards move as one object, with ordering and replacement rules.",
+  "title": "Double-Faced Cards",
+  "path": "comprehensive-rules/7-additional-rules/712-double-faced-cards.md",
+  "tokens": 2467,
+  "summary": "Double-faced cards: front and back faces, how they transform, and face-down and zone rules.",
   "tags": [
    "double-faced",
-   "meld",
-   "replacement-effects",
-   "zones"
+   "index"
   ]
  },
  {
   "id": "CR 713",
   "doc": "CR",
+  "title": "Meld Cards",
+  "path": "comprehensive-rules/7-additional-rules/713-meld-cards.md",
+  "tokens": 2081,
+  "summary": "Meld cards: the seven specific meld pairs, and how melded permanents enter, behave and leave the battlefield.",
+  "tags": [
+   "battlefield",
+   "double-faced",
+   "meld",
+   "zones"
+  ]
+ },
+ {
+  "id": "CR 714",
+  "doc": "CR",
   "title": "Substitute Cards",
-  "path": "comprehensive-rules/7-additional-rules/713-substitute-cards.md",
-  "tokens": 558,
+  "path": "comprehensive-rules/7-additional-rules/714-substitute-cards.md",
+  "tokens": 582,
   "summary": "Substitute cards that stand in for double-faced or meld cards in decks and hidden zones.",
   "tags": [
    "deck-construction",
@@ -5183,10 +5217,10 @@
   ]
  },
  {
-  "id": "CR 714",
+  "id": "CR 715",
   "doc": "CR",
   "title": "Saga Cards",
-  "path": "comprehensive-rules/7-additional-rules/714-saga-cards.md",
+  "path": "comprehensive-rules/7-additional-rules/715-saga-cards.md",
   "tokens": 719,
   "summary": "Saga cards: lore counters, chapter abilities, read ahead, and sacrifice after the final chapter.",
   "tags": [
@@ -5197,10 +5231,10 @@
   ]
  },
  {
-  "id": "CR 715",
+  "id": "CR 716",
   "doc": "CR",
   "title": "Adventurer Cards",
-  "path": "comprehensive-rules/7-additional-rules/715-adventurer-cards.md",
+  "path": "comprehensive-rules/7-additional-rules/716-adventurer-cards.md",
   "tokens": 653,
   "summary": "Adventurer cards: casting the Adventure half, exiling it afterward, and later casting the creature.",
   "tags": [
@@ -5211,10 +5245,10 @@
   ]
  },
  {
-  "id": "CR 716",
+  "id": "CR 717",
   "doc": "CR",
   "title": "Class Cards",
-  "path": "comprehensive-rules/7-additional-rules/716-class-cards.md",
+  "path": "comprehensive-rules/7-additional-rules/717-class-cards.md",
   "tokens": 572,
   "summary": "Class cards: level bars, gaining Class levels, and how Class levels differ from level up.",
   "tags": [
@@ -5225,10 +5259,10 @@
   ]
  },
  {
-  "id": "CR 717",
+  "id": "CR 718",
   "doc": "CR",
   "title": "Attraction Cards",
-  "path": "comprehensive-rules/7-additional-rules/717-attraction-cards.md",
+  "path": "comprehensive-rules/7-additional-rules/718-attraction-cards.md",
   "tokens": 805,
   "summary": "Attraction cards: Attraction decks, opening them, rolling to visit, and Astrotorium card backs.",
   "tags": [
@@ -5239,10 +5273,10 @@
   ]
  },
  {
-  "id": "CR 718",
+  "id": "CR 719",
   "doc": "CR",
   "title": "Prototype Cards",
-  "path": "comprehensive-rules/7-additional-rules/718-prototype-cards.md",
+  "path": "comprehensive-rules/7-additional-rules/719-prototype-cards.md",
   "tokens": 717,
   "summary": "Prototype cards: casting the alternative power, toughness and mana cost, and how it carries to the permanent.",
   "tags": [
@@ -5253,11 +5287,11 @@
   ]
  },
  {
-  "id": "CR 719",
+  "id": "CR 720",
   "doc": "CR",
   "title": "Case Cards",
-  "path": "comprehensive-rules/7-additional-rules/719-case-cards.md",
-  "tokens": 379,
+  "path": "comprehensive-rules/7-additional-rules/720-case-cards.md",
+  "tokens": 380,
   "summary": "Case cards: solving a Case and the solved designation and its abilities.",
   "tags": [
    "case",
@@ -5267,10 +5301,10 @@
   ]
  },
  {
-  "id": "CR 720",
+  "id": "CR 721",
   "doc": "CR",
   "title": "Omen Cards",
-  "path": "comprehensive-rules/7-additional-rules/720-omen-cards.md",
+  "path": "comprehensive-rules/7-additional-rules/721-omen-cards.md",
   "tokens": 576,
   "summary": "Omen cards: casting the Omen half, shuffling it back into the library, and copies of Omen spells.",
   "tags": [
@@ -5281,11 +5315,11 @@
   ]
  },
  {
-  "id": "CR 721",
+  "id": "CR 722",
   "doc": "CR",
   "title": "Station Cards",
-  "path": "comprehensive-rules/7-additional-rules/721-station-cards.md",
-  "tokens": 495,
+  "path": "comprehensive-rules/7-additional-rules/722-station-cards.md",
+  "tokens": 496,
   "summary": "Station cards: station symbols, charge counters, and how stations gain creature characteristics.",
   "tags": [
    "card-types",
@@ -5295,11 +5329,11 @@
   ]
  },
  {
-  "id": "CR 722",
+  "id": "CR 723",
   "doc": "CR",
   "title": "Preparation Cards",
-  "path": "comprehensive-rules/7-additional-rules/722-preparation-cards.md",
-  "tokens": 1063,
+  "path": "comprehensive-rules/7-additional-rules/723-preparation-cards.md",
+  "tokens": 1064,
   "summary": "Preparation cards: prepare spells, the prepared designation, and copies created in exile.",
   "tags": [
    "copy",
@@ -5309,10 +5343,10 @@
   ]
  },
  {
-  "id": "CR 723",
+  "id": "CR 724",
   "doc": "CR",
   "title": "Controlling Another Player",
-  "path": "comprehensive-rules/7-additional-rules/723-controlling-another-player.md",
+  "path": "comprehensive-rules/7-additional-rules/724-controlling-another-player.md",
   "tokens": 980,
   "summary": "Controlling another player during their turn: choices, costs, concession, and visibility of their information.",
   "tags": [
@@ -5323,10 +5357,10 @@
   ]
  },
  {
-  "id": "CR 724",
+  "id": "CR 725",
   "doc": "CR",
   "title": "Ending Turns and Phases",
-  "path": "comprehensive-rules/7-additional-rules/724-ending-turns-and-phases.md",
+  "path": "comprehensive-rules/7-additional-rules/725-ending-turns-and-phases.md",
   "tokens": 1068,
   "summary": "Ending the turn or combat phase early: exiling the stack, skipping steps, and removing creatures from combat.",
   "tags": [
@@ -5337,10 +5371,10 @@
   ]
  },
  {
-  "id": "CR 725",
+  "id": "CR 726",
   "doc": "CR",
   "title": "The Monarch",
-  "path": "comprehensive-rules/7-additional-rules/725-the-monarch.md",
+  "path": "comprehensive-rules/7-additional-rules/726-the-monarch.md",
   "tokens": 484,
   "summary": "The monarch designation: how it is gained, the card draw trigger, and what happens when the monarch leaves.",
   "tags": [
@@ -5351,10 +5385,10 @@
   ]
  },
  {
-  "id": "CR 726",
+  "id": "CR 727",
   "doc": "CR",
   "title": "The Initiative",
-  "path": "comprehensive-rules/7-additional-rules/726-the-initiative.md",
+  "path": "comprehensive-rules/7-additional-rules/727-the-initiative.md",
   "tokens": 520,
   "summary": "The initiative designation: taking it, its inherent triggers, and transfer when the holder leaves.",
   "tags": [
@@ -5365,12 +5399,12 @@
   ]
  },
  {
-  "id": "CR 727",
+  "id": "CR 728",
   "doc": "CR",
   "title": "Restarting the Game",
-  "path": "comprehensive-rules/7-additional-rules/727-restarting-the-game.md",
-  "tokens": 801,
-  "summary": "Restarting the game, as with Karn Liberated: what ends, what carries over, and who starts the new game.",
+  "path": "comprehensive-rules/7-additional-rules/728-restarting-the-game.md",
+  "tokens": 800,
+  "summary": "Restarting the game, as with Karn Liberated: what carries over and who starts the new game.",
   "tags": [
    "commander",
    "game-end",
@@ -5379,11 +5413,11 @@
   ]
  },
  {
-  "id": "CR 728",
+  "id": "CR 729",
   "doc": "CR",
   "title": "Rad Counters",
-  "path": "comprehensive-rules/7-additional-rules/728-rad-counters.md",
-  "tokens": 296,
+  "path": "comprehensive-rules/7-additional-rules/729-rad-counters.md",
+  "tokens": 297,
   "summary": "Rad counters and the inherent triggered ability that causes life loss from radiation.",
   "tags": [
    "counters",
@@ -5393,12 +5427,12 @@
   ]
  },
  {
-  "id": "CR 729",
+  "id": "CR 730",
   "doc": "CR",
   "title": "Subgames",
-  "path": "comprehensive-rules/7-additional-rules/729-subgames.md",
+  "path": "comprehensive-rules/7-additional-rules/730-subgames.md",
   "tokens": 1298,
-  "summary": "Subgames created by effects such as Shahrazad: new zones, card movement, and returning cards afterward.",
+  "summary": "Subgames created by effects like Shahrazad: new zones, card movement, and returning cards afterward.",
   "tags": [
    "casual-variant",
    "game-start",
@@ -5407,11 +5441,11 @@
   ]
  },
  {
-  "id": "CR 730",
+  "id": "CR 731",
   "doc": "CR",
   "title": "Merging with Permanents",
-  "path": "comprehensive-rules/7-additional-rules/730-merging-with-permanents.md",
-  "tokens": 1311,
+  "path": "comprehensive-rules/7-additional-rules/731-merging-with-permanents.md",
+  "tokens": 1313,
   "summary": "Merged permanents from mutate: characteristics, leaving the battlefield, and face-up or face-down components.",
   "tags": [
    "battlefield",
@@ -5421,11 +5455,11 @@
   ]
  },
  {
-  "id": "CR 731",
+  "id": "CR 732",
   "doc": "CR",
   "title": "Day and Night",
-  "path": "comprehensive-rules/7-additional-rules/731-day-and-night.md",
-  "tokens": 523,
+  "path": "comprehensive-rules/7-additional-rules/732-day-and-night.md",
+  "tokens": 524,
   "summary": "Day and night designations: how they change during the untap step based on the previous turn's spells.",
   "tags": [
    "day-and-night",
@@ -5435,10 +5469,10 @@
   ]
  },
  {
-  "id": "CR 732",
+  "id": "CR 733",
   "doc": "CR",
   "title": "Taking Shortcuts",
-  "path": "comprehensive-rules/7-additional-rules/732-taking-shortcuts.md",
+  "path": "comprehensive-rules/7-additional-rules/733-taking-shortcuts.md",
   "tokens": 1650,
   "summary": "Taking shortcuts and handling loops: suggesting shortcuts, fragmented loops, and mandatory loops that draw.",
   "tags": [
@@ -5449,11 +5483,11 @@
   ]
  },
  {
-  "id": "CR 733",
+  "id": "CR 734",
   "doc": "CR",
   "title": "Handling Illegal Actions",
-  "path": "comprehensive-rules/7-additional-rules/733-handling-illegal-actions.md",
-  "tokens": 355,
+  "path": "comprehensive-rules/7-additional-rules/734-handling-illegal-actions.md",
+  "tokens": 356,
   "summary": "Handling illegal actions: reversing the action, canceling payments, and who keeps priority afterward.",
   "tags": [
    "game-play-error",
@@ -5483,7 +5517,7 @@
   "title": "Limited Range of Influence Option",
   "path": "comprehensive-rules/8-multiplayer-rules/801-limited-range-of-influence-option.md",
   "tokens": 3348,
-  "summary": "Limited range of influence option, restricting which seats a player can affect, attack, or target.",
+  "summary": "Limited range of influence option, restricting which seats a player can affect, attack or target.",
   "tags": [
    "casual-variant",
    "multiplayer",
@@ -5510,7 +5544,7 @@
   "doc": "CR",
   "title": "Attack Left and Attack Right Options",
   "path": "comprehensive-rules/8-multiplayer-rules/803-attack-left-and-attack-right-options.md",
-  "tokens": 263,
+  "tokens": 264,
   "summary": "Attack left and attack right options, limiting attacks to the adjacent opponent on one side.",
   "tags": [
    "attacking",
@@ -5538,7 +5572,7 @@
   "doc": "CR",
   "title": "Shared Team Turns Option",
   "path": "comprehensive-rules/8-multiplayer-rules/805-shared-team-turns-option.md",
-  "tokens": 2269,
+  "tokens": 2270,
   "summary": "Shared team turns option, where teams take turns, share priority, and attack and block as groups.",
   "tags": [
    "casual-variant",
@@ -5567,7 +5601,7 @@
   "doc": "CR",
   "title": "Grand Melee Variant",
   "path": "comprehensive-rules/8-multiplayer-rules/807-grand-melee-variant.md",
-  "tokens": 1560,
+  "tokens": 1561,
   "summary": "Grand Melee variant, with many players taking turns at once using turn markers and multiple stacks.",
   "tags": [
    "casual-variant",
@@ -5609,7 +5643,7 @@
   "doc": "CR",
   "title": "Two-Headed Giant Variant",
   "path": "comprehensive-rules/8-multiplayer-rules/810-two-headed-giant-variant.md",
-  "tokens": 1898,
+  "tokens": 1899,
   "summary": "Two-Headed Giant variant, with two-player teams sharing a life total and poison counters.",
   "tags": [
    "casual-variant",
@@ -5638,7 +5672,7 @@
   "doc": "CR",
   "title": "General",
   "path": "comprehensive-rules/9-casual-variants/900-general.md",
-  "tokens": 148,
+  "tokens": 149,
   "summary": "General introduction to casual variants, which use supplemental zones, rules, and cards.",
   "tags": [
    "casual-variant",
@@ -5664,7 +5698,7 @@
   "doc": "CR",
   "title": "Vanguard",
   "path": "comprehensive-rules/9-casual-variants/902-vanguard.md",
-  "tokens": 672,
+  "tokens": 673,
   "summary": "Vanguard variant, where vanguard cards modify starting life, starting hand, and maximum hand size.",
   "tags": [
    "casual-variant",
@@ -5674,18 +5708,33 @@
   ]
  },
  {
-  "id": "CR 903",
+  "id": "CR 903.1-9",
   "doc": "CR",
-  "title": "Commander",
-  "path": "comprehensive-rules/9-casual-variants/903-commander.md",
-  "tokens": 3463,
-  "summary": "Commander variant, covering deck construction, color identity, the command zone, commander tax, and Brawl.",
+  "title": "Commander (903.1–903.9)",
+  "path": "comprehensive-rules/9-casual-variants/903-commander/903.1-903.9.md",
+  "tokens": 2417,
+  "summary": "Commander variant basics: commander designation, color identity, deck construction, the command zone and returning commanders.",
   "tags": [
    "casual-variant",
-   "command-zone",
+   "commander",
+   "commander-zone",
+   "deck-construction",
+   "multiplayer"
+  ]
+ },
+ {
+  "id": "CR 903.10-13",
+  "doc": "CR",
+  "title": "Commander (903.10–903.13)",
+  "path": "comprehensive-rules/9-casual-variants/903-commander/903.10-903.13.md",
+  "tokens": 1419,
+  "summary": "Commander winning and losing through commander damage, plus Brawl and Commander Draft variant options.",
+  "tags": [
+   "casual-variant",
    "commander",
    "deck-construction",
-   "formats"
+   "game-end",
+   "multiplayer"
   ]
  },
  {
@@ -5693,7 +5742,7 @@
   "doc": "CR",
   "title": "Archenemy",
   "path": "comprehensive-rules/9-casual-variants/904-archenemy.md",
-  "tokens": 1235,
+  "tokens": 1238,
   "summary": "Archenemy variant, with a team against one archenemy using scheme cards, plus related options.",
   "tags": [
    "casual-variant",
@@ -5708,7 +5757,7 @@
   "doc": "CR",
   "title": "Conspiracy Draft",
   "path": "comprehensive-rules/9-casual-variants/905-conspiracy-draft.md",
-  "tokens": 1026,
+  "tokens": 1027,
   "summary": "Conspiracy Draft variant, covering drafting cards and then playing a multiplayer game with conspiracy cards.",
   "tags": [
    "casual-variant",
@@ -5720,23 +5769,30 @@
  {
   "id": "CR Glossary A",
   "doc": "CR",
-  "title": "Glossary Abandon – Awaken",
+  "title": "Glossary Abandon – Aura Swap",
   "path": "comprehensive-rules/glossary/A.md",
-  "tokens": 3261
+  "tokens": 3314
+ },
+ {
+  "id": "CR Glossary A-2",
+  "doc": "CR",
+  "title": "Glossary Awaken – Awaken",
+  "path": "comprehensive-rules/glossary/A-2.md",
+  "tokens": 99
  },
  {
   "id": "CR Glossary B",
   "doc": "CR",
   "title": "Glossary Background – Buyback",
   "path": "comprehensive-rules/glossary/B.md",
-  "tokens": 1840
+  "tokens": 1921
  },
  {
   "id": "CR Glossary C",
   "doc": "CR",
   "title": "Glossary Card – Convert",
   "path": "comprehensive-rules/glossary/C.md",
-  "tokens": 3155
+  "tokens": 3169
  },
  {
   "id": "CR Glossary C-2",
@@ -5750,21 +5806,21 @@
   "doc": "CR",
   "title": "Glossary Damage – Dungeon",
   "path": "comprehensive-rules/glossary/D.md",
-  "tokens": 2806
+  "tokens": 2804
  },
  {
   "id": "CR Glossary E",
   "doc": "CR",
   "title": "Glossary Earthbend – Extra Turn",
   "path": "comprehensive-rules/glossary/E.md",
-  "tokens": 2793
+  "tokens": 2856
  },
  {
   "id": "CR Glossary F",
   "doc": "CR",
   "title": "Glossary Fabricate – Fused Split Spell",
   "path": "comprehensive-rules/glossary/F.md",
-  "tokens": 1988
+  "tokens": 2030
  },
  {
   "id": "CR Glossary G",
@@ -5778,70 +5834,70 @@
   "doc": "CR",
   "title": "Glossary Hand – Hybrid Phyrexian Mana Symbols",
   "path": "comprehensive-rules/glossary/H.md",
-  "tokens": 958
+  "tokens": 1011
  },
  {
   "id": "CR Glossary I",
   "doc": "CR",
   "title": "Glossary If – Islandwalk",
   "path": "comprehensive-rules/glossary/I.md",
-  "tokens": 1594
+  "tokens": 1595
  },
  {
   "id": "CR Glossary J",
   "doc": "CR",
   "title": "Glossary Job Select – Jump-Start",
   "path": "comprehensive-rules/glossary/J.md",
-  "tokens": 249
+  "tokens": 250
  },
  {
   "id": "CR Glossary K",
   "doc": "CR",
   "title": "Glossary Keyword Ability – Kindred",
   "path": "comprehensive-rules/glossary/K.md",
-  "tokens": 326
+  "tokens": 327
  },
  {
   "id": "CR Glossary L",
   "doc": "CR",
   "title": "Glossary Land – Loyalty Ability",
   "path": "comprehensive-rules/glossary/L.md",
-  "tokens": 2103
+  "tokens": 2107
  },
  {
   "id": "CR Glossary M",
   "doc": "CR",
   "title": "Glossary Madness – Myriad",
   "path": "comprehensive-rules/glossary/M.md",
-  "tokens": 3112
+  "tokens": 3105
  },
  {
   "id": "CR Glossary N",
   "doc": "CR",
   "title": "Glossary Name – Nontraditional Magic Card",
   "path": "comprehensive-rules/glossary/N.md",
-  "tokens": 474
+  "tokens": 473
  },
  {
   "id": "CR Glossary O",
   "doc": "CR",
   "title": "Glossary Object – Owner",
   "path": "comprehensive-rules/glossary/O.md",
-  "tokens": 788
+  "tokens": 789
  },
  {
   "id": "CR Glossary P",
   "doc": "CR",
   "title": "Glossary Paired – Prize",
   "path": "comprehensive-rules/glossary/P.md",
-  "tokens": 3081
+  "tokens": 3083
  },
  {
   "id": "CR Glossary P-2",
   "doc": "CR",
   "title": "Glossary Proliferate – Public Zone",
   "path": "comprehensive-rules/glossary/P-2.md",
-  "tokens": 524
+  "tokens": 525
  },
  {
   "id": "CR Glossary R",
@@ -5855,35 +5911,35 @@
   "doc": "CR",
   "title": "Glossary Sacrifice – Station Cards",
   "path": "comprehensive-rules/glossary/S.md",
-  "tokens": 3218
+  "tokens": 3219
  },
  {
   "id": "CR Glossary S-2",
   "doc": "CR",
   "title": "Glossary Status – Swampwalk",
   "path": "comprehensive-rules/glossary/S-2.md",
-  "tokens": 1205
+  "tokens": 1206
  },
  {
   "id": "CR Glossary T",
   "doc": "CR",
   "title": "Glossary The Ring – Typecycling",
   "path": "comprehensive-rules/glossary/T.md",
-  "tokens": 2957
+  "tokens": 2956
  },
  {
   "id": "CR Glossary U",
   "doc": "CR",
   "title": "Glossary Umbra Armor – Upkeep Step",
   "path": "comprehensive-rules/glossary/U.md",
-  "tokens": 971
+  "tokens": 972
  },
  {
   "id": "CR Glossary V",
   "doc": "CR",
   "title": "Glossary Vanguard – Vote",
   "path": "comprehensive-rules/glossary/V.md",
-  "tokens": 699
+  "tokens": 700
  },
  {
   "id": "CR Glossary W",
@@ -5897,7 +5953,7 @@
   "doc": "CR",
   "title": "Glossary X – X",
   "path": "comprehensive-rules/glossary/X.md",
-  "tokens": 83
+  "tokens": 84
  },
  {
   "id": "CR Glossary Y",
@@ -5918,7 +5974,7 @@
   "doc": "MTR",
   "title": "Introduction",
   "path": "tournament-rules/introduction.md",
-  "tokens": 687,
+  "tokens": 688,
   "summary": "Overview of the Magic Tournament Rules: their scope, precedence over other documents, and how they are updated.",
   "tags": [
    "rel-competitive",
@@ -5994,7 +6050,7 @@
   "doc": "MTR",
   "title": "Participation Eligibility",
   "path": "tournament-rules/1-tournament-fundamentals/1.4-participation-eligibility.md",
-  "tokens": 883,
+  "tokens": 895,
   "summary": "Who may play or serve as a tournament official, including age limits, suspensions, and officials playing their own events.",
   "tags": [
    "eligibility",
@@ -6032,7 +6088,7 @@
   "doc": "MTR",
   "title": "Tournament Organizer",
   "path": "tournament-rules/1-tournament-fundamentals/1.6-tournament-organizer.md",
-  "tokens": 237,
+  "tokens": 238,
   "summary": "The Tournament Organizer's responsibilities for sanctioning, venue, advertising, staffing, and supplying product.",
   "tags": [
    "product",
@@ -6051,7 +6107,7 @@
   "doc": "MTR",
   "title": "Head Judge",
   "path": "tournament-rules/1-tournament-fundamentals/1.7-head-judge.md",
-  "tokens": 437,
+  "tokens": 438,
   "summary": "The Head Judge's role as final judicial authority, covering appeals, rulings, and delegating duties to floor judges.",
   "tags": [
    "appeals",
@@ -6070,7 +6126,7 @@
   "doc": "MTR",
   "title": "Floor Judges",
   "path": "tournament-rules/1-tournament-fundamentals/1.8-floor-judges.md",
-  "tokens": 356,
+  "tokens": 357,
   "summary": "Floor judges' duties answering questions, handling illegal plays, and intervening when a rule is broken.",
   "tags": [
    "game-play-error",
@@ -6089,7 +6145,7 @@
   "doc": "MTR",
   "title": "Scorekeeper",
   "path": "tournament-rules/1-tournament-fundamentals/1.9-scorekeeper.md",
-  "tokens": 284,
+  "tokens": 285,
   "summary": "The Scorekeeper's duties for generating pairings, entering results, posting standings, and keeping records.",
   "tags": [
    "pairings",
@@ -6108,7 +6164,7 @@
   "doc": "MTR",
   "title": "Players",
   "path": "tournament-rules/1-tournament-fundamentals/1.10-players.md",
-  "tokens": 580,
+  "tokens": 581,
   "summary": "Player responsibilities for conduct, clear game state, time limits, reporting results, and bringing required materials.",
   "tags": [
    "communication",
@@ -6146,7 +6202,7 @@
   "doc": "MTR",
   "title": "Rules Enforcement Levels",
   "path": "tournament-rules/1-tournament-fundamentals/1.12-rules-enforcement-levels.md",
-  "tokens": 668,
+  "tokens": 669,
   "summary": "The Regular, Competitive, and Professional Rules Enforcement Levels and what each expects of players.",
   "tags": [
    "rel-competitive",
@@ -6165,7 +6221,7 @@
   "doc": "MTR",
   "title": "Match Structure",
   "path": "tournament-rules/2-tournament-mechanics/2.1-match-structure.md",
-  "tokens": 277,
+  "tokens": 276,
   "summary": "How a match is built from games, how it is won or drawn, and when the games-to-win count may change.",
   "tags": [
    "formats",
@@ -6184,7 +6240,7 @@
   "doc": "MTR",
   "title": "Play/Draw Rule",
   "path": "tournament-rules/2-tournament-mechanics/2.2-play-draw-rule.md",
-  "tokens": 311,
+  "tokens": 312,
   "summary": "Who chooses to play or draw in the first game and in later games, including after a drawn game.",
   "tags": [
    "game-start",
@@ -6203,7 +6259,7 @@
   "doc": "MTR",
   "title": "Pregame Procedures",
   "path": "tournament-rules/2-tournament-mechanics/2.3-pregame-procedures.md",
-  "tokens": 412,
+  "tokens": 413,
   "summary": "Steps before each game: sideboarding, shuffling, deck presentation, drawing seven, and taking mulligans.",
   "tags": [
    "game-start",
@@ -6222,7 +6278,7 @@
   "doc": "MTR",
   "title": "End-of-Match Procedure",
   "path": "tournament-rules/2-tournament-mechanics/2.4-end-of-match-procedure.md",
-  "tokens": 509,
+  "tokens": 510,
   "summary": "What happens when match time runs out, including extra turns, drawn games, and life-total decisions in single elimination.",
   "tags": [
    "game-end",
@@ -6241,7 +6297,7 @@
   "doc": "MTR",
   "title": "Conceding or Intentionally Drawing Games or Matches",
   "path": "tournament-rules/2-tournament-mechanics/2.5-conceding-or-intentionally-drawing-games-or-matc.md",
-  "tokens": 266,
+  "tokens": 267,
   "summary": "Conceding games or matches and agreeing to intentional draws, including reporting and the ban on paid concessions.",
   "tags": [
    "bribery",
@@ -6260,7 +6316,7 @@
   "doc": "MTR",
   "title": "Time Extensions",
   "path": "tournament-rules/2-tournament-mechanics/2.6-time-extensions.md",
-  "tokens": 278,
+  "tokens": 279,
   "summary": "When judges must extend match time for pauses, deck checks, and online feature match coverage.",
   "tags": [
    "slow-play",
@@ -6279,7 +6335,7 @@
   "doc": "MTR",
   "title": "Deck Registration",
   "path": "tournament-rules/2-tournament-mechanics/2.7-deck-registration.md",
-  "tokens": 455,
+  "tokens": 462,
   "summary": "Decklist and sideboard registration requirements by Rules Enforcement Level, submission deadlines, and when lists are fixed.",
   "tags": [
    "deck-construction",
@@ -6317,7 +6373,7 @@
   "doc": "MTR",
   "title": "Appeals to the Head Judge",
   "path": "tournament-rules/2-tournament-mechanics/2.9-appeals-to-the-head-judge.md",
-  "tokens": 251,
+  "tokens": 263,
   "summary": "How a player appeals a floor judge's ruling to the Head Judge or designated Appeals Judges.",
   "tags": [
    "appeals",
@@ -6374,7 +6430,7 @@
   "doc": "MTR",
   "title": "Electronic Devices",
   "path": "tournament-rules/2-tournament-mechanics/2.12-electronic-devices.md",
-  "tokens": 353,
+  "tokens": 354,
   "summary": "Permitted electronic devices, digital decklist access, and limits on phones and laptops during play, drafts, and building.",
   "tags": [
    "communication",
@@ -6393,7 +6449,7 @@
   "doc": "MTR",
   "title": "Video Coverage",
   "path": "tournament-rules/2-tournament-mechanics/2.13-video-coverage.md",
-  "tokens": 388,
+  "tokens": 401,
   "summary": "Video coverage and streaming: camera participation, commentators, unobtrusive recording, and replay use in rulings.",
   "tags": [
    "judge-procedure",
@@ -6412,7 +6468,7 @@
   "doc": "MTR",
   "title": "Tiebreakers",
   "path": "tournament-rules/3-tournament-rules/3.1-tiebreakers.md",
-  "tokens": 196,
+  "tokens": 197,
   "summary": "The ordered tiebreakers used to rank players: match points and the opponent and game win percentages.",
   "tags": [
    "scoring",
@@ -6450,7 +6506,7 @@
   "doc": "MTR",
   "title": "Authorized Cards",
   "path": "tournament-rules/3-tournament-rules/3.3-authorized-cards.md",
-  "tokens": 707,
+  "tokens": 708,
   "summary": "Which cards are authorized for sanctioned play, covering borders, playtest cards, altered art, and replacement cards.",
   "tags": [
    "artistic-modifications",
@@ -6469,7 +6525,7 @@
   "doc": "MTR",
   "title": "Proxy Cards",
   "path": "tournament-rules/3-tournament-rules/3.4-proxy-cards.md",
-  "tokens": 390,
+  "tokens": 391,
   "summary": "When judges may issue proxy cards for damaged or foil cards, and how proxies must be marked during play.",
   "tags": [
    "deck-construction",
@@ -6488,7 +6544,7 @@
   "doc": "MTR",
   "title": "Substitute Cards",
   "path": "tournament-rules/3-tournament-rules/3.5-substitute-cards.md",
-  "tokens": 502,
+  "tokens": 503,
   "summary": "Official substitute cards for double-faced cards, including checklist cards and sleeving requirements.",
   "tags": [
    "deck-construction",
@@ -6507,7 +6563,7 @@
   "doc": "MTR",
   "title": "Card Identification and Interpretation",
   "path": "tournament-rules/3-tournament-rules/3.6-card-identification-and-interpretation.md",
-  "tokens": 447,
+  "tokens": 448,
   "summary": "How a card is identified by description in game, how players access Oracle text, and naming for Universes Beyond cards.",
   "tags": [
    "card-identification",
@@ -6526,7 +6582,7 @@
   "doc": "MTR",
   "title": "New Releases",
   "path": "tournament-rules/3-tournament-rules/3.7-new-releases.md",
-  "tokens": 291,
+  "tokens": 293,
   "summary": "Release dates when newly released sets become legal in sanctioned events, and Prerelease exceptions.",
   "tags": [
    "deck-construction",
@@ -6545,7 +6601,7 @@
   "doc": "MTR",
   "title": "Game Markers",
   "path": "tournament-rules/3-tournament-rules/3.8-game-markers.md",
-  "tokens": 174,
+  "tokens": 175,
   "summary": "Small game markers such as glass beads on a library or graveyard, and the limits on hiding card counts.",
   "tags": [
    "game-markers",
@@ -6564,7 +6620,7 @@
   "doc": "MTR",
   "title": "Die Rolling",
   "path": "tournament-rules/3-tournament-rules/3.9-die-rolling.md",
-  "tokens": 424,
+  "tokens": 425,
   "summary": "Acceptable die-rolling methods that give equal odds, dice handling rules, and when rolls are ignored or redone.",
   "tags": [
    "die-rolling",
@@ -6583,7 +6639,7 @@
   "doc": "MTR",
   "title": "Card Shuffling",
   "path": "tournament-rules/3-tournament-rules/3.10-card-shuffling.md",
-  "tokens": 449,
+  "tokens": 450,
   "summary": "Requirements for randomizing decks before games, presenting them to opponents, and judge-supervised shuffling.",
   "tags": [
    "library",
@@ -6602,7 +6658,7 @@
   "doc": "MTR",
   "title": "Sleeves",
   "path": "tournament-rules/3-tournament-rules/3.11-sleeves.md",
-  "tokens": 437,
+  "tokens": 438,
   "summary": "Card sleeve requirements: identical sleeves, holographic patterns, reflective backs, and opaque sleeves for double-faced cards.",
   "tags": [
    "deck-construction",
@@ -6621,7 +6677,7 @@
   "doc": "MTR",
   "title": "Marked Cards",
   "path": "tournament-rules/3-tournament-rules/3.12-marked-cards.md",
-  "tokens": 359,
+  "tokens": 360,
   "summary": "What counts as a marked card or sleeve through scratches, bends, or wear, and judge authority to require replacement.",
   "tags": [
    "hidden-information",
@@ -6640,7 +6696,7 @@
   "doc": "MTR",
   "title": "Hidden Information",
   "path": "tournament-rules/3-tournament-rules/3.13-hidden-information.md",
-  "tokens": 299,
+  "tokens": 300,
   "summary": "What hidden information is, how players keep cards above the table, and the ban on gaining hidden information.",
   "tags": [
    "communication",
@@ -6659,7 +6715,7 @@
   "doc": "MTR",
   "title": "Tapped/Flipped Cards",
   "path": "tournament-rules/3-tournament-rules/3.14-tapped-flipped-cards.md",
-  "tokens": 150,
+  "tokens": 151,
   "summary": "Required rotation of cards to show they are tapped or flipped, and how those cards are represented.",
   "tags": [
    "battlefield",
@@ -6678,7 +6734,7 @@
   "doc": "MTR",
   "title": "Graveyard Order",
   "path": "tournament-rules/3-tournament-rules/3.15-graveyard-order.md",
-  "tokens": 156,
+  "tokens": 157,
   "summary": "Players may reorder their own graveyard in Urza's Saga-and-later formats, but not an opponent's.",
   "tags": [
    "formats",
@@ -6697,7 +6753,7 @@
   "doc": "MTR",
   "title": "Sideboard",
   "path": "tournament-rules/3-tournament-rules/3.16-sideboard.md",
-  "tokens": 539,
+  "tokens": 540,
   "summary": "Sideboard rules: presenting it face down, swapping between games, restoring decks, and 'outside the game' cards.",
   "tags": [
    "deck-construction",
@@ -6716,7 +6772,7 @@
   "doc": "MTR",
   "title": "Player Communication",
   "path": "tournament-rules/4-communication/4.1-player-communication.md",
-  "tokens": 1180,
+  "tokens": 1181,
   "summary": "Information categories (status, free, derived, private) and what players must announce or answer honestly.",
   "tags": [
    "communication",
@@ -6754,7 +6810,7 @@
   "doc": "MTR",
   "title": "Out-of-Order Sequencing",
   "path": "tournament-rules/4-communication/4.3-out-of-order-sequencing.md",
-  "tokens": 563,
+  "tokens": 564,
   "summary": "When out-of-order actions that reach a legal, understood game state are acceptable, and limits on using them.",
   "tags": [
    "communication",
@@ -6773,7 +6829,7 @@
   "doc": "MTR",
   "title": "Loops",
   "path": "tournament-rules/4-communication/4.4-loops.md",
-  "tokens": 935,
+  "tokens": 936,
   "summary": "Loop shortcuts: choosing iteration counts, deterministic versus non-deterministic loops, and loops used to stall.",
   "tags": [
    "communication",
@@ -6792,7 +6848,7 @@
   "doc": "MTR",
   "title": "Triggered Abilities",
   "path": "tournament-rules/4-communication/4.5-triggered-abilities.md",
-  "tokens": 279,
+  "tokens": 280,
   "summary": "A player's responsibility to remember their own triggered abilities, and when a trigger counts as forgotten.",
   "tags": [
    "communication",
@@ -6811,7 +6867,7 @@
   "doc": "MTR",
   "title": "Team/Two-Headed Giant Communication",
   "path": "tournament-rules/4-communication/4.6-team-two-headed-giant-communication.md",
-  "tokens": 246,
+  "tokens": 247,
   "summary": "Communication between teammates in team and Two-Headed Giant events, and limits after one gains hidden information.",
   "tags": [
    "communication",
@@ -6830,7 +6886,7 @@
   "doc": "MTR",
   "title": "Game Layout",
   "path": "tournament-rules/4-communication/4.7-game-layout.md",
-  "tokens": 735,
+  "tokens": 736,
   "summary": "Required battlefield, land, nonland, library, graveyard, and exile layout at Competitive and Professional events.",
   "tags": [
    "battlefield",
@@ -6906,7 +6962,7 @@
   "doc": "MTR",
   "title": "Bribery",
   "path": "tournament-rules/5-tournament-violations/5.2-bribery.md",
-  "tokens": 807,
+  "tokens": 808,
   "summary": "Bribery rules covering outside-the-game rewards for drops, concessions, draws, and results, and permitted prize splits.",
   "tags": [
    "bribery",
@@ -6925,7 +6981,7 @@
   "doc": "MTR",
   "title": "Wagering",
   "path": "tournament-rules/5-tournament-violations/5.3-wagering.md",
-  "tokens": 157,
+  "tokens": 158,
   "summary": "The ban on wagering, anteing, or betting on any tournament, match, or game by players, officials, or spectators.",
   "tags": [
    "penalties",
@@ -6944,7 +7000,7 @@
   "doc": "MTR",
   "title": "Unsporting Conduct",
   "path": "tournament-rules/5-tournament-violations/5.4-unsporting-conduct.md",
-  "tokens": 343,
+  "tokens": 344,
   "summary": "Unsporting conduct, including profanity, harassment, insulting officials, privacy violations, and ignoring instructions.",
   "tags": [
    "penalties",
@@ -6963,7 +7019,7 @@
   "doc": "MTR",
   "title": "Slow Play",
   "path": "tournament-rules/5-tournament-violations/5.5-slow-play.md",
-  "tokens": 212,
+  "tokens": 213,
   "summary": "Turn-taking pace and time-limit requirements, including the ban on stalling and judge monitoring for slow play.",
   "tags": [
    "penalties",
@@ -7001,7 +7057,7 @@
   "doc": "MTR",
   "title": "Deck Construction Restrictions",
   "path": "tournament-rules/6-constructed-tournament-rules/6.1-deck-construction-restrictions.md",
-  "tokens": 229,
+  "tokens": 230,
   "summary": "Constructed decks need at least sixty cards, sideboards are capped at fifteen, and most cards are limited to four copies.",
   "tags": [
    "deck-construction",
@@ -7020,7 +7076,7 @@
   "doc": "MTR",
   "title": "Card Legality",
   "path": "tournament-rules/6-constructed-tournament-rules/6.2-card-legality.md",
-  "tokens": 233,
+  "tokens": 234,
   "summary": "Which cards are legal in a format based on set or name, and how banned and restricted cards apply.",
   "tags": [
    "banned-restricted",
@@ -7039,7 +7095,7 @@
   "doc": "MTR",
   "title": "Standard Format Deck Construction",
   "path": "tournament-rules/6-constructed-tournament-rules/6.3-standard-format-deck-construction.md",
-  "tokens": 398,
+  "tokens": 467,
   "summary": "Sets permitted in Standard and how cards from those sets, snow-covered lands, and bans are handled.",
   "tags": [
    "banned-restricted",
@@ -7058,7 +7114,7 @@
   "doc": "MTR",
   "title": "Modern Format Deck Construction",
   "path": "tournament-rules/6-constructed-tournament-rules/6.4-modern-format-deck-construction.md",
-  "tokens": 887,
+  "tokens": 939,
   "summary": "Sets permitted in Modern tournaments and the list of cards banned in Modern.",
   "tags": [
    "banned-restricted",
@@ -7077,7 +7133,7 @@
   "doc": "MTR",
   "title": "Vintage Format Deck Construction",
   "path": "tournament-rules/6-constructed-tournament-rules/6.5-vintage-format-deck-construction.md",
-  "tokens": 557,
+  "tokens": 558,
   "summary": "Vintage card availability, plus the banned and restricted lists that include power cards and Moxen.",
   "tags": [
    "banned-restricted",
@@ -7096,7 +7152,7 @@
   "doc": "MTR",
   "title": "Legacy Format Deck Construction",
   "path": "tournament-rules/6-constructed-tournament-rules/6.6-legacy-format-deck-construction.md",
-  "tokens": 603,
+  "tokens": 611,
   "summary": "Legacy card availability and the list of cards banned in Legacy tournaments.",
   "tags": [
    "banned-restricted",
@@ -7115,7 +7171,7 @@
   "doc": "MTR",
   "title": "Pioneer Format Deck Construction",
   "path": "tournament-rules/6-constructed-tournament-rules/6.7-pioneer-format-deck-construction.md",
-  "tokens": 621,
+  "tokens": 675,
   "summary": "Sets permitted in Pioneer tournaments and the list of cards banned in Pioneer.",
   "tags": [
    "banned-restricted",
@@ -7134,7 +7190,7 @@
   "doc": "MTR",
   "title": "Deck Construction Restrictions",
   "path": "tournament-rules/7-limited-tournament-rules/7.1-deck-construction-restrictions.md",
-  "tokens": 192,
+  "tokens": 193,
   "summary": "Limited decks need at least forty cards with no copy cap, and unused drafted or opened cards serve as sideboard.",
   "tags": [
    "deck-construction",
@@ -7153,7 +7209,7 @@
   "doc": "MTR",
   "title": "Card Use in Limited Tournaments",
   "path": "tournament-rules/7-limited-tournament-rules/7.2-card-use-in-limited-tournaments.md",
-  "tokens": 795,
+  "tokens": 801,
   "summary": "Product must be unopened and issued by officials, and which cards from it may be used in a deck.",
   "tags": [
    "card-use",
@@ -7191,7 +7247,7 @@
   "doc": "MTR",
   "title": "Abnormal Product",
   "path": "tournament-rules/7-limited-tournament-rules/7.4-abnormal-product.md",
-  "tokens": 231,
+  "tokens": 232,
   "summary": "Handling of unusual rarity distributions in booster or tournament packs and the need to call a judge.",
   "tags": [
    "drafting",
@@ -7210,7 +7266,7 @@
   "doc": "MTR",
   "title": "Sealed Deck Pool Registration",
   "path": "tournament-rules/7-limited-tournament-rules/7.5-sealed-deck-pool-registration.md",
-  "tokens": 405,
+  "tokens": 406,
   "summary": "Procedure for registering sealed pools, where each pair of players opens, verifies, and registers the other's cards.",
   "tags": [
    "deck-construction",
@@ -7229,7 +7285,7 @@
   "doc": "MTR",
   "title": "Draft Pod Assembly",
   "path": "tournament-rules/7-limited-tournament-rules/7.6-draft-pod-assembly.md",
-  "tokens": 242,
+  "tokens": 243,
   "summary": "How draft pods are assembled at roughly equal size and how players may face opponents within their pod.",
   "tags": [
    "drafting",
@@ -7267,7 +7323,7 @@
   "doc": "MTR",
   "title": "Team Names",
   "path": "tournament-rules/8-team-tournament-rules/8.1-team-names.md",
-  "tokens": 168,
+  "tokens": 169,
   "summary": "Wizards and tournament officials may disallow team names that are offensive or obscene.",
   "tags": [
    "judge-procedure",
@@ -7286,7 +7342,7 @@
   "doc": "MTR",
   "title": "Team Composition and Identification",
   "path": "tournament-rules/8-team-tournament-rules/8.2-team-composition-and-identification.md",
-  "tokens": 397,
+  "tokens": 398,
   "summary": "Team size, Wizards Account registration, the effect of a drop or disqualification, and fixed player A, B, C positions.",
   "tags": [
    "eligibility",
@@ -7305,7 +7361,7 @@
   "doc": "MTR",
   "title": "Team Communication Rules",
   "path": "tournament-rules/8-team-tournament-rules/8.3-team-communication-rules.md",
-  "tokens": 149,
+  "tokens": 150,
   "summary": "Team communication in team tournaments follows the Two-Headed Giant communication rules in section 4.6.",
   "tags": [
    "communication",
@@ -7324,7 +7380,7 @@
   "doc": "MTR",
   "title": "Unified Deck Construction Rules",
   "path": "tournament-rules/8-team-tournament-rules/8.4-unified-deck-construction-rules.md",
-  "tokens": 284,
+  "tokens": 285,
   "summary": "Unified Deck Construction: no two decks on a team may share a card title, and banned cards still apply.",
   "tags": [
    "banned-restricted",
@@ -7343,7 +7399,7 @@
   "doc": "MTR",
   "title": "Team Rochester Draft Tournaments",
   "path": "tournament-rules/8-team-tournament-rules/8.5-team-rochester-draft-tournaments.md",
-  "tokens": 986,
+  "tokens": 987,
   "summary": "Team Rochester Draft seating, which team picks first, the horseshoe pick order, and selection timing.",
   "tags": [
    "drafting",
@@ -7362,7 +7418,7 @@
   "doc": "MTR",
   "title": "Team Sealed Deck Tournaments",
   "path": "tournament-rules/8-team-tournament-rules/8.6-team-sealed-deck-tournaments.md",
-  "tokens": 343,
+  "tokens": 344,
   "summary": "Team Sealed Deck product mix, boosters per team, and the rule that pooled cards cannot move between players.",
   "tags": [
    "deck-construction",
@@ -7381,7 +7437,7 @@
   "doc": "MTR",
   "title": "Match Structure",
   "path": "tournament-rules/9-two-headed-giant-tournament-rules/9.1-match-structure.md",
-  "tokens": 188,
+  "tokens": 189,
   "summary": "Two-Headed Giant matches are one game with drawn games not counting, so play continues until a team wins.",
   "tags": [
    "match-structure",
@@ -7400,7 +7456,7 @@
   "doc": "MTR",
   "title": "Communication Rules",
   "path": "tournament-rules/9-two-headed-giant-tournament-rules/9.2-communication-rules.md",
-  "tokens": 136,
+  "tokens": 137,
   "summary": "Teammates in Two-Headed Giant may communicate with each other at any time during play.",
   "tags": [
    "communication",
@@ -7419,7 +7475,7 @@
   "doc": "MTR",
   "title": "Play-Draw Rule",
   "path": "tournament-rules/9-two-headed-giant-tournament-rules/9.3-play-draw-rule.md",
-  "tokens": 203,
+  "tokens": 204,
   "summary": "Two-Headed Giant play-draw choice, which must be made before either teammate looks at their hand.",
   "tags": [
    "game-start",
@@ -7438,7 +7494,7 @@
   "doc": "MTR",
   "title": "Pregame Procedure",
   "path": "tournament-rules/9-two-headed-giant-tournament-rules/9.4-pregame-procedure.md",
-  "tokens": 332,
+  "tokens": 333,
   "summary": "Two-Headed Giant pregame steps: primary and secondary player designation, shuffling, drawing, and mulligans.",
   "tags": [
    "game-start",
@@ -7476,7 +7532,7 @@
   "doc": "MTR",
   "title": "Two-Headed Giant Limited Rules",
   "path": "tournament-rules/9-two-headed-giant-tournament-rules/9.6-two-headed-giant-limited-rules.md",
-  "tokens": 246,
+  "tokens": 247,
   "summary": "Two-Headed Giant Limited rules: booster counts per team and a shared sideboard of cards outside starting decks.",
   "tags": [
    "deck-construction",
@@ -7495,7 +7551,7 @@
   "doc": "MTR",
   "title": "Two-Headed Giant Booster Draft Tournaments",
   "path": "tournament-rules/9-two-headed-giant-tournament-rules/9.7-two-headed-giant-booster-draft-tournaments.md",
-  "tokens": 359,
+  "tokens": 360,
   "summary": "Two-Headed Giant booster drafts, where teams pick two cards per pack into a pool shared by both players.",
   "tags": [
    "drafting",
@@ -7533,7 +7589,7 @@
   "doc": "MTR",
   "title": "Number of Rounds",
   "path": "tournament-rules/10-sanctioning-rules/10.2-number-of-rounds.md",
-  "tokens": 354,
+  "tokens": 355,
   "summary": "Minimum round counts for rated individual and team tournaments, announcing rounds, and variable round endings.",
   "tags": [
    "rounds",
@@ -7552,7 +7608,7 @@
   "doc": "MTR",
   "title": "Invitation-Only Tournaments",
   "path": "tournament-rules/10-sanctioning-rules/10.3-invitation-only-tournaments.md",
-  "tokens": 215,
+  "tokens": 216,
   "summary": "Invitation-only tournaments: the Premier invitation policy and sanctioning invitation-only non-Premier events.",
   "tags": [
    "eligibility",
@@ -7571,7 +7627,7 @@
   "doc": "MTR",
   "title": "Pairing Algorithm",
   "path": "tournament-rules/10-sanctioning-rules/10.4-pairing-algorithm.md",
-  "tokens": 918,
+  "tokens": 930,
   "summary": "Default Swiss pairing, playoff bracket pairings, Pro Tour seeding, and pairing rules for booster draft playoffs.",
   "tags": [
    "drafting",
@@ -7590,7 +7646,7 @@
   "doc": "MTR",
   "title": "Changes From Previous Versions",
   "path": "tournament-rules/appendices/A-changes-from-previous-versions.md",
-  "tokens": 256,
+  "tokens": 227,
   "summary": "Summary of rule changes between the current and previous versions of the Tournament Rules.",
   "tags": [
    "changelog",
@@ -7628,7 +7684,7 @@
   "doc": "MTR",
   "title": "Tiebreaker Explanation",
   "path": "tournament-rules/appendices/C-tiebreaker-explanation.md",
-  "tokens": 1332,
+  "tokens": 1333,
   "summary": "Explains match points, game points, match-win and game-win percentages, and the tiebreaker minimums and byes.",
   "tags": [
    "scoring",
@@ -7647,7 +7703,7 @@
   "doc": "MTR",
   "title": "Recommended Play Booster Mix for Limited Tournaments",
   "path": "tournament-rules/appendices/D-recommended-play-booster-mix-for-limited-tournam.md",
-  "tokens": 774,
+  "tokens": 544,
   "summary": "Recommended play booster mix per format and set for Limited events, with effective dates.",
   "tags": [
    "drafting",
@@ -7666,7 +7722,7 @@
   "doc": "MTR",
   "title": "Recommended Number of Rounds in Swiss Tournaments",
   "path": "tournament-rules/appendices/E-recommended-number-of-rounds-in-swiss-tournament.md",
-  "tokens": 560,
+  "tokens": 561,
   "summary": "Recommended number of Swiss rounds and playoff cut sizes for tournaments by player or team count.",
   "tags": [
    "pairings",
@@ -7685,7 +7741,7 @@
   "doc": "MTR",
   "title": "Rules Enforcement Levels of Programs",
   "path": "tournament-rules/appendices/F-rules-enforcement-levels-of-programs.md",
-  "tokens": 525,
+  "tokens": 645,
   "summary": "Minimum Rules Enforcement Level for each sanctioned program, such as Friday Night Magic and Pro Tour.",
   "tags": [
    "rel-competitive",

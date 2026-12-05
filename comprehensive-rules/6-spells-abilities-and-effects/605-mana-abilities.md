@@ -2,7 +2,7 @@
 id: "CR 605"
 title: "Mana Abilities"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "6. Spells, Abilities, and Effects"
 summary: "Mana abilities: which activated and triggered abilities qualify, and how they resolve without the stack."
 tags: ["activated-abilities", "mana", "stack", "triggered-abilities"]

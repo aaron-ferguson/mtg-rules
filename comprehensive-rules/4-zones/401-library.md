@@ -2,7 +2,7 @@
 id: "CR 401"
 title: "Library"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "4. Zones"
 summary: "The library: its hidden order, revealing the top card, and placing cards at specific positions."
 tags: ["hidden-information", "library", "zones"]

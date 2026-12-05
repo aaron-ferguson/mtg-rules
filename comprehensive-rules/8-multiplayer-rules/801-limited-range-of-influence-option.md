@@ -2,9 +2,9 @@
 id: "CR 801"
 title: "Limited Range of Influence Option"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "8. Multiplayer Rules"
-summary: "Limited range of influence option, restricting which seats a player can affect, attack, or target."
+summary: "Limited range of influence option, restricting which seats a player can affect, attack or target."
 tags: ["casual-variant", "multiplayer", "range-of-influence", "targeting"]
 ---
 # CR 801. Limited Range of Influence Option
@@ -91,9 +91,9 @@ tags: ["casual-variant", "multiplayer", "range-of-influence", "targeting"]
 
 **801.16.** If the game somehow enters a “loop” of mandatory actions, repeating a sequence of events with no way to stop, the game is a draw for each player who controls an object that’s involved in that loop, as well as for each player within the range of influence of any of those players. They leave the game. All remaining players continue to play the game.
 
-**801.17.** Effects that restart the game (see rule 727) are exempt from the limited range of influence option. All players in the game will be involved in the new game.
+**801.17.** Effects that restart the game (see rule 728) are exempt from the limited range of influence option. All players in the game will be involved in the new game.
 
 **801.18.** In multiplayer Planechase games other than Grand Melee games, plane cards and phenomenon cards are exempt from the limited range of influence option. Their abilities, and the effects of those abilities, affect all applicable objects and players in the game. See rule 901, “Planechase.”
 
 ---
-See also: [809](809-emperor-variant.md), [603.6](../6-spells-abilities-and-effects/603-handling-triggered-abilities/603.6-603.7.md), [603.10](../6-spells-abilities-and-effects/603-handling-triggered-abilities/603.8-603.12.md), [704](../7-additional-rules/704-state-based-actions.md), [704.5k](../7-additional-rules/704-state-based-actions.md), [614](../6-spells-abilities-and-effects/614-replacement-effects/README.md), [615](../6-spells-abilities-and-effects/615-prevention-effects.md), [727](../7-additional-rules/727-restarting-the-game.md), [901](../9-casual-variants/901-planechase.md)
+See also: [809](809-emperor-variant.md), [603.6](../6-spells-abilities-and-effects/603-handling-triggered-abilities/603.6-603.7.md), [603.10](../6-spells-abilities-and-effects/603-handling-triggered-abilities/603.8-603.12.md), [704](../7-additional-rules/704-state-based-actions.md), [704.5k](../7-additional-rules/704-state-based-actions.md), [614](../6-spells-abilities-and-effects/614-replacement-effects/README.md), [615](../6-spells-abilities-and-effects/615-prevention-effects.md), [728](../7-additional-rules/728-restarting-the-game.md), [901](../9-casual-variants/901-planechase.md)

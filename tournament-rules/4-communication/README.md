@@ -2,7 +2,7 @@
 id: "MTR 4"
 title: "Communication"
 doc: "Magic: The Gathering Tournament Rules"
-source: "MTR_2025-04-21.pdf (effective April 21, 2025)"
+source: "MTR_2026-02-27.pdf (effective February 27, 2026)"
 rel: ["regular", "competitive", "professional"]
 summary: "Player communication, shortcuts, out-of-order sequencing, loops, triggers, team talk, game layout, and reversing decisions."
 ---

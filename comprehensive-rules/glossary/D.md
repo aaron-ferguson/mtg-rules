@@ -2,7 +2,7 @@
 id: "CR Glossary D"
 title: "Glossary Damage – Dungeon"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 ---
 # CR Glossary — Damage – Dungeon
 
@@ -17,12 +17,12 @@ A keyword ability found on creature cards that allows them to be cast for an alt
 → [702.109](../7-additional-rules/702-keyword-abilities/702.109-dash.md)
 
 ### Day
-Along with night, a designation the game can have. See rule 731, “Day and Night,” and rule 702.145, “Daybound and Nightbound.”
-→ [702.145](../7-additional-rules/702-keyword-abilities/702.145-daybound-and-nightbound.md), [731](../7-additional-rules/731-day-and-night.md)
+Along with night, a designation the game can have. See rule 732, “Day and Night,” and rule 702.145, “Daybound and Nightbound.”
+→ [702.145](../7-additional-rules/702-keyword-abilities/702.145-daybound-and-nightbound.md), [732](../7-additional-rules/732-day-and-night.md)
 
 ### Daybound
-An ability found on the front faces of some double-faced cards. Cards with daybound and nightbound are face up when it’s day and face down when it’s night. See rule 702.145, “Daybound and Nightbound,” and rule 731, “Day and Night.”
-→ [702.145](../7-additional-rules/702-keyword-abilities/702.145-daybound-and-nightbound.md), [731](../7-additional-rules/731-day-and-night.md)
+An ability found on the front faces of some double-faced cards. Cards with daybound and nightbound are face up when it’s day and face down when it’s night. See rule 702.145, “Daybound and Nightbound,” and rule 732, “Day and Night.”
+→ [702.145](../7-additional-rules/702-keyword-abilities/702.145-daybound-and-nightbound.md), [732](../7-additional-rules/732-day-and-night.md)
 
 ### Deal
 See Damage.
@@ -157,7 +157,7 @@ A keyword ability that lets a creature deal its combat damage twice. See rule 70
 
 ### Double-Faced Cards
 Cards with two faces, one on each side of the card, and no Magic card back. See rule 712, “Double-Faced Cards.”
-→ [712](../7-additional-rules/712-double-faced-cards/README.md)
+→ [712](../7-additional-rules/712-double-faced-cards.md)
 
 ### Draft
 1. A Limited format in which players choose cards one at a time from booster packs, then construct a deck solely from the chosen cards and basic land cards.

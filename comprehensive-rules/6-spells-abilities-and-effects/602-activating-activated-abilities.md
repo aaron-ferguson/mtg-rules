@@ -2,10 +2,10 @@
 id: "CR 602"
 title: "Activating Activated Abilities"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "6. Spells, Abilities, and Effects"
-summary: "Activating activated abilities: cost before the colon, activation steps, and timing restrictions."
-tags: ["activated-abilities", "casting", "costs", "timing"]
+summary: "Activated abilities: their cost and effect structure, the activation steps, and timing or use restrictions."
+tags: ["activated-abilities", "costs", "stack", "timing"]
 ---
 # CR 602. Activating Activated Abilities
 
@@ -23,7 +23,7 @@ tags: ["activated-abilities", "casting", "costs", "timing"]
 
 **602.1e** If a spell or ability that refers to the “activation cost” of an ability modifies how a player may pay that cost, that modification applies to the total cost of that ability, even if that cost is increased and/or decreased by other effects. See rules 602.2b and 601.2f.
 
-**602.2.** To activate an ability is to put it onto the stack and pay its costs, so that it will eventually resolve and have its effect. Only an object’s controller (or its owner, if it doesn’t have a controller) can activate its activated ability unless the object specifically says otherwise. Activating an ability follows the steps listed below, in order. If, at any point during the activation of an ability, a player is unable to comply with any of those steps, the activation is illegal; the game returns to the moment before that ability started to be activated (see rule 733, “Handling Illegal Actions”). Announcements and payments can’t be altered after they’ve been made.
+**602.2.** To activate an ability is to put it onto the stack and pay its costs, so that it will eventually resolve and have its effect. Only an object’s controller (or its owner, if it doesn’t have a controller) can activate its activated ability unless the object specifically says otherwise. Activating an ability follows the steps listed below, in order. If, at any point during the activation of an ability, a player is unable to comply with any of those steps, the activation is illegal; the game returns to the moment before that ability started to be activated (see rule 734, “Handling Illegal Actions”). Announcements and payments can’t be altered after they’ve been made.
 
 **602.2a** The player announces that they are activating the ability. If an activated ability is being activated from a hidden zone, the card that has that ability is revealed (see rule 701.20a). That ability is created on the stack as an object that’s not a card. It becomes the topmost object on the stack. It has the text of the ability that created it, and no other characteristics. Its controller is the player who activated the ability. The ability remains on the stack until it’s countered, it resolves, or an effect moves it elsewhere.
 
@@ -50,4 +50,4 @@ tags: ["activated-abilities", "casting", "costs", "timing"]
 **602.5e** Activated abilities that read “Activate only as an instant” mean the player must follow the timing rules for casting an instant spell, though the ability isn’t actually an instant. The player doesn’t actually need to have an instant card that they could cast.
 
 ---
-See also: [601.2f](601-casting-spells/601.1-601.2.md), [733](../7-additional-rules/733-handling-illegal-actions.md), [701.20a](../7-additional-rules/701-keyword-actions/701.20-reveal.md), [601.2b](601-casting-spells/601.1-601.2.md), [101.4](../1-game-concepts/101-the-magic-golden-rules.md), [702.10](../7-additional-rules/702-keyword-abilities/702.10-haste.md)
+See also: [601.2f](601-casting-spells/601.1-601.2.md), [734](../7-additional-rules/734-handling-illegal-actions.md), [701.20a](../7-additional-rules/701-keyword-actions/701.20-reveal.md), [601.2b](601-casting-spells/601.1-601.2.md), [101.4](../1-game-concepts/101-the-magic-golden-rules.md), [702.10](../7-additional-rules/702-keyword-abilities/702.10-haste.md)

@@ -2,7 +2,7 @@
 id: "CR 105"
 title: "Colors"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "1. Game Concepts"
 summary: "The five colors, how objects get their colors, colorless objects, and color pairs."
 tags: ["characteristics", "colors", "mana"]

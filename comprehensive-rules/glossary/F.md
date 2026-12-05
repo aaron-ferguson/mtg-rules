@@ -2,7 +2,7 @@
 id: "CR Glossary F"
 title: "Glossary Fabricate – Fused Split Spell"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 ---
 # CR Glossary — Fabricate – Fused Split Spell
 
@@ -11,6 +11,10 @@ source: "CR_2026-08-07.pdf (effective August 7, 2026)"
 ### Fabricate
 A keyword ability that lets you choose whether to create Servo tokens or put +1/+1 counters on a creature. See rule 702.123, “Fabricate.”
 → [702.123](../7-additional-rules/702-keyword-abilities/702.123-fabricate.md)
+
+### Face a Dilemma
+To “face a dilemma” is to choose one or more modes for a modal spell or ability. See rule 700.17.
+→ [700.17](../7-additional-rules/700-general.md)
 
 ### Face a Villainous Choice
 A keyword action that causes a player to choose one of two listed choices. See rule 701.55, “Face a Villainous Choice.”

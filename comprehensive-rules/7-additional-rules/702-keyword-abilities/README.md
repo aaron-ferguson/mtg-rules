@@ -2,9 +2,9 @@
 id: "CR 702"
 title: "Keyword Abilities"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "7. Additional Rules"
-summary: "Index of keyword abilities CR 702.1 to 702.60, one file per keyword ability."
+summary: "Index of keyword abilities, one file per keyword, listed by rule number."
 ---
 # CR 702. Keyword Abilities
 
@@ -100,7 +100,7 @@ One file per keyword ability. Find a keyword fast: `index/keywords.json`, or gre
 | [702.84](702.84-unearth.md) | Unearth | Unearth, an activated ability returning a graveyard card to the battlefield with haste until end step. | 91 |
 | [702.85](702.85-cascade.md) | Cascade | Cascade, a triggered ability exiling cards from the library until a cheaper nonland card is found. | 242 |
 | [702.86](702.86-annihilator.md) | Annihilator | Annihilator, a triggered ability making the defending player sacrifice permanents when the creature attacks. | 56 |
-| [702.87](702.87-level-up.md) | Level Up | Level up, the activated ability adding level counters, and how it differs from Class levels. | 141 |
+| [702.87](702.87-level-up.md) | Level Up | Level up activated ability adding level counters, and how it differs from Class levels. | 141 |
 | [702.88](702.88-rebound.md) | Rebound | Rebound, a spell exiled on resolution and cast again from exile at the next upkeep. | 150 |
 | [702.89](702.89-umbra-armor.md) | Umbra Armor | Umbra armor, a static Aura ability destroying the Aura instead of the enchanted permanent, including totem armor. | 97 |
 | [702.90](702.90-infect.md) | Infect | Infect, a static ability giving poison counters to players and -1/-1 counters to creatures. | 185 |
@@ -153,12 +153,12 @@ One file per keyword ability. Find a keyword fast: `index/keywords.json`, or gre
 | [702.137](702.137-spectacle.md) | Spectacle | Spectacle keyword: alternative casting cost usable if an opponent lost life this turn. | 76 |
 | [702.138](702.138-escape.md) | Escape | Escape keyword: casting a card from the graveyard by paying an alternative cost; escaped permanents. | 262 |
 | [702.139](702.139-companion.md) | Companion | Companion keyword: a card outside the game that can be put into hand for {3} once per game. | 242 |
-| [702.140](702.140-mutate.md) | Mutate | Mutate keyword: casting a creature to merge with a non-Human creature you own; mutated permanents. | 381 |
+| [702.140](702.140-mutate.md) | Mutate | Mutate: casting a creature spell to merge with a non-Human creature you own. | 381 |
 | [702.141](702.141-encore.md) | Encore | Encore keyword: exiling a card from your graveyard to make hasty attacking token copies for opponents. | 94 |
 | [702.142](702.142-boast.md) | Boast | Boast keyword: an activated ability usable only by a creature that attacked this turn, once per turn. | 86 |
 | [702.143](702.143-foretell.md) | Foretell | Foretell keyword: exiling a card face down for {2} to cast it later for its foretell cost. | 493 |
 | [702.144](702.144-demonstrate.md) | Demonstrate | Demonstrate keyword: when cast, optionally copying the spell, with an opponent also copying it. | 67 |
-| [702.145](702.145-daybound-and-nightbound.md) | Daybound and Nightbound | Daybound and nightbound: double-faced permanents that transform with the day and night designations. | 360 |
+| [702.145](702.145-daybound-and-nightbound.md) | Daybound and Nightbound | Daybound and nightbound, the double-faced keywords that transform with day and night. | 360 |
 | [702.146](702.146-disturb.md) | Disturb | Disturb keyword: casting a double-faced card transformed from the graveyard for its disturb cost. | 94 |
 | [702.147](702.147-decayed.md) | Decayed | Decayed keyword: creature can't block and is sacrificed at end of combat after attacking. | 44 |
 | [702.148](702.148-cleave.md) | Cleave | Cleave keyword: alternative cost that removes bracketed text from a spell's rules text. | 139 |
@@ -168,12 +168,12 @@ One file per keyword ability. Find a keyword fast: `index/keywords.json`, or gre
 | [702.152](702.152-blitz.md) | Blitz | Blitz keyword: alternative cast cost granting haste, a death card draw, and an end-step sacrifice. | 251 |
 | [702.153](702.153-casualty.md) | Casualty | Casualty keyword: optionally sacrificing a creature with enough power to copy the spell. | 193 |
 | [702.154](702.154-enlist.md) | Enlist | Enlist keyword: tapping a non-attacking creature to add its power to an attacking creature. | 235 |
-| [702.155](702.155-read-ahead.md) | Read Ahead | Read ahead keyword on Sagas: choosing the starting chapter when the Saga enters the battlefield. | 147 |
+| [702.155](702.155-read-ahead.md) | Read Ahead | Read ahead on Sagas: choosing a starting chapter when the Saga enters. | 147 |
 | [702.156](702.156-ravenous.md) | Ravenous | Ravenous keyword: entering with X +1/+1 counters, drawing a card if X is 5 or more. | 77 |
 | [702.157](702.157-squad.md) | Squad | Squad keyword: paying additional costs to create token copies of the creature when it enters. | 214 |
 | [702.158](702.158-space-sculptor.md) | Space Sculptor | Space sculptor keyword: creatures gain alpha, beta or gamma sector designations. | 346 |
-| [702.159](702.159-visit.md) | Visit | Visit keyword on Attractions: effects triggered by rolling to visit lit-up numbers, plus prize claims. | 135 |
-| [702.160](702.160-prototype.md) | Prototype | Prototype keyword: casting a card with an alternative set of power, toughness and mana cost. | 89 |
+| [702.159](702.159-visit.md) | Visit | Visit on Attractions: abilities triggered by rolling lit-up numbers, plus prize claims. | 135 |
+| [702.160](702.160-prototype.md) | Prototype | Prototype: casting a card with an alternative power, toughness and mana cost. | 89 |
 | [702.161](702.161-living-metal.md) | Living Metal | Living metal keyword: a Vehicle is an artifact creature during its controller's turn. | 45 |
 | [702.162](702.162-more-than-meets-the-eye.md) | More Than Meets the Eye | More Than Meets the Eye keyword: casting a card converted for an alternative cost. | 103 |
 | [702.163](702.163-for-mirrodin.md) | For Mirrodin! | For Mirrodin! triggered ability: Equipment enters, creating a 2/2 Rebel token it attaches to. | 44 |
@@ -182,7 +182,7 @@ One file per keyword ability. Find a keyword fast: `index/keywords.json`, or gre
 | [702.166](702.166-bargain.md) | Bargain | Bargain keyword: optional additional cost of sacrificing an artifact, enchantment or token. | 249 |
 | [702.167](702.167-craft.md) | Craft | Craft keyword: activated ability returning a permanent transformed by exiling listed materials. | 222 |
 | [702.168](702.168-disguise.md) | Disguise | Disguise keyword: casting or turning a card face down as a 2/2 ward creature for {3}. | 630 |
-| [702.169](702.169-solved.md) | Solved | Solved keyword on Case cards: ability text that works only once the Case is solved. | 138 |
+| [702.169](702.169-solved.md) | Solved | Solved on Case cards: ability text that works only once the Case is solved. | 138 |
 | [702.170](702.170-plot.md) | Plot | Plot keyword: exiling a card from hand for a plot cost, then casting it later without its mana cost. | 300 |
 | [702.171](702.171-saddle.md) | Saddle | Saddle keyword: tapping other creatures with enough total power to make a permanent saddled, as sorcery. | 166 |
 | [702.172](702.172-spree.md) | Spree | Spree keyword on modal spells: choose one or more modes and pay each mode's additional cost. | 132 |
@@ -197,7 +197,7 @@ One file per keyword ability. Find a keyword fast: `index/keywords.json`, or gre
 | [702.181](702.181-mobilize.md) | Mobilize | Mobilize keyword: attack trigger creating temporary attacking Warrior tokens. | 57 |
 | [702.182](702.182-job-select.md) | Job Select | Job select keyword: Equipment creates a Hero token when it enters and attaches itself to it. | 43 |
 | [702.183](702.183-tiered.md) | Tiered | Tiered keyword on modal spells: choose one mode and pay its additional cost. | 58 |
-| [702.184](702.184-station.md) | Station | Station keyword: tapping creatures to put charge counters on a Station permanent, as sorcery. | 204 |
+| [702.184](702.184-station.md) | Station | Station: tapping creatures to add charge counters to a permanent, as a sorcery. | 204 |
 | [702.185](702.185-warp.md) | Warp | Warp keyword: casting from hand for an alternative cost, exiling the permanent at the next end step. | 214 |
 | [702.186](702.186-infinity.md) | ∞ (Infinity) | Infinity keyword on Infinity cards: ability text active while the permanent is harnessed. | 69 |
 | [702.187](702.187-mayhem.md) | Mayhem | Mayhem keyword: casting from the graveyard if the card was discarded this turn, possibly for a cost. | 121 |
@@ -209,3 +209,4 @@ One file per keyword ability. Find a keyword fast: `index/keywords.json`, or gre
 | [702.193](702.193-power-up.md) | Power-up | Power-up keyword: activated ability cost reduced by the permanent's mana cost if it entered this turn. | 137 |
 | [702.194](702.194-teamwork.md) | Teamwork | Teamwork keyword: additional cost of tapping creatures with enough total power to cast a spell. | 216 |
 | [702.195](702.195-storied.md) | Storied | Storied keyword: enduring story designation gained after controlling three artifacts, Sagas or legendaries. | 154 |
+| [702.196](702.196-beam-me-up.md) | Beam me up | The beam me up keyword, found on some instants and sorceries, and its cost and static ability rules. | 224 |

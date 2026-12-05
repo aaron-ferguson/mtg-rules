@@ -2,7 +2,7 @@
 id: "MTR B"
 title: "Time Limits"
 doc: "Magic: The Gathering Tournament Rules"
-source: "MTR_2025-04-21.pdf (effective April 21, 2025)"
+source: "MTR_2026-02-27.pdf (effective February 27, 2026)"
 rel: ["regular", "competitive", "professional"]
 summary: "Default time limits for matches and rounds, deck construction and registration, and per-pick draft timing."
 tags: ["drafting", "slow-play", "time-limits"]

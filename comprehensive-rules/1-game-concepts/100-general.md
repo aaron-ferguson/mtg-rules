@@ -2,10 +2,10 @@
 id: "CR 100"
 title: "General"
 doc: "Comprehensive Rules"
-source: "CR_2026-08-07.pdf (effective August 7, 2026)"
+source: "CR_2026-11-06.pdf (effective November 6, 2026)"
 section: "1. Game Concepts"
-summary: "General scope of Magic rules: two-player and multiplayer games, deck sizes, sideboards, and tournament matches."
-tags: ["deck-construction", "formats", "sideboard", "tournament-procedure"]
+summary: "General scope of the rules: player counts, deck and sideboard definitions, tournaments and casual card features."
+tags: ["deck-construction", "formats", "game-concepts", "sideboard", "tournament-procedure"]
 ---
 # CR 100. General
 
@@ -23,7 +23,7 @@ tags: ["deck-construction", "formats", "sideboard", "tournament-procedure"]
 
 **100.2c** Commander decks are subject to additional deckbuilding restrictions and requirements. See rule 903, “Commander,” for details.
 
-**100.2d** Some formats and casual play variants allow players to use a supplementary deck of nontraditional Magic cards (see rule 108.2a). These supplementary decks have their own deck construction rules. See rule 717, “Attraction Cards;” rule 901, “Planechase;” and rule 904, “Archenemy.”
+**100.2d** Some formats and casual play variants allow players to use a supplementary deck of nontraditional Magic cards (see rule 108.2a). These supplementary decks have their own deck construction rules. See rule 718, “Attraction Cards;” rule 901, “Planechase;” and rule 904, “Archenemy.”
 
 **100.3.** Some cards require coins or traditional dice. Some casual variants require additional items, such as specially designated cards, nontraditional Magic cards, and specialized dice.
 
@@ -48,4 +48,4 @@ tags: ["deck-construction", "formats", "sideboard", "tournament-procedure"]
 **100.7.** Certain cards are intended for casual play and may have features and text that aren’t covered by these rules. These include Mystery Booster playtest cards, promotional cards and cards in “Un-sets” that were printed with a silver border, and cards in the Unfinity™ expansion that have an acorn symbol at the bottom of the card.
 
 ---
-See also: [section 8](../8-multiplayer-rules/README.md), [201.3](../2-parts-of-a-card/201-name.md), [903](../9-casual-variants/903-commander.md), [108.2a](108-cards.md), [717](../7-additional-rules/717-attraction-cards.md), [901](../9-casual-variants/901-planechase.md), [904](../9-casual-variants/904-archenemy.md)
+See also: [section 8](../8-multiplayer-rules/README.md), [201.3](../2-parts-of-a-card/201-name.md), [903](../9-casual-variants/903-commander/README.md), [108.2a](108-cards.md), [718](../7-additional-rules/718-attraction-cards.md), [901](../9-casual-variants/901-planechase.md), [904](../9-casual-variants/904-archenemy.md)
