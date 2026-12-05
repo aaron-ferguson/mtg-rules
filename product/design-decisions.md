@@ -19,7 +19,7 @@ An always-visible selector for **format** (Commander, Modern, Standard, ...) and
 - **Initial formats:** Standard, Modern, Legacy, Vintage, Premodern, Commander.
 - **Ban-list sources:** pulled online, not stored in `sources/` PDFs, so each entry must carry its source URL and retrieval date.
   - Standard, Modern, Legacy, Vintage (incl. restricted), Commander: the official Wizards Banned & Restricted page (`magic.wizards.com/en/banned-restricted-list`, an approved authoritative domain); ban dates and context from Wizards' announcement posts on the same domain.
-  - **Premodern: open.** It is community-run, is not on the Wizards page, and its site is not on `validation/sources.json`. Needs an owner decision on the source and its tier.
+  - **Premodern: decided (owner, 2026-12-05): start with Scryfall.** Query `banned:premodern` on `api.scryfall.com` (an approved authoritative domain, now allowed in the environment). Verified 2026-12-05: 33 banned cards returned. Scryfall gives legal/banned status only, no ban dates or context; the owner ranks having the list above having the context. Premodern is community-run and not official Wizards, so label it as such in the app. Ban context from the community site can be added later (it is not on `validation/sources.json` yet).
 
 ## D4. Escalation and call log
 A judge submits the situation plus their ruling and reasoning to the head judge, or logs it for later reference.
