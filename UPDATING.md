@@ -1,5 +1,34 @@
 # Updating to a new rules release
 
+## Automated (default)
+
+`.github/workflows/update-rules.yml` runs on the 3rd of every month and can be run manually
+(GitHub → Actions → **update-rules** → *Run workflow*, or `gh workflow run update-rules [-f dry_run=true] [-f doc=CR]`).
+Locally: `python3 scripts/update_rules.py --dry-run` (check only) or `python3 scripts/update_rules.py` (apply, no git).
+
+The job finds the current document links on magic.wizards.com/en/rules (CR) and wpn.wizards.com/en/rules-documents
+(MTR, IPG). The JAR isn't linked from any Wizards page, so the job also checks the judges' blog and tries likely
+filenames near other release dates. It then downloads anything newer, verifies the effective date inside the PDF,
+rebuilds, validates, runs the tests and records the run:
+
+| Outcome | What happens |
+|---|---|
+| `no_change` | Audit entry committed to `main` |
+| `updated` | New sources and regenerated files committed to `main`; an issue is opened if summaries need re-enrichment |
+| `needs_review` | Pushed to a `rules-update/…` branch with a PR. Happens when validation or tests fail, **or when curated judge data (`infractions.json`, `bridges.json`, `tests/scenarios.json`) cites a rule whose text changed, moved or disappeared** |
+| `build_failed` | Nothing applied (sources rolled back); issue opened with the build log |
+| `discovery_failed` | Issue opened, e.g. a Wizards page changed layout |
+
+**Audit trail** (`audit/`): `CHANGELOG.md` is the human log, newest first. `updates.jsonl` has one JSON record per run,
+including URLs, SHA-256 hashes, old/new versions, diff counts, validation, tests and problems.
+`changes/<date>-<DOC>.md` lists the added, removed, changed and **renumbered** rules for each update.
+
+Renumbering is the main risk to judge rulings: when Wizards inserts a rule, later rules shift
+(e.g. 2026-11-06 moved *Taking Shortcuts* from 732 to 733). Ids stay valid but point at different text,
+so the job flags every curated reference to a changed or moved rule for review.
+
+## Manual steps (what the job automates, plus follow-up)
+
 Wizards updates the Comprehensive Rules with most set releases, and the MTR/IPG/JAR a few times a year.
 Latest documents: <https://magic.wizards.com/en/rules> (CR) and <https://wpn.wizards.com/en/rules-documents> (MTR, IPG, JAR).
 

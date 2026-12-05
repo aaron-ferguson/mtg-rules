@@ -50,7 +50,8 @@ and ends with **See also** links to the rules it cites. Files are capped at ~4k 
 - **Enrichment drift**: each summary stores a hash of the text it describes; `validate.py` lists summaries that are missing or stale after a rules update.
 - **Search regression**: `tests/scenarios.json` must keep ≥85% of expected citations in the top results (currently 26/27).
 
-Updating to new rules: [UPDATING.md](UPDATING.md).
+Updates are automated: a monthly job (also runnable manually) checks Wizards for new versions of all four
+documents, applies them, and records every run in [audit/](audit/CHANGELOG.md). See [UPDATING.md](UPDATING.md).
 
 ## Notes
 

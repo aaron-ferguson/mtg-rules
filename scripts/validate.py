@@ -35,6 +35,9 @@ def err(msg: str):
 def words(s: str) -> list[str]:
     s = s.replace("’", "'").replace("‘", "'").replace("“", '"').replace("”", '"')
     s = s.replace("—", " ").replace("–", " ").replace("-", " ")
+    # some PDFs kern apostrophes so one extractor emits "player 's" and the other "player's"
+    s = re.sub(r"(\w)\s+'(\w)", r"\1'\2", s)
+    s = re.sub(r"(\w)'\s+(\w)", r"\1'\2", s)
     return [w.lower() for w in re.findall(r"[A-Za-z0-9']+", s)]
 
 
@@ -86,6 +89,9 @@ def check_fidelity(doc: str, recs: list[dict], start_marker: list[str], end_mark
     sm = difflib.SequenceMatcher(None, src, gen, autojunk=False)
     missing, extra = [], []
     for op, a1, a2, b1, b2 in sm.get_opcodes():
+        # spacing-only differences (one extractor splits "only" into "onl y") are not text changes
+        if op == "replace" and "".join(src[a1:a2]) == "".join(gen[b1:b2]):
+            continue
         if op in ("delete", "replace"):
             missing.append(" ".join(src[a1:a2]))
         if op in ("insert", "replace"):
@@ -163,10 +169,14 @@ def check_curated(recs):
 
         walk(data)
         unknown = sorted(i for i in found if i not in ids and not i.startswith("CR Glossary"))
-        print(f"[curated] {f.name}: {len(found)} id references, unknown: {len(unknown)}")
+        # hand-curated, ruling-critical data must be exact; agent navigation metadata may be orphaned
+        # after a rules update (e.g. a long rule re-chunked) and is only a warning
+        critical = f.name in ("infractions.json", "bridges.json")
+        label = "unknown" if critical else "orphaned (warning)"
+        print(f"[curated] {f.name}: {len(found)} id references, {label}: {len(unknown)}")
         for u in unknown[:20]:
             print("   unknown id:", u)
-        if unknown:
+        if unknown and critical:
             err(f"{f.name} references unknown ids")
 
 

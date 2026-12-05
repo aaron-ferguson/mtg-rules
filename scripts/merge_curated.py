@@ -58,7 +58,7 @@ def main():
         d = json.loads(p.read_text())
         for k, v in d.get("summaries", {}).items():
             if k not in ids:
-                print(f"{p.name}: summary for unknown id {k}"); problems += 1; continue
+                print(f"{p.name}: dropping summary for unknown (orphaned) id {k}"); continue
             v = re.sub(r"\s+", " ", v).strip()
             if len(v.split()) > 25:
                 print(f"{p.name}: long summary {k} ({len(v.split())} words)"); problems += 1
@@ -92,7 +92,11 @@ def main():
                 if t not in aliases[key]:
                     aliases[key].append(t)
     # fingerprint the text each summary was written against, so validate.py can flag drift
-    hashes = {k: content_hash(k) for k in summaries}
+    # keep the original fingerprint for summaries that did not change, so text drift since
+    # they were written stays visible; only new/rewritten summaries get the current hash
+    old_s = json.loads((CUR / "summaries.json").read_text()) if (CUR / "summaries.json").exists() else {}
+    old_h = json.loads((CUR / "enrichment_hashes.json").read_text()) if (CUR / "enrichment_hashes.json").exists() else {}
+    hashes = {k: (old_h[k] if old_s.get(k) == v and k in old_h else content_hash(k)) for k, v in summaries.items()}
     (CUR / "enrichment_hashes.json").write_text(json.dumps(dict(sorted(hashes.items())), indent=1))
     (CUR / "summaries.json").write_text(json.dumps(dict(sorted(summaries.items())), ensure_ascii=False, indent=1))
     (CUR / "tags.json").write_text(json.dumps(dict(sorted(tags.items())), ensure_ascii=False, indent=1))

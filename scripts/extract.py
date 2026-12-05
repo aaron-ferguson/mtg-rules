@@ -33,11 +33,37 @@ def _pypdf_text(pdf: str) -> str:
     return "\n".join(p.extract_text() or "" for p in reader.pages)
 
 
+@lru_cache(maxsize=None)
+def _layout_fixes(pdf: str) -> tuple[tuple[str, str], ...]:
+    """pdftotext -layout keeps a hyphen at the end of a wrapped line ("two-" / "character").
+    Pair each with the next line's first word; skip joins that also occur as real words."""
+    text = pdftotext(Path(pdf), layout=True)
+    lines = [l.strip() for l in text.replace("\f", "\n").split("\n")]
+    words = set(WORD.findall(text))
+    out = []
+    for i, l in enumerate(lines):
+        m = re.search(r"(\S*[A-Za-z])-$", l)
+        if not m:
+            continue
+        nxt = next((x for x in lines[i + 1 : i + 4] if x), "")
+        m2 = re.match(r"([A-Za-z][A-Za-z’']*)", nxt)
+        if not m2:
+            continue
+        left = WORD.findall(m.group(1))
+        if not left:
+            continue
+        joined = left[-1] + m2.group(1)
+        if joined not in words:
+            out.append((joined, left[-1] + "-" + m2.group(1)))
+    return tuple(out)
+
+
 def hyphen_fixes(pdf: Path) -> dict[str, str]:
-    """Map dehyphenated tokens (as pdftotext emits them) back to their hyphenated form."""
+    """Map dehyphenated tokens (as pdftotext emits them) back to their hyphenated form.
+    Primary source: line-end hyphens in pdftotext -layout output. Fallback: pypdf vocabulary."""
+    fixes = dict(_layout_fixes(str(pdf)))
     ref = _pypdf_text(str(pdf))
     words = set(WORD.findall(ref))
-    fixes: dict[str, str] = {}
     for w in words:
         if "-" not in w:
             continue
@@ -46,7 +72,7 @@ def hyphen_fixes(pdf: Path) -> dict[str, str]:
             variant = w[:i] + w[i + 1 :]
             # Only repair when the joined form never legitimately occurs.
             if variant not in words:
-                fixes[variant] = w
+                fixes.setdefault(variant, w)
     return fixes
 
 

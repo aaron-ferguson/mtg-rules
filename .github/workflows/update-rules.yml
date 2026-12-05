@@ -1,0 +1,160 @@
+name: update-rules
+
+# Monthly check for new Comprehensive Rules, MTR, IPG and JAR; also runnable manually
+# (Actions tab → update-rules → Run workflow, or `gh workflow run update-rules`).
+# Everything the job does is recorded in audit/ (CHANGELOG.md, updates.jsonl, changes/).
+#
+# Outcomes:
+#   no_change         → audit entry committed to main
+#   updated           → new sources + regenerated files + audit committed to main;
+#                       an issue is opened if summaries need re-enrichment
+#   needs_review      → changes pushed to branch rules-update/<date> and a PR opened
+#                       (validation/tests failed, or curated judge data cites changed rules)
+#   build_failed      → nothing applied; issue opened with the build log
+#   discovery_failed  → issue opened (a Wizards page changed layout or was unreachable)
+
+on:
+  schedule:
+    - cron: "0 15 3 * *"   # 15:00 UTC on the 3rd of every month
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only check for updates; change nothing"
+        type: boolean
+        default: false
+      doc:
+        description: "Limit to one document (CR, MTR, IPG, JAR); blank = all"
+        type: string
+        default: ""
+      force_pr:
+        description: "Open a PR even if everything passes (no direct commit to main)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: update-rules
+  cancel-in-progress: false
+
+jobs:
+  update:
+    # macOS matches the poppler build used to generate the committed files
+    runs-on: macos-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install tools
+        run: |
+          brew install poppler
+          pip install -r requirements.txt
+
+      - name: Check for updates and apply
+        id: run
+        env:
+          UPDATE_TRIGGER: ${{ github.event_name == 'schedule' && 'schedule' || format('manual:{0}', github.actor) }}
+        run: |
+          args=()
+          [ "${{ inputs.dry_run }}" = "true" ] && args+=(--dry-run)
+          [ -n "${{ inputs.doc }}" ] && args+=(--doc "${{ inputs.doc }}")
+          set +e
+          python scripts/update_rules.py "${args[@]}" --result audit/last_run.json
+          code=$?
+          set -e
+          status=$(python -c "import json;print(json.load(open('audit/last_run.json'))['status'])")
+          echo "status=$status" >> "$GITHUB_OUTPUT"
+          echo "date=$(date -u +%Y-%m-%d)" >> "$GITHUB_OUTPUT"
+          {
+            echo "## Rules update: \`$status\`"
+            echo
+            head -40 audit/CHANGELOG.md 2>/dev/null | sed -n '/^## /,$p' | head -30
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit 0
+
+      - name: Configure git
+        run: |
+          git config user.name "mtg-rules-updater[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Commit to main
+        if: ${{ !inputs.dry_run && (steps.run.outputs.status == 'no_change' || (steps.run.outputs.status == 'updated' && !inputs.force_pr)) }}
+        run: |
+          git add -A sources comprehensive-rules tournament-rules infraction-procedure-guide judging-regular-rel index audit README.md
+          msg="chore(rules): monthly check — no changes"
+          [ "${{ steps.run.outputs.status }}" = "updated" ] && msg="Update rules documents ($(python -c "import json;r=json.load(open('audit/last_run.json'));print(', '.join(f'{d} {a[\"new_version\"]}' for d,a in r['applied'].items()))"))"
+          git diff --cached --quiet || git commit -m "$msg"
+          git push origin HEAD:main
+
+      - name: Open PR for review
+        if: ${{ !inputs.dry_run && (steps.run.outputs.status == 'needs_review' || (steps.run.outputs.status == 'updated' && inputs.force_pr)) }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          branch="rules-update/${{ steps.run.outputs.date }}-${{ github.run_id }}"
+          git checkout -b "$branch"
+          git add -A sources comprehensive-rules tournament-rules infraction-procedure-guide judging-regular-rel index audit README.md
+          git commit -m "Rules update needs review (${{ steps.run.outputs.status }})"
+          git push origin "$branch"
+          python - > pr_body.md <<'EOF'
+          import json
+          r = json.load(open("audit/last_run.json"))
+          print(f"Automated rules update — status **{r['status']}** (trigger: {r['trigger']}).\n")
+          for d, a in r.get("applied", {}).items():
+              print(f"- **{d}** {a['old_version']} → {a['new_version']}: {a.get('diff_counts')} — `{a.get('report')}`")
+          if r.get("review_refs"):
+              print("\n### Curated judge data citing changed rules (update ids/expectations)")
+              for x in r["review_refs"]:
+                  print(f"- `{x['file']}` → `{x['id']}`: {x['reason']}")
+          v = r.get("validation", {})
+          if v:
+              print("\n### Validation\n```\n" + "\n".join(v.get("summary", [])) + "\n```")
+          t = r.get("tests", {})
+          if t and not t.get("skipped"):
+              print(f"\n### Tests: {'pass' if t.get('passed') else 'FAIL'} · scenario hit rate {t.get('scenario_hit_rate')}")
+              if t.get("tail"):
+                  print("```\n" + t["tail"] + "\n```")
+          e = r.get("enrichment", {})
+          if e:
+              print(f"\nEnrichment: {e.get('missing')} missing, {e.get('stale')} stale summaries — re-run enrichment per UPDATING.md.")
+          print("\nSee `audit/CHANGELOG.md` for the full record.")
+          EOF
+          gh pr create --base main --head "$branch" --title "Rules update needs review (${{ steps.run.outputs.date }})" --body-file pr_body.md
+
+      - name: Open issue for failures
+        if: ${{ steps.run.outputs.status == 'build_failed' || steps.run.outputs.status == 'discovery_failed' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - > issue.md <<'EOF'
+          import json
+          r = json.load(open("audit/last_run.json"))
+          print(f"The monthly rules update finished with **{r['status']}**.\n")
+          print("```json\n" + json.dumps({k: r.get(k) for k in ("documents", "problems", "warnings", "build_log_tail")}, indent=1) + "\n```")
+          print("\nRun `python3 scripts/update_rules.py` locally to reproduce. Downloads are kept in `.cache/downloads/`.")
+          EOF
+          gh issue create --title "Rules update ${{ steps.run.outputs.status }} (${{ steps.run.outputs.date }})" --body-file issue.md
+          # keep the audit trail even when nothing was applied
+          git add audit && (git diff --cached --quiet || (git commit -m "chore(rules): audit ${{ steps.run.outputs.status }}" && git push origin HEAD:main))
+
+      - name: Open issue for stale enrichment
+        if: ${{ steps.run.outputs.status == 'updated' && !inputs.dry_run }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=$(python -c "import json;e=json.load(open('audit/last_run.json')).get('enrichment',{});print((e.get('missing') or 0)+(e.get('stale') or 0))")
+          if [ "$n" -gt 0 ]; then
+            gh issue create --title "Re-enrich $n rule summaries after rules update (${{ steps.run.outputs.date }})" \
+              --body "Rule text changed; summaries/tags for $n files are missing or stale. Run \`python3 scripts/validate.py\` to list them and follow UPDATING.md step 4."
+          fi
