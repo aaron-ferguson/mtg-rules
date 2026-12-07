@@ -16,7 +16,7 @@ const ORACLE_HELP = compile(HELP.oracle);
 const QUESTION_HELP = compile(HELP.question);
 
 // ---- card detection -------------------------------------------------------
-const COMMON = new Set("time opt shock island forest swamp mountain plains fog wish duress counterspell giant growth reach wrath memory clone fact or fiction vigilance flying silence negate disenchant naturalize unsummon persist annul divert pact lure guard".split(" "));
+const COMMON = new Set("time opt shock island forest swamp mountain plains fog wish duress counterspell giant growth reach wrath memory clone fact or fiction vigilance flying silence negate disenchant naturalize unsummon persist annul divert pact lure guard who there what when where why how".split(" "));
 const names = JSON.parse(readFileSync(here("./data/card_names.json"), "utf8")).data;
 const nameIndex = new Map(); // lowercase phrase -> card name
 for (const n of names) {
@@ -55,8 +55,14 @@ const pause = () => new Promise((r) => setTimeout(r, 120));
 export async function getCard(name) {
   if (cache[name]) return cache[name];
   await pause();
-  const res = await fetch(`https://api.scryfall.com/cards/named?exact=${encodeURIComponent(name)}`, { headers: HEADERS });
-  if (!res.ok) return (cache[name] = { name, oracle: "", rulings: [], missing: true });
+  let res;
+  for (let tries = 0; tries < 4; tries++) {
+    res = await fetch(`https://api.scryfall.com/cards/named?exact=${encodeURIComponent(name)}`, { headers: HEADERS });
+    if (res.status !== 429 && res.status < 500) break;
+    await new Promise((r) => setTimeout(r, 1000 * (tries + 1)));
+  }
+  if (res.status === 404) return (cache[name] = { name, oracle: "", rulings: [], missing: true });
+  if (!res.ok) return { name, oracle: "", rulings: [], missing: true }; // transient: don't cache
   const j = await res.json();
   await pause();
   const rr = await fetch(j.rulings_uri, { headers: HEADERS });
@@ -80,7 +86,8 @@ const overlap = (a, b) => {
 
 export async function answerEvidence(question, explicitCards = []) {
   const cardNames = detectCards(question, explicitCards);
-  const cards = await Promise.all(cardNames.map(getCard));
+  const cards = [];
+  for (const n of cardNames) cards.push(await getCard(n)); // sequential: Scryfall asks for 50-100 ms between requests
   const qTokens = tokenize(question);
 
   // rules suggested by helpers, weighted by where they came from
