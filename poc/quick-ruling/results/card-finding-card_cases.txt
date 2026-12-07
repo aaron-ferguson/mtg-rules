@@ -1,0 +1,5 @@
+Card finding on data/holdout/card_cases.jsonl (60 questions), 2026-12-07
+old    exactly right 60% · cards found 119/137 (87%) · wrong cards shown 21 · picker needed for 18 cards · found by {"exact":119}
+api    exactly right 83% · cards found 133/137 (97%) · wrong cards shown 11 · picker needed for 4 cards · found by {"exact":122,"choice":7,"loose":5,"name word":2,"nickname":1}
+local  exactly right 83% · cards found 133/137 (97%) · wrong cards shown 11 · picker needed for 4 cards · found by {"exact":122,"choice":7,"loose":5,"name word":2,"nickname":1}
+Scryfall fuzzy calls (uncached) this run: 25
