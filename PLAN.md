@@ -1,6 +1,6 @@
 # Build Plan: AI-navigable MTG rules repository
 
-> **Status (2026-12-05):** Phases 1–6 are built. The repo has 591 content files, a validated word-for-word match with the sources, 597 agent-written summaries and 1,291 aliases, the MCP server (8 tools + `judge_ruling` prompt) and CI. The monthly update job applied CR 2026-11-06 and MTR 2026-02-27, including a renumbering of rules 713–733. Next: collect the first validation cases (`validation/`), then build the judge-assistant app on top of the MCP server.
+> **Status (2026-12-05):** Phases 1–6 are built. The repo has 591 content files, a validated word-for-word match with the sources, 597 agent-written summaries and 1,291 aliases, the MCP server (8 tools + `judge_ruling` prompt) and CI. The monthly update job applied CR 2026-11-06 and MTR 2026-02-27, including a renumbering of rules 713–733. Next: collect the first validation cases (`validation/`), then build the judge-assistant app on top of the MCP server (plan: [product/build-plan.md](product/build-plan.md)).
 >
 > The source table below records the versions the project started from; current versions are in `README.md` and `index/versions.json`.
 
