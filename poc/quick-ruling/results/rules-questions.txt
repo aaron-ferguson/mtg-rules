@@ -1,0 +1,24 @@
+ci-2025-07-07-01: question only 0/4, with card text 0/4
+ci-2025-07-07-02: question only 1/2, with card text 1/2
+ci-2025-07-07-03: question only 0/3, with card text 0/3
+ci-2025-07-07-04: question only 0/4, with card text 0/4
+ci-2025-07-07-05: question only 1/3, with card text 0/3
+ci-2025-07-07-06: question only 2/3, with card text 1/3
+ci-2025-07-07-07: question only 0/3, with card text 1/3
+ci-2025-06-30-01: question only 1/4, with card text 1/4
+ci-2025-06-30-02: question only 1/3, with card text 0/3
+ci-2025-06-30-03: question only 3/3, with card text 0/3
+ci-2025-06-30-04: question only 0/7, with card text 0/7
+ci-2025-06-30-05: question only 1/3, with card text 2/3
+ci-2025-06-30-06: question only 0/6, with card text 1/6
+ci-2025-06-30-07: question only 1/6, with card text 0/6
+ci-2025-06-23-01: question only 1/4, with card text 2/4
+ci-2025-06-23-02: question only 0/3, with card text 0/3
+ci-2025-06-23-03: question only 0/3, with card text 1/3
+ci-2025-06-23-04: question only 0/3, with card text 0/3
+ci-2025-06-23-05: question only 0/3, with card text 0/3
+ci-2025-06-23-06: question only 2/4, with card text 2/4
+
+Top-10 CR hits, 20 expert card questions:
+  question only:      at least one cited rule found 50%, share of cited rules found 22%
+  plus card Oracle:   at least one cited rule found 45%, share of cited rules found 18%
