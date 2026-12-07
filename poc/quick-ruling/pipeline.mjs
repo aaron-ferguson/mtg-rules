@@ -48,11 +48,18 @@ import { readFileSync } from "node:fs";
 const LEX = Object.entries(JSON.parse(readFileSync(new URL("./lexicon.json", import.meta.url), "utf8")))
   .filter(([k]) => !k.startsWith("_"))
   .map(([key, cues]) => ({ key, cues: cues.map(([re, w]) => [new RegExp(re, "i"), w]) }));
+// A cue right after a negation ("he didn't cheat", "no he wasn't late") does not count.
+const NEGATION = /\b(not|no|never|didn.?t|wasn.?t|isn.?t|doesn.?t|don.?t|without)\s+(\w+\s+){0,2}$/i;
+function cueHit(re, text) {
+  const m = re.exec(text);
+  if (!m) return false;
+  return !NEGATION.test(text.slice(Math.max(0, m.index - 30), m.index));
+}
 function scoreByLexicon(text) {
   const alias = new Map(scoreByAliases(text).map((x) => [x.key, x.score]));
   return LEX.map(({ key, cues }) => ({
     key,
-    score: cues.reduce((s, [re, w]) => s + (re.test(text) ? w : 0), 0) + 0.5 * (alias.get(key) ?? 0),
+    score: cues.reduce((s, [re, w]) => s + (cueHit(re, text) ? w : 0), 0) + 0.5 * (alias.get(key) ?? 0),
   }))
     .filter((x) => x.score > 0)
     .sort((a, b) => b.score - a.score);

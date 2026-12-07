@@ -1,0 +1,113 @@
+// Proof of concept (throwaway): answer evidence for card-interaction questions, without AI.
+// 1. find the cards named in the question; 2. load Oracle text and official rulings (Scryfall, cached);
+// 3. map card text and question words to CR rules with helpers.json; 4. rank official rulings and rules.
+import { readFileSync, writeFileSync, existsSync } from "node:fs";
+import { data } from "./pipeline.mjs";
+import { tokenize } from "../../mcp/dist/data.js";
+
+const here = (p) => new URL(p, import.meta.url);
+const HELP = JSON.parse(readFileSync(here("./helpers.json"), "utf8"));
+const compile = (list) =>
+  list.map(([re, ids]) => {
+    for (const id of ids) if (!data.byId.has(id)) throw new Error(`helpers.json cites missing rule ${id}`);
+    return [new RegExp(re, "im"), ids];
+  });
+const ORACLE_HELP = compile(HELP.oracle);
+const QUESTION_HELP = compile(HELP.question);
+
+// ---- card detection -------------------------------------------------------
+const COMMON = new Set("time opt shock island forest swamp mountain plains fog wish duress counterspell giant growth reach wrath memory clone fact or fiction vigilance flying silence negate disenchant naturalize unsummon persist annul divert pact lure guard".split(" "));
+const names = JSON.parse(readFileSync(here("./data/card_names.json"), "utf8")).data;
+const nameIndex = new Map(); // lowercase phrase -> card name
+for (const n of names) {
+  const low = n.toLowerCase();
+  nameIndex.set(low, n);
+  for (const face of low.split(" // ")) nameIndex.set(face, n);
+  const short = low.split(",")[0]; // "ragavan, nimble pilferer" -> "ragavan"
+  if (short !== low && short.length >= 4 && !COMMON.has(short)) nameIndex.set(short, n);
+  for (const face of low.split(" // ")) { const fs = face.split(",")[0]; if (fs !== face && fs.length >= 4) nameIndex.set(fs, n); }
+}
+const MAX_WORDS = 6;
+export function detectCards(text, explicit = []) {
+  if (explicit.length) return explicit;
+  const raw = text.replace(/[’]/g, "'").replace(/'s\b/g, "").replace(/[^A-Za-z0-9',\-/ ]+/g, " ").split(/\s+/).filter(Boolean);
+  const words = raw.map((w) => w.toLowerCase());
+  const found = new Set();
+  for (let i = 0; i < words.length; i++)
+    for (let n = Math.min(MAX_WORDS, words.length - i); n >= 1; n--) {
+      const phrase = words.slice(i, i + n).join(" ").replace(/[,']$/, "");
+      const hit = nameIndex.get(phrase);
+      if (!hit) continue;
+      // a one-word name counts only when typed with a capital letter, mid-sentence, and not a common word
+      if (n === 1 && (phrase.length < 4 || COMMON.has(phrase) || !/^[A-Z]/.test(raw[i]) || i === 0)) continue;
+      found.add(hit.split(" // ")[0]);
+      i += n - 1;
+      break;
+    }
+  return [...found];
+}
+
+// ---- card data (Scryfall, cached on disk; the app would ship this as a pack) ----
+const cachePath = here("./data/card_cache.json");
+const cache = existsSync(cachePath) ? JSON.parse(readFileSync(cachePath, "utf8")) : {};
+const HEADERS = { "User-Agent": "rules-poc/0.1", Accept: "application/json" };
+const pause = () => new Promise((r) => setTimeout(r, 120));
+export async function getCard(name) {
+  if (cache[name]) return cache[name];
+  await pause();
+  const res = await fetch(`https://api.scryfall.com/cards/named?exact=${encodeURIComponent(name)}`, { headers: HEADERS });
+  if (!res.ok) return (cache[name] = { name, oracle: "", rulings: [], missing: true });
+  const j = await res.json();
+  await pause();
+  const rr = await fetch(j.rulings_uri, { headers: HEADERS });
+  const rulings = rr.ok ? (await rr.json()).data.map((x) => ({ date: x.published_at, source: x.source, text: x.comment })) : [];
+  const faces = j.card_faces ?? [j];
+  cache[name] = {
+    name: j.name,
+    oracle: faces.map((f) => `${f.name} ${f.mana_cost ?? ""}\n${f.type_line}\n${f.oracle_text ?? ""}`).join("\n//\n"),
+    keywords: j.keywords ?? [],
+    rulings,
+  };
+  return cache[name];
+}
+export const saveCache = () => writeFileSync(cachePath, JSON.stringify(cache));
+
+// ---- ranking --------------------------------------------------------------
+const overlap = (a, b) => {
+  const bs = new Set(b);
+  return [...new Set(a)].filter((t) => bs.has(t)).length;
+};
+
+export async function answerEvidence(question, explicitCards = []) {
+  const cardNames = detectCards(question, explicitCards);
+  const cards = await Promise.all(cardNames.map(getCard));
+  const qTokens = tokenize(question);
+
+  // rules suggested by helpers, weighted by where they came from
+  const suggested = new Map();
+  const suggest = (ids, w) => ids.forEach((id) => suggested.set(id, (suggested.get(id) ?? 0) + w));
+  for (const [re, ids] of QUESTION_HELP) if (re.test(question)) suggest(ids, 3);
+  for (const c of cards) for (const [re, ids] of ORACLE_HELP) if (re.test(c.oracle)) suggest(ids, 1.5);
+  for (const c of cards)
+    for (const k of c.keywords ?? []) {
+      const kw = data.keyword(k);
+      if (kw) suggest([kw[1].id], 2);
+    }
+
+  // rule search over question + the cards' own words, then blend with the helper suggestions
+  const searchText = question + " " + cards.map((c) => c.oracle.replace(/\{[^}]+\}/g, " ")).join(" ");
+  const hits = data.search(searchText, { doc: "CR", limit: 40 });
+  const ruleScore = new Map();
+  const top = hits[0]?.score || 1;
+  hits.forEach((h) => ruleScore.set(h.record.id, (h.score / top) * 4));
+  for (const [id, w] of suggested) ruleScore.set(id, (ruleScore.get(id) ?? 0) + w + overlap(qTokens, tokenize(data.byId.get(id)?.text ?? "")) * 0.3);
+  const rules = [...ruleScore].sort((a, b) => b[1] - a[1]).map(([id]) => id);
+
+  // official rulings: overlap with the question, plus mentions of the other cards in the question
+  const others = (c) => cards.filter((x) => x !== c).flatMap((x) => tokenize(x.name));
+  const rulings = cards
+    .flatMap((c) => c.rulings.map((r) => ({ card: c.name, ...r, score: overlap(qTokens, tokenize(r.text)) + 2 * overlap(others(c), tokenize(r.text)) })))
+    .sort((a, b) => b.score - a.score);
+
+  return { cards: cards.map((c) => ({ name: c.name, oracle: c.oracle })), rulings, rules };
+}
