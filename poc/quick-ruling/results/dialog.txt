@@ -1,0 +1,63 @@
+Round 3 dialog engine, 2026-12-07. Train = dev 160 + v2 300 (classifier 5-fold cross-validated).
+
+[lexicon only, no follow-up] params {"a":0.3,"b":0,"rules":1,"callP":0.8,"callLex":6,"miss":0.05,"minGain":0.05}
+TRAIN (cross-validated): success 415/460 = 90.2%, wrong direct calls 0 (0.0%), avg follow-ups 0.00
+  situation 324/360 = 90.0%; direct calls 3, wrong 0
+  RULES     56/65 = 86.2%; direct calls 0, wrong 0
+  OUT       35/35 = 100.0%; direct calls 0, wrong 0
+
+[lexicon + classifier, no follow-up] params {"a":0.8,"b":1,"rules":2,"callP":0.8,"callLex":99,"miss":0.05,"minGain":0.05}
+TRAIN (cross-validated): success 430/460 = 93.5%, wrong direct calls 0 (0.0%), avg follow-ups 0.00
+  situation 332/360 = 92.2%; direct calls 0, wrong 0
+  RULES     63/65 = 96.9%; direct calls 0, wrong 0
+  OUT       35/35 = 100.0%; direct calls 0, wrong 0
+
+[lexicon + classifier, up to 1 follow-up] params {"a":0.3,"b":0,"rules":1,"callP":0.8,"callLex":6,"miss":0.05,"minGain":0.05}
+TRAIN (cross-validated): success 430/460 = 93.5%, wrong direct calls 0 (0.0%), avg follow-ups 0.99
+  situation 340/360 = 94.4%; direct calls 21, wrong 0
+  RULES     55/65 = 84.6%; direct calls 0, wrong 0
+  OUT       35/35 = 100.0%; direct calls 0, wrong 0
+
+[lexicon + classifier, up to 2 follow-ups] params {"a":0.3,"b":0,"rules":1,"callP":0.8,"callLex":6,"miss":0.05,"minGain":0.05}
+TRAIN (cross-validated): success 435/460 = 94.6%, wrong direct calls 0 (0.0%), avg follow-ups 1.95
+  situation 345/360 = 95.8%; direct calls 42, wrong 0
+  RULES     55/65 = 84.6%; direct calls 0, wrong 0
+  OUT       35/35 = 100.0%; direct calls 0, wrong 0
+
+[classifier required, up to 1 follow-up] params {"a":0.8,"b":1,"rules":2,"callP":0.95,"callLex":6,"miss":0.2,"minGain":0.05}
+TRAIN (cross-validated): success 430/460 = 93.5%, wrong direct calls 9 (2.0%), avg follow-ups 0.47
+  situation 332/360 = 92.2%; direct calls 176, wrong 9
+  RULES     63/65 = 96.9%; direct calls 0, wrong 0
+  OUT       35/35 = 100.0%; direct calls 0, wrong 0
+
+[classifier required, up to 2 follow-ups] params {"a":0.8,"b":1,"rules":2,"callP":0.95,"callLex":6,"miss":0.2,"minGain":0.05}
+TRAIN (cross-validated): success 431/460 = 93.7%, wrong direct calls 9 (2.0%), avg follow-ups 0.83
+  situation 333/360 = 92.5%; direct calls 182, wrong 9
+  RULES     63/65 = 96.9%; direct calls 0, wrong 0
+  OUT       35/35 = 100.0%; direct calls 0, wrong 0
+
+=== HOLDOUT v3 (300, never read; scored once) ===
+lexicon only, no follow-up: success 267/300 = 89.0%, wrong direct calls 0 (0.0%), avg follow-ups 0.00
+  situation 210/240 = 87.5%; direct calls 1, wrong 0
+  OUT       20/20 = 100.0%; direct calls 0, wrong 0
+  RULES     37/40 = 92.5%; direct calls 0, wrong 0
+lexicon + classifier, no follow-up: success 291/300 = 97.0%, wrong direct calls 0 (0.0%), avg follow-ups 0.00
+  situation 231/240 = 96.3%; direct calls 0, wrong 0
+  OUT       20/20 = 100.0%; direct calls 0, wrong 0
+  RULES     40/40 = 100.0%; direct calls 0, wrong 0
+lexicon + classifier, up to 1 follow-up: success 280/300 = 93.3%, wrong direct calls 0 (0.0%), avg follow-ups 1.00
+  situation 223/240 = 92.9%; direct calls 10, wrong 0
+  OUT       20/20 = 100.0%; direct calls 0, wrong 0
+  RULES     37/40 = 92.5%; direct calls 0, wrong 0
+lexicon + classifier, up to 2 follow-ups: success 281/300 = 93.7%, wrong direct calls 0 (0.0%), avg follow-ups 1.96
+  situation 224/240 = 93.3%; direct calls 24, wrong 0
+  OUT       20/20 = 100.0%; direct calls 0, wrong 0
+  RULES     37/40 = 92.5%; direct calls 0, wrong 0
+classifier required, up to 1 follow-up: success 288/300 = 96.0%, wrong direct calls 6 (2.0%), avg follow-ups 0.40
+  situation 229/240 = 95.4%; direct calls 121, wrong 5
+  OUT       19/20 = 95.0%; direct calls 1, wrong 1
+  RULES     40/40 = 100.0%; direct calls 0, wrong 0
+classifier required, up to 2 follow-ups: success 288/300 = 96.0%, wrong direct calls 6 (2.0%), avg follow-ups 0.66
+  situation 229/240 = 95.4%; direct calls 124, wrong 5
+  OUT       19/20 = 95.0%; direct calls 1, wrong 1
+  RULES     40/40 = 100.0%; direct calls 0, wrong 0
