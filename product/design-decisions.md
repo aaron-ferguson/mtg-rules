@@ -13,6 +13,7 @@ An FAQ-style quick reference for the most frequent mistakes, each with the resol
 
 ## D3. Global lens: format + competition level
 An always-visible selector for **format** (Commander, Modern, Standard, ...) and **REL** (Regular, Competitive, Professional). Every screen filters through it: rulings, the quick reference, ban checks, rule history.
+- **Amended (owner, 2026-12-07):** the selector moved from the header into Settings, at the top (Format, then Competition level). It still applies to every screen; answers restate the format and REL they used.
 - **Ban lists:** is card X banned in format Y, when, and the context of the ban.
 - **Rule history:** when a rule changed and why, using the existing `id_moves` data and release diffs.
 - **Decided (owner, 2026-12-05): every format/REL pairing is valid.** Rules determine how cards interact; REL determines the penalty for breaking a rule. They are independent, so the format only selects the ban list (card legality) and never restricts which rules or penalties apply.
