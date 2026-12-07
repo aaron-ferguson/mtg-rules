@@ -31,7 +31,7 @@ Tabs:     Judge  |  Rulings  |  Settings          (no header bar)
 Judge:    describe → one question (sometimes) → the call, as a chat thread
 Rulings:  search · Recent calls (See all → Call log) · Common questions (See all → all, grouped)
 Settings: Format · Competition level · Answers · Appearance · Your data · Rules data
-Sheets:   Log this call, Export, Judge! Pro (paywall), Show to judge (full screen)
+Sheets:   Log this call, Export, Support Judge! (donation), Appeal the ruling, Show to judge (full screen)
 ```
 
 - **One place per control.** Format and REL live only in Settings. No screen asks for them again.
@@ -59,7 +59,7 @@ Sheets:   Log this call, Export, Judge! Pro (paywall), Show to judge (full scree
 ### Settings, grouped by how often each changes a ruling
 1. **Format** (picks the ban list; Premodern labelled community-run).
 2. **Competition level** (picks the penalty).
-3. **Answers:** Quick (free, offline) or AI · Pro (paid, online), and the plan with Get Pro or Manage.
+3. **Answers:** appeals left this month, and **Support Judge!** (donation). Everything is free; see `appeals-and-donations.md`.
 4. **Appearance:** System, Light, Dark.
 5. **Your data:** call log count with Open; sync with an account (planned).
 6. **Rules data:** each document with its effective date; saved on the phone for offline use.
@@ -71,7 +71,7 @@ Sheets:   Log this call, Export, Judge! Pro (paywall), Show to judge (full scree
 2. **Call updated / Call stands** banner, after any follow-up.
 3. **What I understood:** the facts the call rests on, as short bullets, with the format and REL used. This is where a misunderstanding gets caught.
 4. **Proposed call** card: the brass "Proposed call" tag, a hedged headline, the consequence, the basis line ("Applies at Regular REL: JAR fix; IPG penalties do not apply", or "A game rule: applies at every event type"), then **Show to judge**, **Log call** and **Export**.
-5. AI explanation (Pro only), visually different from the call. States it can be wrong.
+5. **Appeal the ruling** button. An appeal answer is visually different from the call, tagged "AI review · not an official ruling", and the appeal screen says it is answered by an AI assistant, not a human judge.
 6. Evidence rows, each showing a summary before it opens: **Rules** (the cited ids; opens to verbatim text with effective dates and a note naming the section, "excerpt" where shortened, and the IPG penalty), **Cards** (Oracle text, legality in the current format, image online only), **Steps** (how to apply it).
 7. Quick replies and the reply box (section 2).
 
@@ -85,7 +85,7 @@ Copy rules: headlines are hedged ("Likely…"); never "the ruling is". Do not in
 | Offline must not look like an error; do not rely on colour alone; say what still works | [Google offline and sync guidelines](https://developers.google.com/open-health-stack/design/offline-sync-guideline), [web.dev offline UX](https://web.dev/articles/offline-ux-design-guidelines) | Soft blue-grey banner listing what works; "Saved on this phone" labels; effective dates in Settings. |
 | Voice: let people review and edit the transcript before sending; never drop typed text | [Android Authority on Google voice search](https://androidauthority.com/google-voice-search-big-revamp-3693696), [AssemblyAI dictation guide](https://assemblyai.com/blog/dictation-features) | Live transcript, then "Done, edit before sending"; spoken text appends to typed text; nothing sends automatically. |
 | Citations should be visible and styled differently from the answer; evidence as progressive disclosure | [NN/g on explainable AI](https://www.nngroup.com/articles/explainable-ai/), [ServiceTitan evidence disclosure](https://anvil.servicetitan.com/docs/kits/ai-kit/patterns/evidence-disclosure) | Call first; rule ids visible on the closed Rules row; each opens to verbatim text. |
-| One sheet, one job | [NN/g on bottom sheets](https://www.nngroup.com/articles/bottom-sheet/) | Log, Export, Pro and Show to judge are each one sheet. |
+| One sheet, one job | [NN/g on bottom sheets](https://www.nngroup.com/articles/bottom-sheet/) | Log, Export, Appeal, Support and Show to judge are each one sheet. |
 | Trust and weight: navy and slate with one restrained accent | [law firm palettes](https://www.inspoai.io/blogs/law-firm-color-palette), [corporate palette guide](https://madegooddesigns.com/?p=7372) | Palette in section 6. No saturated or playful colours near rulings. |
 | Dark theme: dark grey-blue not pure black, lighter surfaces for elevation, desaturated accents | [Material dark theme](https://m2.material.io/design/color/dark-theme), [Toptal dark mode tips](https://www.toptal.com/designers/ui/dark-mode-ui-design-tips) | Dark tokens in section 6; elevation by surface lightness. |
 
@@ -101,7 +101,7 @@ Not sourced (design judgement, test before relying on it): the reply box at the 
 | Rule history (from `id_moves.json`, release diffs) | Works (deferred) | Works (deferred) |
 | Ban lists, card legality | Shows the saved list with its retrieval date | Refreshes from source |
 | Card images | Not available; Oracle text only if cached | Works (Scryfall) |
-| AI answers (paid) | Not available; say so and offer Quick | Works |
+| Appeals (free, limited) | Not available; say so; the engine's ruling still works | Works |
 | Escalation to head judge | Queue (planned) | Works (planned) |
 
 Free is the text search and must stay usable offline. Anyone who uses the LLM feature pays; the LLM is online only. Card images are online only so local storage stays small.
@@ -125,7 +125,7 @@ Free is the text search and must stay usable offline. Anyone who uses the LLM fe
 | primary / onPrimary | `#14284B` / `#FFFFFF` | `#DCE6F7` / `#0B1220` | Primary buttons, active tab |
 | accent | `#2A5BB5` | `#8DB0F2` | Links, citations, focus |
 | brass / onBrass | `#C2A15A` / `#231A06` | `#D4B36C` / `#231A06` | Only the "Proposed call" tag. |
-| ai (bg / ink) | `#E1EEEE` / `#0E4F52` | `#12363A` / `#8FD8DB` | AI explanation, Pro prompts |
+| ai (bg / ink) | `#E1EEEE` / `#0E4F52` | `#12363A` / `#8FD8DB` | Appeal answers |
 | offline (bg / ink) | `#E3E9F2` / `#2B3B55` | `#1B2A45` / `#BDD0F2` | Offline banner |
 | ok (bg / ink) | `#DFF0E6` / `#1C5A37` | `#173A28` / `#9FDDB7` | Accepted badge, Call stands |
 | changed (bg / ink) | `#F6EBD3` / `#6B4A0E` | `#3A2F17` / `#E9C981` | Changed badge, Call updated |

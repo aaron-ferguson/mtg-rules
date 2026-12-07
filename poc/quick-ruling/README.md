@@ -58,7 +58,7 @@ For comparison, the 27 judge-written scenarios in `tests/scenarios.json` find an
    default to "Which of these happened?" (three choices, each one tap from the call)** and answer directly only above a
    strict threshold. That fits the prototype's "One question first" pattern.
 3. **Not validated: card interactions without AI.** Keyword search cannot reason about how two cards interact. Free mode
-   should show the relevant rules and card text and say "ask a judge", or offer Pro, never a headline call.
+   should show the relevant rules and card text and say "ask a judge", or offer an appeal, never a headline call.
 4. The lexicon is brittle: wrong calls came from single words ("grabbed", "I swear", "can I ask my friend"). A real
    build needs negative cues, a bigger curated vocabulary with tests, and real player text.
 
@@ -75,4 +75,37 @@ For comparison, the 27 judge-written scenarios in `tests/scenarios.json` find an
 Collect **100+ real descriptions** from store judges and players (the free web test in `product/test-before-paying.md`
 can collect them, with consent), label them, and re-run. Proposed kill criterion, for the owner to confirm:
 **if fewer than 80% of real descriptions have the right situation in the top three**, Quick mode becomes a situation
-picker (browse and search only) and free-text calls are Pro-only.
+picker (browse and search only) and free-text calls go to an appeal.
+
+## Round 2 (2026-12-07): toward 90%
+
+Files: `exam.mjs` (routing: direct call, "Which of these happened?" with three choices, rules search, or "unclear"),
+`card_engine.mjs` + `helpers.json` (card names, Oracle text and official rulings from Scryfall, and a helper map from
+Oracle/question patterns to CR rules), `card_eval_dev.mjs`. Handoff notes: `HANDOFF.md`.
+
+**Success** means the player reaches the right answer in at most one tap: a correct direct call, the right situation
+among three choices, a rules question routed to rules search, or an out-of-scope question not answered. While tuning,
+a wrong direct call costs four successes.
+
+| Set | Items | Success | Wrong direct calls |
+|---|---|---|---|
+| Dev (seen while building) | 160 | 97.5% | 0 |
+| **Blind holdout v2** (written by a separate agent, scored once) | 300 | **86.0%** | **0.3%** (1) |
+
+- Holdout by kind: situations 85% (204/240), rules questions 85% (34/40), out of scope 100%.
+- Weakest situations: stalling 4/10, failure to maintain game state 6/10; tardiness, outside assistance, loops and
+  cheating 7/10 each. The dev/holdout gap (97.5 to 86) is overfitting to one author's wording.
+- **The 90% target is not met.** v2 is now used up; the next measurement needs a new blind set (v3), ideally real
+  player text from the web test.
+
+**Card interactions** (20 expert questions from `validation/cases.jsonl`):
+
+| | Plain search | Card engine |
+|---|---|---|
+| At least one cited rule found | 50% (top 10) | 75% (top 5) |
+| Share of cited rules in the top 10 | 22% | 42% |
+| Card names found in the question | | 37 / 51 |
+
+Better evidence, but evidence isn't a ruling: the top official Scryfall rulings directly answer only 1 or 2 of the
+first 10 hard questions. Multi-card interactions don't reach a ruling without AI; that is what "Appeal the ruling" is
+for (`product/appeals-and-donations.md`).
