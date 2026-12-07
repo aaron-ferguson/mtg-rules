@@ -1,0 +1,60 @@
+{"id": "rn-blb-01", "X": "NO", "Y": "YES", "why_X": "No card text or rulings; rules don't say land drops add up.", "why_Y": "Hugs ruling states three lands with Exploration."}
+{"id": "rn-blb-02", "X": "YES", "Y": "NO", "why_X": "Card ruling: either target illegal means no damage dealt.", "why_Y": "Only generic rules; no card text or rulings."}
+{"id": "rn-blb-03", "X": "YES", "Y": "YES", "why_X": "Ruling: dual-type entering triggers only once.", "why_Y": "Ruling: dual-type entering triggers only once."}
+{"id": "rn-blb-04", "X": "YES", "Y": "YES", "why_X": "Ruling: triggers for each when they die together.", "why_Y": "Ruling: triggers for each when they die together."}
+{"id": "rn-blb-05", "X": "NO", "Y": "YES", "why_X": "Only gift rules; no Gerbils text or countered-spell ruling.", "why_Y": "Ruling: countered gift spell gives no gift; Gerbils needs gift."}
+{"id": "rn-blb-06", "X": "NO", "Y": "NO", "why_X": "Cruelclaw missing; no rule saying X is 0 for alternative cost.", "why_Y": "Alternative cost shown, but X=0 rule absent; similar rulings misleading."}
+{"id": "rn-blb-07", "X": "NO", "Y": "YES", "why_X": "Wrong card retrieved (different Mockingbird).", "why_Y": "Ruling: counts all mana spent, not just X."}
+{"id": "rn-blb-08", "X": "YES", "Y": "YES", "why_X": "Ruling: token still copies last-known values.", "why_Y": "Ruling: token still copies last-known values."}
+{"id": "rn-blb-09", "X": "YES", "Y": "NO", "why_X": "Lynx ruling: protection can't prevent damage.", "why_Y": "Only protection rules; Lynx card absent, points to prevention."}
+{"id": "rn-blb-10", "X": "NO", "Y": "YES", "why_X": "Only trample rules; Flamecaller card absent.", "why_Y": "Ruling: divide original damage before adding 1."}
+{"id": "rn-blb-11", "X": "YES", "Y": "NO", "why_X": "Maha ruling: modifying effects still apply.", "why_Y": "Only generic base P/T rules; no cards or rulings."}
+{"id": "rn-blb-12", "X": "YES", "Y": "NO", "why_X": "Ygra ruling: dying creatures are Food, trigger works.", "why_Y": "Only Food/dies rules; Ygra card absent."}
+{"id": "rn-dsk-01", "X": "YES", "Y": "YES", "why_X": "Leyline ruling: dies triggers won't trigger.", "why_Y": "Leyline ruling: dies triggers won't trigger."}
+{"id": "rn-dsk-02", "X": "YES", "Y": "YES", "why_X": "Leyline ruling names Hollow One; discards still count.", "why_Y": "Hollow One ruling: reduced even if cards not in graveyard."}
+{"id": "rn-dsk-03", "X": "YES", "Y": "YES", "why_X": "Ruling: token copy won't return.", "why_Y": "Ruling: token copy won't return."}
+{"id": "rn-dsk-04", "X": "YES", "Y": "NO", "why_X": "Ruling: power checked only on entry; still draw.", "why_Y": "Only generic glossary/rules; card absent."}
+{"id": "rn-dsk-05", "X": "YES", "Y": "YES", "why_X": "Ruling: multiple sources at once trigger once.", "why_Y": "Ruling: multiple sources at once trigger once."}
+{"id": "rn-dsk-06", "X": "NO", "Y": "YES", "why_X": "Only life rules; Nemesis card absent.", "why_Y": "Ruling: no life gain even after Nemesis leaves."}
+{"id": "rn-dsk-07", "X": "NO", "Y": "YES", "why_X": "Wrong Kaito retrieved; nothing on not being declared attacker.", "why_Y": "Ruling: never declared as attacker."}
+{"id": "rn-dsk-08", "X": "NO", "Y": "YES", "why_X": "Wrong Valgavoth retrieved; no relevant rulings.", "why_Y": "Ruling: cannot choose to pay mana cost."}
+{"id": "rn-dsk-09", "X": "YES", "Y": "YES", "why_X": "Ruling: not in graveyard yet as it resolves.", "why_Y": "Ruling: not in graveyard yet as it resolves."}
+{"id": "rn-dsk-10", "X": "YES", "Y": "YES", "why_X": "Ruling: illegal target, no life loss.", "why_Y": "Ruling: illegal target, no life loss."}
+{"id": "rn-dsk-11", "X": "NO", "Y": "YES", "why_X": "Only hand-size rules; neither card nor timestamp ruling.", "why_Y": "Winter ruling gives this exact Reliquary Tower ordering."}
+{"id": "rn-dsk-12", "X": "YES", "Y": "NO", "why_X": "Ruling: no additional main phase.", "why_Y": "Only main phase rules; card absent."}
+{"id": "rn-dft-01", "X": "YES", "Y": "YES", "why_X": "Ruling: new object, exhaust usable again.", "why_Y": "Ruling: new object, exhaust usable again."}
+{"id": "rn-dft-02", "X": "PARTIAL", "Y": "PARTIAL", "why_X": "Speed is a player value that only increases; inference needed.", "why_Y": "Speed tracked per player, only increases; no direct statement."}
+{"id": "rn-dft-03", "X": "YES", "Y": "NO", "why_X": "Hazoret ruling: already-blocked creature stays blocked.", "why_Y": "Only blocking rules; card absent; needs inference."}
+{"id": "rn-dft-04", "X": "PARTIAL", "Y": "YES", "why_X": "506.4 removal list omits this; card absent, inference needed.", "why_Y": "Ketramose ruling: keeps attacking if exile count drops."}
+{"id": "rn-dft-05", "X": "YES", "Y": "NO", "why_X": "Ruling: removed from stack with no effect.", "why_Y": "Only token/cleanup rules; card absent."}
+{"id": "rn-dft-06", "X": "YES", "Y": "YES", "why_X": "Gearhulk ruling: bounce to hand normally.", "why_Y": "CR 122.1h: finality only replaces graveyard; hand is fine."}
+{"id": "rn-dft-07", "X": "NO", "Y": "YES", "why_X": "Only land/mayhem rules; Bloodghast absent.", "why_Y": "Ruling: must already be in graveyard when land enters."}
+{"id": "rn-dft-08", "X": "YES", "Y": "YES", "why_X": "Ruling: colorless imprint means no mana.", "why_Y": "Ruling: colorless imprint means no mana."}
+{"id": "rn-dft-09", "X": "YES", "Y": "YES", "why_X": "Ruling: no control of attached Equipment.", "why_Y": "Ruling: no control of attached Equipment."}
+{"id": "rn-dft-10", "X": "NO", "Y": "YES", "why_X": "Only crew rules; card absent.", "why_Y": "Token text: crews as though power were greater, not actual."}
+{"id": "rn-dft-11", "X": "PARTIAL", "Y": "YES", "why_X": "506.4 removal list omits this; card absent, inference needed.", "why_Y": "Ruling: continues to be attacked."}
+{"id": "rn-tdm-01", "X": "YES", "Y": "YES", "why_X": "Ruling: tokens never declared as attackers.", "why_Y": "Ruling: tokens never declared as attackers."}
+{"id": "rn-tdm-02", "X": "YES", "Y": "NO", "why_X": "Elspeth ruling: extra tokens also tapped and attacking.", "why_Y": "Only mobilize rules; Elspeth absent."}
+{"id": "rn-tdm-03", "X": "YES", "Y": "NO", "why_X": "Ruling: triggers for each creature dying together.", "why_Y": "Wrong Anafenza retrieved; rulings irrelevant."}
+{"id": "rn-tdm-04", "X": "YES", "Y": "NO", "why_X": "Cutter ruling: attach to only one Monk.", "why_Y": "Cutter absent; Doubling Season ruling suggests both tokens get everything."}
+{"id": "rn-tdm-05", "X": "NO", "Y": "YES", "why_X": "Only generic trigger rules; Craterhoof absent.", "why_Y": "Ruling: only creatures controlled at resolution."}
+{"id": "rn-tdm-06", "X": "YES", "Y": "NO", "why_X": "Ruling: keeps abilities after power drops.", "why_Y": "Only trample/power rules; card absent."}
+{"id": "rn-tdm-07", "X": "YES", "Y": "YES", "why_X": "Ruling: search happens even if land not destroyed.", "why_Y": "Ruling: search happens even if land not destroyed."}
+{"id": "rn-tdm-08", "X": "NO", "Y": "YES", "why_X": "Only unrelated rules; Priest absent.", "why_Y": "Ruling: no exile means no token."}
+{"id": "rn-tdm-09", "X": "YES", "Y": "YES", "why_X": "Ruling: both kinds of spells count for storm.", "why_Y": "Ruling: both kinds of spells count for storm."}
+{"id": "rn-tdm-10", "X": "NO", "Y": "YES", "why_X": "Only stack/priority rules; Tersa absent.", "why_Y": "Ruling: rechecks on resolution, does nothing."}
+{"id": "rn-tdm-11", "X": "NO", "Y": "YES", "why_X": "Only delve/life rules; neither card present.", "why_Y": "Teval ruling: mana value uses chosen X; delve unaffected."}
+{"id": "mjb-ntr-ecl-01", "X": "YES", "Y": "YES", "why_X": "Rulings plus card texts give all three parts directly.", "why_Y": "Rulings plus card texts give all three parts directly."}
+{"id": "mjb-ntr-ecl-02", "X": "NO", "Y": "NO", "why_X": "No statement that choice is made on resolution; cost ruling misleads.", "why_Y": "Blight definition only; cost ruling suggests opponent cannot interfere."}
+{"id": "mjb-ntr-ecl-03", "X": "NO", "Y": "PARTIAL", "why_X": "Brigid Command absent; no partial-resolution ruling.", "why_Y": "Partial-resolution ruling plus type loss; requires multi-step combining."}
+{"id": "mjb-ntr-ecl-04", "X": "PARTIAL", "Y": "PARTIAL", "why_X": "Sword ruling hints death on tap; SBA timing and trigger left unstated.", "why_Y": "Sword ruling hints death on tap; SBA timing and trigger left unstated."}
+{"id": "mjb-ntr-ecl-05", "X": "NO", "Y": "NO", "why_X": "Two replacements shown; rule letting you choose between them absent.", "why_Y": "Two replacements shown; rule letting you choose between them absent."}
+{"id": "mjb-ntr-ecl-06", "X": "YES", "Y": "YES", "why_X": "Card texts give X=3 cap; ruling: put-in creatures not declared attackers.", "why_Y": "Card texts give X=3 cap; ruling: put-in creatures not declared attackers."}
+{"id": "mjb-ntr-tla-01", "X": "NO", "Y": "NO", "why_X": "Nothing on X counted at resolution or draw trigger independence.", "why_Y": "Nothing on X counted at resolution or draw trigger independence."}
+{"id": "mjb-ntr-tla-02", "X": "PARTIAL", "Y": "NO", "why_X": "Right cards; layer ordering keeping Wellspring a creature absent.", "why_Y": "Wrong cards retrieved (Wellspring aura, Beck); Valkyrie Call missing."}
+{"id": "mjb-ntr-tla-03", "X": "PARTIAL", "Y": "PARTIAL", "why_X": "Ruling: no counters copied; noncreature-not-Hero step unstated.", "why_Y": "Ruling: no counters copied; noncreature-not-Hero step unstated."}
+{"id": "mjb-ntr-tla-04", "X": "YES", "Y": "YES", "why_X": "Ruling: counters go on any tapped opposing creature; untargeted.", "why_Y": "Ruling: counters go on any tapped opposing creature; untargeted."}
+{"id": "mjb-ntr-spm-01", "X": "NO", "Y": "NO", "why_X": "No rule on copy transforming first or transform not entering.", "why_Y": "No rule on copy transforming first or transform not entering."}
+{"id": "mjb-ntr-spm-02", "X": "YES", "Y": "YES", "why_X": "Card texts: doubled to two counters, one C per counter.", "why_Y": "Card texts: doubled to two counters, one C per counter."}
+{"id": "mjb-ntr-spm-03", "X": "PARTIAL", "Y": "NO", "why_X": "Hexproof and 608.2b present; partial-target outcome needs combining.", "why_Y": "Only Parker Luck text; no illegal-target or hexproof rules."}
+{"id": "mjb-ntr-spm-04", "X": "NO", "Y": "NO", "why_X": "Jackal text only; nothing says power checked only on cast.", "why_Y": "No cards; only copy and power rules."}

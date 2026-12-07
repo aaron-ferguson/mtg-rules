@@ -121,3 +121,65 @@ missing (4). A first grading pass found blank card text, caused by Scryfall rate
 Better evidence, but evidence isn't a ruling: the top official Scryfall rulings directly answer only 1 or 2 of the
 first 10 hard questions. Multi-card interactions don't reach a ruling without AI; that is what the AI judge appeal is
 for (`product/appeals-and-donations.md`).
+
+## Round 3 (2026-12-07): no-AI ideas tested
+
+The owner tabled AI appeals; these test the ideas in `product/engine-accuracy-ideas.md`. New blind sets, written by
+separate agents that never saw the engine: `data/holdout/situations_v3.jsonl` (300, with each writer's own answers
+to the follow-up questions) and `data/holdout/card_cases_v2.jsonl` (60, phrased casually: nicknames, typos,
+descriptions instead of names).
+
+### Situations (`dialog.mjs`, `situation_facts.json`): classifier and follow-up questions
+
+Trained and tuned on dev 160 + v2 300 (the v2 holdout became training data after its one scoring). v3 scored once:
+
+| Engine | Success (≤ 1 tap) | Direct calls | Wrong direct calls |
+|---|---|---|---|
+| Lexicon only (round 2 engine) | 89.0% | 1 | 0 |
+| **Lexicon + small text classifier** | **97.0%** | 0 | 0 |
+| Lexicon + classifier + 1 follow-up question (classifier required) | 96.0% | 122 of 300 | 6 (2.0%) |
+| Same, up to 2 follow-ups | 96.0% | 125 | 6 (2.0%) |
+
+- The classifier (naive Bayes over words and letter groups, a few hundred KB, runs on the phone, no per-use cost) is
+  the big gain: situations 87.5% → 96.3%, rules questions 92.5% → 100%.
+- Follow-up questions turn "pick one of three" into a direct answer for about half the questions, at a 2% wrong-call
+  rate. Without them the app never answers directly but is one tap from right 97% of the time. Product choice:
+  ask a follow-up only when the top two candidates are close, and keep the three choices as the fallback.
+- Caution: both training data and v3 were written by AI agents imitating players. The classifier may be learning
+  that style. Real player text (Stage A web test) is the test that matters.
+
+### Cards (`confirm.mjs`, `confirm_eval.mjs`): find the cards, then confirm them
+
+Layers: exact names (capitalised or not; a short name shared by several cards, like "Kaito", becomes a choice) ·
+loose names (punctuation, hyphens, a dropped "the") · capitalised acronyms ("FOMO") · nicknames (`nicknames.json`)
+· typo-tolerant match on distinctive name words · Scryfall fuzzy-name API · descriptions ("the lynx that stops
+prevention" → Scryfall search by type, mana value and rules words; top 3 as a choice). The phone ships only the
+name list; card text and rulings come from the API when needed.
+
+| Set | Cards found, round 2 | Cards found, round 3 | Questions with exactly the right cards |
+|---|---|---|---|
+| dev (20, `validation/cases.jsonl`) | 78% | 92% | 55% → 85% |
+| card holdout v1 (60) | 87% | 97% | 60% → 83% |
+| card holdout v2 (60, casual) | 49% | **68% at first blind run**, 85% after fixes made using its miss list | 33% → 75% |
+
+v2 is now a dev set for card finding; the next blind measure needs new text, ideally real.
+
+### Cards: does the shown evidence answer the question? (blind grader, v2)
+
+Before/after shown to the grader in random order, without knowing which was which:
+
+| Evidence | Yes | Partly | No |
+|---|---|---|---|
+| Round 2 (cards detected from the text, no confirmation) | 33% | 8% | 58% |
+| **Round 3 (cards confirmed, picker for any missing)** | **80%** | 10% | 10% |
+
+By difficulty, round 3: easy 23/24 yes, medium 21/24, hard 4/12.
+
+- Confirming the cards is almost all of the gain: once the right cards are on screen, their own official rulings
+  answer most easy and medium questions.
+- **Rulings from similar cards (`ruling_bank.mjs`) didn't help here:** never the deciding evidence, once misleading.
+  Kept as research; not shown to players until it is better targeted.
+- Caution: 46 of these 60 cases come from Wizards release notes, which is also where many Scryfall rulings come
+  from, so "the card's own ruling answers it" is easier here than for real table questions.
+- Hard cases (stack and casting order, replacement choices, values locked in on resolution) stay at about 1 in 3.
+  These need the interaction recipes and calculators from the ideas list.
