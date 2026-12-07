@@ -1,35 +1,33 @@
-# Appeals and donations
+# AI judge appeals and donations
 
-Status: proposal, 2026-12-07. Replaces the paid "Judge! Pro" tier. Sources and verbatim quotes are in
+Status: proposal with owner decisions, 2026-12-07. Replaces the paid "Judge! Pro" tier. Sources and verbatim quotes are in
 [../reference/donations-and-appeals-research.md](../reference/donations-and-appeals-research.md) and
 [../reference/legal-and-store-research.md](../reference/legal-and-store-research.md). Not legal advice.
 
 ## Summary
 
-- The app is free. Every ruling the engine gives, all rules text, and all card data are free, offline where possible,
-  and never behind a payment.
-- **Appeal the ruling** is a second opinion, answered by one call to Claude Haiku 5.5. It is free with a fair-use
-  limit that is **the same for everyone**.
+- The app is free. Every ruling the engine gives, all rules text, and all card images and data (Scryfall) are free,
+  shown before any appeal, and never behind a payment.
+- **AI judge appeals** are a second opinion, answered by one call to Claude Haiku 5.5. Every player gets a free
+  allowance; players who want more can buy extra AI judge appeals (the extra AI usage).
 - **Support Judge!** replaces "Get Pro" in the same places. Donations are one-off tips that unlock nothing except
   an optional cosmetic thank-you.
-- Disclose the AI on the appeal screen. The button can say "Appeal the ruling"; the screen cannot hide that an AI
-  answers it.
+- The name says it: the button reads **"AI judge appeal"**, and the screen says it is not a human judge.
 
-## Your assumptions, checked
+## Owner decisions (2026-12-07)
 
-| Assumption | Verdict | Why |
+| Topic | Decision | What the build must do |
 |---|---|---|
-| Scryfall is fine because we won't paywall Scryfall images or data | **Mostly true.** It becomes false if appeals are sold | Scryfall's terms: "You may not 'paywall' access to Scryfall data". An appeal answer that quotes Oracle text or rulings would be Scryfall data behind a payment. Fix: answers cite cards and link to the free card page instead of reproducing their text, and appeals stay free. |
-| Selling extra appeals is fine because you pay for our engine, not for Scryfall | **Not safe.** The stores allow it; Wizards' Fan Content Policy is the problem | The FCP says you can't require payment to access your Fan Content. An appeal answer explains Wizards' rules and card text, so it is very likely Fan Content. "You pay for compute" is a fair argument, but it isn't in the policy, and Wizards can object at any time (Delver Lens was pulled from Google Play after a Wizards claim). Paid apps like MagicJudge show tolerance, not permission. |
-| "Supporters get more appeals" avoids the problem | **No** | It is the same as selling appeals. Apple would also require it to go through in-app purchase (3.2.1(vii)). |
-| The app is free if you never appeal | **True**, and it is the right line to hold | Keep the engine's ruling, rules and cards free and identical for everyone. |
-| We don't need to label it AI | **Partly.** No "AI" on the button is fine; no disclosure at all is not | Anthropic's Usage Policy requires telling users they are "interacting with AI rather than a human" at the start or in the interface. The EU AI Act transparency duty applies from 2 Aug 2026. Apple 5.1.2(i) needs consent before sharing data with a third-party AI. "Appeal" makes this more important: at a real event an appeal goes to a human Head Judge. |
+| Scryfall | Card images and data are always free, shown with the engine's ruling and before any appeal. Not in question. | Keep card data out of anything purchasable as a product: the purchase buys AI usage, never card access. Answers link to the card page. |
+| Extra appeals | Paid packs of extra AI judge appeals are allowed: the purchase is extra AI usage, on top of a free allowance. The engine's ruling, rules and card data stay free. | Store in-app purchase (consumable); purchased appeals never expire (Apple 3.1.1); server-side ledger; price shown before purchase. |
+| AI label | Call the feature **"AI judge appeal"**. | Disclosure, consent and answer tag below. |
+| Budget | **$5 a month global budget during testing.** | Hard stop and alarms (below). |
 
-Safe ways to use money for appeals:
-
-1. Donations fund a **shared monthly pool** ("donations keep appeals free for everyone"). No individual gets more.
-2. Ask Wizards in writing whether paid appeal credits are acceptable. A "no" before launch is cheap; a takedown after
-   launch is not.
+Recorded risk (research, not a blocker): Wizards' Fan Content Policy says fans can't be charged to access fan
+content, and Wizards could read paid appeals that way. Framing the purchase as AI usage on top of a free allowance,
+with everything else free, is the strongest version of the owner's position. A short note to Wizards before paid
+packs go live would settle it cheaply. Research and quotes:
+[../reference/donations-and-appeals-research.md](../reference/donations-and-appeals-research.md), section C.
 
 ## Appeal design ("very tight controls")
 
@@ -61,15 +59,16 @@ per-IP rate limit. Accounts later carry the same limits.
 
 | Limit | Value | Notes |
 |---|---|---|
-| Appeals per player per day | **3** | One bad ruling at a table rarely needs more. |
-| Appeals per player per month | **20** | |
+| Free AI judge appeals per player per day | **3** | One bad ruling at a table rarely needs more. |
+| Free AI judge appeals per player per month | **20** | |
+| Paid extra appeals | Packs, e.g. 10 for $0.99 (≈ $0.012 of AI cost; store keeps 15%) | Never expire; used after the free allowance; still capped at 20 a day for abuse. Before accounts, the ledger is tied to the install, so say purchases need an account to survive a reinstall. |
 | Tokens per appeal | ≤ 8,000 input, ≤ 1,200 output | Enforced per call, so no player can run long prompts. |
 | Tokens per player per month | ≤ 160,000 input, ≤ 24,000 output | Equals 20 maximum-size appeals; shown as appeals, never as tokens. |
-| Global monthly budget | **$25 at launch** (≈ 19,000 appeals) | Hard stop at 100%, alarms at 50% and 80%. Raise it as donations come in. |
+| Global monthly budget | **$5 during testing** (≈ 4,000 worst-case appeals); revisit at launch | Covers free appeals. Hard stop at 100%, alarms at 50% and 80%. Raise it as donations and purchases come in. |
 | Abuse | > 3 refused or out-of-scope appeals in a day locks appeals for that install for 24 h | |
 
-These are the same for donors and non-donors. When the global pool runs out, show "Appeals are paused until
-\<date\>; the engine's ruling still works."
+Donating doesn't change the limits. When the free budget runs out, show "Free AI judge appeals are paused until
+\<date\>; the engine's ruling still works." Purchased appeals keep working: they pay for their own AI usage.
 
 ### Cost math (Haiku 5.5: $0.10 per million input tokens, $0.50 per million output, ≤ 100K-token prompts)
 
@@ -84,7 +83,7 @@ These are the same for donors and non-donors. When the global pool runs out, sho
 |---|---|---|
 | 1,000 monthly users, 20% appeal 3× | 600 | ≈ $0.75 |
 | 5,000 monthly users, 20% appeal 3× | 3,000 | ≈ $4 |
-| 5,000 users all hitting the monthly cap (abuse) | 100,000 | ≈ $120, capped at the $25 pool |
+| 5,000 users all hitting the monthly cap (abuse) | 100,000 | ≈ $120, capped at the $5 budget |
 
 Cost isn't the real risk; abuse and wrong answers are. Donations at 0.1–2% of users giving $5–10 cover this many
 times over, so the limits are mainly there to stop bots and to keep appeals a second opinion, not a chat.
@@ -109,7 +108,7 @@ Placed where Pro used to be: the Settings row, the About screen, and the sheet t
 
 ## AI disclosure (the minimum)
 
-1. **Appeal screen, above Submit, every time:** "Appeals are answered by an AI assistant, not a human judge. It can be
+1. **Appeal screen, above Submit, every time:** "AI judge appeals are answered by an AI, not a human judge. It can be
    wrong; check the cited rules. Not an official ruling."
 2. **First appeal only, consent sheet:** "Your appeal text is sent to Anthropic (Claude), a third-party AI service.
    [Privacy policy] [Allow] [Cancel]."
@@ -119,7 +118,7 @@ Placed where Pro used to be: the Settings row, the About screen, and the sheet t
 
 ## Before launch
 
-- Write to Wizards (fan content) and Scryfall describing the free app, the free appeals and the donation tips.
+- Write to Wizards (fan content) and Scryfall describing the free app, the free allowance plus paid extra AI judge appeals, and the donation tips.
 - Read EU AI Act Article 50 and the Commission's guidelines directly (the research could only reach summaries).
 - Check Anthropic's supported regions for each launch country.
 - Privacy policy names Anthropic; App Store privacy labels and Play data-safety form list the appeal text.

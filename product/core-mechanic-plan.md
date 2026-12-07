@@ -45,7 +45,7 @@ Search alone can't reason about how cards interact. Four things get most table q
    the app if linked) and mobile size are the open questions; a server-side simulation avoids linking. Time-boxed,
    1–2 days.
 
-The long tail of multi-card interactions goes to **Appeal the ruling** (`appeals-and-donations.md`). We should say
+The long tail of multi-card interactions goes to an **AI judge appeal** (`appeals-and-donations.md`). We should say
 plainly that 90% on multi-card interactions without AI is not in reach with the current approach.
 
 ## Next measurements

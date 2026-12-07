@@ -31,7 +31,7 @@ Tabs:     Judge  |  Rulings  |  Settings          (no header bar)
 Judge:    describe → one question (sometimes) → the call, as a chat thread
 Rulings:  search · Recent calls (See all → Call log) · Common questions (See all → all, grouped)
 Settings: Format · Competition level · Answers · Appearance · Your data · Rules data
-Sheets:   Log this call, Export, Support Judge! (donation), Appeal the ruling, Show to judge (full screen)
+Sheets:   Log this call, Export, Support Judge! (donation), AI judge appeal, Show to judge (full screen)
 ```
 
 - **One place per control.** Format and REL live only in Settings. No screen asks for them again.
@@ -71,7 +71,7 @@ Sheets:   Log this call, Export, Support Judge! (donation), Appeal the ruling, S
 2. **Call updated / Call stands** banner, after any follow-up.
 3. **What I understood:** the facts the call rests on, as short bullets, with the format and REL used. This is where a misunderstanding gets caught.
 4. **Proposed call** card: the brass "Proposed call" tag, a hedged headline, the consequence, the basis line ("Applies at Regular REL: JAR fix; IPG penalties do not apply", or "A game rule: applies at every event type"), then **Show to judge**, **Log call** and **Export**.
-5. **Appeal the ruling** button. An appeal answer is visually different from the call, tagged "AI review · not an official ruling", and the appeal screen says it is answered by an AI assistant, not a human judge.
+5. **AI judge appeal** button. An appeal answer is visually different from the call, tagged "AI review · not an official ruling", and the appeal screen says it is answered by an AI assistant, not a human judge.
 6. Evidence rows, each showing a summary before it opens: **Rules** (the cited ids; opens to verbatim text with effective dates and a note naming the section, "excerpt" where shortened, and the IPG penalty), **Cards** (Oracle text, legality in the current format, image online only), **Steps** (how to apply it).
 7. Quick replies and the reply box (section 2).
 
@@ -101,7 +101,7 @@ Not sourced (design judgement, test before relying on it): the reply box at the 
 | Rule history (from `id_moves.json`, release diffs) | Works (deferred) | Works (deferred) |
 | Ban lists, card legality | Shows the saved list with its retrieval date | Refreshes from source |
 | Card images | Not available; Oracle text only if cached | Works (Scryfall) |
-| Appeals (free, limited) | Not available; say so; the engine's ruling still works | Works |
+| AI judge appeals | Not available; say so; the engine's ruling still works | Works |
 | Escalation to head judge | Queue (planned) | Works (planned) |
 
 Free is the text search and must stay usable offline. Anyone who uses the LLM feature pays; the LLM is online only. Card images are online only so local storage stays small.

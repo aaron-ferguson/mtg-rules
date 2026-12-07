@@ -119,5 +119,5 @@ detected (11), a stack/casting rule missing (6), a nearby ruling that misleads (
 missing (4). A first grading pass found blank card text, caused by Scryfall rate-limiting parallel lookups; fixed.
 
 Better evidence, but evidence isn't a ruling: the top official Scryfall rulings directly answer only 1 or 2 of the
-first 10 hard questions. Multi-card interactions don't reach a ruling without AI; that is what "Appeal the ruling" is
+first 10 hard questions. Multi-card interactions don't reach a ruling without AI; that is what the AI judge appeal is
 for (`product/appeals-and-donations.md`).

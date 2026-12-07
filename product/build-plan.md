@@ -16,7 +16,7 @@ information architecture, the answer anatomy, the copy rules, the tokens, and th
 A phone app (iOS and Android first, web later) with three tabs. **Judge**: describe a situation by typing or voice and get a
 *proposed* call scoped to the selected format and REL, with verbatim rule text and effective dates. **Rulings**: search,
 common questions, and the call log. **Settings**: format, REL, answer mode, theme, data. Rules lookup, Quick calls,
-and the call log work **offline and free**. **Appeal the ruling** is an online, free, rate-limited second opinion answered by Claude Haiku 5.5, and **Support Judge!** takes one-off donations ([appeals-and-donations.md](appeals-and-donations.md)). Nothing is paid. Accounts come later to sync the
+and the call log work **offline and free**. **AI judge appeals** are an online second opinion answered by Claude Haiku 5.5: a free allowance for everyone, extra appeals purchasable. **Support Judge!** takes one-off donations ([appeals-and-donations.md](appeals-and-donations.md)). Rules and card data are never paid. Accounts come later to sync the
 call log, then to escalate calls to a head judge (D4). The app proposes; the judge decides.
 
 ---
@@ -37,7 +37,7 @@ call log, then to escalate calls to a head judge (D4). The app proposes; the jud
 | API (needed from Appeals onward) | **One TS service, Hono on Node**, modular monolith, in a container (Fly.io or Cloud Run) | `architecture-conventions.md` default. Hosts appeals and their per-player limits, data-pack and ban-list distribution, later sync and escalation. |
 | Database (from accounts onward) | **Postgres** (managed: Neon or Supabase Postgres) with **Drizzle** migrations | Relational fit for users, calls, events, memberships; forward-only migrations as code. |
 | Identity | **Delegated**: a managed OIDC provider (Clerk or Supabase Auth) with Sign in with Apple, Google, and email magic link | `product-readiness-conventions.md`: "Identity is delegated, not owned". Apple requires Sign in with Apple if other social logins are offered. |
-| Donations | **Consumable in-app tips** ($2.99 / $4.99 / $9.99) via StoreKit / Play Billing (`expo-iap`) | Tips unlock nothing, so there is no entitlement to verify. External links (Ko-fi) only on the website. See [appeals-and-donations.md](appeals-and-donations.md). |
+| Payments | **Consumable in-app purchases** via StoreKit / Play Billing (`expo-iap`): donation tips ($2.99 / $4.99 / $9.99) and extra AI judge appeal packs | Tips unlock nothing. Appeal packs go to a server-side ledger after the server verifies the store receipt; purchased appeals never expire. External links (Ko-fi) only on the website. See [appeals-and-donations.md](appeals-and-donations.md). |
 | AI (Appeal) | **Claude Haiku 5.5 only, server-side**: one structured-output call over evidence rules-core has already retrieved; no tool loop, no chat; output validated by Zod | Tight and cheap (≈ $0.0012 worst case per appeal). It may cite only ids it was given; key never on the device; prompt caching on the fixed prefix. Controls and limits in [appeals-and-donations.md](appeals-and-donations.md). |
 | Card data | **Scryfall**: bulk "Oracle cards" file processed into a compact offline pack (name, cost, type, Oracle text, legalities); images fetched online only | Matches design-principles section 5. Card-name list (~30k names) enables offline card recognition in free text. |
 | Ban lists | A scheduled job in the API (or GitHub Action) producing a signed **legality pack** with source URL and retrieval date per entry | D3: Wizards B&R page for official formats, Scryfall `banned:premodern` for Premodern. |
@@ -156,8 +156,8 @@ Accounts are deferred, but these choices cannot be retrofitted cheaply once real
 ### 5.2 Legal and policy (resolve before launch)
 
 12. **Wizards Fan Content Policy and trademarks.** Our understanding is that the policy restricts charging for access to fan
-    content and using Wizards' marks/logos; researched in `reference/legal-and-store-research.md`: access must be free, so there is no paid tier, and selling
-    appeals is high-risk (`reference/donations-and-appeals-research.md`). Write to Wizards before launch. Also check the store listing wording.
+    content and using Wizards' marks/logos; researched in `reference/legal-and-store-research.md`: access must be free. Owner decision: no paid tier; extra AI judge appeals are sold on top of a free allowance (risk recorded in
+    `appeals-and-donations.md`). Write to Wizards before paid packs go live. Also check the store listing wording.
 13. **Redistributing rules documents** verbatim inside an app (especially a paid one). Confirm what the documents' terms allow.
 14. **Scryfall terms.** Our understanding is that Scryfall does not allow paywalling its data and requires images unaltered
     with artist credit. Keep card data in the free tier (the prototype already does) and confirm caching of the bulk file.
@@ -227,7 +227,7 @@ acceptance criteria before it is built, then TDD via `/develop` and `/verify`. P
 ### Phase 5. Voice
 - On-device dictation on Describe and reply box; transcript editable; nothing auto-sends; typed text never dropped.
 
-### Phase 6. Appeals (online, free, limited) and donations. Gated on legal item 12 and the AI disclosure.
+### Phase 6. AI judge appeals (free allowance, paid extras) and donations. Gated on legal item 12 and the AI disclosure.
 - API service (Hono): `/v1/answer` streams a structured answer; Claude with tools over rules-core; Zod-validated output;
   every cited id must resolve; `check_ruling_scope` must pass or the answer is withheld with a message.
 - Eval suite (section 7.3) gating any prompt or model change; prompt files versioned in the repo.
@@ -338,7 +338,7 @@ acceptance criteria before it is built, then TDD via `/develop` and `/verify`. P
 2. Hosting and identity provider: Supabase (Postgres + Auth) vs Neon + Clerk. Recommendation: Supabase, with logic in our Hono API.
 3. Kill criterion for Quick mode's situation matching (gap 1), and the fallback if it fails.
 4. Success measures (gap 10): which numbers, by which dates.
-5. Legal items 12 to 16, especially confirming with Wizards and Scryfall that free appeals plus donation tips are acceptable.
+5. Legal items 12 to 16, especially confirming with Wizards and Scryfall that paid extra AI judge appeals (free allowance first) and donation tips are acceptable.
 6. Show format and REL on the Judge screen (gap 7) and route rule ids typed on Judge (gap 8).
 7. Events: how they are created and whether an event sets the format and REL (gap 5).
 8. Card data strategy (gap 18) and whether server speech recognition is ever allowed (gap 20).
