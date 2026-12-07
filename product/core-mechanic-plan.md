@@ -7,7 +7,7 @@ Status: proposal, 2026-12-07. Measurements are in [../poc/quick-ruling/README.md
 | Question type | Share of table questions (guess) | Blind result | Target |
 |---|---|---|---|
 | Tournament situations (missed trigger, drew extra, slow play…) | most at store events | **86%** reach the right call in ≤ 1 tap; 0.3% wrong direct calls | 90% |
-| Single-card rules questions | common | the engine finds the right rule or official ruling for some, not all (card holdout below) | 90% "shows the answer" |
+| Card questions (blind, 60) | common | evidence answers it: easy 92%, medium 46%, hard 25% with cards picked; 52% overall when cards are detected from text | 90% "shows the answer" |
 | Multi-card interactions | less common, hardest | evidence helps; it doesn't give a ruling | Appeal covers these |
 
 "Success" counts the player picking the right situation from three choices, so the 86% is "one tap from the right

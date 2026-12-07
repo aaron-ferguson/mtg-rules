@@ -106,6 +106,18 @@ a wrong direct call costs four successes.
 | Share of cited rules in the top 10 | 22% | 42% |
 | Card names found in the question | | 37 / 51 |
 
+**Card holdout** (60 new blind cases from Magic Judges quizzes and blog and the Foundations release notes; graded
+by an independent agent on "would a player reach the official answer from the question plus the evidence shown"):
+
+| Cards | Easy (24) | Medium (24) | Hard (12) | All (60): yes / partly / no |
+|---|---|---|---|---|
+| Detected from the typed question | 20 yes | 9 yes | 2 yes | **52%** / 18% / 30% |
+| Picked by the player (scenario builder) | 22 yes | 11 yes | 3 yes | **60%** / 22% / 18% |
+
+Answers come mostly from official card rulings; the top-5 CR list is often generic. Reasons for "no": card not
+detected (11), a stack/casting rule missing (6), a nearby ruling that misleads (6), a basic game-concept rule
+missing (4). A first grading pass found blank card text, caused by Scryfall rate-limiting parallel lookups; fixed.
+
 Better evidence, but evidence isn't a ruling: the top official Scryfall rulings directly answer only 1 or 2 of the
 first 10 hard questions. Multi-card interactions don't reach a ruling without AI; that is what "Appeal the ruling" is
 for (`product/appeals-and-donations.md`).

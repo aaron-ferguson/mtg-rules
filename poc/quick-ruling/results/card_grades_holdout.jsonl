@@ -1,0 +1,120 @@
+{"id": "mjb-ntr-sos-01", "mode": "free", "grade": "NO", "why": "Key card's Oracle text and resolution-check ruling missing."}
+{"id": "mjb-ntr-sos-01", "mode": "given", "grade": "YES", "why": "Ruling: condition checked on resolution; Emissary's life gain resolves first."}
+{"id": "mjb-ntr-sos-02", "mode": "free", "grade": "NO", "why": "Nothing says ward payment isn't mana spent to cast the spell."}
+{"id": "mjb-ntr-sos-02", "mode": "given", "grade": "NO", "why": "Nothing says ward payment isn't mana spent to cast the spell."}
+{"id": "mjb-ntr-sos-03", "mode": "free", "grade": "YES", "why": "Ruling: trigger resolves even if spell is countered; Oracle gives 1 life."}
+{"id": "mjb-ntr-sos-03", "mode": "given", "grade": "YES", "why": "Ruling: trigger resolves even if spell is countered; Oracle gives 1 life."}
+{"id": "mjb-ntr-sos-04", "mode": "free", "grade": "NO", "why": "No evidence that a countered spell is still copied via last known information."}
+{"id": "mjb-ntr-sos-04", "mode": "given", "grade": "NO", "why": "No evidence that a countered spell is still copied via last known information."}
+{"id": "mjb-ntr-sos-05", "mode": "free", "grade": "YES", "why": "Ruling: additional tokens also get the counters."}
+{"id": "mjb-ntr-sos-05", "mode": "given", "grade": "YES", "why": "Ruling: additional tokens also get the counters."}
+{"id": "mjb-ntr-sos-06", "mode": "free", "grade": "PARTIAL", "why": "Oracle text suggests answer; no rule on naming back faces."}
+{"id": "mjb-ntr-sos-06", "mode": "given", "grade": "PARTIAL", "why": "Oracle text suggests answer; no rule on naming back faces."}
+{"id": "mjb-ntr-sos-07", "mode": "free", "grade": "PARTIAL", "why": "Storm reminder and resolution check present; multi-step stack reasoning needed."}
+{"id": "mjb-ntr-sos-07", "mode": "given", "grade": "PARTIAL", "why": "Storm reminder and resolution check present; multi-step stack reasoning needed."}
+{"id": "mjb-ntr-sos-08", "mode": "free", "grade": "PARTIAL", "why": "Copy-not-cast rule present; cost-locking order before sacrifice not shown."}
+{"id": "mjb-ntr-sos-08", "mode": "given", "grade": "PARTIAL", "why": "Copy-not-cast rule present; cost-locking order before sacrifice not shown."}
+{"id": "mjb-ntr-sos-09", "mode": "free", "grade": "YES", "why": "Ruling on entering tapped plus halving in Oracle text gives answer."}
+{"id": "mjb-ntr-sos-09", "mode": "given", "grade": "YES", "why": "Ruling on entering tapped plus halving in Oracle text gives answer."}
+{"id": "mjb-ntr-sos-10", "mode": "free", "grade": "NO", "why": "Ruling says spell does nothing without two creatures; misleading."}
+{"id": "mjb-ntr-sos-10", "mode": "given", "grade": "NO", "why": "Ruling says spell does nothing without two creatures; misleading."}
+{"id": "mjb-ntr-sos-11", "mode": "free", "grade": "NO", "why": "No rule that card leaves graveyard before cost is determined."}
+{"id": "mjb-ntr-sos-11", "mode": "given", "grade": "NO", "why": "No rule that card leaves graveyard before cost is determined."}
+{"id": "mjb-ntr-sos-12", "mode": "free", "grade": "PARTIAL", "why": "Choice-order ruling present; copy/death-trigger sequencing needs reasoning."}
+{"id": "mjb-ntr-sos-12", "mode": "given", "grade": "PARTIAL", "why": "Choice-order ruling present; copy/death-trigger sequencing needs reasoning."}
+{"id": "mjb-ntr-tmt-01", "mode": "free", "grade": "PARTIAL", "why": "Attack-target ruling direct; no-payment part needs inference."}
+{"id": "mjb-ntr-tmt-01", "mode": "given", "grade": "PARTIAL", "why": "Attack-target ruling/rule direct; no-payment part needs inference."}
+{"id": "mjb-ntr-tmt-02", "mode": "free", "grade": "NO", "why": "Wrong card detected; nothing says Class level isn't counters."}
+{"id": "mjb-ntr-tmt-02", "mode": "given", "grade": "NO", "why": "Nothing says Class level isn't tracked with counters."}
+{"id": "mjb-ntr-tmt-03", "mode": "free", "grade": "NO", "why": "Nothing says flickered creature returns without counters."}
+{"id": "mjb-ntr-tmt-03", "mode": "given", "grade": "NO", "why": "Nothing says flickered creature returns without counters."}
+{"id": "mjb-ntr-tmt-04", "mode": "free", "grade": "NO", "why": "Key spell missing (wrong card detected)."}
+{"id": "mjb-ntr-tmt-04", "mode": "given", "grade": "NO", "why": "Empty-hand ruling present; nothing on being unable to draw seven."}
+{"id": "mjb-ntr-tmt-05", "mode": "free", "grade": "YES", "why": "Riddler ruling: applies to whole instruction before per-card doubling."}
+{"id": "mjb-ntr-tmt-05", "mode": "given", "grade": "YES", "why": "Riddler ruling: applies to whole instruction before per-card doubling."}
+{"id": "mjb-ntr-tmt-06", "mode": "free", "grade": "PARTIAL", "why": "Single-event lifelink ruling present; self-fight via new equipped creature not explained."}
+{"id": "mjb-ntr-tmt-06", "mode": "given", "grade": "PARTIAL", "why": "Single-event lifelink ruling present; self-fight via new equipped creature not explained."}
+{"id": "mjb-ntr-tmt-07", "mode": "free", "grade": "NO", "why": "Key creature's triggered ability Oracle text missing."}
+{"id": "mjb-ntr-tmt-07", "mode": "given", "grade": "PARTIAL", "why": "Oracle and partial-target rule present; several steps to combine."}
+{"id": "mjb-ntr-tmt-08", "mode": "free", "grade": "NO", "why": "Changeling ruling suggests keeping all types; timestamps not covered."}
+{"id": "mjb-ntr-tmt-08", "mode": "given", "grade": "NO", "why": "Changeling ruling suggests keeping all types; timestamps not covered."}
+{"id": "mjb-rt-2019-03-06-01", "mode": "free", "grade": "PARTIAL", "why": "Regeneration and exile replacement present; must infer regeneration prevents dying."}
+{"id": "mjb-rt-2019-03-06-01", "mode": "given", "grade": "PARTIAL", "why": "Regeneration and exile replacement present; must infer regeneration prevents dying."}
+{"id": "mjb-rt-2019-03-01-01", "mode": "free", "grade": "YES", "why": "Ruling: may cast sorcery this way even if not your turn."}
+{"id": "mjb-rt-2019-03-01-01", "mode": "given", "grade": "YES", "why": "Ruling: may cast sorcery this way even if not your turn."}
+{"id": "mjb-rt-2019-02-18-01", "mode": "free", "grade": "NO", "why": "No card detected; rules shown irrelevant."}
+{"id": "mjb-rt-2019-02-18-01", "mode": "given", "grade": "PARTIAL", "why": "Oracle present; stacking of two separate payments not stated."}
+{"id": "mjb-rt-2019-02-18-02", "mode": "free", "grade": "NO", "why": "No rule that creatures put onto battlefield attacking weren't declared; ruling misleading."}
+{"id": "mjb-rt-2019-02-18-02", "mode": "given", "grade": "NO", "why": "No rule that creatures put onto battlefield attacking weren't declared; ruling misleading."}
+{"id": "mjb-rt-2019-02-06-01", "mode": "free", "grade": "YES", "why": "Ruling: card in graveyard on resolution means no draw."}
+{"id": "mjb-rt-2019-02-06-01", "mode": "given", "grade": "YES", "why": "Ruling: card in graveyard on resolution means no draw."}
+{"id": "mjb-rt-2019-02-04-01", "mode": "free", "grade": "PARTIAL", "why": "614.12 implies Blood Sun applies as land enters; non-obvious inference."}
+{"id": "mjb-rt-2019-02-04-01", "mode": "given", "grade": "PARTIAL", "why": "614.12 implies Blood Sun applies as land enters; non-obvious inference."}
+{"id": "mjb-rt-2019-01-28-01", "mode": "free", "grade": "YES", "why": "Ruling: Multani is 0/0 outside battlefield."}
+{"id": "mjb-rt-2019-01-28-01", "mode": "given", "grade": "YES", "why": "Ruling: Multani is 0/0 outside battlefield."}
+{"id": "mjb-rt-2019-01-25-01", "mode": "free", "grade": "PARTIAL", "why": "Oracle texts present; nothing says life floor isn't prevention."}
+{"id": "mjb-rt-2019-01-25-01", "mode": "given", "grade": "PARTIAL", "why": "Oracle texts present; nothing says life floor isn't prevention."}
+{"id": "mjb-rt-2019-01-21-01", "mode": "free", "grade": "YES", "why": "Ruling: cast effects don't allow playing a land."}
+{"id": "mjb-rt-2019-01-21-01", "mode": "given", "grade": "YES", "why": "Ruling: cast effects don't allow playing a land."}
+{"id": "mjb-rt-2018-12-21-01", "mode": "free", "grade": "YES", "why": "CR 701.27d with Clone example states answer."}
+{"id": "mjb-rt-2018-12-21-01", "mode": "given", "grade": "NO", "why": "Transform rule for single-faced cards absent; rulings irrelevant."}
+{"id": "mjb-rt-2018-12-17-01", "mode": "free", "grade": "PARTIAL", "why": "APNAP rule present; stack ordering must be worked out."}
+{"id": "mjb-rt-2018-12-17-01", "mode": "given", "grade": "NO", "why": "No APNAP ordering rule; rulings don't address simultaneous triggers."}
+{"id": "mjb-rt-2018-12-14-01", "mode": "free", "grade": "YES", "why": "Ruling: same creature chosen for every target still triggers."}
+{"id": "mjb-rt-2018-12-14-01", "mode": "given", "grade": "YES", "why": "Ruling: same creature chosen for every target still triggers."}
+{"id": "mjb-rt-2018-12-31-01", "mode": "free", "grade": "YES", "why": "CR 500.7: most recently created extra turn taken first."}
+{"id": "mjb-rt-2018-12-31-01", "mode": "given", "grade": "YES", "why": "CR 500.7: most recently created extra turn taken first."}
+{"id": "mjb-rt-2019-02-08-01", "mode": "free", "grade": "YES", "why": "Ruling: modes and targets chosen separately per instance."}
+{"id": "mjb-rt-2019-02-08-01", "mode": "given", "grade": "YES", "why": "Ruling: modes and targets chosen separately per instance."}
+{"id": "mjb-rt-2019-01-09-01", "mode": "free", "grade": "NO", "why": "Cost-reducing card missing; wrong cards detected."}
+{"id": "mjb-rt-2019-01-09-01", "mode": "given", "grade": "PARTIAL", "why": "Tax and reduction shown; increase-before-reduction order not stated."}
+{"id": "mjb-rt-2019-01-09-02", "mode": "free", "grade": "YES", "why": "CR 903.8: tax is an additional cost; applies regardless."}
+{"id": "mjb-rt-2019-01-09-02", "mode": "given", "grade": "YES", "why": "CR 903.8: tax is an additional cost; applies regardless."}
+{"id": "mjb-rt-2024-05-09-01", "mode": "free", "grade": "NO", "why": "Wrong card detected; key Oracle text missing."}
+{"id": "mjb-rt-2024-05-09-01", "mode": "given", "grade": "YES", "why": "Oracle: countered creature ability makes it lose all abilities."}
+{"id": "mjb-rt-2024-05-09-02", "mode": "free", "grade": "PARTIAL", "why": "Retrigger ruling present; counterspell card's Oracle missing for first part."}
+{"id": "mjb-rt-2024-05-09-02", "mode": "given", "grade": "YES", "why": "Oracle limits to artifact/creature/planeswalker; ruling: retriggers."}
+{"id": "mjb-rt-2026-02-10-01", "mode": "free", "grade": "NO", "why": "Wrong card detected; nothing relevant."}
+{"id": "mjb-rt-2026-02-10-01", "mode": "given", "grade": "PARTIAL", "why": "Literal Oracle reading suggests yes; trigger-source rule absent."}
+{"id": "mjb-rt-2024-10-03-01", "mode": "free", "grade": "YES", "why": "Ruling: cascade exiles one at a time, triggers each time."}
+{"id": "mjb-rt-2024-10-03-01", "mode": "given", "grade": "YES", "why": "Ruling: cascade exiles one at a time, triggers each time."}
+{"id": "rn-fdn-01", "mode": "free", "grade": "YES", "why": "Ruling states answer directly."}
+{"id": "rn-fdn-01", "mode": "given", "grade": "YES", "why": "Ruling states answer directly."}
+{"id": "rn-fdn-02", "mode": "free", "grade": "YES", "why": "Ruling: exiled token ceases to exist."}
+{"id": "rn-fdn-02", "mode": "given", "grade": "YES", "why": "Ruling: exiled token ceases to exist."}
+{"id": "rn-fdn-03", "mode": "free", "grade": "NO", "why": "Wrong card detected; no single-event life gain ruling."}
+{"id": "rn-fdn-03", "mode": "given", "grade": "YES", "why": "Ruling: triggers once per life-gaining event."}
+{"id": "rn-fdn-04", "mode": "free", "grade": "NO", "why": "Wrong card detected; key ruling missing."}
+{"id": "rn-fdn-04", "mode": "given", "grade": "YES", "why": "Ruling: no counter in time to save it."}
+{"id": "rn-fdn-05", "mode": "free", "grade": "YES", "why": "Ruling: X must be 0."}
+{"id": "rn-fdn-05", "mode": "given", "grade": "YES", "why": "Ruling: X must be 0."}
+{"id": "rn-fdn-06", "mode": "free", "grade": "YES", "why": "Ruling: additional costs like kicker may be paid."}
+{"id": "rn-fdn-06", "mode": "given", "grade": "YES", "why": "Ruling: additional costs like kicker may be paid."}
+{"id": "rn-fdn-07", "mode": "free", "grade": "YES", "why": "Ruling: not forced to pay attack cost."}
+{"id": "rn-fdn-07", "mode": "given", "grade": "YES", "why": "Ruling: not forced to pay attack cost."}
+{"id": "rn-fdn-08", "mode": "free", "grade": "NO", "why": "No card detected; rules irrelevant."}
+{"id": "rn-fdn-08", "mode": "given", "grade": "YES", "why": "Ruling: two Doubling Seasons give four times."}
+{"id": "rn-fdn-09", "mode": "free", "grade": "YES", "why": "Ruling states answer directly."}
+{"id": "rn-fdn-09", "mode": "given", "grade": "YES", "why": "Ruling states answer directly."}
+{"id": "rn-fdn-10", "mode": "free", "grade": "YES", "why": "Ruling: can't pay more life than you have."}
+{"id": "rn-fdn-10", "mode": "given", "grade": "YES", "why": "Ruling: can't pay more life than you have."}
+{"id": "rn-fdn-11", "mode": "free", "grade": "YES", "why": "Ruling: gaining flying doesn't unblock."}
+{"id": "rn-fdn-11", "mode": "given", "grade": "YES", "why": "Ruling: gaining flying doesn't unblock."}
+{"id": "rn-fdn-12", "mode": "free", "grade": "YES", "why": "Ruling states answer directly."}
+{"id": "rn-fdn-12", "mode": "given", "grade": "YES", "why": "Ruling states answer directly."}
+{"id": "rn-fdn-13", "mode": "free", "grade": "YES", "why": "Oracle: empty hand cannot discard, so life loss follows."}
+{"id": "rn-fdn-13", "mode": "given", "grade": "YES", "why": "Oracle: empty hand cannot discard, so life loss follows."}
+{"id": "rn-fdn-14", "mode": "free", "grade": "YES", "why": "Ruling: colorless identity produces no mana."}
+{"id": "rn-fdn-14", "mode": "given", "grade": "YES", "why": "Ruling: colorless identity produces no mana."}
+{"id": "rn-fdn-15", "mode": "free", "grade": "YES", "why": "Ruling: triggers for creatures dying simultaneously."}
+{"id": "rn-fdn-15", "mode": "given", "grade": "YES", "why": "Ruling: triggers for creatures dying simultaneously."}
+{"id": "rn-fdn-16", "mode": "free", "grade": "YES", "why": "Ruling states answer directly."}
+{"id": "rn-fdn-16", "mode": "given", "grade": "YES", "why": "Ruling states answer directly."}
+{"id": "rn-fdn-17", "mode": "free", "grade": "YES", "why": "CR 707.2: copy keeps value of X."}
+{"id": "rn-fdn-17", "mode": "given", "grade": "YES", "why": "CR 707.2: copy keeps value of X."}
+{"id": "rn-fdn-18", "mode": "free", "grade": "YES", "why": "Ruling: triggers for each including itself."}
+{"id": "rn-fdn-18", "mode": "given", "grade": "YES", "why": "Ruling: triggers for each including itself."}
+{"id": "rn-fdn-19", "mode": "free", "grade": "YES", "why": "CR 702.2c plus trample rule give simple arithmetic."}
+{"id": "rn-fdn-19", "mode": "given", "grade": "YES", "why": "CR 702.2c plus trample rule give simple arithmetic."}
+{"id": "rn-fdn-20", "mode": "free", "grade": "YES", "why": "Ruling states answer directly."}
+{"id": "rn-fdn-20", "mode": "given", "grade": "YES", "why": "Ruling states answer directly."}
