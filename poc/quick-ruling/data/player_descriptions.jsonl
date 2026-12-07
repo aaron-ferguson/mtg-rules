@@ -1,0 +1,160 @@
+{"id": "p001", "text": "he whiffed his upkeep trigger on Phyrexian Arena and now hes in his draw step, does he still lose the life and draw", "label": "missed-trigger", "also": [], "hard": false, "rel_hint": null}
+{"id": "p002", "text": "forgot my ocelot pride trigger at end step", "label": "missed-trigger", "also": [], "hard": false, "rel_hint": null}
+{"id": "p003", "text": "um so like my opponent has a bitterblossom out and he just kinda never lost the life for like three turns and nobody noticed till now so what happens now", "label": "missed-trigger", "also": ["failure-to-maintain-game-state"], "hard": true, "rel_hint": null}
+{"id": "p004", "text": "RCQ round 3. Opponent controls Thalia's Lieutenant, casts another Human, never announces the counters. We're two turns past it now and he wants to add them. Allowed?", "label": "missed-trigger", "also": [], "hard": false, "rel_hint": "competitive"}
+{"id": "p005", "text": "at fnm my buddy had esper sentinel out and i cast a noncreature spell and he said nothing about the tax, then like a turn later he goes oh wait i should draw a card from that", "label": "missed-trigger", "also": [], "hard": false, "rel_hint": "regular"}
+{"id": "p006", "text": "while i was shuffling my opponents deck the top card flipped over and we both saw it", "label": "looking-at-extra-cards", "also": [], "hard": false, "rel_hint": null}
+{"id": "p007", "text": "bro scried 3 off his temple instead of 1 lol", "label": "looking-at-extra-cards", "also": [], "hard": false, "rel_hint": null}
+{"id": "p008", "text": "Ponder resolved and I picked up four cards off the top instead of three, I've seen the fourth one", "label": "looking-at-extra-cards", "also": [], "hard": false, "rel_hint": null}
+{"id": "p009", "text": "so i was drawing for the turn and two cards were stuck together and the second one slid off face up onto the table, it was a land, i hadnt put it in my hand", "label": "looking-at-extra-cards", "also": ["drew-extra-cards"], "hard": true, "rel_hint": null}
+{"id": "p010", "text": "Competitive REL: during pregame shuffling opponent's card fell out of his deck face up, Force of Will. What's the procedure?", "label": "looking-at-extra-cards", "also": [], "hard": false, "rel_hint": "competitive"}
+{"id": "p011", "text": "bro drew 2 on his turn", "label": "drew-extra-cards", "also": [], "hard": false, "rel_hint": null}
+{"id": "p012", "text": "opponent brainstormed and now has one more card in hand than he should and none of us know how", "label": "drew-extra-cards", "also": [], "hard": false, "rel_hint": null}
+{"id": "p013", "text": "i think i drew off my divination twice?? like drew 2 then forgot and drew 2 more", "label": "drew-extra-cards", "also": [], "hard": false, "rel_hint": null}
+{"id": "p014", "text": "my opp cast opt and just drew the card before he scried", "label": "drew-extra-cards", "also": ["game-rule-violation", "looking-at-extra-cards"], "hard": true, "rel_hint": null}
+{"id": "p015", "text": "PTQ judge call: after Night's Whisper player A has 9 cards in hand, by both players' count he should have 8. Already in his second main phase.", "label": "drew-extra-cards", "also": [], "hard": false, "rel_hint": "competitive"}
+{"id": "p016", "text": "i mull again to 6 and then i forgot to put one on the bottom and i've played my first land already", "label": "mulligan-error", "also": [], "hard": false, "rel_hint": null}
+{"id": "p017", "text": "opponent kept 7 then realized he actually had 8 cards in his opening hand", "label": "mulligan-error", "also": ["drew-extra-cards"], "hard": true, "rel_hint": null}
+{"id": "p018", "text": "my opponent mulliganed and just drew a new seven off the top without shuffling his old hand back in", "label": "mulligan-error", "also": ["insufficient-shuffling"], "hard": true, "rel_hint": null}
+{"id": "p019", "text": "commander night, guy took the free mulligan and then bottomed a card anyway, now hes on 6 and wants to fix it", "label": "mulligan-error", "also": [], "hard": false, "rel_hint": "regular"}
+{"id": "p020", "text": "At an RCQ my opponent kept his hand and then I saw he'd put 3 cards on the bottom instead of 2 after going to five. He's already on the play and cast a one drop.", "label": "mulligan-error", "also": [], "hard": false, "rel_hint": "competitive"}
+{"id": "p021", "text": "he bolted my hexproof creature and i didnt notice until it was in the yard", "label": "game-rule-violation", "also": [], "hard": false, "rel_hint": null}
+{"id": "p022", "text": "opp cast thoughtseize and forgot to pay the 2 life, we're on turn 4 now", "label": "game-rule-violation", "also": [], "hard": false, "rel_hint": null}
+{"id": "p023", "text": "my opponent attacked me with a creature he played this turn and it doesn't have haste", "label": "game-rule-violation", "also": [], "hard": false, "rel_hint": null}
+{"id": "p024", "text": "she put Pacifism on my Progenitus and i let it sit there for two turns before i read my own card", "label": "game-rule-violation", "also": ["failure-to-maintain-game-state"], "hard": true, "rel_hint": null}
+{"id": "p025", "text": "forgot to draw for the turn and already played a land and cast a spell whoops", "label": "game-rule-violation", "also": [], "hard": false, "rel_hint": null}
+{"id": "p026", "text": "my opponent forgot to discard down to 7 and the judge gave ME a warning too?? why, it was his turn", "label": "failure-to-maintain-game-state", "also": [], "hard": false, "rel_hint": null}
+{"id": "p027", "text": "do i get in trouble for not catching my opponents illegal attack", "label": "failure-to-maintain-game-state", "also": [], "hard": false, "rel_hint": null}
+{"id": "p028", "text": "judge gave me ftmgs what does that even mean, it was his mistake not mine", "label": "failure-to-maintain-game-state", "also": [], "hard": false, "rel_hint": null}
+{"id": "p029", "text": "opponent cast a sorcery during combat and I just let it resolve, didn't realize until the next turn. Competitive event. What happens to me, not him?", "label": "failure-to-maintain-game-state", "also": ["game-rule-violation"], "hard": false, "rel_hint": "competitive"}
+{"id": "p030", "text": "ok so last turn my opp tapped sol ring for 2 colored mana to cast something and i didnt catch it either, we only noticed now", "label": "failure-to-maintain-game-state", "also": ["game-rule-violation"], "hard": true, "rel_hint": null}
+{"id": "p031", "text": "my deck only has 59 cards and i've been playing with it all day, just counted", "label": "deck-problem", "also": [], "hard": false, "rel_hint": null}
+{"id": "p032", "text": "after the match i was missing my ragavan and it turned out it was shuffled into my opponents deck the whole time", "label": "deck-problem", "also": [], "hard": false, "rel_hint": null}
+{"id": "p033", "text": "forgot to desideboard after last round, played game 1 this round with my 3 Pyroblasts still in the main", "label": "deck-problem", "also": [], "hard": false, "rel_hint": null}
+{"id": "p034", "text": "opponent's deck had 5 copies of Fable of the Mirror-Breaker in it, found when he searched", "label": "deck-problem", "also": ["decklist-problem"], "hard": true, "rel_hint": null}
+{"id": "p035", "text": "counted my commander deck and it's 101 cards lol", "label": "deck-problem", "also": [], "hard": false, "rel_hint": null}
+{"id": "p036", "text": "my decklist says 3 Thoughtseize but I'm actually playing 4", "label": "decklist-problem", "also": [], "hard": false, "rel_hint": null}
+{"id": "p037", "text": "forgot to write my sideboard on the list, turned it in an hour ago", "label": "decklist-problem", "also": [], "hard": false, "rel_hint": null}
+{"id": "p038", "text": "deck check at the rcq found my list only has 59 cards registered but my deck has 60", "label": "decklist-problem", "also": [], "hard": false, "rel_hint": "competitive"}
+{"id": "p039", "text": "i wrote just 'Bolt' and 'Swords' on my decklist is that gonna be a problem", "label": "decklist-problem", "also": [], "hard": false, "rel_hint": null}
+{"id": "p040", "text": "round 4, registered Standard list has a card that rotated out last month, nobody caught it. physical deck has it too", "label": "decklist-problem", "also": ["deck-problem", "proxies-and-card-legality"], "hard": true, "rel_hint": "competitive"}
+{"id": "p041", "text": "opp isnt here yet and the round started 5 min ago", "label": "tardiness", "also": [], "hard": false, "rel_hint": null}
+{"id": "p042", "text": "stuck in traffic and round 1 starts in 3 minutes will i get a game loss", "label": "tardiness", "also": [], "hard": false, "rel_hint": null}
+{"id": "p043", "text": "My opponent sat down 11 minutes after round start at the RCQ. Do I win the match?", "label": "tardiness", "also": [], "hard": false, "rel_hint": "competitive"}
+{"id": "p044", "text": "um so i went to grab food and came back like four minutes into the round and my opponent said i get a penalty is that true", "label": "tardiness", "also": [], "hard": false, "rel_hint": null}
+{"id": "p045", "text": "player never showed up for round 2 and wasn't dropped, what do i do as TO", "label": "tardiness", "also": [], "hard": false, "rel_hint": null}
+{"id": "p046", "text": "his girlfriend keeps telling him what to play from behind his chair", "label": "outside-assistance", "also": [], "hard": false, "rel_hint": null}
+{"id": "p047", "text": "guy next to me in the draft pod whispered take the dragon to his buddy", "label": "outside-assistance", "also": ["limited-procedure"], "hard": false, "rel_hint": null}
+{"id": "p048", "text": "opponent has a notepad with a sideboard guide and he's reading it in the middle of game 2", "label": "outside-assistance", "also": [], "hard": false, "rel_hint": null}
+{"id": "p049", "text": "a spectator literally pointed out to my opponent that he had lethal on board", "label": "outside-assistance", "also": [], "hard": false, "rel_hint": null}
+{"id": "p050", "text": "can i ask my friend what to side in between games at an rcq", "label": "outside-assistance", "also": [], "hard": false, "rel_hint": "competitive"}
+{"id": "p051", "text": "opponent takes forever every turn like 3 minutes to decide which fetch to crack", "label": "slow-play", "also": [], "hard": false, "rel_hint": null}
+{"id": "p052", "text": "dude shuffles for like a full minute every single time he cracks a fetch", "label": "slow-play", "also": [], "hard": false, "rel_hint": null}
+{"id": "p053", "text": "can i call a judge to watch my match for slow play", "label": "slow-play", "also": [], "hard": false, "rel_hint": null}
+{"id": "p054", "text": "storm player in the feature match took 12 minutes going off and then couldn't even win, is there a penalty for that", "label": "slow-play", "also": ["loops"], "hard": true, "rel_hint": "competitive"}
+{"id": "p055", "text": "so my opponent keeps tanking on every single block like every one and we only got through game one in forty minutes and theres no way we finish", "label": "slow-play", "also": [], "hard": false, "rel_hint": null}
+{"id": "p056", "text": "he's up a game and suddenly playing super slow, pretty sure it's on purpose", "label": "stalling", "also": ["slow-play"], "hard": false, "rel_hint": null}
+{"id": "p057", "text": "opponent called a judge for a rules question he obviously knew just to burn clock", "label": "stalling", "also": [], "hard": false, "rel_hint": null}
+{"id": "p058", "text": "with like 3 minutes left in the round he said he had to go to the bathroom and took forever, he was ahead 1-0", "label": "stalling", "also": ["slow-play"], "hard": true, "rel_hint": null}
+{"id": "p059", "text": "hes up 1 0 and is taking like two minutes on every decision in game 2 when he was snap playing in game 1", "label": "stalling", "also": ["slow-play"], "hard": true, "rel_hint": null}
+{"id": "p060", "text": "Top 8 bubble, my opponent admitted he slowed down so the round would go to time and he'd get the draw he needed", "label": "stalling", "also": ["improper-winner"], "hard": false, "rel_hint": "competitive"}
+{"id": "p061", "text": "opponent did like 2 riffles and presented", "label": "insufficient-shuffling", "also": [], "hard": false, "rel_hint": null}
+{"id": "p062", "text": "she mana weaves her deck before every game, lands spells lands spells", "label": "insufficient-shuffling", "also": [], "hard": false, "rel_hint": null}
+{"id": "p063", "text": "he shuffles but he's clearly watching the bottom card the whole time", "label": "insufficient-shuffling", "also": ["cheating"], "hard": true, "rel_hint": null}
+{"id": "p064", "text": "after cracking his fetchland he just cut his deck once and put it down", "label": "insufficient-shuffling", "also": [], "hard": false, "rel_hint": null}
+{"id": "p065", "text": "my opp only pile shuffles, never riffles or mash shuffles, is that enough", "label": "insufficient-shuffling", "also": [], "hard": false, "rel_hint": null}
+{"id": "p066", "text": "his sleeves are all scuffed except the fetchlands which look brand new", "label": "marked-cards", "also": [], "hard": false, "rel_hint": null}
+{"id": "p067", "text": "my foils are curling really bad is that a problem for the RCQ", "label": "marked-cards", "also": [], "hard": false, "rel_hint": "competitive"}
+{"id": "p068", "text": "two of his sleeves have a little nick in the top corner", "label": "marked-cards", "also": [], "hard": false, "rel_hint": null}
+{"id": "p069", "text": "opponents mox opal is in a different colored sleeve than the rest of the deck lol", "label": "marked-cards", "also": [], "hard": false, "rel_hint": null}
+{"id": "p070", "text": "Deck check found all 4 Brazen Borrowers have the same bend in their sleeves, the rest of the deck is flat.", "label": "marked-cards", "also": ["cheating"], "hard": false, "rel_hint": null}
+{"id": "p071", "text": "opp said go and then when i was in my upkeep he said he wanted to fact or fiction in my end step", "label": "communication", "also": [], "hard": false, "rel_hint": null}
+{"id": "p072", "text": "i asked how many cards in his hand and he said 2 but he had 3", "label": "communication", "also": ["cheating"], "hard": false, "rel_hint": null}
+{"id": "p073", "text": "I asked his life total, he said 8, I attacked for exactly 8, turns out he was at 10 because he forgot to update", "label": "communication", "also": [], "hard": false, "rel_hint": null}
+{"id": "p074", "text": "opponent drew for turn then said oh wait i wanted to brainstorm on your end step", "label": "communication", "also": [], "hard": false, "rel_hint": null}
+{"id": "p075", "text": "i said move to attacks and he says i skipped my main phase so i cant cast my creature now", "label": "communication", "also": [], "hard": false, "rel_hint": null}
+{"id": "p076", "text": "how many times do i have to say when i loop kiki and pestermite", "label": "loops", "also": [], "hard": false, "rel_hint": null}
+{"id": "p077", "text": "both of us have mandatory infinite loops going is the game a draw", "label": "loops", "also": [], "hard": false, "rel_hint": null}
+{"id": "p078", "text": "opponent says i do this a million times is he allowed to just say that", "label": "loops", "also": [], "hard": false, "rel_hint": null}
+{"id": "p079", "text": "so um he keeps casting the same thing over and over saying its a loop but its not really infinite because something changes every time and it's taking forever", "label": "loops", "also": ["slow-play"], "hard": true, "rel_hint": null}
+{"id": "p080", "text": "can he just shortcut sanguine bond exquisite blood or does he have to show it", "label": "loops", "also": ["RULES"], "hard": false, "rel_hint": null}
+{"id": "p081", "text": "kid next to me passed left in pack 2", "label": "limited-procedure", "also": [], "hard": false, "rel_hint": null}
+{"id": "p082", "text": "i accidentally took two cards from the pack", "label": "limited-procedure", "also": [], "hard": false, "rel_hint": null}
+{"id": "p083", "text": "my sealed pool registration sheet doesnt match the cards I actually have", "label": "limited-procedure", "also": ["decklist-problem"], "hard": true, "rel_hint": null}
+{"id": "p084", "text": "someone dropped a card on the floor during the draft and nobody knows whose pack it came from", "label": "limited-procedure", "also": [], "hard": false, "rel_hint": null}
+{"id": "p085", "text": "guy started looking at his pack before the judge said go", "label": "limited-procedure", "also": [], "hard": false, "rel_hint": null}
+{"id": "p086", "text": "he keeps swearing every time he draws a land", "label": "unsporting-conduct-minor", "also": [], "hard": false, "rel_hint": null}
+{"id": "p087", "text": "player argued with the judge after the ruling and just would not stop", "label": "unsporting-conduct-minor", "also": [], "hard": false, "rel_hint": null}
+{"id": "p088", "text": "my opponents play area is a mess, food and drinks on top of his graveyard", "label": "unsporting-conduct-minor", "also": [], "hard": false, "rel_hint": null}
+{"id": "p089", "text": "he kept talking to his friend during the deck check after the judge told him to stop", "label": "unsporting-conduct-minor", "also": [], "hard": false, "rel_hint": null}
+{"id": "p090", "text": "opp slammed his cards on the table and yelled this game is f-ing rigged", "label": "unsporting-conduct-minor", "also": [], "hard": false, "rel_hint": null}
+{"id": "p091", "text": "opponent called me a slur after the match", "label": "unsporting-conduct-major", "also": [], "hard": false, "rel_hint": null}
+{"id": "p092", "text": "he said hed wait for me in the parking lot after", "label": "unsporting-conduct-major", "also": [], "hard": false, "rel_hint": null}
+{"id": "p093", "text": "player threw his deck at his opponent when he lost", "label": "unsporting-conduct-major", "also": [], "hard": false, "rel_hint": null}
+{"id": "p094", "text": "this guy keeps making comments about my body every round and following me to my table, I'm really uncomfortable and dont want to play anymore", "label": "unsporting-conduct-major", "also": [], "hard": false, "rel_hint": null}
+{"id": "p095", "text": "two players started shoving each other at the end of round 5", "label": "unsporting-conduct-major", "also": [], "hard": false, "rel_hint": null}
+{"id": "p096", "text": "we're tied at time can we just roll a die", "label": "improper-winner", "also": [], "hard": false, "rel_hint": null}
+{"id": "p097", "text": "my opponent offered me 20 bucks to concede", "label": "improper-winner", "also": ["cheating"], "hard": false, "rel_hint": null}
+{"id": "p098", "text": "last round of fnm can we flip a coin for the win", "label": "improper-winner", "also": [], "hard": false, "rel_hint": "regular"}
+{"id": "p099", "text": "opponent said he'd concede if I gave him my prize packs", "label": "improper-winner", "also": ["concession-draw"], "hard": false, "rel_hint": null}
+{"id": "p100", "text": "can we put a side bet on our match", "label": "improper-winner", "also": [], "hard": false, "rel_hint": null}
+{"id": "p101", "text": "can i concede to my friend", "label": "concession-draw", "also": [], "hard": false, "rel_hint": null}
+{"id": "p102", "text": "we both want an ID in the last round of the RCQ is that ok", "label": "concession-draw", "also": [], "hard": false, "rel_hint": "competitive"}
+{"id": "p103", "text": "i scooped but now i want to take it back", "label": "concession-draw", "also": [], "hard": false, "rel_hint": null}
+{"id": "p104", "text": "can we id and split the prizes", "label": "concession-draw", "also": ["improper-winner"], "hard": true, "rel_hint": null}
+{"id": "p105", "text": "can i just concede game 1 and go straight to game 2", "label": "concession-draw", "also": [], "hard": false, "rel_hint": null}
+{"id": "p106", "text": "i saw him palm a card while shuffling", "label": "cheating", "also": [], "hard": false, "rel_hint": null}
+{"id": "p107", "text": "opponent lied to the judge about what happened when the judge was investigating", "label": "cheating", "also": [], "hard": false, "rel_hint": null}
+{"id": "p108", "text": "He admitted after the match that he saw his opponent put too few damage on the creature and kept quiet because it helped him", "label": "cheating", "also": ["failure-to-maintain-game-state"], "hard": true, "rel_hint": null}
+{"id": "p109", "text": "i swear he stacks his deck, the card i need is always on the bottom and he does weird stuff with his shuffle", "label": "cheating", "also": ["insufficient-shuffling"], "hard": true, "rel_hint": null}
+{"id": "p110", "text": "opponent drew an extra card when I looked away to get my dice", "label": "cheating", "also": ["drew-extra-cards"], "hard": true, "rel_hint": null}
+{"id": "p111", "text": "someone took my binder off the table", "label": "theft", "also": [], "hard": false, "rel_hint": null}
+{"id": "p112", "text": "my opponent kept my sheoldred after the match and says its his", "label": "theft", "also": [], "hard": false, "rel_hint": null}
+{"id": "p113", "text": "a player grabbed extra boosters from the prize pile when the TO wasn't looking", "label": "theft", "also": [], "hard": false, "rel_hint": null}
+{"id": "p114", "text": "guy pocketed the foil from a draft pack before passing it", "label": "theft", "also": ["limited-procedure", "cheating"], "hard": true, "rel_hint": null}
+{"id": "p115", "text": "my deck box disappeared while I was in the bathroom", "label": "theft", "also": ["OUT"], "hard": false, "rel_hint": null}
+{"id": "p116", "text": "is my japanese thoughtseize legal at an rcq", "label": "proxies-and-card-legality", "also": [], "hard": false, "rel_hint": "competitive"}
+{"id": "p117", "text": "can i use a proxy at commander night", "label": "proxies-and-card-legality", "also": [], "hard": false, "rel_hint": "regular"}
+{"id": "p118", "text": "my card got damaged in game 1 can the judge make me a proxy", "label": "proxies-and-card-legality", "also": [], "hard": false, "rel_hint": null}
+{"id": "p119", "text": "is a misprinted lightning bolt legal", "label": "proxies-and-card-legality", "also": [], "hard": false, "rel_hint": null}
+{"id": "p120", "text": "are those 30th anniversary edition cards legal in legacy tournaments", "label": "proxies-and-card-legality", "also": [], "hard": false, "rel_hint": null}
+{"id": "p121", "text": "does deathtouch work with tramp all", "label": "RULES", "also": [], "hard": false, "rel_hint": null}
+{"id": "p122", "text": "can i respond to a cascade trigger", "label": "RULES", "also": [], "hard": false, "rel_hint": null}
+{"id": "p123", "text": "my commander got exiled can it go to the command zone", "label": "RULES", "also": [], "hard": false, "rel_hint": null}
+{"id": "p124", "text": "if i bolt a creature in response to its own enter trigger does the trigger still resolve", "label": "RULES", "also": [], "hard": false, "rel_hint": null}
+{"id": "p125", "text": "do two instances of lifelink stack", "label": "RULES", "also": [], "hard": false, "rel_hint": null}
+{"id": "p126", "text": "blood moon and urborg tomb of yawgmoth on the battlefield, what does urborg do", "label": "RULES", "also": [], "hard": false, "rel_hint": null}
+{"id": "p127", "text": "can i sacrifice my creature in response to swords to plowshares to fizzle it", "label": "RULES", "also": [], "hard": false, "rel_hint": null}
+{"id": "p128", "text": "if thoughtseize gets countered do i still lose 2 life", "label": "RULES", "also": [], "hard": false, "rel_hint": null}
+{"id": "p129", "text": "does panharmonicon double etb triggers from tokens", "label": "RULES", "also": [], "hard": false, "rel_hint": null}
+{"id": "p130", "text": "first strike vs double strike how does damage work", "label": "RULES", "also": [], "hard": false, "rel_hint": null}
+{"id": "p131", "text": "can a creature with summoning sickness block", "label": "RULES", "also": [], "hard": false, "rel_hint": null}
+{"id": "p132", "text": "if i flicker my oblivion ring does the exiled card come back", "label": "RULES", "also": [], "hard": false, "rel_hint": null}
+{"id": "p133", "text": "what happens if both players go to zero at the same time", "label": "RULES", "also": [], "hard": false, "rel_hint": null}
+{"id": "p134", "text": "can I counter a spell that has split second", "label": "RULES", "also": [], "hard": false, "rel_hint": null}
+{"id": "p135", "text": "humility and opalescence both on the battlefield, which timestamp wins", "label": "RULES", "also": [], "hard": false, "rel_hint": null}
+{"id": "p136", "text": "does hexproof stop wrath of god", "label": "RULES", "also": [], "hard": false, "rel_hint": null}
+{"id": "p137", "text": "um so if i have blood artist out and somebody wraths do i drain for every creature or just once", "label": "RULES", "also": [], "hard": false, "rel_hint": null}
+{"id": "p138", "text": "can i play a land on my opponents turn", "label": "RULES", "also": [], "hard": false, "rel_hint": null}
+{"id": "p139", "text": "does ward trigger off activated abilities or just spells", "label": "RULES", "also": [], "hard": false, "rel_hint": null}
+{"id": "p140", "text": "if my adventure spell gets countered can i still cast the creature later", "label": "RULES", "also": [], "hard": false, "rel_hint": null}
+{"id": "p141", "text": "if a creature with protection from red is blocked by a red creature does it take damage", "label": "RULES", "also": [], "hard": false, "rel_hint": null}
+{"id": "p142", "text": "I stole my opponents commander with Control Magic and hit him with it, does that count as commander damage", "label": "RULES", "also": [], "hard": false, "rel_hint": null}
+{"id": "p143", "text": "my opponent says my ragavan cant attack because i cast it this turn but i dashed it, who is right", "label": "RULES", "also": ["game-rule-violation", "communication"], "hard": true, "rel_hint": null}
+{"id": "p144", "text": "when does mana empty from my pool, between steps or phases", "label": "RULES", "also": [], "hard": false, "rel_hint": null}
+{"id": "p145", "text": "rest in peace is out, can i still escape kroxa from the graveyard", "label": "RULES", "also": [], "hard": false, "rel_hint": null}
+{"id": "p146", "text": "hi", "label": "OUT", "also": [], "hard": false, "rel_hint": null}
+{"id": "p147", "text": "whats the best commander deck", "label": "OUT", "also": [], "hard": false, "rel_hint": null}
+{"id": "p148", "text": "my opponent is annoying", "label": "OUT", "also": ["unsporting-conduct-minor"], "hard": true, "rel_hint": null}
+{"id": "p149", "text": "how much is my black lotus worth", "label": "OUT", "also": [], "hard": false, "rel_hint": null}
+{"id": "p150", "text": "when does the next set come out", "label": "OUT", "also": [], "hard": false, "rel_hint": null}
+{"id": "p151", "text": "recommend me a good mono red deck for standard", "label": "OUT", "also": [], "hard": false, "rel_hint": null}
+{"id": "p152", "text": "test", "label": "OUT", "also": [], "hard": false, "rel_hint": null}
+{"id": "p153", "text": "help", "label": "OUT", "also": [], "hard": false, "rel_hint": null}
+{"id": "p154", "text": "can you build me a draft deck from these cards", "label": "OUT", "also": [], "hard": false, "rel_hint": null}
+{"id": "p155", "text": "what time does the store close tonight", "label": "OUT", "also": [], "hard": false, "rel_hint": null}
+{"id": "p156", "text": "is pokemon better than magic", "label": "OUT", "also": [], "hard": false, "rel_hint": null}
+{"id": "p157", "text": "what does edh stand for", "label": "OUT", "also": [], "hard": false, "rel_hint": null}
+{"id": "p158", "text": "um so yeah the thing happened again", "label": "OUT", "also": [], "hard": false, "rel_hint": null}
+{"id": "p159", "text": "how do i double sleeve my cards", "label": "OUT", "also": [], "hard": false, "rel_hint": null}
+{"id": "p160", "text": "my opponent keeps saying i cant do that", "label": "OUT", "also": ["RULES", "communication"], "hard": true, "rel_hint": null}

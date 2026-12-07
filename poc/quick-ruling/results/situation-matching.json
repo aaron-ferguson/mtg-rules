@@ -1,0 +1,129 @@
+{
+ "aliases": {
+  "th": {
+   "call": 13,
+   "options": 1,
+   "margin": 0
+  },
+  "r": {
+   "n": 96,
+   "sit": 72,
+   "correctCall": 0,
+   "wrongCall": 0,
+   "optionsHit": 48,
+   "optionsMiss": 24,
+   "sitAbstain": 0,
+   "nonSit": 24,
+   "nonSitCall": 0,
+   "top1": 36,
+   "top3": 48,
+   "wrong": []
+  }
+ },
+ "search": {
+  "th": {
+   "call": 30.76,
+   "options": 0.56,
+   "margin": 0
+  },
+  "r": {
+   "n": 96,
+   "sit": 72,
+   "correctCall": 6,
+   "wrongCall": 0,
+   "optionsHit": 31,
+   "optionsMiss": 20,
+   "sitAbstain": 15,
+   "nonSit": 24,
+   "nonSitCall": 0,
+   "top1": 30,
+   "top3": 37,
+   "wrong": []
+  }
+ },
+ "hybrid": {
+  "th": {
+   "call": 0.07,
+   "options": 0.07,
+   "margin": 1
+  },
+  "r": {
+   "n": 96,
+   "sit": 72,
+   "correctCall": 0,
+   "wrongCall": 0,
+   "optionsHit": 53,
+   "optionsMiss": 19,
+   "sitAbstain": 0,
+   "nonSit": 24,
+   "nonSitCall": 0,
+   "top1": 44,
+   "top3": 53,
+   "wrong": []
+  }
+ },
+ "lexicon": {
+  "th": {
+   "call": 5.5,
+   "options": 0.5,
+   "margin": 0
+  },
+  "r": {
+   "n": 96,
+   "sit": 72,
+   "correctCall": 27,
+   "wrongCall": 6,
+   "optionsHit": 28,
+   "optionsMiss": 11,
+   "sitAbstain": 0,
+   "nonSit": 24,
+   "nonSitCall": 1,
+   "top1": 49,
+   "top3": 59,
+   "wrong": [
+    {
+     "id": "p038",
+     "label": "decklist-problem",
+     "got": "deck-problem",
+     "text": "deck check at the rcq found my list only has 59 cards registered but my deck has 60"
+    },
+    {
+     "id": "p044",
+     "label": "tardiness",
+     "got": "unsporting-conduct-major",
+     "text": "um so i went to grab food and came back like four minutes into the round and my opponent said i get a penalty is that true"
+    },
+    {
+     "id": "p050",
+     "label": "outside-assistance",
+     "got": "improper-winner",
+     "text": "can i ask my friend what to side in between games at an rcq"
+    },
+    {
+     "id": "p080",
+     "label": "loops",
+     "got": "communication",
+     "text": "can he just shortcut sanguine bond exquisite blood or does he have to show it"
+    },
+    {
+     "id": "p109",
+     "label": "cheating",
+     "got": "unsporting-conduct-minor",
+     "text": "i swear he stacks his deck, the card i need is always on the bottom and he does weird stuff with his shuffle"
+    },
+    {
+     "id": "p113",
+     "label": "theft",
+     "got": "unsporting-conduct-major",
+     "text": "a player grabbed extra boosters from the prize pile when the TO wasn't looking"
+    },
+    {
+     "id": "p159",
+     "label": "OUT",
+     "got": "marked-cards",
+     "text": "how do i double sleeve my cards"
+    }
+   ]
+  }
+ }
+}

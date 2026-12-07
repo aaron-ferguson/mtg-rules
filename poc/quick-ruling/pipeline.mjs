@@ -43,7 +43,22 @@ function scoreHybrid(text, rel) {
     .sort((x, y) => y.score - x.score);
 }
 
-export const VARIANTS = { aliases: scoreByAliases, search: scoreBySearch, hybrid: scoreHybrid };
+// Variant D: curated aliases plus a player-vocabulary lexicon (lexicon.json), no rule search.
+import { readFileSync } from "node:fs";
+const LEX = Object.entries(JSON.parse(readFileSync(new URL("./lexicon.json", import.meta.url), "utf8")))
+  .filter(([k]) => !k.startsWith("_"))
+  .map(([key, cues]) => ({ key, cues: cues.map(([re, w]) => [new RegExp(re, "i"), w]) }));
+function scoreByLexicon(text) {
+  const alias = new Map(scoreByAliases(text).map((x) => [x.key, x.score]));
+  return LEX.map(({ key, cues }) => ({
+    key,
+    score: cues.reduce((s, [re, w]) => s + (re.test(text) ? w : 0), 0) + 0.5 * (alias.get(key) ?? 0),
+  }))
+    .filter((x) => x.score > 0)
+    .sort((a, b) => b.score - a.score);
+}
+
+export const VARIANTS = { aliases: scoreByAliases, search: scoreBySearch, hybrid: scoreHybrid, lexicon: scoreByLexicon };
 
 /**
  * Route a description. thresholds: { call, options } on the variant's score scale.
@@ -51,9 +66,9 @@ export const VARIANTS = { aliases: scoreByAliases, search: scoreBySearch, hybrid
  * options -> plausible: show the top 3 situations to pick from
  * rules   -> no situation: show rule search results (game-rules question or unknown)
  */
-export function route(text, rel, variant, thresholds) {
+export function route(text, rel, variant, thresholds, precomputed) {
   if (RULE_ID.test(text) && text.trim().split(/\s+/).length <= 3) return { route: "lookup", ranked: [] };
-  const ranked = VARIANTS[variant](text, rel);
+  const ranked = precomputed ?? VARIANTS[variant](text, rel);
   const top = ranked[0]?.score ?? 0;
   const second = ranked[1]?.score ?? 0;
   const confident = top >= thresholds.call && top - second >= (thresholds.margin ?? 0);

@@ -1,0 +1,8 @@
+call>=5.5 margin>=0: correct calls 27, wrong calls 7 (of 96 test items)
+call>=7 margin>=0: correct calls 16, wrong calls 1 (of 96 test items)
+call>=8 margin>=0: correct calls 12, wrong calls 1 (of 96 test items)
+call>=8 margin>=2: correct calls 12, wrong calls 1 (of 96 test items)
+call>=10 margin>=0: correct calls 4, wrong calls 0 (of 96 test items)
+call>=10 margin>=3: correct calls 4, wrong calls 0 (of 96 test items)
+call>=12 margin>=3: correct calls 3, wrong calls 0 (of 96 test items)
+hard items top1: 17 / 22

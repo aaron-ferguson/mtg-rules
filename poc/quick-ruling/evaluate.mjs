@@ -15,11 +15,18 @@ for (const list of byLabel.values()) list.sort((a, b) => a.id.localeCompare(b.id
 const isSituation = (it) => it.label !== "RULES" && it.label !== "OUT";
 const ok = (it, key) => key === it.label || (it.also ?? []).includes(key);
 
+const cache = new Map();
+const rankedFor = (it, variant) => {
+  const k = variant + "|" + it.id;
+  if (!cache.has(k)) cache.set(k, VARIANTS[variant](it.text, it.rel_hint ?? "regular"));
+  return cache.get(k);
+};
+
 function score(set, variant, th) {
   const r = { n: set.length, sit: 0, correctCall: 0, wrongCall: 0, optionsHit: 0, optionsMiss: 0, sitAbstain: 0, nonSit: 0, nonSitCall: 0, top1: 0, top3: 0, wrong: [] };
   for (const it of set) {
     const rel = it.rel_hint ?? "regular";
-    const out = route(it.text, rel, variant, th);
+    const out = route(it.text, rel, variant, th, rankedFor(it, variant));
     const top = out.ranked[0]?.key;
     if (isSituation(it)) {
       r.sit++;
@@ -40,7 +47,7 @@ function score(set, variant, th) {
 const utility = (r) => r.correctCall + 0.5 * r.optionsHit - 3 * (r.wrongCall + r.nonSitCall);
 
 function tune(variant) {
-  const scores = dev.flatMap((it) => VARIANTS[variant](it.text, it.rel_hint ?? "regular").slice(0, 2).map((x) => x.score));
+  const scores = dev.flatMap((it) => rankedFor(it, variant).slice(0, 2).map((x) => x.score));
   const grid = [...new Set(scores.map((s) => Math.round(s * 100) / 100))].sort((a, b) => a - b);
   let best = null;
   for (const call of grid) for (const options of grid.filter((g) => g <= call)) for (const margin of [0, 0.05, 0.1, 0.2, 1, 2]) {
