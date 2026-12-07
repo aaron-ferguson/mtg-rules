@@ -40,7 +40,7 @@ The PWA is not the product; it is the instrument. It can reuse the production ru
 |---|---|---|
 | **Expo Go** (testers install Expo's free app and open our project link or QR code) | Free | Only libraries bundled in Expo Go; no in-app purchases; fine for UI, keyboard and offline checks |
 | **Android APK** built with EAS Build (free tier) and shared as a file | Free | Android only; testers allow "install unknown apps" |
-| **iPhone free provisioning** (Xcode with a personal Apple ID) | Free, needs a Mac | Your own devices only; the build expires after about 7 days |
+| **iPhone free provisioning** (Xcode with a personal Apple ID) | Free, needs a Mac | Your own devices only (up to 3); the build must be re-signed every 7 days |
 
 ## Stage C: pay for the store accounts (only when these are true)
 
@@ -49,9 +49,9 @@ The PWA is not the product; it is the instrument. It can reuse the production ru
 3. The legal position on charging is known (question 4). If charging is not allowed, decide the business model first
    (free with donations, ads, or a licence) before paying for anything.
 
-Then: Google Play Console (one-time fee), whose new personal accounts must run a closed test with a minimum number of
-testers for a minimum number of days before production, so start that clock early; and the Apple Developer Program
-(yearly fee), which unlocks TestFlight for up to 10,000 external testers.
+Then: Google Play Console ($25 once), whose new personal accounts must run a closed test with at least 12 testers for
+14 days before production, so start that clock early; and the Apple Developer Program ($99 a year), which TestFlight
+requires. Android sideloading of a test APK keeps working until Google's developer verification rolls out globally in 2027.
 
 ## Build order change to the build plan
 
