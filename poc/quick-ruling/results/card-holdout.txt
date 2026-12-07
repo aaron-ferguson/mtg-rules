@@ -1,0 +1,9 @@
+Card holdout (60 blind cases), 2026-12-07
+free/all       n=60  >=1 cited rule in top5  67%  share cited in top10  43%  card names detected 119/137
+free/easy      n=24  >=1 cited rule in top5  n/a  share cited in top10  n/a  card names detected 31/35
+free/hard      n=12  >=1 cited rule in top5  82%  share cited in top10  54%  card names detected 36/41
+free/medium    n=24  >=1 cited rule in top5  50%  share cited in top10  32%  card names detected 52/61
+given/all      n=60  >=1 cited rule in top5  67%  share cited in top10  45%
+given/easy     n=24  >=1 cited rule in top5  n/a  share cited in top10  n/a
+given/hard     n=12  >=1 cited rule in top5  82%  share cited in top10  54%
+given/medium   n=24  >=1 cited rule in top5  50%  share cited in top10  35%
