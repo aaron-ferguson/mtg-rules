@@ -1,6 +1,11 @@
 # AI judge appeals and donations
 
-Status: proposal with owner decisions, 2026-12-07. Replaces the paid "Judge! Pro" tier. Sources and verbatim quotes are in
+> **Tabled (owner, 2026-12-07).** The AI feature is on hold: it is unlikely to pay for itself, and the owner doesn't
+> want a hobby to become a money sink. The engine must get better without AI
+> ([engine-accuracy-ideas.md](engine-accuracy-ideas.md)). Donations still apply. This file records the design and the
+> reasoning in case AI appeals come back.
+
+Status: proposal with owner decisions, 2026-12-07; **tabled** (see above). Replaces the paid "Judge! Pro" tier. Sources and verbatim quotes are in
 [../reference/donations-and-appeals-research.md](../reference/donations-and-appeals-research.md) and
 [../reference/legal-and-store-research.md](../reference/legal-and-store-research.md). Not legal advice.
 
@@ -28,6 +33,31 @@ content, and Wizards could read paid appeals that way. Framing the purchase as A
 with everything else free, is the strongest version of the owner's position. A short note to Wizards before paid
 packs go live would settle it cheaply. Research and quotes:
 [../reference/donations-and-appeals-research.md](../reference/donations-and-appeals-research.md), section C.
+
+## Paid tiers: owner proposal and pushback (2026-12-07, recorded before tabling)
+
+Owner proposal: sell "AI judge tiers"; players choose how much they need per month; purchases final and
+non-refundable; unused credits expire after a year (covers competitive seasons and avoids holding money that isn't
+earned yet); a generous mindset: offer more value, don't hunt for money.
+
+Pushback (from the research files):
+
+1. **Credits that expire are not allowed on iOS.** Apple 3.1.1: "Any credits or in-game currencies purchased via
+   in-app purchase may not expire." One-off packs would have to never expire. The fit for "how much per month" is an
+   **auto-renewing monthly subscription tier** (e.g. Free 20/month, $1.99 for 60, $4.99 for 200; allowance resets
+   monthly; cancel any time): each month's fee pays for that month, so there is no unearned balance.
+2. **"Final and non-refundable" can't be promised.** Apple and Google decide refunds and claw the money back; EU/UK
+   buyers have a statutory right to withdraw from digital purchases. Honest wording: "Purchases are handled by the
+   App Store / Google Play under their refund policies."
+3. **The Fan Content Policy names subscriptions:** "You can't require payments, surveys, downloads, subscriptions …
+   to access your Fan Content." "Extra AI usage" is a reasonable framing, but the player receives a rules
+   explanation and Wizards reads its own policy. A subscription is closer to that wording than packs; write to
+   Wizards first.
+4. No pushback on Scryfall (always free, shown before any appeal) or on the name "AI judge appeal"; add "unofficial"
+   so it isn't read as the Magic Judges program.
+
+Generosity rules if this returns: refused, failed or truncated appeals never count; a free allowance big enough that
+most players never pay; no upgrade prompt mid-dispute; never push a tier above past use; one-tap cancel.
 
 ## Appeal design ("very tight controls")
 

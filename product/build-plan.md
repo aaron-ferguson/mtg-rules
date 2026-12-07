@@ -16,7 +16,7 @@ information architecture, the answer anatomy, the copy rules, the tokens, and th
 A phone app (iOS and Android first, web later) with three tabs. **Judge**: describe a situation by typing or voice and get a
 *proposed* call scoped to the selected format and REL, with verbatim rule text and effective dates. **Rulings**: search,
 common questions, and the call log. **Settings**: format, REL, answer mode, theme, data. Rules lookup, Quick calls,
-and the call log work **offline and free**. **AI judge appeals** are an online second opinion answered by Claude Haiku 5.5: a free allowance for everyone, extra appeals purchasable. **Support Judge!** takes one-off donations ([appeals-and-donations.md](appeals-and-donations.md)). Rules and card data are never paid. Accounts come later to sync the
+and the call log work **offline and free**. AI judge appeals are **tabled** (2026-12-07): the engine has to get better without AI ([engine-accuracy-ideas.md](engine-accuracy-ideas.md)). **Support Judge!** takes one-off donations ([appeals-and-donations.md](appeals-and-donations.md)). Rules and card data are never paid. Accounts come later to sync the
 call log, then to escalate calls to a head judge (D4). The app proposes; the judge decides.
 
 ---
@@ -227,7 +227,7 @@ acceptance criteria before it is built, then TDD via `/develop` and `/verify`. P
 ### Phase 5. Voice
 - On-device dictation on Describe and reply box; transcript editable; nothing auto-sends; typed text never dropped.
 
-### Phase 6. AI judge appeals (free allowance, paid extras) and donations. Gated on legal item 12 and the AI disclosure.
+### Phase 6. AI judge appeals (free allowance, paid extras) and donations. **AI tabled 2026-12-07** (cost; see `appeals-and-donations.md`); donations only for now.
 - API service (Hono): `/v1/answer` streams a structured answer; Claude with tools over rules-core; Zod-validated output;
   every cited id must resolve; `check_ruling_scope` must pass or the answer is withheld with a message.
 - Eval suite (section 7.3) gating any prompt or model change; prompt files versioned in the repo.
