@@ -36,6 +36,11 @@ const CASES = [
     positive: ["If they counter my Lightning Bolt, do I still get the Young Pyromancer token?", ["Young Pyromancer", "Lightning Bolt"]],
     negative: ["Does Young Pyromancer's token have haste?", ["Young Pyromancer"]],
   },
+  {
+    key: "what-copies-keep",
+    positive: ["My Clone copies their creature that has three +1/+1 counters, does my Clone get the counters?", ["Clone"]],
+    negative: ["Can I cast Clone at instant speed?", ["Clone"]],
+  },
 ];
 
 for (const c of CASES) {

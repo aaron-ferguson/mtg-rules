@@ -199,6 +199,59 @@
           }
         ]
       }
+    },
+    {
+      "key": "what-copies-keep",
+      "title": "What a copy keeps, and what it doesn't",
+      "steps": [
+        "A copy of a permanent gets only what is printed on the original (name, cost, types, abilities, power and toughness), plus other copy effects.",
+        "It does not get counters, Auras, Equipment, or temporary pumps from the original; those stay on the original.",
+        "Copying a double-faced card uses the face that is currently up.",
+        "A copy of a spell keeps X, modes, targets and whether it was kicked (the targets can be changed only if the copy effect says so), and a copied spell is not cast, so cast triggers don't happen."
+      ],
+      "cites": [
+        "CR 707.2",
+        "CR 707.8",
+        "CR 707.10"
+      ],
+      "example": {
+        "cards": [
+          "Clone"
+        ],
+        "text": "Clone copying a creature with three +1/+1 counters enters as that creature with no counters."
+      },
+      "route": {
+        "all": [
+          {
+            "in": "either",
+            "any": [
+              "\\bcop(y|ies|ying|ied)\\b",
+              "\\bclones?\\b"
+            ]
+          },
+          {
+            "in": "question",
+            "any": [
+              "\\bkeeps?\\b",
+              "\\bcounters?\\b",
+              "\\btransform",
+              "\\bflip",
+              "\\bface\\b",
+              "\\bauras?\\b",
+              "\\bequip",
+              "\\bpump",
+              "\\+\\d+/\\+\\d+",
+              "\\bbonus\\b",
+              "\\bsame\\b",
+              "\\bx\\b",
+              "\\btargets?\\b",
+              "\\bkick",
+              "\\bmodes?\\b",
+              "\\bget (the|its|their)\\b"
+            ]
+          }
+        ]
+      }
     }
   ]
 }

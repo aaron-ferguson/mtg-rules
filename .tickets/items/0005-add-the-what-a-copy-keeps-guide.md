@@ -71,6 +71,8 @@ of them as a curated concept guide.
 
 ## Notes & decisions
 
+- 2026-12-11 develop: FR2 says the question words OR a copy card route it, but AC3 (Clone at instant speed) would then route. Built as copy words in the question or Oracle AND a keep-type word in the question; AC3 governs.
+
 - 2026-12-11 queue: routed to `develop` — no surface and no open decision; the rules content is fixed by the CR and
   the example is a judgement the builder makes with the cards' Oracle text open. Mint test: no open ticket serves
   this outcome other than the concept-guide engine ticket it is blocked by, which carries the engine, not this content.
