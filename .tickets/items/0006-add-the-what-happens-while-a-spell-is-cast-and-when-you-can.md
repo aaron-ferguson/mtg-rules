@@ -3,7 +3,7 @@ id: "0006"
 title: Add the "what happens while a spell is cast, and when you can respond" guide
 type: feature
 next: develop
-status: ready
+status: in-progress
 qa_level: unit
 close_by: develop
 qa_manual:
@@ -17,9 +17,12 @@ expects:
 - poc/quick-ruling/concepts.json
 - poc/quick-ruling/tests/concepts.test.mjs
 - poc/quick-ruling/README.md
-claimed_by:
-claimed_at:
+claimed_by: "12df"
+claimed_at: 2026-12-11T06:47:14Z
 touches:
+  - poc/quick-ruling/concepts.json
+  - poc/quick-ruling/tests/concepts.test.mjs
+  - poc/quick-ruling/README.md
 slice:
 ac_digest: AC1=820567f8 AC2=ed0f8674 AC3=0784ea26 AC4=19e8f238 AC5=f237719e
 ---

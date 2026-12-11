@@ -24,7 +24,7 @@ resolves to `items/<id>-*.md` by glob**, and ownership is not a column (`CONCURR
 
 | ID | Title | Next | Status | Parent |
 |------|-------|------|--------|--------|
-| 0006 | Add the "what happens while a spell is cast, and when you can respond" guide | develop | ready |  |
+| 0006 | Add the "what happens while a spell is cast, and when you can respond" guide | develop | in-progress |  |
 |  |  |  |  |  |
 
 **Read this file with `./next <stage>`, not by eye** — it applies the takeability rules and reads
