@@ -2,8 +2,8 @@
 id: "0004"
 title: Add the "cast triggers happen even if the spell is countered" guide
 type: feature
-next: develop
-status: in-progress
+next:
+status: done
 qa_level: unit
 close_by: develop
 qa_manual:
@@ -17,15 +17,12 @@ expects:
 - poc/quick-ruling/concepts.json
 - poc/quick-ruling/tests/concepts.test.mjs
 - poc/quick-ruling/README.md
-claimed_by: "ed26"
-claimed_at: 2026-12-11T06:46:02Z
+claimed_by:
+claimed_at:
 touches:
-  - poc/quick-ruling/concepts.mjs
-  - poc/quick-ruling/concepts.json
-  - poc/quick-ruling/tests/concepts.test.mjs
-  - poc/quick-ruling/README.md
 slice:
 ac_digest: AC1=bd5f9890 AC2=2a330af5 AC3=10bd3b81 AC4=c59ba096 AC5=2d539372
+closed: 2026-12-11
 ---
 
 ## Problem
@@ -54,11 +51,11 @@ of them as a curated concept guide.
 
 ## Acceptance criteria
 
-- [ ] AC1 — Given `concepts.json`, when the loader validates it, then the `cast-triggers` entry exists and every id in its `cites` (CR 601.2i, CR 603.2, CR 603.4) resolves in `index/rules.jsonl`; red if a cited id is misspelt or the entry is removed — `poc/quick-ruling/tests/concepts.test.mjs` "cast-triggers: entry valid"
-- [ ] AC2 — Given the question "If they counter my Lightning Bolt, do I still get the Young Pyromancer token?" with cards [Young Pyromancer, Lightning Bolt], when `matchConcepts` runs, then `cast-triggers` is the first concept returned; red if its routing patterns are deleted or narrowed so this phrasing no longer matches — `poc/quick-ruling/tests/concepts.test.mjs` "cast-triggers: routes positive"
-- [ ] AC3 — Given the question "Does Young Pyromancer's token have haste?" with cards [Young Pyromancer], when `matchConcepts` runs, then `cast-triggers` is not returned; red if the routing is widened to fire on a question about the token, not the cast trigger — `poc/quick-ruling/tests/concepts.test.mjs` "cast-triggers: no false route"
-- [ ] AC4 — Given the `cast-triggers` concept is returned by `answerEvidence`, when its rule quotes are rendered, then each quote equals the text of its id in `index/rules.jsonl` character for character; red if a quote is hand-written into `concepts.json` instead of read by id — `poc/quick-ruling/tests/concepts.test.mjs` "cast-triggers: quotes are verbatim"
-- [ ] AC5 — Given the example card in the `cast-triggers` entry (Young Pyromancer), when the loader validates it, then the name exists in `data/card_names.json`; red if the name is misspelt — `poc/quick-ruling/tests/concepts.test.mjs` "cast-triggers: example card exists"
+- [x] AC1 — Given `concepts.json`, when the loader validates it, then the `cast-triggers` entry exists and every id in its `cites` (CR 601.2i, CR 603.2, CR 603.4) resolves in `index/rules.jsonl`; red if a cited id is misspelt or the entry is removed — `poc/quick-ruling/tests/concepts.test.mjs` "cast-triggers: entry valid"
+- [x] AC2 — Given the question "If they counter my Lightning Bolt, do I still get the Young Pyromancer token?" with cards [Young Pyromancer, Lightning Bolt], when `matchConcepts` runs, then `cast-triggers` is the first concept returned; red if its routing patterns are deleted or narrowed so this phrasing no longer matches — `poc/quick-ruling/tests/concepts.test.mjs` "cast-triggers: routes positive"
+- [x] AC3 — Given the question "Does Young Pyromancer's token have haste?" with cards [Young Pyromancer], when `matchConcepts` runs, then `cast-triggers` is not returned; red if the routing is widened to fire on a question about the token, not the cast trigger — `poc/quick-ruling/tests/concepts.test.mjs` "cast-triggers: no false route"
+- [x] AC4 — Given the `cast-triggers` concept is returned by `answerEvidence`, when its rule quotes are rendered, then each quote equals the text of its id in `index/rules.jsonl` character for character; red if a quote is hand-written into `concepts.json` instead of read by id — `poc/quick-ruling/tests/concepts.test.mjs` "cast-triggers: quotes are verbatim"
+- [x] AC5 — Given the example card in the `cast-triggers` entry (Young Pyromancer), when the loader validates it, then the name exists in `data/card_names.json`; red if the name is misspelt — `poc/quick-ruling/tests/concepts.test.mjs` "cast-triggers: example card exists"
 
 ## QA plan
 

@@ -24,7 +24,6 @@ resolves to `items/<id>-*.md` by glob**, and ownership is not a column (`CONCURR
 
 | ID | Title | Next | Status | Parent |
 |------|-------|------|--------|--------|
-| 0004 | Add the "cast triggers happen even if the spell is countered" guide | develop | in-progress |  |
 | 0005 | Add the "what a copy keeps" guide | develop | ready |  |
 | 0006 | Add the "what happens while a spell is cast, and when you can respond" guide | develop | ready |  |
 |  |  |  |  |  |
