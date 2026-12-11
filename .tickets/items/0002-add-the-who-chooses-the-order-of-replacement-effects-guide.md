@@ -2,8 +2,8 @@
 id: "0002"
 title: Add the "who chooses the order of replacement effects" guide
 type: feature
-next: develop
-status: in-progress
+next:
+status: done
 qa_level: unit
 close_by: develop
 qa_manual:
@@ -17,15 +17,12 @@ expects:
 - poc/quick-ruling/concepts.json
 - poc/quick-ruling/tests/concepts.test.mjs
 - poc/quick-ruling/README.md
-claimed_by: "dev-1796971419"
-claimed_at: 2026-12-11T06:43:39Z
+claimed_by:
+claimed_at:
 touches:
-  - poc/quick-ruling/concepts.mjs
-  - poc/quick-ruling/concepts.json
-  - poc/quick-ruling/tests/concepts.test.mjs
-  - poc/quick-ruling/README.md
 slice:
 ac_digest: AC1=ea2d2ecc AC2=b2cc2898 AC3=ba550a9d AC4=c9dd9325 AC5=625c7ac5
+closed: 2026-12-11
 ---
 
 ## Problem
@@ -54,11 +51,11 @@ of them as a curated concept guide.
 
 ## Acceptance criteria
 
-- [ ] AC1 — Given `concepts.json`, when the loader validates it, then the `replacement-order` entry exists and every id in its `cites` (CR 616.1, CR 616.1e, CR 616.1f) resolves in `index/rules.jsonl`; red if a cited id is misspelt or the entry is removed — `poc/quick-ruling/tests/concepts.test.mjs` "replacement-order: entry valid"
-- [ ] AC2 — Given the question "I have Doubling Season and Hardened Scales, a creature would get one counter, which applies first?" with cards [Doubling Season, Hardened Scales], when `matchConcepts` runs, then `replacement-order` is the first concept returned; red if its routing patterns are deleted or narrowed so this phrasing no longer matches — `poc/quick-ruling/tests/concepts.test.mjs` "replacement-order: routes positive"
-- [ ] AC3 — Given the question "Does Hardened Scales work on a creature that enters with no counters?" with cards [Hardened Scales], when `matchConcepts` runs, then `replacement-order` is not returned; red if the routing is widened to fire on a question about one replacement effect alone — `poc/quick-ruling/tests/concepts.test.mjs` "replacement-order: no false route"
-- [ ] AC4 — Given the `replacement-order` concept is returned by `answerEvidence`, when its rule quotes are rendered, then each quote equals the text of its id in `index/rules.jsonl` character for character; red if a quote is hand-written into `concepts.json` instead of read by id — `poc/quick-ruling/tests/concepts.test.mjs` "replacement-order: quotes are verbatim"
-- [ ] AC5 — Given the example card in the `replacement-order` entry (Doubling Season with Hardened Scales), when the loader validates it, then the name exists in `data/card_names.json`; red if the name is misspelt — `poc/quick-ruling/tests/concepts.test.mjs` "replacement-order: example card exists"
+- [x] AC1 — Given `concepts.json`, when the loader validates it, then the `replacement-order` entry exists and every id in its `cites` (CR 616.1, CR 616.1e, CR 616.1f) resolves in `index/rules.jsonl`; red if a cited id is misspelt or the entry is removed — `poc/quick-ruling/tests/concepts.test.mjs` "replacement-order: entry valid"
+- [x] AC2 — Given the question "I have Doubling Season and Hardened Scales, a creature would get one counter, which applies first?" with cards [Doubling Season, Hardened Scales], when `matchConcepts` runs, then `replacement-order` is the first concept returned; red if its routing patterns are deleted or narrowed so this phrasing no longer matches — `poc/quick-ruling/tests/concepts.test.mjs` "replacement-order: routes positive"
+- [x] AC3 — Given the question "Does Hardened Scales work on a creature that enters with no counters?" with cards [Hardened Scales], when `matchConcepts` runs, then `replacement-order` is not returned; red if the routing is widened to fire on a question about one replacement effect alone — `poc/quick-ruling/tests/concepts.test.mjs` "replacement-order: no false route"
+- [x] AC4 — Given the `replacement-order` concept is returned by `answerEvidence`, when its rule quotes are rendered, then each quote equals the text of its id in `index/rules.jsonl` character for character; red if a quote is hand-written into `concepts.json` instead of read by id — `poc/quick-ruling/tests/concepts.test.mjs` "replacement-order: quotes are verbatim"
+- [x] AC5 — Given the example card in the `replacement-order` entry (Doubling Season with Hardened Scales), when the loader validates it, then the name exists in `data/card_names.json`; red if the name is misspelt — `poc/quick-ruling/tests/concepts.test.mjs` "replacement-order: example card exists"
 
 ## QA plan
 

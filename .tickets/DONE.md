@@ -5,4 +5,5 @@ column names are the contract: rename one and its cell lands blank. Never edit t
 
 | ID | Title | Type | QA | Closed | Item |
 |------|-------|------|----|--------|------|
+| 0002 | Add the "who chooses the order of replacement effects" guide | feature | unit | 2026-12-11 | [items/0002-add-the-who-chooses-the-order-of-replacement-effects-guide.md](items/0002-add-the-who-chooses-the-order-of-replacement-effects-guide.md) |
 | 0001 | Add the concept-guide engine and the "X is 0 when cast for free" guide | feature | unit | 2026-12-11 | [items/0001-add-the-concept-guide-engine-and-the-x-is-0-when-cast-for.md](items/0001-add-the-concept-guide-engine-and-the-x-is-0-when-cast-for.md) |
