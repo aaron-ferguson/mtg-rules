@@ -2,8 +2,8 @@
 id: "0001"
 title: Add the concept-guide engine and the "X is 0 when cast for free" guide
 type: feature
-next: develop
-status: in-progress
+next:
+status: done
 qa_level: unit
 close_by: develop
 qa_manual:
@@ -19,16 +19,12 @@ expects:
 - poc/quick-ruling/concepts.json  # new
 - poc/quick-ruling/tests/concepts.test.mjs  # new
 - poc/quick-ruling/README.md
-claimed_by: "dev-1796971338"
-claimed_at: 2026-12-11T06:42:18Z
+claimed_by:
+claimed_at:
 touches:
-  - poc/quick-ruling/concepts.mjs
-  - poc/quick-ruling/concepts.json
-  - poc/quick-ruling/card_engine.mjs
-  - poc/quick-ruling/tests/concepts.test.mjs
-  - poc/quick-ruling/README.md
 slice:
 ac_digest: AC1=4a43fbcb AC2=28805bb4 AC3=923f5b20 AC4=cc530a2e AC6=1d77e414 AC7=977ede96 AC5=2a8738df
+closed: 2026-12-11
 ---
 
 ## Problem
@@ -63,13 +59,13 @@ of them as a curated concept guide.
 
 ## Acceptance criteria
 
-- [ ] AC1 — Given `concepts.json`, when the loader validates it, then the `x-is-zero` entry exists and every id in its `cites` (CR 107.3b, CR 118.9, CR 601.2b, CR 601.2f) resolves in `index/rules.jsonl`; red if a cited id is misspelt or the entry is removed — `poc/quick-ruling/tests/concepts.test.mjs` "x-is-zero: entry valid"
-- [ ] AC2 — Given the question "If I cast Fireball with Omniscience out, what is X?" with cards [Fireball, Omniscience], when `matchConcepts` runs, then `x-is-zero` is the first concept returned; red if its routing patterns are deleted or narrowed so this phrasing no longer matches — `poc/quick-ruling/tests/concepts.test.mjs` "x-is-zero: routes positive"
-- [ ] AC3 — Given the question "I cast Fireball for X equals 5 paying all the mana, can they respond?" with cards [Fireball], when `matchConcepts` runs, then `x-is-zero` is not returned; red if the routing is widened to fire on an ordinary paid cast of an X spell — `poc/quick-ruling/tests/concepts.test.mjs` "x-is-zero: no false route"
-- [ ] AC4 — Given the `x-is-zero` concept is returned by `answerEvidence`, when its rule quotes are rendered, then each quote equals the text of its id in `index/rules.jsonl` character for character; red if a quote is hand-written into `concepts.json` instead of read by id — `poc/quick-ruling/tests/concepts.test.mjs` "x-is-zero: quotes are verbatim"
-- [ ] AC6 — Given a concepts file with an entry citing a rule id that is not in `index/rules.jsonl`, when `loadConcepts` runs on it, then it throws naming the id; red if validation is removed — `poc/quick-ruling/tests/concepts.test.mjs` "engine: rejects unknown rule id"
-- [ ] AC7 — Given any card question, when `answerEvidence` runs, then its result has a `concepts` array of at most 2 entries; red if the field is dropped or uncapped — `poc/quick-ruling/tests/concepts.test.mjs` "engine: answerEvidence returns concepts"
-- [ ] AC5 — Given the example card in the `x-is-zero` entry (Fireball with Omniscience), when the loader validates it, then the name exists in `data/card_names.json`; red if the name is misspelt — `poc/quick-ruling/tests/concepts.test.mjs` "x-is-zero: example card exists"
+- [x] AC1 — Given `concepts.json`, when the loader validates it, then the `x-is-zero` entry exists and every id in its `cites` (CR 107.3b, CR 118.9, CR 601.2b, CR 601.2f) resolves in `index/rules.jsonl`; red if a cited id is misspelt or the entry is removed — `poc/quick-ruling/tests/concepts.test.mjs` "x-is-zero: entry valid"
+- [x] AC2 — Given the question "If I cast Fireball with Omniscience out, what is X?" with cards [Fireball, Omniscience], when `matchConcepts` runs, then `x-is-zero` is the first concept returned; red if its routing patterns are deleted or narrowed so this phrasing no longer matches — `poc/quick-ruling/tests/concepts.test.mjs` "x-is-zero: routes positive"
+- [x] AC3 — Given the question "I cast Fireball for X equals 5 paying all the mana, can they respond?" with cards [Fireball], when `matchConcepts` runs, then `x-is-zero` is not returned; red if the routing is widened to fire on an ordinary paid cast of an X spell — `poc/quick-ruling/tests/concepts.test.mjs` "x-is-zero: no false route"
+- [x] AC4 — Given the `x-is-zero` concept is returned by `answerEvidence`, when its rule quotes are rendered, then each quote equals the text of its id in `index/rules.jsonl` character for character; red if a quote is hand-written into `concepts.json` instead of read by id — `poc/quick-ruling/tests/concepts.test.mjs` "x-is-zero: quotes are verbatim"
+- [x] AC6 — Given a concepts file with an entry citing a rule id that is not in `index/rules.jsonl`, when `loadConcepts` runs on it, then it throws naming the id; red if validation is removed — `poc/quick-ruling/tests/concepts.test.mjs` "engine: rejects unknown rule id"
+- [x] AC7 — Given any card question, when `answerEvidence` runs, then its result has a `concepts` array of at most 2 entries; red if the field is dropped or uncapped — `poc/quick-ruling/tests/concepts.test.mjs` "engine: answerEvidence returns concepts"
+- [x] AC5 — Given the example card in the `x-is-zero` entry (Fireball with Omniscience), when the loader validates it, then the name exists in `data/card_names.json`; red if the name is misspelt — `poc/quick-ruling/tests/concepts.test.mjs` "x-is-zero: example card exists"
 
 ## QA plan
 
