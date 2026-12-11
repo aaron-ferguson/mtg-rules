@@ -157,6 +157,48 @@
           }
         ]
       }
+    },
+    {
+      "key": "cast-triggers",
+      "title": "\"When you cast\" triggers happen before the spell resolves",
+      "steps": [
+        "The trigger happens as soon as the spell becomes cast, after its costs are paid.",
+        "The triggered ability goes on the stack above the spell, so it resolves first.",
+        "Countering the spell afterwards does not undo the trigger: it still resolves.",
+        "Players can respond to the trigger and to the spell separately."
+      ],
+      "cites": [
+        "CR 601.2i",
+        "CR 603.2",
+        "CR 603.4"
+      ],
+      "example": {
+        "cards": [
+          "Young Pyromancer"
+        ],
+        "text": "Casting Lightning Bolt triggers Young Pyromancer right away; you get the token even if the Bolt is countered."
+      },
+      "route": {
+        "all": [
+          {
+            "in": "oracle",
+            "any": [
+              "\\b(whenever|when) (you|a player|an opponent|that player|target player|each player)? ?casts?\\b"
+            ]
+          },
+          {
+            "in": "question",
+            "any": [
+              "\\bcountered\\b",
+              "\\bcounter(s|ed)? (my|the|it|that|their|his|her|this|your)\\b",
+              "\\bstill (trigger|get|gets|happen|happens|work|works)\\b",
+              "\\bin response\\b",
+              "\\b(when|whenever) (you|i) cast\\b",
+              "\\bfizzl"
+            ]
+          }
+        ]
+      }
     }
   ]
 }

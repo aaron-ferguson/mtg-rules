@@ -31,6 +31,11 @@ const CASES = [
     positive: ["Overwhelming Stampede resolved, then I played another creature, does it get the bonus too?", ["Overwhelming Stampede"]],
     negative: ["Can I cast Overwhelming Stampede during combat?", ["Overwhelming Stampede"]],
   },
+  {
+    key: "cast-triggers",
+    positive: ["If they counter my Lightning Bolt, do I still get the Young Pyromancer token?", ["Young Pyromancer", "Lightning Bolt"]],
+    negative: ["Does Young Pyromancer's token have haste?", ["Young Pyromancer"]],
+  },
 ];
 
 for (const c of CASES) {
