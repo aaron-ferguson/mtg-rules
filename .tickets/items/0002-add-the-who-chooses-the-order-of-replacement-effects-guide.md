@@ -3,7 +3,7 @@ id: "0002"
 title: Add the "who chooses the order of replacement effects" guide
 type: feature
 next: develop
-status: ready
+status: in-progress
 qa_level: unit
 close_by: develop
 qa_manual:
@@ -17,9 +17,13 @@ expects:
 - poc/quick-ruling/concepts.json
 - poc/quick-ruling/tests/concepts.test.mjs
 - poc/quick-ruling/README.md
-claimed_by:
-claimed_at:
+claimed_by: "dev-1796971419"
+claimed_at: 2026-12-11T06:43:39Z
 touches:
+  - poc/quick-ruling/concepts.mjs
+  - poc/quick-ruling/concepts.json
+  - poc/quick-ruling/tests/concepts.test.mjs
+  - poc/quick-ruling/README.md
 slice:
 ac_digest: AC1=ea2d2ecc AC2=b2cc2898 AC3=ba550a9d AC4=c9dd9325 AC5=625c7ac5
 ---

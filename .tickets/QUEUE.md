@@ -24,7 +24,7 @@ resolves to `items/<id>-*.md` by glob**, and ownership is not a column (`CONCURR
 
 | ID | Title | Next | Status | Parent |
 |------|-------|------|--------|--------|
-| 0002 | Add the "who chooses the order of replacement effects" guide | develop | ready |  |
+| 0002 | Add the "who chooses the order of replacement effects" guide | develop | in-progress |  |
 | 0003 | Add the "values and choices are fixed when it resolves" guide | develop | ready |  |
 | 0004 | Add the "cast triggers happen even if the spell is countered" guide | develop | ready |  |
 | 0005 | Add the "what a copy keeps" guide | develop | ready |  |
