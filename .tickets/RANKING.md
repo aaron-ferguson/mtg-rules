@@ -31,3 +31,5 @@ ranked mostly by tier. Say which, because it tells the next reader what kind of 
 The conditions that would make this ranking wrong. An external date arriving, a dependency
 landing, an assumption turning out false. Written now, while the reasoning is fresh, so a later
 re-rank is a check against these rather than a fresh argument from nothing.
+
+- **0001 — concept-guide engine + X is 0.** Tier 4 (value). Top: a prerequisite outranks its dependents — 0002–0006 are blocked by it. Of the six concepts, X-is-0 rides with the engine because it is the smallest and most mechanical to route (cost contains {X} plus free-cast wording).
