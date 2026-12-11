@@ -3,7 +3,7 @@ id: "0001"
 title: Add the concept-guide engine and the "X is 0 when cast for free" guide
 type: feature
 next: develop
-status: ready
+status: in-progress
 qa_level: unit
 close_by: develop
 qa_manual:
@@ -19,9 +19,14 @@ expects:
 - poc/quick-ruling/concepts.json  # new
 - poc/quick-ruling/tests/concepts.test.mjs  # new
 - poc/quick-ruling/README.md
-claimed_by:
-claimed_at:
+claimed_by: "dev-1796971338"
+claimed_at: 2026-12-11T06:42:18Z
 touches:
+  - poc/quick-ruling/concepts.mjs
+  - poc/quick-ruling/concepts.json
+  - poc/quick-ruling/card_engine.mjs
+  - poc/quick-ruling/tests/concepts.test.mjs
+  - poc/quick-ruling/README.md
 slice:
 ac_digest: AC1=4a43fbcb AC2=28805bb4 AC3=923f5b20 AC4=cc530a2e AC6=1d77e414 AC7=977ede96 AC5=2a8738df
 ---
