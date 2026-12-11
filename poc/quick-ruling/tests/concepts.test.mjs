@@ -26,6 +26,11 @@ const CASES = [
     positive: ["I have Doubling Season and Hardened Scales, a creature would get one counter, which applies first?", ["Doubling Season", "Hardened Scales"]],
     negative: ["Does Hardened Scales work on a creature that enters with no counters?", ["Hardened Scales"]],
   },
+  {
+    key: "locked-on-resolution",
+    positive: ["Overwhelming Stampede resolved, then I played another creature, does it get the bonus too?", ["Overwhelming Stampede"]],
+    negative: ["Can I cast Overwhelming Stampede during combat?", ["Overwhelming Stampede"]],
+  },
 ];
 
 for (const c of CASES) {

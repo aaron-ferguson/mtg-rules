@@ -106,6 +106,57 @@
           }
         ]
       }
+    },
+    {
+      "key": "locked-on-resolution",
+      "title": "Values and choices are fixed when it resolves",
+      "steps": [
+        "Targets (and modes) are chosen while the spell is being cast, before anyone can respond.",
+        "Any other choices the spell offers are made as it resolves.",
+        "Numbers it counts (such as the greatest power among your creatures) are counted once, as it resolves.",
+        "After it resolves, those numbers don't change: creatures arriving later aren't affected, and the bonus doesn't grow or shrink."
+      ],
+      "cites": [
+        "CR 608.2h",
+        "CR 608.2d",
+        "CR 601.2c"
+      ],
+      "example": {
+        "cards": [
+          "Overwhelming Stampede"
+        ],
+        "text": "X is counted as Overwhelming Stampede resolves; a creature you play afterwards doesn't get the bonus, and X stays the same if your biggest creature leaves."
+      },
+      "route": {
+        "all": [
+          {
+            "in": "question",
+            "any": [
+              "\\bresolv",
+              "after (it|that|the spell)",
+              "\\bonce it\\b",
+              "\\bcounted\\b",
+              "\\bchoos",
+              "\\bchosen\\b"
+            ]
+          },
+          {
+            "in": "question",
+            "any": [
+              "\\banother\\b",
+              "\\bnew\\b",
+              "\\blater\\b",
+              "\\bupdates?\\b",
+              "\\bstill (get|gets|have|has)\\b",
+              "\\bchang",
+              "\\banymore\\b",
+              "\\btoo\\b",
+              "\\bafterwards?\\b",
+              "\\bwhen (is|are|do|does)\\b"
+            ]
+          }
+        ]
+      }
     }
   ]
 }
