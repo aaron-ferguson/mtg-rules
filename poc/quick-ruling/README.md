@@ -183,3 +183,13 @@ By difficulty, round 3: easy 23/24 yes, medium 21/24, hard 4/12.
   from, so "the card's own ruling answers it" is easier here than for real table questions.
 - Hard cases (stack and casting order, replacement choices, values locked in on resolution) stay at about 1 in 3.
   These need the interaction recipes and calculators from the ideas list.
+
+## Concept guides (tickets 0001–0006)
+
+Recurring rules concepts that no single card's ruling explains, shown with the card evidence when the question and
+the cards' text match (`concepts.json`, `concepts.mjs`; `answerEvidence` returns at most two). Steps are written in
+plain language; every quote is read from `index/rules.jsonl` by id. Tests: `node --test poc/quick-ruling/tests/*.test.mjs`.
+
+| Key | Guide | Cites |
+|---|---|---|
+| `x-is-zero` | X is 0 when a spell is cast without paying its mana cost | CR 107.3b, 118.9, 601.2b, 601.2f |

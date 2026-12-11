@@ -4,6 +4,7 @@
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { data } from "./pipeline.mjs";
 import { tokenize } from "../../mcp/dist/data.js";
+import { matchConcepts, withQuotes } from "./concepts.mjs";
 
 const here = (p) => new URL(p, import.meta.url);
 const HELP = JSON.parse(readFileSync(here("./helpers.json"), "utf8"));
@@ -116,5 +117,7 @@ export async function answerEvidence(question, explicitCards = []) {
     .flatMap((c) => c.rulings.map((r) => ({ card: c.name, ...r, score: overlap(qTokens, tokenize(r.text)) + 2 * overlap(others(c), tokenize(r.text)) })))
     .sort((a, b) => b.score - a.score);
 
-  return { cards: cards.map((c) => ({ name: c.name, oracle: c.oracle })), rulings, rules };
+  // curated rules concepts (concepts.json) that fit the question and these cards, at most 2
+  const concepts = matchConcepts(question, cards).slice(0, 2).map(withQuotes);
+  return { cards: cards.map((c) => ({ name: c.name, oracle: c.oracle })), rulings, rules, concepts };
 }

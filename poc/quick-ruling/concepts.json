@@ -1,0 +1,26 @@
+{
+  "_doc": "Concept guides: recurring rules concepts that no single card's ruling explains. Hand-written. Each entry: key, title, steps (plain language, for players), cites (CR ids; the quotes are read from index/rules.jsonl by id, never written here), example (a well-known card and one line), route. route.all is a list of groups that must ALL match; a group matches when any of its patterns matches in the question, the cards' Oracle text (name, mana cost, type and rules text), or either. Patterns are case-insensitive regexes. More matching patterns rank a concept higher. Validated by concepts.mjs and tests/concepts.test.mjs.",
+  "concepts": [
+    {
+      "key": "x-is-zero",
+      "title": "X is 0 when a spell is cast without paying its mana cost",
+      "steps": [
+        "X is chosen while the spell is being cast, as part of working out its cost.",
+        "If an effect lets you cast the spell without paying its mana cost (Omniscience, cascade, \"cast it for free\"), the only legal value for X is 0.",
+        "The exception: an alternative cost that itself includes X (for example a cost that says {X}{R}) lets you choose X and pay for it.",
+        "Effects that reduce or add to the cost still apply after X is chosen."
+      ],
+      "cites": ["CR 107.3b", "CR 118.9", "CR 601.2b", "CR 601.2f"],
+      "example": { "cards": ["Fireball", "Omniscience"], "text": "Cast Fireball with Omniscience and X is 0: it deals 0 damage." },
+      "route": {
+        "all": [
+          { "in": "oracle", "any": ["\\{X\\}"] },
+          { "in": "either", "any": ["\\bfor free\\b", "without paying", "\\bfree(ly)? cast", "\\bcast(ing|s)? (it |them |this |that )?(for )?free", "\\bcascade", "alternative cost", "\\bdiscover\\b"] }
+        ],
+        "bonus": [
+          { "in": "question", "any": ["\\bX\\b", "what('s| is) x", "value of x"] }
+        ]
+      }
+    }
+  ]
+}
