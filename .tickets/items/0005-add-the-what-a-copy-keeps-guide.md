@@ -2,8 +2,8 @@
 id: "0005"
 title: Add the "what a copy keeps" guide
 type: feature
-next: develop
-status: in-progress
+next:
+status: done
 qa_level: unit
 close_by: develop
 qa_manual:
@@ -17,14 +17,12 @@ expects:
 - poc/quick-ruling/concepts.json
 - poc/quick-ruling/tests/concepts.test.mjs
 - poc/quick-ruling/README.md
-claimed_by: "c603"
-claimed_at: 2026-12-11T06:46:37Z
+claimed_by:
+claimed_at:
 touches:
-  - poc/quick-ruling/concepts.json
-  - poc/quick-ruling/tests/concepts.test.mjs
-  - poc/quick-ruling/README.md
 slice:
 ac_digest: AC1=cd5c6748 AC2=3dcac4da AC3=4db7afeb AC4=e1e3ac1a AC5=06d47859
+closed: 2026-12-11
 ---
 
 ## Problem
@@ -53,11 +51,11 @@ of them as a curated concept guide.
 
 ## Acceptance criteria
 
-- [ ] AC1 — Given `concepts.json`, when the loader validates it, then the `what-copies-keep` entry exists and every id in its `cites` (CR 707.2, CR 707.8, CR 707.10) resolves in `index/rules.jsonl`; red if a cited id is misspelt or the entry is removed — `poc/quick-ruling/tests/concepts.test.mjs` "what-copies-keep: entry valid"
-- [ ] AC2 — Given the question "My Clone copies their creature that has three +1/+1 counters, does my Clone get the counters?" with cards [Clone], when `matchConcepts` runs, then `what-copies-keep` is the first concept returned; red if its routing patterns are deleted or narrowed so this phrasing no longer matches — `poc/quick-ruling/tests/concepts.test.mjs` "what-copies-keep: routes positive"
-- [ ] AC3 — Given the question "Can I cast Clone at instant speed?" with cards [Clone], when `matchConcepts` runs, then `what-copies-keep` is not returned; red if the routing is widened to fire on a timing question with no copying in it — `poc/quick-ruling/tests/concepts.test.mjs` "what-copies-keep: no false route"
-- [ ] AC4 — Given the `what-copies-keep` concept is returned by `answerEvidence`, when its rule quotes are rendered, then each quote equals the text of its id in `index/rules.jsonl` character for character; red if a quote is hand-written into `concepts.json` instead of read by id — `poc/quick-ruling/tests/concepts.test.mjs` "what-copies-keep: quotes are verbatim"
-- [ ] AC5 — Given the example card in the `what-copies-keep` entry (Clone), when the loader validates it, then the name exists in `data/card_names.json`; red if the name is misspelt — `poc/quick-ruling/tests/concepts.test.mjs` "what-copies-keep: example card exists"
+- [x] AC1 — Given `concepts.json`, when the loader validates it, then the `what-copies-keep` entry exists and every id in its `cites` (CR 707.2, CR 707.8, CR 707.10) resolves in `index/rules.jsonl`; red if a cited id is misspelt or the entry is removed — `poc/quick-ruling/tests/concepts.test.mjs` "what-copies-keep: entry valid"
+- [x] AC2 — Given the question "My Clone copies their creature that has three +1/+1 counters, does my Clone get the counters?" with cards [Clone], when `matchConcepts` runs, then `what-copies-keep` is the first concept returned; red if its routing patterns are deleted or narrowed so this phrasing no longer matches — `poc/quick-ruling/tests/concepts.test.mjs` "what-copies-keep: routes positive"
+- [x] AC3 — Given the question "Can I cast Clone at instant speed?" with cards [Clone], when `matchConcepts` runs, then `what-copies-keep` is not returned; red if the routing is widened to fire on a timing question with no copying in it — `poc/quick-ruling/tests/concepts.test.mjs` "what-copies-keep: no false route"
+- [x] AC4 — Given the `what-copies-keep` concept is returned by `answerEvidence`, when its rule quotes are rendered, then each quote equals the text of its id in `index/rules.jsonl` character for character; red if a quote is hand-written into `concepts.json` instead of read by id — `poc/quick-ruling/tests/concepts.test.mjs` "what-copies-keep: quotes are verbatim"
+- [x] AC5 — Given the example card in the `what-copies-keep` entry (Clone), when the loader validates it, then the name exists in `data/card_names.json`; red if the name is misspelt — `poc/quick-ruling/tests/concepts.test.mjs` "what-copies-keep: example card exists"
 
 ## QA plan
 
