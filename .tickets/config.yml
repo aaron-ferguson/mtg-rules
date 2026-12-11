@@ -127,7 +127,7 @@ stage_budget_usd:
 # Commands qa runs per level. Omit a level the project genuinely doesn't have —
 # qa will refuse an item whose qa_level has no command rather than silently skip it.
 commands:
-  unit: make mcp >/dev/null && node --test poc/quick-ruling/tests/
+  unit: make mcp >/dev/null && node --test poc/quick-ruling/tests/*.test.mjs
   integration: make test
 
 # Optional. An external issue tracker the backlog mirrors to, ONE WAY. The local
