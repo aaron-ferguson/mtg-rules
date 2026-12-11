@@ -28,7 +28,7 @@ conventions:
 # increments it. A withdrawal BURNS the id — it never decrements this, and it keeps the item file
 # marked `status: withdrawn` so a citation resolves to that rather than to nothing. Note ids are
 # minted as `max(items on disk) + 1`, so this value is a cache of the disk and the disk wins.
-next_id: 2
+next_id: 3
 
 # The branch every backlog write lands on (this session's development branch).
 shared_branch: claude/epic-noether-y2dqz4

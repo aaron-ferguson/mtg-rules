@@ -33,3 +33,5 @@ landing, an assumption turning out false. Written now, while the reasoning is fr
 re-rank is a check against these rather than a fresh argument from nothing.
 
 - **0001 — concept-guide engine + X is 0.** Tier 4 (value). Top: a prerequisite outranks its dependents — 0002–0006 are blocked by it. Of the six concepts, X-is-0 rides with the engine because it is the smallest and most mechanical to route (cost contains {X} plus free-cast wording).
+
+- **02-replacement-order.** Tier 4 (value), blocked by 0001. Kept in the order the owner listed the six concepts (2026-12-11); capture order is the tie-breaker since none releases another.
