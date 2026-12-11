@@ -39,3 +39,5 @@ re-rank is a check against these rather than a fresh argument from nothing.
 - **03-locked-on-resolution.** Tier 4 (value), blocked by 0001. Kept in the order the owner listed the six concepts (2026-12-11); capture order is the tie-breaker since none releases another.
 
 - **04-cast-triggers.** Tier 4 (value), blocked by 0001. Kept in the order the owner listed the six concepts (2026-12-11); capture order is the tie-breaker since none releases another.
+
+- **05-what-copies-keep.** Tier 4 (value), blocked by 0001. Kept in the order the owner listed the six concepts (2026-12-11); capture order is the tie-breaker since none releases another.
