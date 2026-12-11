@@ -3,7 +3,7 @@ id: "0003"
 title: Add the "values and choices are fixed when it resolves" guide
 type: feature
 next: develop
-status: ready
+status: in-progress
 qa_level: unit
 close_by: develop
 qa_manual:
@@ -17,9 +17,13 @@ expects:
 - poc/quick-ruling/concepts.json
 - poc/quick-ruling/tests/concepts.test.mjs
 - poc/quick-ruling/README.md
-claimed_by:
-claimed_at:
+claimed_by: "6e06"
+claimed_at: 2026-12-11T06:45:22Z
 touches:
+  - poc/quick-ruling/concepts.mjs
+  - poc/quick-ruling/concepts.json
+  - poc/quick-ruling/tests/concepts.test.mjs
+  - poc/quick-ruling/README.md
 slice:
 ac_digest: AC1=ff62d806 AC2=b8bb316b AC3=6508a5d6 AC4=41def6e3 AC5=5061c873
 ---
