@@ -2,8 +2,8 @@
 id: "0003"
 title: Add the "values and choices are fixed when it resolves" guide
 type: feature
-next: develop
-status: in-progress
+next:
+status: done
 qa_level: unit
 close_by: develop
 qa_manual:
@@ -17,15 +17,12 @@ expects:
 - poc/quick-ruling/concepts.json
 - poc/quick-ruling/tests/concepts.test.mjs
 - poc/quick-ruling/README.md
-claimed_by: "6e06"
-claimed_at: 2026-12-11T06:45:22Z
+claimed_by:
+claimed_at:
 touches:
-  - poc/quick-ruling/concepts.mjs
-  - poc/quick-ruling/concepts.json
-  - poc/quick-ruling/tests/concepts.test.mjs
-  - poc/quick-ruling/README.md
 slice:
 ac_digest: AC1=ff62d806 AC2=b8bb316b AC3=6508a5d6 AC4=41def6e3 AC5=5061c873
+closed: 2026-12-11
 ---
 
 ## Problem
@@ -54,11 +51,11 @@ of them as a curated concept guide.
 
 ## Acceptance criteria
 
-- [ ] AC1 — Given `concepts.json`, when the loader validates it, then the `locked-on-resolution` entry exists and every id in its `cites` (CR 608.2h, CR 608.2d, CR 601.2c) resolves in `index/rules.jsonl`; red if a cited id is misspelt or the entry is removed — `poc/quick-ruling/tests/concepts.test.mjs` "locked-on-resolution: entry valid"
-- [ ] AC2 — Given the question "Overwhelming Stampede resolved, then I played another creature, does it get the bonus too?" with cards [Overwhelming Stampede], when `matchConcepts` runs, then `locked-on-resolution` is the first concept returned; red if its routing patterns are deleted or narrowed so this phrasing no longer matches — `poc/quick-ruling/tests/concepts.test.mjs` "locked-on-resolution: routes positive"
-- [ ] AC3 — Given the question "Can I cast Overwhelming Stampede during combat?" with cards [Overwhelming Stampede], when `matchConcepts` runs, then `locked-on-resolution` is not returned; red if the routing is widened to fire on a timing question with no later change — `poc/quick-ruling/tests/concepts.test.mjs` "locked-on-resolution: no false route"
-- [ ] AC4 — Given the `locked-on-resolution` concept is returned by `answerEvidence`, when its rule quotes are rendered, then each quote equals the text of its id in `index/rules.jsonl` character for character; red if a quote is hand-written into `concepts.json` instead of read by id — `poc/quick-ruling/tests/concepts.test.mjs` "locked-on-resolution: quotes are verbatim"
-- [ ] AC5 — Given the example card in the `locked-on-resolution` entry (Overwhelming Stampede), when the loader validates it, then the name exists in `data/card_names.json`; red if the name is misspelt — `poc/quick-ruling/tests/concepts.test.mjs` "locked-on-resolution: example card exists"
+- [x] AC1 — Given `concepts.json`, when the loader validates it, then the `locked-on-resolution` entry exists and every id in its `cites` (CR 608.2h, CR 608.2d, CR 601.2c) resolves in `index/rules.jsonl`; red if a cited id is misspelt or the entry is removed — `poc/quick-ruling/tests/concepts.test.mjs` "locked-on-resolution: entry valid"
+- [x] AC2 — Given the question "Overwhelming Stampede resolved, then I played another creature, does it get the bonus too?" with cards [Overwhelming Stampede], when `matchConcepts` runs, then `locked-on-resolution` is the first concept returned; red if its routing patterns are deleted or narrowed so this phrasing no longer matches — `poc/quick-ruling/tests/concepts.test.mjs` "locked-on-resolution: routes positive"
+- [x] AC3 — Given the question "Can I cast Overwhelming Stampede during combat?" with cards [Overwhelming Stampede], when `matchConcepts` runs, then `locked-on-resolution` is not returned; red if the routing is widened to fire on a timing question with no later change — `poc/quick-ruling/tests/concepts.test.mjs` "locked-on-resolution: no false route"
+- [x] AC4 — Given the `locked-on-resolution` concept is returned by `answerEvidence`, when its rule quotes are rendered, then each quote equals the text of its id in `index/rules.jsonl` character for character; red if a quote is hand-written into `concepts.json` instead of read by id — `poc/quick-ruling/tests/concepts.test.mjs` "locked-on-resolution: quotes are verbatim"
+- [x] AC5 — Given the example card in the `locked-on-resolution` entry (Overwhelming Stampede), when the loader validates it, then the name exists in `data/card_names.json`; red if the name is misspelt — `poc/quick-ruling/tests/concepts.test.mjs` "locked-on-resolution: example card exists"
 
 ## QA plan
 
