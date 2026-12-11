@@ -3,7 +3,7 @@ id: "0005"
 title: Add the "what a copy keeps" guide
 type: feature
 next: develop
-status: ready
+status: in-progress
 qa_level: unit
 close_by: develop
 qa_manual:
@@ -17,9 +17,12 @@ expects:
 - poc/quick-ruling/concepts.json
 - poc/quick-ruling/tests/concepts.test.mjs
 - poc/quick-ruling/README.md
-claimed_by:
-claimed_at:
+claimed_by: "c603"
+claimed_at: 2026-12-11T06:46:37Z
 touches:
+  - poc/quick-ruling/concepts.json
+  - poc/quick-ruling/tests/concepts.test.mjs
+  - poc/quick-ruling/README.md
 slice:
 ac_digest: AC1=cd5c6748 AC2=3dcac4da AC3=4db7afeb AC4=e1e3ac1a AC5=06d47859
 ---
