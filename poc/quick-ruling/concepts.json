@@ -252,6 +252,56 @@
           }
         ]
       }
+    },
+    {
+      "key": "casting-steps",
+      "title": "The steps of casting a spell, and when players can respond",
+      "steps": [
+        "Announce the spell and move it to the stack.",
+        "Choose modes and targets, then work out the total cost, including any additional costs (such as sacrificing a creature).",
+        "Activate mana abilities if needed, then pay the whole cost.",
+        "Nobody can respond while this happens, so costs like a sacrifice are already paid when other players get a chance to act.",
+        "Once the spell is cast, players can respond to the spell, but not to its costs."
+      ],
+      "cites": [
+        "CR 601.2",
+        "CR 601.2f",
+        "CR 601.2h",
+        "CR 117.3c",
+        "CR 605.3a"
+      ],
+      "example": {
+        "cards": [
+          "Village Rites"
+        ],
+        "text": "The creature is sacrificed while Village Rites is being cast, so by the time you can respond it is already in the graveyard."
+      },
+      "route": {
+        "all": [
+          {
+            "in": "either",
+            "any": [
+              "as an additional cost",
+              "\\bsacrific",
+              "\\bas a cost\\b",
+              "\\bcast(s|ing)?\\b"
+            ]
+          },
+          {
+            "in": "question",
+            "any": [
+              "\\brespond",
+              "\\bin response\\b",
+              "before (it'?s|it is|the spell is) cast",
+              "\\bwhile (paying|casting|they cast|i cast)\\b",
+              "\\bas a cost\\b",
+              "before (it'?s|it is|they|the creature is) sacrific",
+              "\\bmid[- ]?cast",
+              "\\bin the middle of casting\\b"
+            ]
+          }
+        ]
+      }
     }
   ]
 }

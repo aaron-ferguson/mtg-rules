@@ -197,3 +197,4 @@ plain language; every quote is read from `index/rules.jsonl` by id. Tests: `node
 | `locked-on-resolution` | Values and choices are fixed when it resolves | CR 608.2h, 608.2d, 601.2c |
 | `cast-triggers` | "When you cast" triggers happen before the spell resolves | CR 601.2i, 603.2, 603.4 |
 | `what-copies-keep` | What a copy keeps, and what it doesn't | CR 707.2, 707.8, 707.10 |
+| `casting-steps` | The steps of casting a spell, and when players can respond | CR 601.2, 601.2f, 601.2h, 117.3c, 605.3a |

@@ -41,6 +41,11 @@ const CASES = [
     positive: ["My Clone copies their creature that has three +1/+1 counters, does my Clone get the counters?", ["Clone"]],
     negative: ["Can I cast Clone at instant speed?", ["Clone"]],
   },
+  {
+    key: "casting-steps",
+    positive: ["They cast Village Rites sacrificing their creature, can I respond by exiling the creature before it's sacrificed?", ["Village Rites"]],
+    negative: ["How many cards does Village Rites draw?", ["Village Rites"]],
+  },
 ];
 
 for (const c of CASES) {
