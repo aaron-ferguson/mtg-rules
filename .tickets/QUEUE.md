@@ -26,6 +26,7 @@ resolves to `items/<id>-*.md` by glob**, and ownership is not a column (`CONCURR
 |------|-------|------|--------|--------|
 | 0001 | Add the concept-guide engine and the "X is 0 when cast for free" guide | develop | ready |  |
 | 0002 | Add the "who chooses the order of replacement effects" guide | develop | ready |  |
+| 0003 | Add the "values and choices are fixed when it resolves" guide | develop | ready |  |
 |  |  |  |  |  |
 
 **Read this file with `./next <stage>`, not by eye** — it applies the takeability rules and reads
