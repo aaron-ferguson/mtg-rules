@@ -2,8 +2,8 @@
 id: "0006"
 title: Add the "what happens while a spell is cast, and when you can respond" guide
 type: feature
-next: develop
-status: in-progress
+next:
+status: done
 qa_level: unit
 close_by: develop
 qa_manual:
@@ -17,14 +17,12 @@ expects:
 - poc/quick-ruling/concepts.json
 - poc/quick-ruling/tests/concepts.test.mjs
 - poc/quick-ruling/README.md
-claimed_by: "12df"
-claimed_at: 2026-12-11T06:47:14Z
+claimed_by:
+claimed_at:
 touches:
-  - poc/quick-ruling/concepts.json
-  - poc/quick-ruling/tests/concepts.test.mjs
-  - poc/quick-ruling/README.md
 slice:
 ac_digest: AC1=820567f8 AC2=ed0f8674 AC3=0784ea26 AC4=19e8f238 AC5=f237719e
+closed: 2026-12-11
 ---
 
 ## Problem
@@ -53,11 +51,11 @@ of them as a curated concept guide.
 
 ## Acceptance criteria
 
-- [ ] AC1 — Given `concepts.json`, when the loader validates it, then the `casting-steps` entry exists and every id in its `cites` (CR 601.2, CR 601.2f, CR 601.2h, CR 117.3c, CR 605.3a) resolves in `index/rules.jsonl`; red if a cited id is misspelt or the entry is removed — `poc/quick-ruling/tests/concepts.test.mjs` "casting-steps: entry valid"
-- [ ] AC2 — Given the question "They cast Village Rites sacrificing their creature, can I respond by exiling the creature before it's sacrificed?" with cards [Village Rites], when `matchConcepts` runs, then `casting-steps` is the first concept returned; red if its routing patterns are deleted or narrowed so this phrasing no longer matches — `poc/quick-ruling/tests/concepts.test.mjs` "casting-steps: routes positive"
-- [ ] AC3 — Given the question "How many cards does Village Rites draw?" with cards [Village Rites], when `matchConcepts` runs, then `casting-steps` is not returned; red if the routing is widened to fire on a question about the spell's effect — `poc/quick-ruling/tests/concepts.test.mjs` "casting-steps: no false route"
-- [ ] AC4 — Given the `casting-steps` concept is returned by `answerEvidence`, when its rule quotes are rendered, then each quote equals the text of its id in `index/rules.jsonl` character for character; red if a quote is hand-written into `concepts.json` instead of read by id — `poc/quick-ruling/tests/concepts.test.mjs` "casting-steps: quotes are verbatim"
-- [ ] AC5 — Given the example card in the `casting-steps` entry (Village Rites), when the loader validates it, then the name exists in `data/card_names.json`; red if the name is misspelt — `poc/quick-ruling/tests/concepts.test.mjs` "casting-steps: example card exists"
+- [x] AC1 — Given `concepts.json`, when the loader validates it, then the `casting-steps` entry exists and every id in its `cites` (CR 601.2, CR 601.2f, CR 601.2h, CR 117.3c, CR 605.3a) resolves in `index/rules.jsonl`; red if a cited id is misspelt or the entry is removed — `poc/quick-ruling/tests/concepts.test.mjs` "casting-steps: entry valid"
+- [x] AC2 — Given the question "They cast Village Rites sacrificing their creature, can I respond by exiling the creature before it's sacrificed?" with cards [Village Rites], when `matchConcepts` runs, then `casting-steps` is the first concept returned; red if its routing patterns are deleted or narrowed so this phrasing no longer matches — `poc/quick-ruling/tests/concepts.test.mjs` "casting-steps: routes positive"
+- [x] AC3 — Given the question "How many cards does Village Rites draw?" with cards [Village Rites], when `matchConcepts` runs, then `casting-steps` is not returned; red if the routing is widened to fire on a question about the spell's effect — `poc/quick-ruling/tests/concepts.test.mjs` "casting-steps: no false route"
+- [x] AC4 — Given the `casting-steps` concept is returned by `answerEvidence`, when its rule quotes are rendered, then each quote equals the text of its id in `index/rules.jsonl` character for character; red if a quote is hand-written into `concepts.json` instead of read by id — `poc/quick-ruling/tests/concepts.test.mjs` "casting-steps: quotes are verbatim"
+- [x] AC5 — Given the example card in the `casting-steps` entry (Village Rites), when the loader validates it, then the name exists in `data/card_names.json`; red if the name is misspelt — `poc/quick-ruling/tests/concepts.test.mjs` "casting-steps: example card exists"
 
 ## QA plan
 

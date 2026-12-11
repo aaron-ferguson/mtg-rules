@@ -5,6 +5,7 @@ column names are the contract: rename one and its cell lands blank. Never edit t
 
 | ID | Title | Type | QA | Closed | Item |
 |------|-------|------|----|--------|------|
+| 0006 | Add the "what happens while a spell is cast, and when you can respond" guide | feature | unit | 2026-12-11 | [items/0006-add-the-what-happens-while-a-spell-is-cast-and-when-you-can.md](items/0006-add-the-what-happens-while-a-spell-is-cast-and-when-you-can.md) |
 | 0005 | Add the "what a copy keeps" guide | feature | unit | 2026-12-11 | [items/0005-add-the-what-a-copy-keeps-guide.md](items/0005-add-the-what-a-copy-keeps-guide.md) |
 | 0004 | Add the "cast triggers happen even if the spell is countered" guide | feature | unit | 2026-12-11 | [items/0004-add-the-cast-triggers-happen-even-if-the-spell-is-countered.md](items/0004-add-the-cast-triggers-happen-even-if-the-spell-is-countered.md) |
 | 0003 | Add the "values and choices are fixed when it resolves" guide | feature | unit | 2026-12-11 | [items/0003-add-the-values-and-choices-are-fixed-when-it-resolves-guide.md](items/0003-add-the-values-and-choices-are-fixed-when-it-resolves-guide.md) |
