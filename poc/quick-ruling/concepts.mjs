@@ -22,7 +22,7 @@ export function loadConcepts(list) {
     for (const n of c.example?.cards ?? []) if (!NAMES.has(n)) throw new Error(`concepts ${c.key}: example card ${n} is not a card name`);
     const compile = (groups = []) => groups.map((g) => {
       if (!WHERE.has(g.in)) throw new Error(`concepts ${c.key}: route group 'in' must be question, oracle or either`);
-      return { in: g.in, any: g.any.map((p) => new RegExp(p, "i")) };
+      return { in: g.in, any: g.any.map((p) => new RegExp(p, "i")), minCards: g.minCards ?? 0 };
     });
     if (!c.route?.all?.length) throw new Error(`concepts ${c.key}: route.all is empty`);
     return { ...c, _all: compile(c.route.all), _bonus: compile(c.route.bonus) };
@@ -31,18 +31,21 @@ export function loadConcepts(list) {
 
 export const CONCEPTS = loadConcepts(JSON.parse(readFileSync(here("./concepts.json"), "utf8")).concepts);
 
-const hits = (g, question, oracle) => {
+// a group with minCards (oracle only) needs that many different cards to match, e.g. two replacement effects
+const cardText = (c) => `${c.name ?? ""}\n${c.oracle ?? ""}`;
+const hits = (g, question, oracle, cards) => {
+  if (g.minCards) return cards.filter((c) => g.any.some((re) => re.test(cardText(c)))).length >= g.minCards ? g.minCards : 0;
   const texts = g.in === "question" ? [question] : g.in === "oracle" ? [oracle] : [question, oracle];
   return g.any.filter((re) => texts.some((t) => re.test(t))).length;
 };
 
 export function matchConcepts(question, cards = [], concepts = CONCEPTS) {
-  const oracle = cards.map((c) => `${c.name ?? ""}\n${c.oracle ?? ""}`).join("\n");
+  const oracle = cards.map(cardText).join("\n");
   const out = [];
   for (const c of concepts) {
-    const req = c._all.map((g) => hits(g, question, oracle));
+    const req = c._all.map((g) => hits(g, question, oracle, cards));
     if (req.some((n) => n === 0)) continue;
-    const score = req.reduce((s, n) => s + n, 0) + c._bonus.reduce((s, g) => s + hits(g, question, oracle), 0);
+    const score = req.reduce((s, n) => s + n, 0) + c._bonus.reduce((s, g) => s + hits(g, question, oracle, cards), 0);
     out.push({ key: c.key, title: c.title, steps: c.steps, example: c.example, cites: c.cites, score });
   }
   return out.sort((a, b) => b.score - a.score);

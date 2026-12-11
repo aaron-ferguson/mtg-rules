@@ -193,3 +193,4 @@ plain language; every quote is read from `index/rules.jsonl` by id. Tests: `node
 | Key | Guide | Cites |
 |---|---|---|
 | `x-is-zero` | X is 0 when a spell is cast without paying its mana cost | CR 107.3b, 118.9, 601.2b, 601.2f |
+| `replacement-order` | Who chooses the order when two replacement effects apply | CR 616.1, 616.1e, 616.1f |

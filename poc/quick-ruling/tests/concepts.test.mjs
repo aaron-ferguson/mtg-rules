@@ -21,6 +21,11 @@ const CASES = [
     positive: ["If I cast Fireball with Omniscience out, what is X?", ["Fireball", "Omniscience"]],
     negative: ["I cast Fireball for X equals 5 paying all the mana, can they respond?", ["Fireball"]],
   },
+  {
+    key: "replacement-order",
+    positive: ["I have Doubling Season and Hardened Scales, a creature would get one counter, which applies first?", ["Doubling Season", "Hardened Scales"]],
+    negative: ["Does Hardened Scales work on a creature that enters with no counters?", ["Hardened Scales"]],
+  },
 ];
 
 for (const c of CASES) {

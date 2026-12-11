@@ -10,15 +10,100 @@
         "The exception: an alternative cost that itself includes X (for example a cost that says {X}{R}) lets you choose X and pay for it.",
         "Effects that reduce or add to the cost still apply after X is chosen."
       ],
-      "cites": ["CR 107.3b", "CR 118.9", "CR 601.2b", "CR 601.2f"],
-      "example": { "cards": ["Fireball", "Omniscience"], "text": "Cast Fireball with Omniscience and X is 0: it deals 0 damage." },
+      "cites": [
+        "CR 107.3b",
+        "CR 118.9",
+        "CR 601.2b",
+        "CR 601.2f"
+      ],
+      "example": {
+        "cards": [
+          "Fireball",
+          "Omniscience"
+        ],
+        "text": "Cast Fireball with Omniscience and X is 0: it deals 0 damage."
+      },
       "route": {
         "all": [
-          { "in": "oracle", "any": ["\\{X\\}"] },
-          { "in": "either", "any": ["\\bfor free\\b", "without paying", "\\bfree(ly)? cast", "\\bcast(ing|s)? (it |them |this |that )?(for )?free", "\\bcascade", "alternative cost", "\\bdiscover\\b"] }
+          {
+            "in": "oracle",
+            "any": [
+              "\\{X\\}"
+            ]
+          },
+          {
+            "in": "either",
+            "any": [
+              "\\bfor free\\b",
+              "without paying",
+              "\\bfree(ly)? cast",
+              "\\bcast(ing|s)? (it |them |this |that )?(for )?free",
+              "\\bcascade",
+              "alternative cost",
+              "\\bdiscover\\b"
+            ]
+          }
         ],
         "bonus": [
-          { "in": "question", "any": ["\\bX\\b", "what('s| is) x", "value of x"] }
+          {
+            "in": "question",
+            "any": [
+              "\\bX\\b",
+              "what('s| is) x",
+              "value of x"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "replacement-order",
+      "title": "Who chooses the order when two replacement effects apply",
+      "steps": [
+        "Find the one event both effects want to change (a creature getting counters, a card going to the graveyard, damage being dealt).",
+        "The player affected, or the controller of the permanent affected, chooses one of those effects and applies it.",
+        "Check which effects still apply to the changed event, and choose again; repeat until none are left.",
+        "The order can change the result, so the chooser picks the order they want."
+      ],
+      "cites": [
+        "CR 616.1",
+        "CR 616.1e",
+        "CR 616.1f"
+      ],
+      "example": {
+        "cards": [
+          "Doubling Season",
+          "Hardened Scales"
+        ],
+        "text": "One +1/+1 counter would be put on your creature: apply Hardened Scales first (2), then Doubling Season (4); the other order gives 3. You choose."
+      },
+      "route": {
+        "all": [
+          {
+            "in": "oracle",
+            "minCards": 2,
+            "any": [
+              "\\binstead\\b",
+              "twice that many",
+              "that many plus",
+              "\\bwould (be put|die|enter|be dealt|be created|deal|put|create|draw|go)",
+              "enters? with .* counters?",
+              "\\bprevent\\b"
+            ]
+          },
+          {
+            "in": "question",
+            "any": [
+              "which (one )?(applies|happens|goes|comes)? ?first",
+              "\\b(apply|applies|applied)\\b",
+              "\\border\\b",
+              "\\bboth\\b",
+              "\\binstead\\b",
+              "\\btogether\\b",
+              "how many (counters|tokens)",
+              "\\bstack (with|together)"
+            ]
+          }
         ]
       }
     }
