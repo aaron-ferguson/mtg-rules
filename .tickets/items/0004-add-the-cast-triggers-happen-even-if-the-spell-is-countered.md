@@ -3,7 +3,7 @@ id: "0004"
 title: Add the "cast triggers happen even if the spell is countered" guide
 type: feature
 next: develop
-status: ready
+status: in-progress
 qa_level: unit
 close_by: develop
 qa_manual:
@@ -17,9 +17,13 @@ expects:
 - poc/quick-ruling/concepts.json
 - poc/quick-ruling/tests/concepts.test.mjs
 - poc/quick-ruling/README.md
-claimed_by:
-claimed_at:
+claimed_by: "ed26"
+claimed_at: 2026-12-11T06:46:02Z
 touches:
+  - poc/quick-ruling/concepts.mjs
+  - poc/quick-ruling/concepts.json
+  - poc/quick-ruling/tests/concepts.test.mjs
+  - poc/quick-ruling/README.md
 slice:
 ac_digest: AC1=bd5f9890 AC2=2a330af5 AC3=10bd3b81 AC4=c59ba096 AC5=2d539372
 ---
