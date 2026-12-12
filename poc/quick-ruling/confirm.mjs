@@ -30,7 +30,10 @@ for (const n of JSON.parse(readFileSync(here("./data/card_names.json"), "utf8"))
 for (const w of SUBTYPES) COMMON.add(w);
 // a short card name that is only "common" because it is a type in the rules (Kaito, Sorin) stays a name
 const EN = new Set(JSON.parse(readFileSync(here("./data/common_en.json"), "utf8")));
-for (const k of short.keys()) if (!k.includes(" ") && !EN.has(k)) COMMON.delete(k);
+const SUB = new Set(SUBTYPES);
+for (const k of short.keys()) if (!k.includes(" ") && !EN.has(k) && SUB.has(k)) COMMON.delete(k);
+// the most frequent English words: a lower-case "the ..." name made only of these ("the end") is a phrase, not a card
+const TOP = new Set(JSON.parse(readFileSync(here("./data/common_en.json"), "utf8")).slice(0, 1500));
 const MAX = 7;
 // loose keys forgive punctuation, hyphens, apostrophes and a dropped "the"/"of"/comma: "cori steel cutter",
 // "dawns truce", "leyline of void", "elspeth storm slayer"
@@ -102,6 +105,7 @@ export async function findCards(text, { useApi = true } = {}) {
         if (short.has(p)) { viaShort = true; const s = [...short.get(p)]; if (s.length === 1) hit = s[0]; else alts = s; break; }
       }
       if (!hit && !alts) continue;
+      if (n > 1 && seg[0] === "the" && seg.every((w) => TOP.has(w.replace(/'s$/, ""))) && !raw.slice(i, i + n).some((w, k) => /^[A-Z]/.test(w) && !sentenceStart[i + k])) continue;
       if (n === 1) {
         const w = variants[1];
         const capitalisedMid = !sentenceStart[i] && /^[A-Z]/.test(raw[i]);
@@ -119,6 +123,7 @@ export async function findCards(text, { useApi = true } = {}) {
     if (used.has(i)) continue;
     for (let n = Math.min(MAX, low.length - i); n >= 2; n--) {
       if ([...Array(n).keys()].some((k) => used.has(i + k))) continue;
+      if (low[i] === "the" && low.slice(i, i + n).every((w) => TOP.has(w.replace(/'s$/, ""))) && !raw.slice(i, i + n).some((w, k) => /^[A-Z]/.test(w) && !sentenceStart[i + k])) continue;
       const hit = looseIdx.get(loose(low.slice(i, i + n).join(" ")));
       if (hit) { if (!found.has(hit)) found.set(hit, "loose"); mark(i, n); i += n - 1; break; }
     }
@@ -162,6 +167,7 @@ export async function findCards(text, { useApi = true } = {}) {
     for (let i = 0; i < low.length; i++) {
       const w = low[i].replace(/'s$/, "");
       if (used.has(i) || isCommon(w) || w.length < 4 || /\d/.test(w)) continue;
+      if ([...found.keys()].some((f) => f.toLowerCase().split(/[^a-z']+/).includes(w))) continue;
       const tries = [[i - 1, i + 2], [i, i + 2], [i - 1, i + 1], [i, i + 1]].filter(([a, b]) => a >= 0 && b <= low.length);
       for (const [a, b] of tries) {
         const hit = await fuzzy(low.slice(a, b).join(" "));
@@ -178,6 +184,13 @@ export async function findCards(text, { useApi = true } = {}) {
     // "the lynx that …" describes a card; drop a one-word card hit on the head word itself (the card "Lynx")
     for (const [n, how] of found) if (how === "exact" && !n.includes(" ") && head.split(/\s+/).includes(n.toLowerCase())) found.delete(n);
     break;
+  }
+  // a second, shorter mention of a card already found ("the Brute" after Inescapable Brute, "Inferno" after
+  // Calamity, Galloping Inferno) is that card, not another one
+  const words = (n) => n.toLowerCase().split(/[^a-z']+/).filter((w) => w.length >= 3 && w !== "the");
+  for (const [n] of found) {
+    const ws = words(n);
+    if (ws.length && [...found.keys()].some((m) => m !== n && words(m).length > ws.length && ws.every((w) => words(m).includes(w)))) found.delete(n);
   }
   return { cards: [...found].map(([name, how]) => ({ name, how })), choices, ask };
 }
