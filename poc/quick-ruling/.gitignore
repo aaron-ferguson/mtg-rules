@@ -1,1 +1,2 @@
 data/scryfall/
+data/holdout/*_local.jsonl

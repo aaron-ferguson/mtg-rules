@@ -21,6 +21,11 @@ Prefer sources published after the current rules' effective dates.
 
 **Copyright.** Store the question and the source's ruling **in our own words**, with a link back. Do not copy articles.
 
+**Exception: real player wording (owner decision, 2026-12-12).** To test card finding on how real players phrase
+questions, a test set may keep a source's original question text in a gitignored `*_local.jsonl` file used only for
+scoring. It is never committed or distributed; the committed file holds the link, the card names and our own
+restatement of the answer.
+
 ## REL scope (owner decision, 2026-12-05)
 
 Game rules are identical at every REL; only the consequences of breaking them differ. Casual events therefore need no
