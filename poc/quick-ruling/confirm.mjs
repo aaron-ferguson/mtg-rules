@@ -12,7 +12,8 @@ const COMMON = new Set(JSON.parse(readFileSync(here("./data/common_en.json"), "u
 const SUBTYPES = JSON.parse(readFileSync(here("./data/subtypes.json"), "utf8")); // creature types etc. (added below, minus names)
 for (const w of "judge trigger stack mana creature card cards spell token tokens counter counters damage life turn graveyard exile battlefield library hand deck combat attack block upkeep draw ability copy target cast flash land lands opponent player commander".split(" ")) COMMON.add(w);
 // words used in the Comprehensive Rules count as everyday game English too (the app already ships the rules)
-for (const l of readFileSync(here("../../index/rules.jsonl"), "utf8").split("\n")) if (l) for (const w of JSON.parse(l).text.toLowerCase().match(/[a-z]+/g) ?? []) COMMON.add(w);
+const RULEW = new Set(); // words the Comprehensive Rules use: game vocabulary, never a guess at a card
+for (const l of readFileSync(here("../../index/rules.jsonl"), "utf8").split("\n")) if (l) for (const w of JSON.parse(l).text.match(/[A-Za-z]+/g) ?? []) { COMMON.add(w.toLowerCase()); if (w === w.toLowerCase()) RULEW.add(w); }
 const isCommon = (w) => COMMON.has(w) || COMMON.has(w.replace(/(es|s|ed|ing)$/, "")) || COMMON.has(w.replace(/s$/, ""));
 const NICK = Object.fromEntries(Object.entries(JSON.parse(readFileSync(here("./nicknames.json"), "utf8"))).filter(([k]) => !k.startsWith("_")));
 
@@ -23,6 +24,7 @@ for (const n of JSON.parse(readFileSync(here("./data/card_names.json"), "utf8"))
   for (const face of n.split(" // ")) {
     const low = face.toLowerCase();
     full.set(low, front);
+    if (low.includes(",")) full.set(low.replace(/,/g, ""), front); // "vorinclex, monstrous raider" typed as words
     const s = low.split(",")[0];
     if (s !== low) (short.get(s) ?? short.set(s, new Set()).get(s)).add(front);
   }
@@ -33,6 +35,7 @@ const EN = new Set(JSON.parse(readFileSync(here("./data/common_en.json"), "utf8"
 const SUB = new Set(SUBTYPES);
 for (const k of short.keys()) if (!k.includes(" ") && !EN.has(k) && SUB.has(k)) COMMON.delete(k);
 // the most frequent English words: a lower-case "the ..." name made only of these ("the end") is a phrase, not a card
+const TOP2K = new Set(JSON.parse(readFileSync(here("./data/common_en.json"), "utf8")).slice(0, 2000));
 const TOP = new Set(JSON.parse(readFileSync(here("./data/common_en.json"), "utf8")).slice(0, 1500));
 const MAX = 7;
 // loose keys forgive punctuation, hyphens, apostrophes and a dropped "the"/"of"/comma: "cori steel cutter",
@@ -54,6 +57,13 @@ for (const front of new Set(full.values()))
     if (x.length >= 4 && !isCommon(x)) (nameWords.get(x) ?? nameWords.set(x, new Set()).get(x)).add(front);
   }
 const wordList = [...nameWords.keys()];
+// popularity order for choices: most-played first
+const RANK = new Map(JSON.parse(readFileSync(here("./data/card_rank.json"), "utf8")).data.map((n, i) => [n, i]));
+const byRank = (a) => [...a].sort((x, y) => (RANK.get(x) ?? 1e9) - (RANK.get(y) ?? 1e9));
+// every word of every card name (for 2c), common English included
+const nameWordsAll = new Map();
+for (const front of new Set(full.values()))
+  for (const w of new Set(front.toLowerCase().split(/[^a-z']+/).map((x) => x.replace(/'s$/, "")))) if (w.length >= 5) (nameWordsAll.get(w) ?? nameWordsAll.set(w, new Set()).get(w)).add(front);
 function nameWordMatches(w) {
   if (nameWords.has(w)) return [w];
   if (w.length < 5) return [];
@@ -102,7 +112,7 @@ export async function findCards(text, { useApi = true } = {}) {
       for (const ph of variants) {
         const p = ph.replace(/,$/, "");
         if (full.has(p)) { hit = full.get(p); break; }
-        if (short.has(p)) { viaShort = true; const s = [...short.get(p)]; if (s.length === 1) hit = s[0]; else alts = s; break; }
+        if (short.has(p)) { viaShort = true; const s = [...new Set([...short.get(p), ...(!p.includes(" ") && nameWordsAll.get(p)?.size <= 8 ? nameWordsAll.get(p) : [])])]; if (s.length === 1) hit = s[0]; else alts = s; break; }
       }
       if (!hit && !alts) continue;
       if (n > 1 && seg[0] === "the" && seg.every((w) => TOP.has(w.replace(/'s$/, ""))) && !raw.slice(i, i + n).some((w, k) => /^[A-Z]/.test(w) && !sentenceStart[i + k])) continue;
@@ -148,6 +158,29 @@ export async function findCards(text, { useApi = true } = {}) {
       break;
     }
   }
+  // 2b recall over precision (owner, 2026-12-12: the player removes a wrong card with one tap, a missed card costs a
+  //    search): a lower-case word that is a whole card name or a short name ("hugs", "fortune", "judith"), is not
+  //    game vocabulary and is not among the most frequent English words becomes a candidate
+  for (let i = 0; i < low.length; i++) {
+    const w = low[i].replace(/'s$/, "").replace(/'$/, "");
+    if (used.has(i) || w.length < 4 || RULEW.has(w) || TOP2K.has(w) || SUB.has(w)) continue;
+    for (const x of [w, w.replace(/s$/, "")]) {
+      const hit = full.get(x) ?? (short.has(x) && short.get(x).size === 1 ? [...short.get(x)][0] : null);
+      if (hit) { if (!found.has(hit)) found.set(hit, "maybe"); mark(i, 1); break; }
+      if (short.has(x) && short.get(x).size <= 6) { choices.push([...short.get(x)]); mark(i, 1); break; }
+    }
+  }
+  // 2c recall: a lower-case word that is one word of a few card names ("nemesis", "chancellor", "sheoldred") and is
+  //    not game vocabulary or very frequent English: the 6 most-played of those cards become a choice
+  for (let i = 0; i < low.length; i++) {
+    const w = low[i].replace(/'s$/, "").replace(/'$/, "");
+    if (used.has(i) || w.length < 5 || RULEW.has(w) || TOP2K.has(w) || SUB.has(w)) continue;
+    const c = [...(nameWordsAll.get(w) ?? nameWordsAll.get(w.replace(/s$/, "")) ?? [])];
+    if (!c.length || c.length > 40) continue;
+    if (c.some((n) => found.has(n))) { mark(i, 1); continue; }
+    if (c.length === 1) found.set(c[0], "maybe"); else choices.push(byRank(c).slice(0, 6));
+    mark(i, 1);
+  }
   // 3 rare words that are (nearly) a word of some card names: pick the card whose other words also appear;
   //   several equally good -> a choice for the player (up to 6)
   const textWords = new Set(low.map((w) => w.replace(/'s$/, "")));
@@ -192,7 +225,7 @@ export async function findCards(text, { useApi = true } = {}) {
     const ws = words(n);
     if (ws.length && [...found.keys()].some((m) => m !== n && words(m).length > ws.length && ws.every((w) => words(m).includes(w)))) found.delete(n);
   }
-  return { cards: [...found].map(([name, how]) => ({ name, how })), choices, ask };
+  return { cards: [...found].map(([name, how]) => ({ name, how })), choices: choices.map(byRank), ask };
 }
 
 const TYPES = new Set(["creature", "land", "artifact", "enchantment", "planeswalker", "instant", "sorcery", "equipment", "aura", "saga", "vehicle"]);

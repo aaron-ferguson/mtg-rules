@@ -23,3 +23,10 @@ test("a short name that is a creature type still finds its card (Kaito)", async 
 test("lower-case card names made of common words are still found (cut short)", async () => {
   assert.ok((await names("can i cut short a creature that just attacked")).includes("Cut Short"));
 });
+test("a comma name typed in full is that card, not a shorter namesake (Vorinclex, Monstrous Raider)", async () => {
+  assert.ok((await names("I control Vorinclex, Monstrous Raider and Waking the Trolls")).includes("Vorinclex, Monstrous Raider"));
+});
+test("recall: a lone word of several card names offers them, most-played first (trostani)", async () => {
+  const r = await findCards("can trostani copy a token", { useApi: false });
+  assert.ok(r.choices.some((c) => c.includes("Trostani Discordant")));
+});
