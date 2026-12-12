@@ -1,0 +1,14 @@
+Milestone blind check on card_cases_v3 (60 graded), 2026-12-12
+all              base      n=60  YES  87%  PARTIAL  12%  NO   2%
+all              concepts  n=60  YES  87%  PARTIAL  12%  NO   2%
+medium           base      n=24  YES  83%  PARTIAL  13%  NO   4%
+medium           concepts  n=24  YES  83%  PARTIAL  13%  NO   4%
+no guide routed  base      n=50  YES  86%  PARTIAL  12%  NO   2%
+no guide routed  concepts  n=50  YES  86%  PARTIAL  12%  NO   2%
+easy             base      n=24  YES  92%  PARTIAL   8%  NO   0%
+easy             concepts  n=24  YES  92%  PARTIAL   8%  NO   0%
+guide routed     base      n=10  YES  90%  PARTIAL  10%  NO   0%
+guide routed     concepts  n=10  YES  90%  PARTIAL  10%  NO   0%
+hard             base      n=12  YES  83%  PARTIAL  17%  NO   0%
+hard             concepts  n=12  YES  83%  PARTIAL  17%  NO   0%
+per case, concepts vs base: better 0, worse 0, same 60
