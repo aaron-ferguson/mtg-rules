@@ -53,8 +53,10 @@ const cachePath = here("./data/card_cache.json");
 const cache = existsSync(cachePath) ? JSON.parse(readFileSync(cachePath, "utf8")) : {};
 const HEADERS = { "User-Agent": "rules-poc/0.1", Accept: "application/json" };
 const pause = () => new Promise((r) => setTimeout(r, 120));
+// printed power/toughness, loyalty and defense (a card off the battlefield still has them: CR 208.3)
+const stats = (f) => (f.power != null ? `\n${f.power}/${f.toughness}` : "") + (f.loyalty != null ? `\nLoyalty ${f.loyalty}` : "") + (f.defense != null ? `\nDefense ${f.defense}` : "");
 export async function getCard(name) {
-  if (cache[name]) return cache[name];
+  if (cache[name] && (cache[name].v === 2 || cache[name].missing)) return cache[name];
   await pause();
   let res;
   for (let tries = 0; tries < 4; tries++) {
@@ -71,7 +73,8 @@ export async function getCard(name) {
   const faces = j.card_faces ?? [j];
   cache[name] = {
     name: j.name,
-    oracle: faces.map((f) => `${f.name} ${f.mana_cost ?? ""}\n${f.type_line}\n${f.oracle_text ?? ""}`).join("\n//\n"),
+    oracle: faces.map((f) => `${f.name} ${f.mana_cost ?? ""}\n${f.type_line}\n${f.oracle_text ?? ""}${stats(f.power ? f : j)}`).join("\n//\n"),
+    v: 2,
     keywords: j.keywords ?? [],
     rulings,
   };
@@ -96,6 +99,21 @@ export async function answerEvidence(question, explicitCards = []) {
   const suggest = (ids, w) => ids.forEach((id) => suggested.set(id, (suggested.get(id) ?? 0) + w));
   for (const [re, ids, w] of QUESTION_HELP) if (re.test(question)) suggest(ids, w ?? 3);
   for (const c of cards) for (const [re, ids, w] of ORACLE_HELP) if (re.test(c.oracle)) suggest(ids, w ?? 1.5);
+  // two or more cards whose effects meet in the layer system: the layer rules and timestamps
+  const kinds = (o) => ({
+    setPT: /\b(base power and toughness|has base power|power and toughness (are each|is) )|\bis an? \d+\/\d+\b|\bare \d+\/\d+\b/i.test(o),
+    modPT: /\bget[s]? [+-]\d+\/[+-]\d+|\+1\/\+1 counter/i.test(o),
+    abil: /\b(loses? all abilities|gains?|ha(s|ve) (flying|indestructible|trample|haste|hexproof|deathtouch|lifelink|vigilance))\b/i.test(o),
+    type: /\b(is|are|becomes?) (an? )?(artifact|creature|land|enchantment)\b|\bin addition to (its|their) other types\b/i.test(o),
+  });
+  const ks = cards.map((c) => kinds(c.oracle));
+  const two = (k) => ks.filter((x) => x[k]).length >= 1 && cards.length >= 2;
+  if (cards.length >= 2 && ks.filter((x) => x.setPT || x.modPT || x.abil || x.type).length >= 2) {
+    suggest(["CR 613.1", "CR 613.7"], 6);
+    if (two("setPT")) suggest(["CR 613.4b", "CR 613.4c"], 6);
+    if (ks.some((x) => x.abil)) suggest(["CR 613.1f"], 5);
+    if (ks.some((x) => x.type)) suggest(["CR 613.1d"], 5);
+  }
   // two or more cards that replace events: the replacement-interaction rules (one chance each; who orders)
   if (cards.filter((c) => /\binstead\b|\bif .{0,80} would\b|\benters? (the battlefield )?(tapped|untapped|with)\b|\btwice that many\b/i.test(c.oracle)).length >= 2) suggest(["CR 614.5", "CR 616.1"], 6);
   for (const c of cards)

@@ -361,6 +361,27 @@
         "CR 616.1"
       ],
       6
+    ],
+    [
+      "\\bdouble the number of\\b",
+      [
+        "CR 701.10e"
+      ],
+      6
+    ],
+    [
+      "\\bcast (any number of |one of |each of )?(the|those|a|that) cop(y|ies)\\b|\\bcop(y|ies) of\\b.{0,80}\\bcast (it|them)\\b",
+      [
+        "CR 707.12"
+      ],
+      6
+    ],
+    [
+      "\\bif\\b.{0,40}\\b(still|is still|are still)\\b|\\bwhenever\\b.{0,80}\\bif\\b",
+      [
+        "CR 603.4"
+      ],
+      4
     ]
   ],
   "question": [
@@ -568,6 +589,61 @@
       "\\b(in|from|into) (the|my|your|their|his|her|a|an opponent's) graveyard\\b",
       [
         "CR 113.6"
+      ],
+      6
+    ],
+    [
+      "\\b(both|all|each)\\b.{0,30}\\b(die|dies|died|destroyed)\\b|\\bat the same time\\b|\\bsimultaneous",
+      [
+        "CR 510.2",
+        "CR 603.10a",
+        "CR 704.3"
+      ],
+      6
+    ],
+    [
+      "\\b(no|not a|without a|any) (legal |valid )?targets?\\b|\\bnothing to target\\b|\\bcan't target\\b",
+      [
+        "CR 603.3d",
+        "CR 608.2b"
+      ],
+      6
+    ],
+    [
+      "\\b(only|just) (has|have|had) (one|two|\\d+|a)\\b|\\b(fewer|less) than\\b|\\bnot enough\\b|\\bdoesn't have (any|enough)\\b",
+      [
+        "CR 609.3"
+      ],
+      6
+    ],
+    [
+      "\\b(which|what) order\\b|\\border (them|the triggers|my triggers)\\b|\\bboth trigger",
+      [
+        "CR 603.3b"
+      ],
+      6
+    ],
+    [
+      "\\b(power|toughness)\\b.{0,60}\\b(in|from) (the |my |their |your )?(graveyard|hand|library|exile)\\b|\\b(graveyard|hand|library|exile)\\b.{0,60}\\b(power|toughness|mana value)\\b",
+      [
+        "CR 208.3",
+        "CR 113.6"
+      ],
+      6
+    ],
+    [
+      "\\b(hand|library|graveyard|graveyards) (is|are) empty\\b|\\bno cards (left )?in\\b|\\bnothing (left )?in (my|their|the|your) (hand|library|graveyard)",
+      [
+        "CR 609.3",
+        "CR 603.3d"
+      ],
+      6
+    ],
+    [
+      "\\bblocks? (it |him |her )?with (two|three|four|both|\\d+)\\b|\\bdouble[- ]block",
+      [
+        "CR 510.2",
+        "CR 509.1"
       ],
       6
     ]

@@ -32,3 +32,21 @@ last-known-information fact. The concept guides again changed no grade.
 
 These fixes were made on the batch they are scored on, so the 75% is optimistic. Next: a fresh batch (2023
 articles) to see how much of the gain carries over.
+
+## Round 2: fresh dev batch `real_ci_dev2` (20 questions, 4 articles from 2023)
+
+**Scored before any change** (engine before round 1 vs after, blind X/Y): card finding exactly right 90% → 100%.
+Evidence: YES 9/20 for both versions, PARTIAL 9, NO 2. Round 1's rule hints changed only 2 of 20 packs and no
+grade: they did not carry over. Each real question needs a different deciding rule.
+
+Misses (deciding rule): dies triggers look back with simultaneous combat damage (CR 510.2, 603.10a), ordering own
+triggers and the intervening "if" (603.3b, 603.4), a trigger with no legal target is removed (603.3d), layers and
+timestamps (613.1d, 613.1f, 613.4b/c, 613.7), casting copies (707.12), do as much as possible (609.3), doubling
+counters (701.10e), and printed power/toughness off the battlefield (208.3). The packs also never showed a card's
+power/toughness, which decided one case (a bug).
+
+Fixes, kept general (categories, not cards): Oracle text now includes printed power/toughness, loyalty and defense;
+a layer recipe when two or more cards set or modify power/toughness, add or remove abilities, or change types;
+question hints for simultaneous deaths, multiple blockers, no legal target, empty zones, trigger order, power off
+the battlefield; Oracle hints for doubling counters, casting copies, the intervening "if". Deciding rule in the top
+5 on dev2's misses: 9/11, and dev1 still 7/10. This is on the batch it was tuned on; dev3 is the test.
