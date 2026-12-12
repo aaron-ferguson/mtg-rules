@@ -1,0 +1,5 @@
+Card finding on data/holdout/real_ci_dev2_local.jsonl (20 questions), 2026-12-12
+old    exactly right 75% · cards found 33/37 (89%) · wrong cards shown 5 · picker needed for 4 cards · found by {"exact":33}
+api    exactly right 100% · cards found 37/37 (100%) · wrong cards shown 0 · picker needed for 0 cards · found by {"exact":32,"choice":6,"name word":4}
+local  exactly right 100% · cards found 37/37 (100%) · wrong cards shown 0 · picker needed for 0 cards · found by {"exact":32,"choice":6,"name word":4}
+Scryfall fuzzy calls (uncached) this run: 0
