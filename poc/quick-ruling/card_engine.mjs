@@ -9,9 +9,9 @@ import { matchConcepts, withQuotes } from "./concepts.mjs";
 const here = (p) => new URL(p, import.meta.url);
 const HELP = JSON.parse(readFileSync(here("./helpers.json"), "utf8"));
 const compile = (list) =>
-  list.map(([re, ids]) => {
+  list.map(([re, ids, w]) => {
     for (const id of ids) if (!data.byId.has(id)) throw new Error(`helpers.json cites missing rule ${id}`);
-    return [new RegExp(re, "im"), ids];
+    return [new RegExp(re, "im"), ids, w];
   });
 const ORACLE_HELP = compile(HELP.oracle);
 const QUESTION_HELP = compile(HELP.question);
@@ -94,8 +94,10 @@ export async function answerEvidence(question, explicitCards = []) {
   // rules suggested by helpers, weighted by where they came from
   const suggested = new Map();
   const suggest = (ids, w) => ids.forEach((id) => suggested.set(id, (suggested.get(id) ?? 0) + w));
-  for (const [re, ids] of QUESTION_HELP) if (re.test(question)) suggest(ids, 3);
-  for (const c of cards) for (const [re, ids] of ORACLE_HELP) if (re.test(c.oracle)) suggest(ids, 1.5);
+  for (const [re, ids, w] of QUESTION_HELP) if (re.test(question)) suggest(ids, w ?? 3);
+  for (const c of cards) for (const [re, ids, w] of ORACLE_HELP) if (re.test(c.oracle)) suggest(ids, w ?? 1.5);
+  // two or more cards that replace events: the replacement-interaction rules (one chance each; who orders)
+  if (cards.filter((c) => /\binstead\b|\bif .{0,80} would\b|\benters? (the battlefield )?(tapped|untapped|with)\b|\btwice that many\b/i.test(c.oracle)).length >= 2) suggest(["CR 614.5", "CR 616.1"], 6);
   for (const c of cards)
     for (const k of c.keywords ?? []) {
       const kw = data.keyword(k);

@@ -63,12 +63,14 @@
         "Find the one event both effects want to change (a creature getting counters, a card going to the graveyard, damage being dealt).",
         "The player affected, or the controller of the permanent affected, chooses one of those effects and applies it.",
         "Check which effects still apply to the changed event, and choose again; repeat until none are left.",
+        "Each replacement effect gets only one chance to change the event, even after another effect has changed it.",
         "The order can change the result, so the chooser picks the order they want."
       ],
       "cites": [
         "CR 616.1",
         "CR 616.1e",
-        "CR 616.1f"
+        "CR 616.1f",
+        "CR 614.5"
       ],
       "example": {
         "cards": [
@@ -88,20 +90,8 @@
               "that many plus",
               "\\bwould (be put|die|enter|be dealt|be created|deal|put|create|draw|go)",
               "enters? with .* counters?",
-              "\\bprevent\\b"
-            ]
-          },
-          {
-            "in": "question",
-            "any": [
-              "which (one )?(applies|happens|goes|comes)? ?first",
-              "\\b(apply|applies|applied)\\b",
-              "\\border\\b",
-              "\\bboth\\b",
-              "\\binstead\\b",
-              "\\btogether\\b",
-              "how many (counters|tokens)",
-              "\\bstack (with|together)"
+              "\\bprevent\\b",
+              "\\benters? (the battlefield )?(tapped|untapped)\\b"
             ]
           }
         ]
