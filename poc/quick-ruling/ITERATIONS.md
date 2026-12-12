@@ -21,3 +21,14 @@ Scores: card finding = `confirm_eval.mjs` "exactly right" (right cards, no extra
 A wider first version (any all-common lower-case name) lost Double Down, Cut Short and Spellscorn Coven on the
 AI-written v3 set, so it was narrowed to "the ..." names. After: dev batch 95% exactly right (1 extra: "bring
 back", an adventure name), no change or better on v1, v2 and v3. Guards: `tests/confirm.test.mjs`.
+
+**Evidence.** Before: grader YES 9/20 (45%), PARTIAL 5, NO 6. In 10 of the 11 misses the deciding rule existed but
+was not in the 5 rules shown; the ranker favoured generic trigger rules (CR 603.2, 603.3). Fix: weighted helper
+patterns for specific interactions (`helpers.json`, weight 6), a two-replacement-card rule (CR 614.5, 616.1), and
+the replacement-order guide routing on two replacement cards alone. Deciding rule in the top 5 on those misses:
+3/10 → 7/10. After: grader YES **15/20 (75%)**, PARTIAL 2, NO 3. Still missing: CR 109.2 (a creature with no zone
+named is on the battlefield), CR 506.3b, CR 603.10a with separate delayed triggers, a Soulflayer-style
+last-known-information fact. The concept guides again changed no grade.
+
+These fixes were made on the batch they are scored on, so the 75% is optimistic. Next: a fresh batch (2023
+articles) to see how much of the gain carries over.
