@@ -1,0 +1,5 @@
+Card finding on data/holdout/real_ci_v1_local.jsonl (60 questions), 2026-12-12
+old    exactly right 47% · cards found 110/129 (85%) · wrong cards shown 25 · picker needed for 19 cards · found by {"exact":110}
+api    exactly right 67% · cards found 120/129 (93%) · wrong cards shown 20 · picker needed for 9 cards · found by {"exact":105,"loose":2,"name word":7,"choice":25}
+local  exactly right 67% · cards found 120/129 (93%) · wrong cards shown 20 · picker needed for 9 cards · found by {"exact":105,"loose":2,"name word":7,"choice":25}
+Scryfall fuzzy calls (uncached) this run: 36
