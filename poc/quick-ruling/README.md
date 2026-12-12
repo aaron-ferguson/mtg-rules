@@ -198,3 +198,19 @@ plain language; every quote is read from `index/rules.jsonl` by id. Tests: `node
 | `cast-triggers` | "When you cast" triggers happen before the spell resolves | CR 601.2i, 603.2, 603.4 |
 | `what-copies-keep` | What a copy keeps, and what it doesn't | CR 707.2, 707.8, 707.10 |
 | `casting-steps` | The steps of casting a spell, and when players can respond | CR 601.2, 601.2f, 601.2h, 117.3c, 605.3a |
+
+## Milestone blind check (2026-12-12)
+
+Two new sets, neither read by the developer, scored once. Evidence graded blind (X/Y) with and without the
+concept guides; cards are the confirmed cards (`milestone.mjs`, `milestone_score.mjs`).
+
+| Set | Card finding: exactly right | Evidence YES | PARTIAL | NO |
+|---|---|---|---|---|
+| `card_cases_v3` (60, AI-written from release notes and judge tips) | 75% | **87%** | 12% | 2% |
+| `real_ci_v1` (60 real reader questions, Cranial Insertion 2025) | 67% | **57%** | 30% | 13% |
+
+- Real questions by difficulty: easy 9/10, medium 19/32, hard 6/18.
+- The concept guides routed on 10 of 60 in each set and changed **no** grade in either.
+- The real set is the honest number: AI-written sets track official rulings, which the engine already shows.
+- The original wording of the real questions is in the gitignored `data/holdout/real_ci_v1_local.jsonl`
+  (owner decision, `validation/README.md`).

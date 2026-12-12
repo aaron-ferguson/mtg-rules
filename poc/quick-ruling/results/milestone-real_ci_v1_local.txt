@@ -1,0 +1,14 @@
+Milestone blind check on real_ci_v1_local (60 graded), 2026-12-12
+all              base      n=60  YES  57%  PARTIAL  30%  NO  13%
+all              concepts  n=60  YES  57%  PARTIAL  30%  NO  13%
+medium           base      n=32  YES  59%  PARTIAL  34%  NO   6%
+medium           concepts  n=32  YES  59%  PARTIAL  34%  NO   6%
+guide routed     base      n=10  YES  50%  PARTIAL  30%  NO  20%
+guide routed     concepts  n=10  YES  50%  PARTIAL  30%  NO  20%
+easy             base      n=10  YES  90%  PARTIAL  10%  NO   0%
+easy             concepts  n=10  YES  90%  PARTIAL  10%  NO   0%
+no guide routed  base      n=50  YES  58%  PARTIAL  30%  NO  12%
+no guide routed  concepts  n=50  YES  58%  PARTIAL  30%  NO  12%
+hard             base      n=18  YES  33%  PARTIAL  33%  NO  33%
+hard             concepts  n=18  YES  33%  PARTIAL  33%  NO  33%
+per case, concepts vs base: better 0, worse 0, same 60
