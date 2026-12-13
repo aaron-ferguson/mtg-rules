@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Judge! engine test</title>
+<meta name="claude:search" content="A test bench for a Magic: The Gathering rules helper. Type a rules question or a tournament situation, confirm the cards it found, then compare two answer modes: an evidence-only view with official rulings and Comprehensive Rules quotes, and an AI judge that answers from that evidence or says it is not sure. Navy and white app styling with a per-answer feedback log.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#EEF1F5,#0B1220);--surface:light-dark(#FFFFFF,#141D2E);--inset:light-dark(#F4F6F9,#1B2638);--line:light-dark(#E2E7EE,#263249);
+--ink:light-dark(#0F1B2D,#E8EDF5);--muted:light-dark(#566274,#9AA7BD);--navy:light-dark(#14284B,#1C3461);--onNavy:#FFFFFF;--onNavy2:light-dark(#CBD6EA,#C7D3EA);
+--accent:light-dark(#2A5BB5,#8DB0F2);--tint:light-dark(#E3EBF8,#1F3050);--brass:light-dark(#C2A15A,#D4B36C);
+--aiBg:light-dark(#E1EEEE,#12363A);--aiInk:light-dark(#0E4F52,#8FD8DB);--okBg:light-dark(#DFF0E6,#173A28);--okInk:light-dark(#1C5A37,#9FDDB7);
+--chBg:light-dark(#F6EBD3,#3A2F17);--chInk:light-dark(#6B4A0E,#E9C981);--ovBg:light-dark(#F6DFE2,#41202A);--ovInk:light-dark(#7A2330,#F2AEB9)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Manrope,Inter,sans-serif;line-height:1.1;margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+header{background:var(--navy);color:var(--onNavy);padding:20px 16px 18px}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+header .wrap{padding:0}
+header h1{font-size:34px;letter-spacing:-.01em}
+header p{margin:6px 0 14px;color:var(--onNavy2);font-size:15px;max-width:62ch}
+.seg{display:inline-flex;background:rgba(255,255,255,.12);border-radius:12px;padding:4px;gap:4px;flex-wrap:wrap}
+.seg button{border:0;background:transparent;color:var(--onNavy2);padding:10px 14px;border-radius:9px;min-height:44px;font-weight:600}
+.seg button[aria-pressed=true]{background:#fff;color:#14284B}
+.bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+select.rel{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);color:#fff;border-radius:10px;min-height:44px;padding:0 10px}
+select.rel option{color:#0F1B2D}
+main{padding:18px 0 60px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;margin:0 0 14px}
+.ask textarea{width:100%;min-height:96px;border:1px solid var(--line);background:var(--inset);border-radius:12px;padding:12px;font-size:16px;resize:vertical}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.btn{border:0;border-radius:11px;min-height:44px;padding:0 16px;font-weight:600;background:var(--navy);color:#fff}
+.btn.ghost{background:var(--tint);color:var(--ink)}
+.btn.ai{background:var(--aiInk);color:var(--surface)}
+.btn:disabled{opacity:.5;cursor:default}
+.ex{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 12px;font-size:14px;min-height:40px;text-align:left}
+.label{font-size:13px;color:var(--muted);font-weight:600;margin:0 0 8px}
+.chip{display:inline-flex;align-items:center;gap:6px;background:var(--tint);border-radius:999px;padding:6px 6px 6px 12px;font-weight:600;font-size:15px}
+.chip button{border:0;background:transparent;width:32px;height:32px;border-radius:50%;font-size:18px;line-height:1;color:var(--muted)}
+.chip.maybe{background:var(--chBg);color:var(--chInk)}
+.pick{border:1px dashed var(--accent);background:transparent;border-radius:999px;padding:6px 12px;min-height:40px;font-size:14px;color:var(--accent);font-weight:600}
+.add{position:relative;flex:1 1 220px}
+.add input{width:100%;min-height:44px;border:1px solid var(--line);background:var(--inset);border-radius:11px;padding:0 12px;font-size:16px}
+.sug{position:absolute;left:0;right:0;top:48px;background:var(--surface);border:1px solid var(--line);border-radius:11px;box-shadow:0 14px 34px rgba(15,27,45,.2);z-index:5;overflow:hidden}
+.sug button{display:block;width:100%;text-align:left;border:0;background:transparent;padding:10px 12px;min-height:44px}
+.sug button:hover,.sug button:focus{background:var(--tint)}
+.note{border-radius:12px;padding:12px 14px;font-size:15px;margin:0 0 12px}
+.note.ev{background:var(--chBg);color:var(--chInk)}
+.note.ai{background:var(--aiBg);color:var(--aiInk)}
+.note.ok{background:var(--okBg);color:var(--okInk)}
+.note.bad{background:var(--ovBg);color:var(--ovInk)}
+h2{font-size:22px;margin:0 0 10px}
+h3{font-size:16px;margin:14px 0 8px}
+.oracle{background:var(--inset);border-radius:12px;padding:12px;margin:0 0 10px;white-space:pre-wrap;font-size:15px}
+.oracle b{font-family:Manrope,Inter,sans-serif}
+.q{border-left:3px solid var(--accent);padding:4px 0 4px 12px;margin:0 0 10px;font-size:15px}
+.q .id{font-weight:700;color:var(--accent);font-size:13px}
+.q .src{color:var(--muted);font-size:13px}
+details summary{cursor:pointer;color:var(--accent);font-weight:600;min-height:32px}
+.verdict{font-family:Manrope,Inter,sans-serif;font-size:24px;line-height:1.2;margin:4px 0 8px}
+.muted{color:var(--muted);font-size:14px}
+.fb{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.fb button{border:1px solid var(--line);background:var(--surface);border-radius:10px;min-height:44px;padding:0 14px;font-weight:600}
+.fb button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.fb input{flex:1 1 200px;min-height:44px;border:1px solid var(--line);background:var(--inset);border-radius:10px;padding:0 12px;font-size:16px}
+.prog{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin:8px 0}
+.prog i{display:block;height:100%;background:var(--accent);width:0}
+.sit button.opt{display:block;width:100%;text-align:left;border:1px solid var(--line);background:var(--surface);border-radius:11px;padding:10px 12px;margin:0 0 8px;min-height:44px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Judge! engine test</h1>
+  <p>Ask a rules question or describe what happened at the table. Compare two ways of answering: evidence only, or an AI judge that answers from the same evidence.</p>
+  <div class="bar">
+    <div class="seg" role="group" aria-label="Answer mode">
+      <button id="m1" aria-pressed="true">Option 1 · Evidence only</button>
+      <button id="m2" aria-pressed="false">Option 2 · AI judge</button>
+    </div>
+    <label class="muted" style="color:var(--onNavy2)">Event
+      <select id="rel" class="rel"><option value="regular">Regular REL</option><option value="competitive">Competitive REL</option><option value="professional">Professional REL</option></select>
+    </label>
+  </div>
+</div></header>
+<main><div class="wrap">
+  <section class="card" id="loading">
+    <p class="label">Loading the rules and card names</p>
+    <div class="prog"><i id="pbar"></i></div>
+    <p class="muted" id="ptext">Starting…</p>
+  </section>
+  <section class="card ask" id="askCard" hidden>
+    <label class="label" for="q">Your question</label>
+    <textarea id="q" placeholder="e.g. I have Doubling Season and Hardened Scales. My creature would get a +1/+1 counter. How many does it get?"></textarea>
+    <div class="row" style="margin-top:10px">
+      <button class="btn" id="go">Ask</button>
+      <span class="muted" id="modeHint"></span>
+    </div>
+    <p class="label" style="margin-top:14px">Try one</p>
+    <div class="row" id="examples"></div>
+  </section>
+  <div id="out"></div>
+  <section class="card" id="logCard" hidden>
+    <h2>Test log</h2>
+    <p class="muted" id="logSum"></p>
+    <div class="row"><button class="btn ghost" id="copyLog">Copy log</button><button class="btn ghost" id="clearLog">Clear log</button><span class="muted" id="copied"></span></div>
+  </section>
+  <p class="muted">Card data and official rulings: Scryfall snapshot. Rules quoted verbatim from the Comprehensive Rules, MTR, IPG and JAR in this project. Not affiliated with Wizards of the Coast.</p>
+</div></main>
+<script type="module">
+{
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const FILES = ["rules.jsonl", "files.json", "glossary.json", "keywords.json", "aliases.json", "infractions.json", "bridges.json", "versions.json", "xrefs.json", "id_moves.json", "ipg_adjustments.json",
+  "card_names.json", "common_en.json", "subtypes.json", "card_rank.json", "nicknames.json", "helpers.json", "concepts.json", "lexicon.json"];
+const EXAMPLES = [
+  "I have Doubling Season and Hardened Scales. My creature would get one +1/+1 counter. How many does it get?",
+  "My Clone copies a creature with three +1/+1 counters on it. Does my Clone get the counters?",
+  "They cast Village Rites sacrificing a creature. Can I respond by exiling that creature?",
+  "My opponent forgot their upkeep trigger and we are already in combat",
+  "I drew two cards at the start of my turn instead of one",
+];
+const S = { mode: "1", rel: "regular", E: null, q: "", found: null, cards: [], choices: [], ev: null, sit: null, sitKey: null, ai: null, aiBusy: false, fb: {}, log: [] };
+try { S.log = JSON.parse(localStorage.getItem("judge-engine-log") || "[]"); } catch (e) {}
+const saveLog = () => { try { localStorage.setItem("judge-engine-log", JSON.stringify(S.log)); } catch (e) {} renderLog(); };
+
+// ---- cards: one small shard file per lookup, standing in for the Scryfall API ----
+const N = 64;
+const shardOf = (name) => { let h = 0; for (const ch of name.toLowerCase()) h = (h * 31 + ch.charCodeAt(0)) >>> 0; return h % N; };
+const shardCache = new Map();
+async function cardByName(name) {
+  const k = name.toLowerCase(), i = shardOf(k);
+  if (!shardCache.has(i)) shardCache.set(i, fetch(`cards/${i}.json`).then((r) => r.json()));
+  const sh = await shardCache.get(i);
+  const c = sh[k];
+  return c?.see ? cardByName(c.see) : c ?? null;
+}
+const json = (o, status = 200) => new Response(JSON.stringify(o), { status, headers: { "Content-Type": "application/json" } });
+const realFetch = window.fetch.bind(window);
+window.fetch = async (url, opts) => {
+  const u = String(url);
+  if (!u.startsWith("https://api.scryfall.com/")) return realFetch(url, opts);
+  const p = new URL(u);
+  if (p.pathname === "/cards/named" && p.searchParams.get("exact")) {
+    const c = await cardByName(p.searchParams.get("exact"));
+    return c ? json({ ...c, rulings_uri: "https://api.scryfall.com/local-rulings/" + encodeURIComponent(c.name) }) : json({}, 404);
+  }
+  if (p.pathname.startsWith("/local-rulings/")) {
+    const c = await cardByName(decodeURIComponent(p.pathname.slice(15)));
+    return json({ data: c?.rulings ?? [] });
+  }
+  return json({}, 404); // fuzzy names and description search need the live API; the page works without them
+};
+
+// ---- load data with progress, then the engine ----
+async function load() {
+  globalThis.__VFS = {};
+  let done = 0, bytes = 0;
+  await Promise.all(FILES.map(async (f) => {
+    const r = await realFetch("data/" + f);
+    const t = await r.text();
+    globalThis.__VFS[f] = t; done++; bytes += t.length;
+    $("pbar").style.width = Math.round((100 * done) / FILES.length) + "%";
+    $("ptext").textContent = `${done} of ${FILES.length} files, ${(bytes / 1e6).toFixed(1)} MB`;
+  }));
+  $("ptext").textContent = "Building the rules index…";
+  S.E = await import("./engine.js");
+  $("loading").hidden = true; $("askCard").hidden = false;
+  $("examples").innerHTML = EXAMPLES.map((x, i) => `<button class="ex" data-ex="${i}">${esc(x)}</button>`).join("");
+  renderLog(); setMode(S.mode);
+}
+
+function setMode(m) {
+  S.mode = m;
+  $("m1").setAttribute("aria-pressed", m === "1"); $("m2").setAttribute("aria-pressed", m === "2");
+  $("modeHint").textContent = m === "1" ? "Shows what applies. Never gives a verdict on card interactions." : "Adds an AI judge that answers from the evidence, or says it is not sure.";
+  render();
+}
+
+// ---- ask: find cards, check situations ----
+async function ask(text) {
+  S.q = text.trim(); if (!S.q) return;
+  Object.assign(S, { found: null, cards: [], choices: [], ev: null, sit: null, sitKey: null, ai: null, fb: {} });
+  $("out").innerHTML = `<section class="card"><p class="muted">Reading your question…</p></section>`;
+  const f = await S.E.findCards(S.q, { useApi: false });
+  S.found = f;
+  S.cards = f.cards.map((c) => ({ name: c.name, how: c.how }));
+  S.choices = f.choices;
+  S.sit = S.E.situations(S.q, S.cards.length);
+  if (S.sit.route === "call") S.sitKey = S.sit.key;
+  render();
+}
+async function confirmCards() {
+  S.ev = await S.E.answerEvidence(S.q, S.cards.map((c) => c.name));
+  S.conf = S.E.confidence(S.q, packOf(S.ev));
+  S.ai = null;
+  render();
+  if (S.mode === "2") runAI();
+}
+const packOf = (ev) => ({ cards: ev.cards, rulings: ev.rulings.slice(0, 3), rules: ev.rules.slice(0, 5).map((id) => ({ id })), concept_guides: ev.concepts });
+
+// ---- option 2: the AI judge, grounded in the evidence, with rule search as a tool ----
+async function runAI() {
+  if (!S.ev || S.aiBusy) return;
+  const sample = await window.claude?.use?.("sample");
+  if (!sample) { S.ai = { error: "The AI judge isn't available in this view." }; render(); return; }
+  S.aiBusy = true; S.ai = { text: "" }; render();
+  const ev = S.ev, seen = new Set();
+  const rules = ev.rules.slice(0, 5).map((id) => { seen.add(id); return `${id}: ${S.E.ruleText(id)?.text ?? ""}`; });
+  const rulings = ev.rulings.slice(0, 5).map((r, i) => { seen.add("R" + (i + 1)); return `R${i + 1} (official ruling for ${r.card}): ${r.text}`; });
+  const guides = ev.concepts.map((g) => `Guide "${g.title}": ${g.steps.join(" ")} (rules ${g.rules.map((x) => x.id).join(", ")})`);
+  ev.concepts.forEach((g) => g.rules.forEach((x) => seen.add(x.id)));
+  const prompt = `You are a careful Magic: The Gathering rules judge. Answer the player's question using ONLY the evidence below and rules you look up with the tools. A confident wrong answer is much worse than saying you are not sure.
+
+Question: ${S.q}
+Event: ${S.rel} REL
+
+Cards (Oracle text):
+${ev.cards.map((c) => c.oracle).join("\n\n") || "(none)"}
+
+Official rulings:
+${rulings.join("\n") || "(none)"}
+
+Comprehensive Rules found by the search engine:
+${rules.join("\n")}
+${guides.length ? "\nCurated concept guides:\n" + guides.join("\n") : ""}
+
+Use search_rules or get_rule if the deciding rule is not above. Then reply with JSON only:
+{"status":"answer" or "not_sure","answer":"one short sentence a player can act on","why":"at most 3 sentences","cites":["CR ids or R1.. you relied on"],"missing":"if not_sure: what fact or rule is missing"}
+Only answer when a cited rule or ruling states the deciding fact. Otherwise use "not_sure".`;
+  const tools = [
+    { name: "search_rules", description: "Search the Comprehensive Rules, MTR, IPG and JAR. Returns ids with text.", inputSchema: { type: "object", properties: { query: { type: "string" } }, required: ["query"] },
+      execute: ({ query }) => S.E.data.search(String(query), { limit: 6 }).map((h) => { seen.add(h.record.id); return { id: h.record.id, text: h.record.text.slice(0, 600) }; }) },
+    { name: "get_rule", description: "Get one rule's full text by id, e.g. CR 613.7 or IPG 2.1.", inputSchema: { type: "object", properties: { id: { type: "string" } }, required: ["id"] },
+      execute: ({ id }) => { const r = S.E.ruleText(String(id)); if (!r) throw new Error("no such rule"); seen.add(r.id); return { id: r.id, text: r.text.slice(0, 1500) }; } },
+  ];
+  try {
+    const t0 = performance.now();
+    const res = await sample(prompt, { tools, modelTier: "quick", onText: ({ text }) => { S.ai = { text }; renderAI(); } });
+    let j = null; try { j = JSON.parse(res.text.slice(res.text.indexOf("{"), res.text.lastIndexOf("}") + 1)); } catch (e) {}
+    const cites = (j?.cites ?? []).map(String);
+    const bad = cites.filter((c) => !seen.has(c));
+    S.ai = { j, raw: res.text, bad, ms: Math.round(performance.now() - t0), model: res.modelApplied ?? "quick tier" };
+    if (j && j.status === "answer" && (!cites.length || bad.length)) S.ai.downgraded = true;
+  } catch (e) {
+    S.ai = { error: e?.code === "not_granted" ? "Permission to ask Claude wasn't given." : e?.code === "rate_limited" ? "Too many requests right now. Try again in a minute." : "The AI judge couldn't answer: " + (e?.message || "error") };
+  }
+  S.aiBusy = false; render();
+}
+
+// ---- rendering ----
+const quote = (id) => { const r = S.E.ruleText(id); if (!r) return ""; const v = S.E.data.versions[r.doc === "CR-Glossary" ? "CR" : r.doc]; return `<div class="q"><div class="id">${esc(id)} <span class="src">· ${esc(v ? "effective " + v.effective : r.doc)}</span></div>${esc(r.text)}</div>`; };
+function cardsStep() {
+  const confirmed = !!S.ev;
+  const chips = S.cards.map((c, i) => `<span class="chip ${c.how === "maybe" ? "maybe" : ""}">${esc(c.name)}${confirmed ? "" : `<button aria-label="Remove ${esc(c.name)}" data-rm="${i}">×</button>`}</span>`).join(" ");
+  const picks = S.choices.map((alts, i) => `<div class="row" style="margin-top:8px"><span class="muted">Did you mean</span> ${alts.map((n) => `<button class="pick" data-pick="${i}" data-name="${esc(n)}">${esc(n)}</button>`).join(" ")}</div>`).join("");
+  if (confirmed) return `<section class="card"><p class="label">Cards</p><div class="row">${chips || '<span class="muted">No cards</span>'}</div><div class="row" style="margin-top:10px"><button class="btn ghost" id="edit">Change cards</button></div></section>`;
+  return `<section class="card"><h2>${S.cards.length ? "Looking at these cards. Right?" : "Which cards is this about?"}</h2>
+    <div class="row">${chips || '<span class="muted">No cards found yet. Add them below, or continue without cards.</span>'}</div>${picks}
+    <div class="row" style="margin-top:12px"><div class="add"><input id="addIn" placeholder="Add a card" autocomplete="off" aria-label="Add a card"><div class="sug" id="sug" hidden></div></div>
+    <button class="btn" id="ok">${S.cards.length ? "Yes, these cards" : "Continue"}</button></div>
+    ${S.cards.some((c) => c.how === "maybe") ? '<p class="muted" style="margin-top:8px">Yellow cards are guesses from a single word. Remove any you didn’t mean.</p>' : ""}</section>`;
+}
+// the consequence block of a proposed call: the lines between its heading and the first quoted source
+function consequence(text) {
+  const lines = text.split("\n"), i = lines.findIndex((l) => l.startsWith("## Consequence"));
+  const out = [];
+  for (const l of lines.slice(i + 1)) { if (/^(JAR|MTR|IPG|CR) .*\(effective/.test(l) || l.startsWith("A proposal")) break; if (l.trim()) out.push(l); }
+  const md = (t) => esc(t).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
+  return `<div class="note ok"><b>${esc(lines[i].replace("## ", ""))}</b><ul style="margin:6px 0 0;padding-left:20px">${out.map((l) => `<li style="margin-left:${/^\s+-/.test(l) ? 16 : 0}px">${md(l.replace(/^\s*-\s*/, ""))}</li>`).join("")}</ul></div>`;
+}
+function sitStep() {
+  const s = S.sit; if (!s || !(s.route === "call" || (s.route === "options" && !s.looksRules))) return "";
+  if (S.sitKey) {
+    const c = S.E.assembleCall(S.sitKey, S.rel);
+    return `<section class="card sit"><p class="label">Tournament situation</p><h2>${esc(S.E.situationTitle(S.sitKey))}</h2>
+      ${consequence(c.text)}
+      ${c.quotes.map((x) => quote(x.id)).join("")}
+      <p class="muted">A proposal from the rules text. The judge makes the final call.</p>${fbRow("sit")}</section>`;
+  }
+  return `<section class="card sit"><p class="label">Tournament situation</p><h2>Which of these happened?</h2>
+    ${s.ranked.slice(0, 3).map((r) => `<button class="opt" data-sit="${esc(r.key)}">${esc(S.E.situationTitle(r.key))}</button>`).join("")}
+    <button class="opt" data-sit="none">None of these. It's a card or rules question</button></section>`;
+}
+function evidenceStep() {
+  const ev = S.ev; if (!ev) return "";
+  const rulings = ev.rulings.slice(0, 3);
+  return `<section class="card"><h2>What applies</h2>
+    ${S.mode === "1" ? '<div class="note ev">This shows the rules and rulings that apply. It doesn’t decide card interactions: confirm with a judge.</div>' : ""}
+    ${ev.cards.map((c) => `<div class="oracle"><b>${esc(c.name)}</b>\n${esc(c.oracle.split("\n").slice(1).join("\n"))}</div>`).join("")}
+    ${rulings.length ? `<h3>Official rulings</h3>${rulings.map((r) => `<div class="q"><div class="id">${esc(r.card)}</div>${esc(r.text)}</div>`).join("")}` : ""}
+    ${ev.concepts.map((g) => `<h3>${esc(g.title)}</h3><ol>${g.steps.map((x) => `<li>${esc(x)}</li>`).join("")}</ol><p class="muted">Example: ${esc(g.example.text)}</p><details><summary>Rules for this</summary>${g.rules.map((x) => quote(x.id)).join("")}</details>`).join("")}
+    <h3>Rules</h3>${ev.rules.slice(0, 5).map(quote).join("")}
+    ${S.mode === "1" ? fbRow("ev") : ""}</section>`;
+}
+function aiStep() {
+  if (S.mode !== "2" || !S.ev) return "";
+  return `<section class="card" id="aiCard">${aiInner()}</section>`;
+}
+function aiInner() {
+  const a = S.ai;
+  if (!a) return `<p class="label">AI judge</p><button class="btn ai" id="askAi">Ask the AI judge</button>`;
+  if (a.error) return `<p class="label">AI judge</p><div class="note bad">${esc(a.error)}</div><button class="btn ai" id="askAi">Try again</button>`;
+  if (!a.j && S.aiBusy) return `<p class="label">AI judge</p><p class="muted">Reading the evidence…</p><p class="muted" style="white-space:pre-wrap">${esc((a.text || "").slice(-400))}</p>`;
+  if (!a.j) return `<p class="label">AI judge</p><div class="note bad">The answer wasn't in the expected form.</div><details><summary>Raw reply</summary><p style="white-space:pre-wrap">${esc(a.raw)}</p></details><button class="btn ai" id="askAi">Try again</button>`;
+  const j = a.j, sure = j.status === "answer" && !a.downgraded;
+  return `<p class="label">AI judge · answers from the evidence above</p>
+    <div class="note ${sure ? "ai" : "ev"}">${sure ? "Answer" : "Not sure"}${a.downgraded ? " (its answer cited nothing it was shown, so it isn't presented as an answer)" : ""}</div>
+    <p class="verdict">${esc(sure ? j.answer : j.answer || "The evidence doesn't settle this. Ask a judge.")}</p>
+    ${j.why ? `<p>${esc(j.why)}</p>` : ""}
+    ${!sure && j.missing ? `<p class="muted">Missing: ${esc(j.missing)}</p>` : ""}
+    ${(j.cites ?? []).length ? `<details><summary>What it relied on</summary>${j.cites.map((c) => /^R\d+$/.test(c) ? `<div class="q"><div class="id">${esc(c)} · ${esc(S.ev.rulings[+c.slice(1) - 1]?.card ?? "")}</div>${esc(S.ev.rulings[+c.slice(1) - 1]?.text ?? "")}</div>` : quote(c) || `<div class="q"><div class="id">${esc(c)}</div><span class="muted">Not a rule it was shown or looked up.</span></div>`).join("")}</details>` : ""}
+    <p class="muted">AI-generated from official text. ${esc(a.model)} · ${(a.ms / 1000).toFixed(1)} s</p>${fbRow("ai")}`;
+}
+function fbRow(kind) {
+  const v = S.fb[kind];
+  return `<div class="fb" data-kind="${kind}">${[["right", "Right"], ["wrong", "Wrong"], ["unsure", "Can't tell"]].map(([k, l]) => `<button data-fb="${k}" aria-pressed="${v?.v === k}">${l}</button>`).join("")}
+    <input placeholder="Note (optional)" data-note value="${esc(v?.note ?? "")}" aria-label="Note"></div>`;
+}
+function render() {
+  if (!S.found) { $("out").innerHTML = ""; return; }
+  const sitFirst = S.sit && (S.sit.route === "call" || (S.sit.route === "options" && !S.sit.looksRules)) && !S.cards.length;
+  $("out").innerHTML = `<section class="card"><p class="label">You asked</p><p style="margin:0">${esc(S.q)}</p></section>` +
+    (sitFirst ? sitStep() + (S.sitKey ? "" : cardsStep()) : cardsStep() + (S.ev ? "" : sitStep())) + evidenceStep() + aiStep();
+}
+const renderAI = () => { const el = $("aiCard"); if (el) el.innerHTML = aiInner(); };
+function renderLog() {
+  $("logCard").hidden = !S.log.length;
+  const by = (k) => S.log.filter((x) => x.kind === k);
+  const sum = (k, name) => { const l = by(k); if (!l.length) return ""; const r = l.filter((x) => x.v === "right").length, w = l.filter((x) => x.v === "wrong").length; return `${name}: ${r} right, ${w} wrong, ${l.length - r - w} can't tell`; };
+  $("logSum").textContent = [sum("ev", "Option 1"), sum("ai", "Option 2"), sum("sit", "Situations")].filter(Boolean).join(" · ");
+}
+function record(kind, v, note) {
+  S.fb[kind] = { v, note };
+  const entry = { at: new Date().toLocaleString(), kind, v, note: note || "", rel: S.rel, q: S.q, cards: S.cards.map((c) => c.name),
+    ai: kind === "ai" ? { status: S.ai?.j?.status, answer: S.ai?.j?.answer, cites: S.ai?.j?.cites, downgraded: !!S.ai?.downgraded } : undefined,
+    rules: kind === "ev" ? S.ev?.rules.slice(0, 5) : undefined, situation: kind === "sit" ? S.sitKey : undefined };
+  const i = S.log.findIndex((x) => x.q === S.q && x.kind === kind);
+  if (i >= 0) S.log[i] = entry; else S.log.push(entry);
+  saveLog();
+}
+
+// ---- events ----
+$("m1").onclick = () => setMode("1");
+$("m2").onclick = () => { setMode("2"); if (S.ev && !S.ai) runAI(); };
+$("rel").onchange = (e) => { S.rel = e.target.value; render(); };
+$("go").onclick = () => ask($("q").value);
+$("q").addEventListener("keydown", (e) => { if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) ask($("q").value); });
+$("examples").addEventListener("click", (e) => { const b = e.target.closest("[data-ex]"); if (b) { $("q").value = EXAMPLES[+b.dataset.ex]; ask($("q").value); } });
+$("copyLog").onclick = async () => { try { await navigator.clipboard.writeText(JSON.stringify(S.log, null, 1)); $("copied").textContent = "Copied"; } catch (e) { $("copied").textContent = "Copy failed"; } };
+$("clearLog").onclick = () => { S.log = []; saveLog(); };
+let names = null;
+const suggest = (t) => {
+  names ??= JSON.parse(globalThis.__VFS["card_rank.json"]).data;
+  const k = t.toLowerCase(); if (k.length < 2) return [];
+  const out = [];
+  for (const n of names) { if (n.toLowerCase().startsWith(k)) out.push(n); if (out.length >= 6) break; }
+  if (out.length < 6) for (const n of names) { if (!out.includes(n) && n.toLowerCase().includes(k)) out.push(n); if (out.length >= 6) break; }
+  return out;
+};
+$("out").addEventListener("input", (e) => {
+  if (e.target.id === "addIn") { const s = suggest(e.target.value), box = $("sug"); box.hidden = !s.length; box.innerHTML = s.map((n) => `<button data-add="${esc(n)}">${esc(n)}</button>`).join(""); }
+});
+$("out").addEventListener("change", (e) => { const fb = e.target.closest(".fb"); if (fb && e.target.matches("[data-note]")) { const k = fb.dataset.kind; if (S.fb[k]) record(k, S.fb[k].v, e.target.value); else S.fb[k] = { note: e.target.value }; } });
+$("out").addEventListener("click", (e) => {
+  const t = e.target.closest("button"); if (!t) return;
+  if (t.dataset.rm != null) { S.cards.splice(+t.dataset.rm, 1); render(); }
+  else if (t.dataset.pick != null) { const n = t.dataset.name; if (!S.cards.some((c) => c.name === n)) S.cards.push({ name: n, how: "picked" }); S.choices.splice(+t.dataset.pick, 1); render(); }
+  else if (t.dataset.add) { if (!S.cards.some((c) => c.name === t.dataset.add)) S.cards.push({ name: t.dataset.add, how: "added" }); render(); }
+  else if (t.id === "ok") confirmCards();
+  else if (t.id === "edit") { S.ev = null; S.ai = null; render(); }
+  else if (t.id === "askAi") runAI();
+  else if (t.dataset.sit) { if (t.dataset.sit === "none") S.sit = { route: "rules", ranked: [] }; else S.sitKey = t.dataset.sit; render(); }
+  else if (t.dataset.fb) { const fb = t.closest(".fb"); record(fb.dataset.kind, t.dataset.fb, fb.querySelector("[data-note]").value); render(); }
+});
+load().catch((e) => { $("ptext").textContent = "Couldn't load: " + e.message; });
+}
+</script>
+</body>
+</html>
